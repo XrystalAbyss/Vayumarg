@@ -1,0 +1,50 @@
+{
+  "generated_utc": "2026-11-29",
+  "new_storms_added_in_m3": 0,
+  "tcir_io": {
+    "usable_frames": 3204,
+    "unique_storms": 75,
+    "splits": {
+      "train": 2310,
+      "val": 467,
+      "test": 427
+    },
+    "high_intensity_ge_64kt": 381
+  },
+  "insat_l1c_crops": {
+    "usable_crops": 203,
+    "unique_storms": 17,
+    "splits": {
+      "train": 124,
+      "val": 30,
+      "test": 49
+    },
+    "storms_per_split": {
+      "train": [
+        "2017333N06082",
+        "2019160N11073",
+        "2019264N19071",
+        "2019301N05081",
+        "2020326N11063",
+        "2020327N08086",
+        "2021133N10071",
+        "2023292N11063",
+        "2023293N12089",
+        "2023317N10094",
+        "2024295N15092",
+        "2024329N04089"
+      ],
+      "val": [
+        "2018141N08059",
+        "2022338N05100"
+      ],
+      "test": [
+        "2018279N11069",
+        "2019296N15066",
+        "2023129N08091"
+      ]
+    },
+    "high_intensity_jtwc_ge_64kt": 72
+  },
+  "cross_dataset_overlap_guard": "Canonical storm-disjoint splits enforced in dataset_a_tcir_splits.csv and dataset_a_insat_splits.csv."
+}

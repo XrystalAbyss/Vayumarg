@@ -1,0 +1,174 @@
+{
+  "generated_utc": "2026-11-28T15:55:30Z",
+  "datasets": {
+    "DATASET_A_TCIR": {
+      "dataset_id": "DATASET_A_TCIR",
+      "version": "1.0.0-d0",
+      "wind_convention": "JTWC_1min_sustained_kt",
+      "unique_storms": 75,
+      "usable_labelled_samples": 3204,
+      "dropped_all_nan_ir1": 1,
+      "years": [
+        2003,
+        2016
+      ],
+      "basins": [
+        "IO"
+      ],
+      "intensity_distribution": {
+        "count": 3204,
+        "min_kt": 15.0,
+        "max_kt": 145.0,
+        "mean_kt": 40.9,
+        "median_kt": 35.0,
+        "p90_kt": 65.0,
+        "ge_34kt": 1667,
+        "ge_64kt": 381
+      },
+      "splits": {
+        "train": {
+          "frames": 2310,
+          "storms": 53
+        },
+        "val": {
+          "frames": 467,
+          "storms": 11
+        },
+        "test": {
+          "frames": 427,
+          "storms": 11
+        }
+      },
+      "missingness": {
+        "vis_night_nan_frames": 361,
+        "pmw_nan_frames": 2,
+        "ir1_nan_frames": 0
+      },
+      "provenance": "data/processed/satellite/tcir_io_clean.h5",
+      "source_sha256": "4f45f654f577891178ab6017a5ba969706094a6c5c07a85860ec89ea9604b9a4",
+      "storage_bytes": 834068244,
+      "dataloader_throughput_samples_per_sec": 14.0
+    },
+    "DATASET_A_INSAT": {
+      "dataset_id": "DATASET_A_INSAT",
+      "version": "1.0.0-d0",
+      "wind_conventions_kept_separate": [
+        "IMD_3min (newdelhi_wind_kt)",
+        "JTWC_1min (usa_wind_kt)"
+      ],
+      "unique_storms": 17,
+      "usable_total_crops": 203,
+      "usable_labelled_imd_3min": 194,
+      "usable_labelled_jtwc_1min": 201,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "basins": [
+        "NIO (BOB + ARB)"
+      ],
+      "intensity_distribution_imd_3min": {
+        "count": 194,
+        "min_kt": 20.0,
+        "max_kt": 130.0,
+        "mean_kt": 54.55,
+        "median_kt": 45.0,
+        "p90_kt": 95.0,
+        "ge_34kt": 131,
+        "ge_64kt": 65
+      },
+      "intensity_distribution_jtwc_1min": {
+        "count": 201,
+        "min_kt": 15.0,
+        "max_kt": 135.0,
+        "mean_kt": 59.15,
+        "median_kt": 53.0,
+        "p90_kt": 105.0,
+        "ge_34kt": 148,
+        "ge_64kt": 72
+      },
+      "splits": {
+        "train": {
+          "frames": 124,
+          "storms": 12
+        },
+        "val": {
+          "frames": 30,
+          "storms": 2
+        },
+        "test": {
+          "frames": 49,
+          "storms": 3
+        }
+      },
+      "missingness": {
+        "mean_core_missing_fraction": 0.00147,
+        "dropped_high_missingness": 1
+      },
+      "provenance": "data/processed/satellite/insat_l1c_crops_d0.h5",
+      "source_sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc",
+      "storage_bytes": 101680477,
+      "dataloader_throughput_samples_per_sec": 10.1
+    },
+    "DATASET_B_IMD": {
+      "dataset_id": "DATASET_B_IMD",
+      "version": "1.0.0-d0",
+      "wind_convention": "IMD_3min_ONLY (NEWDELHI_WIND)",
+      "unique_storms": 393,
+      "usable_labelled_samples": 8590,
+      "horizon_counts": {
+        "+6h": 8314,
+        "+12h": 7316,
+        "+24h": 6489
+      },
+      "years": [
+        1982,
+        2025
+      ],
+      "basins": [
+        "AS",
+        "BB",
+        "MM"
+      ],
+      "intensity_distribution": {
+        "count": 8590,
+        "min_kt": 3.0,
+        "max_kt": 140.0,
+        "mean_kt": 38.22,
+        "median_kt": 30.0,
+        "p90_kt": 65.0,
+        "ge_34kt": 3410,
+        "ge_64kt": 1003
+      },
+      "splits": {
+        "train": {
+          "samples": 5992,
+          "storms": 275
+        },
+        "val": {
+          "samples": 1371,
+          "storms": 59
+        },
+        "test": {
+          "samples": 1227,
+          "storms": 59
+        }
+      },
+      "missingness": {
+        "missing_lag_6h": 1079,
+        "missing_p24h": 2101
+      },
+      "provenance": "data/raw/ibtracs_ni_v04r01.csv",
+      "source_sha256": "6e0dd2dde1f22c4bf03995beb21944bf5976536c747b23ba85c6d300aeab69ff",
+      "storage_bytes": 885447,
+      "dataloader_throughput_samples_per_sec": 41779.3
+    }
+  },
+  "elapsed_sec": 77.2
+}

@@ -1,0 +1,6 @@
+{
+  "generated_utc": "2026-11-30T06:37:10.214747+00:00",
+  "verdict": "KELVIN_AND_NORMALIZATION_COMPATIBLE_WITH_L1B_VS_L1C_CAVEAT",
+  "remal_wv_border_fill_masked": true,
+  "incompatible_input_rejected_422": true
+}

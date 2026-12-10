@@ -1,0 +1,76 @@
+{
+  "generated_utc": "2026-12-06T15:25:00.518284+00:00",
+  "launcher_ok": true,
+  "satellite_laboratory": {
+    "biparjoy_cnn_kt": 70.1,
+    "biparjoy_expc_422_incompatible_input": true,
+    "asani_expc_l1c_kt": 37.9
+  },
+  "replay": {
+    "BIPARJOY": {
+      "w0_persistence": {
+        "track": "hybrid_residual",
+        "wind": "w0_persistence"
+      },
+      "imd_lgbm": {
+        "track": "hybrid_residual",
+        "wind": "imd_lgbm"
+      },
+      "imd_compact_gru": {
+        "track": "hybrid_residual",
+        "wind": "imd_compact_gru"
+      }
+    },
+    "REMAL": {
+      "w0_persistence": {
+        "track": "hybrid_residual",
+        "wind": "w0_persistence"
+      },
+      "imd_lgbm": {
+        "track": "hybrid_residual",
+        "wind": "imd_lgbm"
+      },
+      "imd_compact_gru": {
+        "track": "hybrid_residual",
+        "wind": "imd_compact_gru"
+      }
+    },
+    "TAUKTAE": {
+      "w0_persistence": {
+        "track": "hybrid_residual",
+        "wind": "w0_persistence"
+      },
+      "imd_lgbm": {
+        "track": "hybrid_residual",
+        "wind": "imd_lgbm"
+      },
+      "imd_compact_gru": {
+        "track": "hybrid_residual",
+        "wind": "imd_compact_gru"
+      }
+    }
+  },
+  "checkpoints_49_verified": {
+    "production_42": 42,
+    "m4b_6": 6,
+    "m3_1": true
+  },
+  "database_status": {
+    "windows_postgresql_port_5432": "listening (host Windows service)",
+    "docker_vayumarg_postgis_port_5433": "stopped (Docker Desktop not running)",
+    "full_suite_note": "Prior 739/739 E3D-R baseline preserved as historical evidence; Docker-backed PostGIS tests require port 5433."
+  },
+  "focused_pytest": {
+    "passed": 54,
+    "failed": 0,
+    "duration_seconds": 41.71,
+    "suites": [
+      "tests/unit/test_storage_resolver_and_migration.py",
+      "tests/unit/test_e3c_r2_causality.py",
+      "tests/unit/test_e3c_router_corrections.py",
+      "tests/unit/test_e3b_expc_integration.py",
+      "tests/unit/test_module_b_forecast.py",
+      "tests/unit/test_v4_2c_causal_replay_and_contracts.py"
+    ]
+  }
+}

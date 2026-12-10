@@ -1,0 +1,126 @@
+{
+  "milestone": "VAYUMARG_3.0_P1.4C",
+  "status": "AUTHENTIC_TRAINING_AND_EVALUATION_COMPLETE",
+  "hardware": {
+    "gpu_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_vram_total_mb": 6140.5,
+    "system_ram_gb": 16.0,
+    "disk_free_gb": 80.60,
+    "cuda_available": true
+  },
+  "source_archive_verification": {
+    "source_title": "TCIR: Tropical Cyclone Image-to-intensity Regression",
+    "authors": "Boyo Chen, Buo-Fu Chen, Hsuan-Tien Lin (National Taiwan University)",
+    "official_citation": "Boyo Chen, Buo-Fu Chen and Hsuan-Tien Lin, 'Rotation-blended CNNs on a New Open Dataset for Tropical Cyclone Image-to-intensity Regression,' ACM SIGKDD, 2018, pp. 90-99.",
+    "official_portal_url": "https://www.csie.ntu.edu.tw/~htlin/program/TCIR/",
+    "package_name": "TCIR-CPAC_IO_SH.h5.tar.gz",
+    "archive_size_compressed_bytes": 4444961287,
+    "archive_sha256": "baaaa9653029dc6d2c85dcc558aebf6088abe5c1c8bbbb1778a0b12a66c08707",
+    "extracted_h5_path": "data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5",
+    "extracted_h5_bytes": 14946981856,
+    "access_license": "Creative Commons Attribution 4.0 International (CC BY 4.0); open academic access; zero paid keys",
+    "owner_authorization_status": "EXPLICITLY_AUTHORIZED_AND_EXECUTED"
+  },
+  "dataset_census": {
+    "total_dataset_cyclones": 424,
+    "total_dataset_frames": 23118,
+    "cpac_cyclones": 19,
+    "cpac_frames": 1479,
+    "north_indian_ocean_cyclones": 75,
+    "north_indian_ocean_frames": 3205,
+    "southern_hemisphere_cyclones": 330,
+    "southern_hemisphere_frames": 18434,
+    "nio_latitude_range_deg_n": [0.7, 28.5],
+    "southern_hemisphere_handling": "Separately documented region (330 TCs, 18434 frames); strictly excluded from NIO baseline"
+  },
+  "experiment_splits": {
+    "basin": "NORTH_INDIAN_OCEAN",
+    "strategy": "Deterministic storm-disjoint partitioning (seed 42)",
+    "train": {
+      "storms": 52,
+      "frames": 2334
+    },
+    "val": {
+      "storms": 11,
+      "frames": 427
+    },
+    "test": {
+      "storms": 12,
+      "frames": 444
+    }
+  },
+  "evaluation_results": {
+    "t0_ir1": {
+      "name": "TCIR IR1 Single-Channel ResNet-18",
+      "channels": ["IR1"],
+      "checkpoint": "models/vayumarg/vision/candidates/satellite_cnn_candidate_t0_ir1.pt",
+      "sha256": "d3944c30ca19e8e4db3dfeaeef212071dd02651dc75c0a9f7eca080d4badb7fa",
+      "best_epoch": 8,
+      "best_val_mae_kt": 41.64,
+      "test_mae_kt": 30.19,
+      "test_rmse_kt": 32.04,
+      "test_mean_bias_kt": -30.19,
+      "test_median_ae_kt": 28.75,
+      "test_storm_macro_mae_kt": 29.11
+    },
+    "t1_ir_wv": {
+      "name": "TCIR IR1+WV Dual-Channel ResNet-18",
+      "channels": ["IR1", "WV"],
+      "checkpoint": "models/vayumarg/vision/candidates/satellite_cnn_candidate_t1_ir_wv.pt",
+      "sha256": "81e958de170e6e8e939d8cfc5f90b11059f39e43adfaa1f1f7c25c58bb6e0ae1",
+      "best_epoch": 8,
+      "best_val_mae_kt": 41.73,
+      "test_mae_kt": 30.74,
+      "test_rmse_kt": 32.67,
+      "test_mean_bias_kt": -30.74,
+      "test_median_ae_kt": 29.46,
+      "test_storm_macro_mae_kt": 29.70
+    },
+    "physical_benefit": {
+      "metric": "MAE Delta (T0_MAE - T1_MAE)",
+      "delta_kt": -0.55,
+      "finding": "NO_SIGNIFICANT_IMPROVEMENT (IR1 alone is 0.55 kt lower MAE than IR1+WV in 8-epoch ResNet-18 setup)"
+    },
+    "exploratory_zero_shot_insat_transfer": {
+      "cohort_size": 10,
+      "cyclones": ["BIPARJOY (4)", "AMPHAN (4)", "FANI (1)", "REMAL (1)"],
+      "quarantined_overland": "DANA (1 post-landfall overland observation)",
+      "results_mae_kt": {
+        "nasa_competition_reference": 20.62,
+        "t0_ir1_authentic_tcir": 86.15,
+        "t1_ir_wv_authentic_tcir": 89.26
+      },
+      "scientific_finding": "Massive domain shift caused by radiometric normalization discrepancy: TCIR linear [170, 310 K] cold=0.0 vs INSAT meteorological convention cold=1.0. Unadapted zero-shot transfer without sensor calibration alignment or fine-tuning is scientifically invalid."
+    }
+  },
+  "frozen_production_checkpoints": {
+    "satellite_cnn_best.pt": {
+      "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "size_bytes": 135432053,
+      "status": "FROZEN_PRESERVED"
+    },
+    "satellite_convlstm_best.pt": {
+      "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+      "size_bytes": 4353804,
+      "status": "FROZEN_PRESERVED"
+    },
+    "track_gru_best.pt": {
+      "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+      "size_bytes": 1729622,
+      "status": "FROZEN_PRESERVED"
+    },
+    "track_hybrid_residual_best.pt": {
+      "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "size_bytes": 210882,
+      "status": "FROZEN_PRESERVED"
+    }
+  },
+  "test_suite": {
+    "p14_multispectral_tests": "7/7 PASSED",
+    "p14b_tcir_tests": "5/5 PASSED",
+    "p14c_evaluation_tests": "7/7 PASSED",
+    "module_a_satellite_regression_tests": "35/35 PASSED",
+    "total_suite_passed": 54,
+    "total_suite_failed": 0
+  }
+}

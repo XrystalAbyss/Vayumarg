@@ -7,10 +7,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "copy-cesium": "node -e \"const fs=require('fs'); ['Workers','Assets','Widgets','ThirdParty'].forEach(d => fs.cpSync('node_modules/cesium/Build/Cesium/'+d, 'public/cesium/'+d, {recursive: true, force: true}))\""
   },
   "dependencies": {
     "@types/leaflet": "^1.9.22",
+    "cesium": "^1.147.0",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.66.0",
     "react": "^19.3.1",

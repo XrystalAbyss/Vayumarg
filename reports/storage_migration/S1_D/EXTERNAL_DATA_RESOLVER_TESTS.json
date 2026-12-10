@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-12-06T14:16:01.673060+00:00",
+  "external_root": "D:\\VAYUMARG_ARCHIVE",
+  "all_passed": true,
+  "tests": {
+    "direct_d_resolution": {
+      "mosdac_l1b": "D:\\VAYUMARG_ARCHIVE\\mosdac_raw\\data\\raw\\satellite\\insat_real\\3SIMG_29NOV2024_2330_L1B_STD_V01R00.h5.part",
+      "mosdac_l1c": "D:\\VAYUMARG_ARCHIVE\\mosdac_raw\\data\\raw\\satellite\\insat\\m4a_new_storms\\3RIMG_03OCT2025_0615_L1C_SGP_V01R00.h5",
+      "tcir_large": "D:\\VAYUMARG_ARCHIVE\\hf_research\\data\\raw\\satellite\\tcir\\TCIR-CPAC_IO_SH.h5",
+      "derived_insat_hdf5": "D:\\VAYUMARG_ARCHIVE\\hf_research\\data\\processed\\satellite\\insat_l1c_crops_d0.h5",
+      "candidate_checkpoint": "D:\\VAYUMARG_ARCHIVE\\hf_research\\models\\vayumarg\\candidates\\evaluation\\model_a_A4_temporal_t3_seed42.pt",
+      "metadata_csv": "D:\\VAYUMARG_ARCHIVE\\hf_research\\data\\processed\\satellite\\tcir_io_metadata.csv",
+      "zero_bytes_copied_to_c_cache": true
+    },
+    "invalid_hash_rejected": true,
+    "wrong_product_rejected": true,
+    "missing_archived_file_rejected": true,
+    "disconnected_d_blocks_mosdac_hf_fallback": true,
+    "disconnected_d_allows_hf_restore_for_permitted_data": "C:\\Users\\astra\\AppData\\Local\\Temp\\vayumarg_s1d_test_ghzf7au2\\cache\\data\\processed\\satellite\\tcir_io_metadata.csv"
+  }
+}

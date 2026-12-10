@@ -1,0 +1,198 @@
+{
+  "CPAC": {
+    "all_samples": {
+      "T0": {
+        "n_frames": 1479,
+        "truth_mean": 44.38,
+        "pred_mean": 37.93,
+        "pred_min": 17.43,
+        "pred_max": 115.7,
+        "mae": 14.24,
+        "rmse": 21.27,
+        "mean_bias": -6.45,
+        "median_ae": 7.93
+      },
+      "T1": {
+        "n_frames": 1479,
+        "truth_mean": 44.38,
+        "pred_mean": 33.87,
+        "pred_min": 12.21,
+        "pred_max": 109.23,
+        "mae": 14.94,
+        "rmse": 23.16,
+        "mean_bias": -10.51,
+        "median_ae": 7.3
+      }
+    },
+    "strong_ge65": {
+      "T0": {
+        "n_frames": 304,
+        "truth_mean": 95.31,
+        "pred_mean": 59.69,
+        "pred_min": 23.99,
+        "pred_max": 115.7,
+        "mae": 36.31,
+        "rmse": 41.43,
+        "mean_bias": -35.61,
+        "median_ae": 34.98
+      },
+      "T1": {
+        "n_frames": 304,
+        "truth_mean": 95.31,
+        "pred_mean": 55.0,
+        "pred_min": 21.05,
+        "pred_max": 109.23,
+        "mae": 40.77,
+        "rmse": 45.74,
+        "mean_bias": -40.3,
+        "median_ae": 39.57
+      }
+    },
+    "intense_ge90": {
+      "T0": {
+        "n_frames": 151,
+        "truth_mean": 116.36,
+        "pred_mean": 71.61,
+        "pred_min": 26.97,
+        "pred_max": 115.7,
+        "mae": 45.17,
+        "rmse": 49.79,
+        "mean_bias": -44.76,
+        "median_ae": 45.6
+      },
+      "T1": {
+        "n_frames": 151,
+        "truth_mean": 116.36,
+        "pred_mean": 67.34,
+        "pred_min": 25.3,
+        "pred_max": 109.23,
+        "mae": 49.11,
+        "rmse": 53.99,
+        "mean_bias": -49.03,
+        "median_ae": 51.38
+      }
+    },
+    "extreme_ge115": {
+      "T0": {
+        "n_frames": 84,
+        "truth_mean": 129.75,
+        "pred_mean": 73.44,
+        "pred_min": 42.95,
+        "pred_max": 106.03,
+        "mae": 56.31,
+        "rmse": 58.84,
+        "mean_bias": -56.31,
+        "median_ae": 55.98
+      },
+      "T1": {
+        "n_frames": 84,
+        "truth_mean": 129.75,
+        "pred_mean": 69.27,
+        "pred_min": 41.74,
+        "pred_max": 102.81,
+        "mae": 60.48,
+        "rmse": 63.09,
+        "mean_bias": -60.48,
+        "median_ae": 61.76
+      }
+    }
+  },
+  "SH_STRONG": {
+    "all_samples": {
+      "T0": {
+        "n_frames": 4255,
+        "truth_mean": 91.83,
+        "pred_mean": 44.59,
+        "pred_min": 21.16,
+        "pred_max": 110.52,
+        "mae": 47.34,
+        "rmse": 51.86,
+        "mean_bias": -47.24,
+        "median_ae": 45.15
+      },
+      "T1": {
+        "n_frames": 4255,
+        "truth_mean": 91.83,
+        "pred_mean": 35.6,
+        "pred_min": 15.91,
+        "pred_max": 97.75,
+        "mae": 56.29,
+        "rmse": 60.14,
+        "mean_bias": -56.23,
+        "median_ae": 53.69
+      }
+    },
+    "strong_ge65": {
+      "T0": {
+        "n_frames": 4255,
+        "truth_mean": 91.83,
+        "pred_mean": 44.59,
+        "pred_min": 21.16,
+        "pred_max": 110.52,
+        "mae": 47.34,
+        "rmse": 51.86,
+        "mean_bias": -47.24,
+        "median_ae": 45.15
+      },
+      "T1": {
+        "n_frames": 4255,
+        "truth_mean": 91.83,
+        "pred_mean": 35.6,
+        "pred_min": 15.91,
+        "pred_max": 97.75,
+        "mae": 56.29,
+        "rmse": 60.14,
+        "mean_bias": -56.23,
+        "median_ae": 53.69
+      }
+    },
+    "intense_ge90": {
+      "T0": {
+        "n_frames": 2249,
+        "truth_mean": 107.91,
+        "pred_mean": 47.53,
+        "pred_min": 23.04,
+        "pred_max": 110.52,
+        "mae": 60.42,
+        "rmse": 63.17,
+        "mean_bias": -60.38,
+        "median_ae": 61.03
+      },
+      "T1": {
+        "n_frames": 2249,
+        "truth_mean": 107.91,
+        "pred_mean": 38.01,
+        "pred_min": 16.62,
+        "pred_max": 97.75,
+        "mae": 69.9,
+        "rmse": 72.22,
+        "mean_bias": -69.9,
+        "median_ae": 69.93
+      }
+    },
+    "extreme_ge115": {
+      "T0": {
+        "n_frames": 763,
+        "truth_mean": 124.9,
+        "pred_mean": 50.98,
+        "pred_min": 24.22,
+        "pred_max": 107.3,
+        "mae": 73.92,
+        "rmse": 75.71,
+        "mean_bias": -73.92,
+        "median_ae": 75.81
+      },
+      "T1": {
+        "n_frames": 763,
+        "truth_mean": 124.9,
+        "pred_mean": 42.25,
+        "pred_min": 17.94,
+        "pred_max": 97.75,
+        "mae": 82.65,
+        "rmse": 84.59,
+        "mean_bias": -82.65,
+        "median_ae": 86.17
+      }
+    }
+  }
+}

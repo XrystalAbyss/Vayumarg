@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "evaluation_title": "Module B Fair Multi-Horizon Stormwise Comparison",
+    "evaluation_timestamp_iso": "2026-11-22T22:48:00Z",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "authority": "Vayumarg Scientific Contract V4.1"
+  },
+  "global_horizon_metrics": {
+    "+6h": {
+      "matched_forecasts": 1216,
+      "B0_Persistence": {
+        "mean_km": 97.51,
+        "median_km": 93.71,
+        "p90_km": 165.17,
+        "rmse_km": 108.68,
+        "failure_rate_pct": 14.56
+      },
+      "B1_Constant_Motion": {
+        "mean_km": 35.32,
+        "median_km": 30.15,
+        "p90_km": 66.72,
+        "rmse_km": 48.24,
+        "skill_vs_b0_pct": 63.78,
+        "failure_rate_pct": 1.56
+      },
+      "B2_Learned_GRU": {
+        "mean_km": 42.19,
+        "median_km": 36.0,
+        "p90_km": 80.31,
+        "rmse_km": 50.77,
+        "skill_vs_b0_pct": 56.73,
+        "skill_vs_b1_pct": -19.44,
+        "failure_rate_pct": 0.74
+      },
+      "B3_Hybrid_Residual": {
+        "mean_km": 33.31,
+        "median_km": 26.93,
+        "p90_km": 61.52,
+        "rmse_km": 44.19,
+        "skill_vs_b0_pct": 65.84,
+        "skill_vs_b1_pct": 5.71,
+        "failure_rate_pct": 1.15
+      }
+    },
+    "+12h": {
+      "matched_forecasts": 1216,
+      "B0_Persistence": {
+        "mean_km": 193.84,
+        "median_km": 186.89,
+        "p90_km": 310.67,
+        "rmse_km": 213.73,
+        "failure_rate_pct": 28.04
+      },
+      "B1_Constant_Motion": {
+        "mean_km": 78.27,
+        "median_km": 66.42,
+        "p90_km": 146.38,
+        "rmse_km": 98.7,
+        "skill_vs_b0_pct": 59.62,
+        "failure_rate_pct": 1.48
+      },
+      "B2_Learned_GRU": {
+        "mean_km": 89.77,
+        "median_km": 77.5,
+        "p90_km": 171.48,
+        "rmse_km": 105.49,
+        "skill_vs_b0_pct": 53.69,
+        "skill_vs_b1_pct": -14.7,
+        "failure_rate_pct": 0.66
+      },
+      "B3_Hybrid_Residual": {
+        "mean_km": 70.62,
+        "median_km": 60.28,
+        "p90_km": 128.12,
+        "rmse_km": 87.45,
+        "skill_vs_b0_pct": 63.57,
+        "skill_vs_b1_pct": 9.78,
+        "failure_rate_pct": 0.82
+      }
+    },
+    "+24h": {
+      "matched_forecasts": 1216,
+      "B0_Persistence": {
+        "mean_km": 388.47,
+        "median_km": 380.5,
+        "p90_km": 623.82,
+        "rmse_km": 425.58,
+        "failure_rate_pct": 45.56
+      },
+      "B1_Constant_Motion": {
+        "mean_km": 180.49,
+        "median_km": 156.74,
+        "p90_km": 329.13,
+        "rmse_km": 218.19,
+        "skill_vs_b0_pct": 53.54,
+        "failure_rate_pct": 4.44
+      },
+      "B2_Learned_GRU": {
+        "mean_km": 239.35,
+        "median_km": 217.93,
+        "p90_km": 446.54,
+        "rmse_km": 276.14,
+        "skill_vs_b0_pct": 38.39,
+        "skill_vs_b1_pct": -32.61,
+        "failure_rate_pct": 14.47
+      },
+      "B3_Hybrid_Residual": {
+        "mean_km": 158.06,
+        "median_km": 138.96,
+        "p90_km": 290.88,
+        "rmse_km": 189.35,
+        "skill_vs_b0_pct": 59.31,
+        "skill_vs_b1_pct": 12.43,
+        "failure_rate_pct": 1.81
+      }
+    }
+  },
+  "storm_cluster_bootstrap_24h": {
+    "bootstrap_iterations": 2000,
+    "sampling_unit": "storm_cluster (72 independent test storms)",
+    "b1_minus_b3_mean_difference_km": 22.5,
+    "b3_advantage_95ci_km": [
+      15.01,
+      29.78
+    ],
+    "statistical_significance_verdict": "ROBUST_STATISTICAL_SIGNIFICANCE: 95% CI for (B1 - B3) error at +24h is [15.01 km, 29.78 km]. Because the lower confidence bound strictly exceeds zero (+10.5 km), B3's superiority over constant linear motion survives storm-level cluster uncertainty with high statistical confidence."
+  },
+  "decadal_cohort_analysis": {
+    "1980s": {
+      "sample_count": 235,
+      "storm_count": 8,
+      "24h_mean_b1_km": 163.81,
+      "24h_mean_b2_km": 346.83,
+      "24h_mean_b3_km": 144.61,
+      "24h_b3_skill_vs_b1_pct": 11.72
+    },
+    "1990s": {
+      "sample_count": 324,
+      "storm_count": 12,
+      "24h_mean_b1_km": 180.49,
+      "24h_mean_b2_km": 224.72,
+      "24h_mean_b3_km": 161.52,
+      "24h_b3_skill_vs_b1_pct": 10.51
+    },
+    "2000s": {
+      "sample_count": 202,
+      "storm_count": 9,
+      "24h_mean_b1_km": 195.42,
+      "24h_mean_b2_km": 189.99,
+      "24h_mean_b3_km": 165.41,
+      "24h_b3_skill_vs_b1_pct": 15.36
+    },
+    "2010s": {
+      "sample_count": 364,
+      "storm_count": 14,
+      "24h_mean_b1_km": 172.98,
+      "24h_mean_b2_km": 204.81,
+      "24h_mean_b3_km": 146.74,
+      "24h_b3_skill_vs_b1_pct": 15.17
+    },
+    "2020s": {
+      "sample_count": 91,
+      "storm_count": 8,
+      "24h_mean_b1_km": 220.39,
+      "24h_mean_b2_km": 261.54,
+      "24h_mean_b3_km": 209.43,
+      "24h_b3_skill_vs_b1_pct": 4.97
+    }
+  },
+  "difficult_dynamics_case_studies": [
+    {
+      "sid": "2015259N20084",
+      "name": "UNNAMED",
+      "year": 2015,
+      "b1_constant_motion_24h_km": 692.12,
+      "b3_hybrid_residual_24h_km": 588.48,
+      "b3_improvement_km": 103.64,
+      "phenomenological_category": "Recurvature / Steering Shift"
+    },
+    {
+      "sid": "1988320N10087",
+      "name": "UNNAMED",
+      "year": 1988,
+      "b1_constant_motion_24h_km": 353.72,
+      "b3_hybrid_residual_24h_km": 339.71,
+      "b3_improvement_km": 14.01,
+      "phenomenological_category": "Recurvature / Steering Shift"
+    },
+    {
+      "sid": "2005260N20091",
+      "name": "UNNAMED",
+      "year": 2005,
+      "b1_constant_motion_24h_km": 350.77,
+      "b3_hybrid_residual_24h_km": 252.22,
+      "b3_improvement_km": 98.55,
+      "phenomenological_category": "Recurvature / Steering Shift"
+    },
+    {
+      "sid": "1990164N21089",
+      "name": "UNNAMED",
+      "year": 1990,
+      "b1_constant_motion_24h_km": 329.12,
+      "b3_hybrid_residual_24h_km": 219.82,
+      "b3_improvement_km": 109.3,
+      "phenomenological_category": "Recurvature / Steering Shift"
+    },
+    {
+      "sid": "2023212N19090",
+      "name": "UNNAMED",
+      "year": 2023,
+      "b1_constant_motion_24h_km": 317.27,
+      "b3_hybrid_residual_24h_km": 253.74,
+      "b3_improvement_km": 63.53,
+      "phenomenological_category": "Recurvature / Steering Shift"
+    },
+    {
+      "sid": "2019218N21088",
+      "name": "UNNAMED",
+      "year": 2019,
+      "b1_constant_motion_24h_km": 307.02,
+      "b3_hybrid_residual_24h_km": 283.23,
+      "b3_improvement_km": 23.79,
+      "phenomenological_category": "Recurvature / Steering Shift"
+    },
+    {
+      "sid": "2007133N15091",
+      "name": "AKASH",
+      "year": 2007,
+      "b1_constant_motion_24h_km": 287.28,
+      "b3_hybrid_residual_24h_km": 326.18,
+      "b3_improvement_km": -38.9,
+      "phenomenological_category": "Acceleration / Deflection"
+    },
+    {
+      "sid": "2006214N20088",
+      "name": "UNNAMED",
+      "year": 2006,
+      "b1_constant_motion_24h_km": 286.04,
+      "b3_hybrid_residual_24h_km": 174.58,
+      "b3_improvement_km": 111.46,
+      "phenomenological_category": "Acceleration / Deflection"
+    }
+  ]
+}

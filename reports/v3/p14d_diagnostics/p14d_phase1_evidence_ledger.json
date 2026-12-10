@@ -1,0 +1,68 @@
+{
+  "archive_tar_gz": {
+    "path": "data\\raw\\satellite\\tcir\\TCIR-CPAC_IO_SH.h5.tar.gz",
+    "size_bytes": 4444961287,
+    "sha256": "baaaa9653029dc6d2c85dcc558aebf6088abe5c1c8bbbb1778a0b12a66c08707",
+    "status": "VERIFIED_PRESENT"
+  },
+  "extracted_hdf5": {
+    "path": "data\\raw\\satellite\\tcir\\TCIR-CPAC_IO_SH.h5",
+    "size_bytes": 14946981856,
+    "sha256": "0ee4f61f2daa5b5add9675f9953873d03b7498839e0ac51523c0da30fdc6a120",
+    "status": "VERIFIED_PRESENT"
+  },
+  "p14c_candidate_t0": {
+    "path": "models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t0_ir1.pt",
+    "size_bytes": 135905614,
+    "sha256": "d3944c30ca19e8e4db3dfeaeef212071dd02651dc75c0a9f7eca080d4badb7fa",
+    "status": "VERIFIED_PRESENT"
+  },
+  "p14c_candidate_t1": {
+    "path": "models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t1_ir_wv.pt",
+    "size_bytes": 136057096,
+    "sha256": "81e958de170e6e8e939d8cfc5f90b11059f39e43adfaa1f1f7c25c58bb6e0ae1",
+    "status": "VERIFIED_PRESENT"
+  },
+  "frozen_nasa_cnn": {
+    "path": "models\\vayumarg\\vision\\satellite_cnn_best.pt",
+    "size_bytes": 135432053,
+    "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+    "status": "VERIFIED_PRESENT"
+  },
+  "frozen_convlstm": {
+    "path": "models\\vayumarg\\vision\\satellite_convlstm_best.pt",
+    "size_bytes": 4353804,
+    "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+    "status": "VERIFIED_PRESENT"
+  },
+  "frozen_track_gru": {
+    "path": "models\\vayumarg\\track_gru_best.pt",
+    "size_bytes": 1729622,
+    "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+    "status": "VERIFIED_PRESENT"
+  },
+  "frozen_track_hybrid": {
+    "path": "models\\vayumarg\\track_hybrid_residual_best.pt",
+    "size_bytes": 210882,
+    "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+    "status": "VERIFIED_PRESENT"
+  },
+  "p14c_split_manifest": {
+    "path": "reports\\v3\\p14c_preregistered_experiment_manifest.json",
+    "size_bytes": 1444,
+    "sha256": "29c0ef75d42172df5f83144fdafbccc20784f6c9062ddb50b48dfc6541385fcc",
+    "status": "VERIFIED_PRESENT"
+  },
+  "p14c_results_json": {
+    "path": "reports\\v3\\p14c_authentic_experiment_results.json",
+    "size_bytes": 12667,
+    "sha256": "9bc01fda209c2967f71c79b20de934ffd8545c261772367fa3c74a436dca2422",
+    "status": "VERIFIED_PRESENT"
+  },
+  "p14c_evaluation_manifest": {
+    "path": "reports\\v3\\p14c_tcir_evaluation_manifest.json",
+    "size_bytes": 5052,
+    "sha256": "d3141966212f4bc737c4c22d09c59ea949681ba4298ea2513050795c17a5528c",
+    "status": "VERIFIED_PRESENT"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-11-29",
+  "combined_inventory": {
+    "previous_granules_on_disk": 208,
+    "new_m4a_granules_on_disk": 55,
+    "previous_usable_crops": 203,
+    "new_usable_crops": 55,
+    "previous_storms": 17,
+    "new_storms": 8,
+    "storm_overlap_d0_vs_m4a": [],
+    "all_new_sids_in_ibtracs": true
+  },
+  "physical_units_check": {
+    "d0_tir1_min_max_k": [
+      179.86,
+      312.28
+    ],
+    "m4a_tir1_min_max_k": [
+      179.86,
+      302.28
+    ],
+    "m4a_wv_min_max_k": [
+      179.69,
+      265.55
+    ]
+  },
+  "m4a_holdout_model_b_overlap": {
+    "2023334N08088": {
+      "in_model_b_sequences": true,
+      "model_b_splits": [
+        "val"
+      ],
+      "model_b_rows": 39
+    },
+    "2025275N22068": {
+      "in_model_b_sequences": true,
+      "model_b_splits": [
+        "train"
+      ],
+      "model_b_rows": 45
+    },
+    "2025298N11089": {
+      "in_model_b_sequences": true,
+      "model_b_splits": [
+        "train"
+      ],
+      "model_b_rows": 37
+    }
+  },
+  "scope_claim": "Any M4A holdout storm appearing in Model B track/wind sequences MUST be scoped strictly as an UNSEEN_SATELLITE_MODULE_A_HOLDOUT, never as an untouched end-to-end system holdout."
+}

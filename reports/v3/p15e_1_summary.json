@@ -1,0 +1,30 @@
+{
+  "records": 112,
+  "status_counts": {
+    "VALID_FOUR_CHANNEL_LABELED": 30,
+    "PARTIAL_CHANNEL": 2,
+    "MISSING_GRANULE": 80
+  },
+  "four_channel_valid": 30,
+  "a3_yield": 30,
+  "daylight": {
+    "day": 14,
+    "night": 14,
+    "twilight": 4
+  },
+  "basins": {
+    "AS": 30,
+    "BOB": 2
+  },
+  "wind_categories": {
+    "Depression": 8,
+    "Cyclonic Storm": 6,
+    "Very Severe Cyclonic Storm": 7,
+    "Extremely Severe Cyclonic Storm": 4,
+    "Severe Cyclonic Storm": 7
+  },
+  "offset_bins": {
+    "0-30min": 32
+  },
+  "label_direct": 32
+}

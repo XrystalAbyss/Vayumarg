@@ -1,0 +1,163 @@
+{
+  "milestone": "P1.3D.1",
+  "title": "Scientific Benchmark Correction, Causal Validation & Research Acceptance",
+  "generated_at": "2026-11-15T03:38:00Z",
+  "branch": "feat/v3-p13d-scientific-correction-validation",
+  "status": "ACCEPTED_AND_AUDITED",
+  "governance": {
+    "zero_satellite_acquisitions": true,
+    "zero_database_mutations": true,
+    "zero_model_retraining": true,
+    "zero_remote_git_pushes": true
+  },
+  "wind_averaging_correction": {
+    "unsupported_factor_removed": 0.88,
+    "authoritative_reference": "WMO/TD-No. 1555 (Harper, Kepert & Ginger 2010); IMD FAQ RSMC New Delhi",
+    "true_meaning_of_0_88": "Conversion factor between 1-minute sustained wind (US/JTWC/NHC) and 10-minute sustained wind (WMO standard), NOT 3-minute.",
+    "hypothetical_1min_to_3min_exploratory_range": [0.90, 0.95],
+    "conversion_notes": "WMO TD-1555 Table 1 defines 0.93 for open-ocean 1-min to 10-min conversion, not 1-min to 3-min. No standardized WMO open-ocean scalar exists for 1-min to 3-min.",
+    "ground_truth_reconciliation": {
+      "biparjoy_20230613_0300utc": {
+        "jtwc_1min_knots": 88.0,
+        "jtwc_provenance": "IBTrACS v04 interpolated 3-hourly record (iflag=P, linearly interpolated from 00Z 85kt and 06Z 90kt)",
+        "imd_3min_knots": 85.0,
+        "imd_provenance": "RSMC New Delhi observed synoptic fix (iflag=O)"
+      },
+      "amphan_20200520_0300utc": {
+        "jtwc_1min_knots": 98.0,
+        "jtwc_provenance": "IBTrACS v04 interpolated 3-hourly record (iflag=P, linearly interpolated from 00Z 100kt and 06Z 95kt)",
+        "imd_3min_knots": 95.0,
+        "imd_provenance": "RSMC New Delhi observed synoptic fix (iflag=O)",
+        "p13c_reported_jtwc_knots": 100.0,
+        "correction_status": "CORRECTED_TO_OFFICIAL_IBTRACS_JTWC_INTERPOLATED_VALUE_98_0"
+      }
+    },
+    "native_1min_intensity_errors": {
+      "biparjoy": {
+        "model_knots": 77.6898,
+        "jtwc_ground_truth_knots": 88.0,
+        "delta_knots": -10.3102,
+        "abs_error_knots": 10.3102,
+        "error_percentage": -11.72
+      },
+      "amphan": {
+        "model_knots": 74.5532,
+        "jtwc_ground_truth_knots": 98.0,
+        "delta_knots": -23.4468,
+        "abs_error_knots": 23.4468,
+        "error_percentage": -23.93
+      },
+      "cohort_mae_knots": 16.8785
+    },
+    "imd_3min_comparison_classification": "NOT_DIRECTLY_COMPARABLE"
+  },
+  "causality_and_operational_timeline": {
+    "nominal_observation_interval_hours": 3.0,
+    "operational_lead_time_status": "RETRACTED_DUE_TO_UNVERIFIED_DISSEMINATION_LATENCY",
+    "suite_a_classification": "DIAGNOSTIC_ORACLE_ONLY",
+    "suite_b_classification": "RETROSPECTIVE_EARTH_FIXED_BENCHMARK",
+    "evaluation_framing": "RETROSPECTIVE_BENCHMARK_BEST_TRACK_CENTERED",
+    "advective_persistence_causal_status": "STRICTLY_CAUSAL_PRE_ISSUE_DATA_ONLY"
+  },
+  "numerical_and_spatial_metrics": {
+    "amphan": {
+      "suite_b_earth_fixed": {
+        "advective_persistence": {
+          "rmse_kelvin": 18.0757,
+          "mae_kelvin": 12.8439,
+          "psnr_db": 17.14,
+          "ssim": 0.5455,
+          "skill_score": 0.2890,
+          "fss_210k_win3": 0.8918,
+          "fss_210k_win5": 0.9180
+        },
+        "convlstm": {
+          "rmse_kelvin": 20.2688,
+          "mae_kelvin": 16.4250,
+          "psnr_db": 16.14,
+          "ssim": 0.5035,
+          "skill_score": 0.1060,
+          "fss_210k_win3": 0.8409,
+          "fss_210k_win5": 0.8733
+        },
+        "persistence_0": {
+          "rmse_kelvin": 21.4362,
+          "mae_kelvin": 15.3586,
+          "psnr_db": 15.66,
+          "ssim": 0.4702,
+          "skill_score": 0.0,
+          "fss_210k_win3": 0.8601,
+          "fss_210k_win5": 0.8870
+        },
+        "linear_trend": {
+          "rmse_kelvin": 33.4234,
+          "mae_kelvin": 23.5351,
+          "psnr_db": 11.80,
+          "ssim": 0.3863,
+          "skill_score": -1.4311,
+          "fss_210k_win3": 0.8487,
+          "fss_210k_win5": 0.8797
+        }
+      },
+      "convective_area_underestimation_210k_km2": -43906.3,
+      "convective_area_underestimation_210k_pct": -12.71
+    },
+    "biparjoy": {
+      "suite_b_earth_fixed": {
+        "advective_persistence": {
+          "rmse_kelvin": 15.7690,
+          "mae_kelvin": 11.8290,
+          "psnr_db": 18.32,
+          "ssim": 0.4810,
+          "skill_score": 0.3553,
+          "fss_210k_win3": 0.8907,
+          "fss_210k_win5": 0.9149
+        },
+        "persistence_0": {
+          "rmse_kelvin": 19.6392,
+          "mae_kelvin": 15.0037,
+          "psnr_db": 16.42,
+          "ssim": 0.4548,
+          "skill_score": 0.0,
+          "fss_210k_win3": 0.8670,
+          "fss_210k_win5": 0.8958
+        },
+        "convlstm": {
+          "rmse_kelvin": 19.9836,
+          "mae_kelvin": 16.5976,
+          "psnr_db": 16.27,
+          "ssim": 0.5286,
+          "skill_score": -0.0354,
+          "fss_210k_win3": 0.8444,
+          "fss_210k_win5": 0.8747
+        },
+        "linear_trend": {
+          "rmse_kelvin": 26.0856,
+          "mae_kelvin": 19.2833,
+          "psnr_db": 13.95,
+          "ssim": 0.2861,
+          "skill_score": -0.7642,
+          "fss_210k_win3": 0.7924,
+          "fss_210k_win5": 0.8351
+        }
+      },
+      "convective_area_underestimation_210k_km2": -16406.3,
+      "convective_area_underestimation_210k_pct": -8.32
+    }
+  },
+  "hypothesis_audit_summary": {
+    "H1_convlstm_learned_translation": "EMPIRICALLY_UNSUPPORTED_ON_TESTED_CASES",
+    "H2_pixel_wise_mse_oversmoothing": "CONSISTENT_WITH_THEORETICAL_L2_DAMPING",
+    "H3_global_average_pooling_intensity_compression": "ARCHITECTURALLY_PLAUSIBLE_AND_EMPIRICALLY_OBSERVED",
+    "H4_advective_persistence_cross_basin_superiority": "DEMONSTRATED_ON_TESTED_STEADY_MOTION_CASES_N2",
+    "H5_cloud_top_error_causes_wind_error": "COMPUTATIONALLY_DECOUPLED_IN_FORWARD_GRAPH"
+  },
+  "expansion_protocol": {
+    "cohort_name": "NIO-20",
+    "sample_size": 20,
+    "granules_required": 80,
+    "raw_storage_budget_gb": 26.4,
+    "immediate_acquisitions_authorized": 0
+  },
+  "verdict": "P1_3D_SCIENTIFICALLY_ACCEPTED"
+}

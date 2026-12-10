@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-11-29T07:08:23Z",
+  "biparjoy_0000z": {
+    "selected_crop": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+    "scan_start_time_utc": "2023-06-12T20:58:00+00:00",
+    "scan_end_time_utc": "2023-06-12T21:25:00+00:00",
+    "product_creation_time_utc": null,
+    "availability_status": "RETROSPECTIVE_ARCHIVAL_ANALYSIS",
+    "rejected_2358": [
+      "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "BIPARJOY_20230613_0258_MULTICHANNEL.h5"
+    ]
+  },
+  "remal_1802z_status": "FUTURE_FRAME_REJECTED",
+  "remal_1810z_status": "AVAILABLE_HISTORICAL_FRAME",
+  "tauktae_status": "NO_CAUSAL_SATELLITE_FRAME"
+}

@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-12-06T15:18:34.290405+00:00",
+  "git_head": "b85b33be1950bea43165433ef2b0f349510186b0",
+  "c_free_bytes_before": 121449512960,
+  "c_project_logical_bytes_before": 56762674896,
+  "d_free_bytes": 405910544384,
+  "archive_identity": {
+    "archive_name": "VAYUMARG_ARCHIVE",
+    "volume_unique_id": "\\\\?\\Volume{9ea64e8a-9fa7-4978-ab29-9c444513850c}\\",
+    "volume_label": "Study",
+    "created_utc": "2026-12-06T13:59:19.110761+00:00"
+  },
+  "manifest_a": {
+    "expected_count": 2563,
+    "verified_count": 2563,
+    "verified_bytes": 21369358031,
+    "missing_dst": 0,
+    "hash_mismatches": 0,
+    "unauthorized": 0,
+    "protected_hits": 0,
+    "reparse_hits": 0
+  },
+  "manifest_b": {
+    "expected_count": 350,
+    "verified_count": 350,
+    "verified_bytes": 26909034061,
+    "missing_dst": 0,
+    "hash_mismatches": 0,
+    "unauthorized": 0,
+    "protected_hits": 0,
+    "reparse_hits": 0
+  },
+  "total_verified_files": 2913,
+  "total_verified_bytes": 48278392092
+}

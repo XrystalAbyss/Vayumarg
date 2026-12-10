@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-12-06T13:46:41.823082+00:00",
+  "simulated_absent_files": [
+    "data/processed/satellite/insat_l1c_crops_m5a.h5",
+    "data/processed/satellite/tcir_io_metadata.csv",
+    "models/vayumarg/candidates/evaluation/model_a_A4_temporal_t3_seed42.pt"
+  ],
+  "windows_launcher_ok": true,
+  "checkpoints_49_intact": {
+    "production_42": true,
+    "m4b_6": true,
+    "m3_1": true
+  },
+  "replay_storms": {
+    "BIPARJOY": {
+      "status": 200,
+      "executed_model_id": "hybrid_residual",
+      "executed_wind_model_id": "imd_lgbm"
+    },
+    "REMAL": {
+      "status": 200,
+      "executed_model_id": "hybrid_residual",
+      "executed_wind_model_id": "imd_lgbm"
+    },
+    "TAUKTAE": {
+      "status": 200,
+      "executed_model_id": "hybrid_residual",
+      "executed_wind_model_id": "imd_lgbm"
+    }
+  },
+  "asani_expc_kt": 37.9,
+  "on_demand_restore_while_absent": {
+    "relative_path": "data/processed/satellite/tcir_io_metadata.csv",
+    "restored_sha256": "bca3eff16c0b0f0d1b7c984376d5c60d4958777f5f31cfa4b81f78df65c9c0ba",
+    "verified": true
+  },
+  "originals_restored": true
+}

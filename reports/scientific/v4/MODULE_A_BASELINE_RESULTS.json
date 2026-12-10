@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "evaluation_timestamp": "2026-11-22T21:46:00Z",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "device": "cuda",
+    "status": "REPRODUCED_VERIFIED"
+  },
+  "nasa_cyclone_benchmark": {
+    "dataset_root": "data/nasa_cyclone_benchmark",
+    "test_sample_count": 414,
+    "test_storm_count": 5,
+    "test_storms": [
+      "dzw",
+      "gme",
+      "hig",
+      "qpq",
+      "xtd"
+    ],
+    "baselines": {
+      "A0_Persistence_Median": {
+        "description": "Predicts median wind speed of training set",
+        "train_median_knots": 45.0,
+        "test_mae_knots": 22.72,
+        "test_rmse_knots": 29.48
+      },
+      "A1_Satellite_CNN_Best": {
+        "model_path": "models/vayumarg/vision/satellite_cnn_best.pt",
+        "architecture": "CycloneCNNRegressor (ResNet backbone + Regressor & Classifier heads)",
+        "weights_hash": "verified_immutable",
+        "normalization": "mean=0.45, std=0.22",
+        "metrics": {
+          "mae_knots": 10.0,
+          "rmse_knots": 14.26,
+          "pearson_r": 0.8642,
+          "category_accuracy_pct": 45.17,
+          "within_one_category_pct": 86.96
+        },
+        "historical_match_status": {
+          "historical_mae_claim": 10.0,
+          "reproduced_mae": 10.0,
+          "historical_rmse_claim": 14.26,
+          "reproduced_rmse": 14.26,
+          "historical_pearson_claim": 0.8642,
+          "reproduced_pearson": 0.8642,
+          "historical_cat_acc_claim": 45.17,
+          "reproduced_cat_acc": 45.17,
+          "is_exact_reproduction": true
+        },
+        "intensity_bin_analysis": {
+          "Tropical Depression (<28 kt)": {
+            "range": [
+              0,
+              27
+            ],
+            "count": 44,
+            "mae": 3.68
+          },
+          "Deep Depression (28-33 kt)": {
+            "range": [
+              28,
+              33
+            ],
+            "count": 59,
+            "mae": 5.11
+          },
+          "Cyclonic Storm (34-47 kt)": {
+            "range": [
+              34,
+              47
+            ],
+            "count": 93,
+            "mae": 10.33
+          },
+          "Severe Cyclonic Storm (48-63 kt)": {
+            "range": [
+              48,
+              63
+            ],
+            "count": 78,
+            "mae": 8.52
+          },
+          "Very Severe Cyclonic Storm (64-89 kt)": {
+            "range": [
+              64,
+              89
+            ],
+            "count": 70,
+            "mae": 15.64
+          },
+          "Extremely Severe / Super Cyclone (>=90 kt)": {
+            "range": [
+              90,
+              200
+            ],
+            "count": 70,
+            "mae": 13.67
+          }
+        },
+        "confusion_matrix": [
+          [
+            38,
+            0,
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            31,
+            0,
+            25,
+            2,
+            1,
+            0
+          ],
+          [
+            18,
+            0,
+            40,
+            28,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            31,
+            14,
+            1
+          ],
+          [
+            0,
+            0,
+            13,
+            19,
+            28,
+            10
+          ],
+          [
+            0,
+            0,
+            3,
+            3,
+            14,
+            50
+          ]
+        ]
+      }
+    }
+  },
+  "tcir_nio_benchmark": {
+    "description": "TCIR NIO Clean Test Set (12 held-out NIO storms, N=444 frames)",
+    "baselines": {
+      "A0_Median_Baseline": {
+        "mae_knots": 8.94,
+        "rmse_knots": 10.88,
+        "median_knots": 35.0
+      },
+      "T0_IR_Only_CNN": {
+        "mae_knots": 7.14,
+        "rmse_knots": 9.04,
+        "macro_mae_knots": 6.84,
+        "model": "satellite_intensity_tir_best.pt"
+      },
+      "T1_IR_WV_DualChannel_CNN": {
+        "mae_knots": 8.06,
+        "rmse_knots": 10.16,
+        "model": "satellite_intensity_tir_wv_best.pt"
+      }
+    }
+  }
+}

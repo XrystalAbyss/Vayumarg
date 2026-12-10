@@ -1,0 +1,736 @@
+{
+  "manifest_version": "1.0",
+  "milestone": "P1.5B",
+  "generated_utc": "2026-11-16T20:48:28.477716+00:00",
+  "git_commit": "6f79e9508a47683961d7e658f83182b5021c47e3",
+  "status": "PRE_REGISTERED_NOT_AUTHORIZED",
+  "policy": {
+    "no_download_without_owner_approval": true,
+    "no_credentials_in_repo": true,
+    "no_training_in_this_milestone": true,
+    "storm_level_partitioning": true,
+    "label_standards_kept_separate": [
+      "IMD_3min",
+      "JTWC_1min"
+    ],
+    "no_frame_duplication": true
+  },
+  "products": {
+    "3RIMG_L1C_SGP": {
+      "platform": "INSAT-3DR",
+      "sensor": "IMAGER",
+      "level": "L1C",
+      "projection": "Mercator sector",
+      "channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "doi": "10.19038/SAC/10/3RIMG_L1C_SGP",
+      "available_from": "2016-10-03",
+      "cadence": "half hourly (catalog); observed multi-sector cadence differs",
+      "access": "registered MOSDAC account; research use only, not commercial"
+    },
+    "3DIMG_L1C_SGP": {
+      "platform": "INSAT-3D",
+      "sensor": "IMAGER",
+      "level": "L1C",
+      "projection": "Mercator sector",
+      "channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "doi": "10.19038/SAC/10/3DIMG_L1C_SGP",
+      "available_from": "2013-10-01",
+      "cadence": "half hourly",
+      "access": "registered MOSDAC account; research use only, not commercial"
+    }
+  },
+  "search_method": {
+    "endpoint": "https://mosdac.gov.in/apios/datasets.json",
+    "authenticated": false,
+    "note": "Anonymous catalog search only. Download requires a registered MOSDAC account.",
+    "bounding_box_used": "60.0,-10.0,100.0,35.0"
+  },
+  "pilot_scope": {
+    "definition": "bounded pilot of genuinely distinct storms before any scaling",
+    "storms": [
+      "OCKHI",
+      "TITLI",
+      "TAUKTAE",
+      "KYARR",
+      "GATI",
+      "NIVAR",
+      "MANDOUS",
+      "HAMOON",
+      "MIDHILI",
+      "FENGAL"
+    ],
+    "independent_storm_count": 10,
+    "catalog_files_estimate": 6034,
+    "catalog_size_estimate_mb": 286925.0,
+    "catalog_size_estimate_gb": 280.2,
+    "minimal_first_download": {
+      "storms": [
+        "OCKHI",
+        "TITLI",
+        "KYARR"
+      ],
+      "independent_storm_count": 3,
+      "catalog_files_estimate": 1599,
+      "catalog_size_estimate_gb": 66.55,
+      "note": "three genuinely distinct storms across two basins; smallest credible first transfer"
+    },
+    "note": "Search hit counts are archive matches, not unique usable acquisitions. Deduplicate by acquisition time and verify four-channel completeness."
+  },
+  "desired_vs_located": {
+    "desired_independent_storms": ">=20 independent INSAT cyclones across intensity and season",
+    "located_and_acquired_now": 0,
+    "existing_diagnostic_storms": [
+      "FANI",
+      "AMPHAN",
+      "BIPARJOY",
+      "REMAL"
+    ],
+    "eligible_maritime_observations_existing": 10
+  },
+  "records": [
+    {
+      "storm_name": "OCKHI",
+      "storm_year": 2017,
+      "canonical_sid_ibtracs": "2017333N06082",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2017-11-29",
+      "target_window_end_utc": "2017-12-02",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 10.5,
+        "lon_at_ibtracs_peak": 70.3,
+        "ibtracs_peak_time": "2017-12-02 12:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 100.0,
+        "ibtracs_newdelhi_peak_wind_kt": 85.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_test",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 172,
+        "total_size_mb": 13439
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "TITLI",
+      "storm_year": 2018,
+      "canonical_sid_ibtracs": "2018281N14088",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2018-10-08",
+      "target_window_end_utc": "2018-10-11",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 18.3,
+        "lon_at_ibtracs_peak": 85.0,
+        "ibtracs_peak_time": "2018-10-10 18:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 105.0,
+        "ibtracs_newdelhi_peak_wind_kt": 80.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_test",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 976,
+        "total_size_mb": 32316
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "TAUKTAE",
+      "storm_year": 2021,
+      "canonical_sid_ibtracs": "2021133N10071",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2021-05-14",
+      "target_window_end_utc": "2021-05-19",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 18.4,
+        "lon_at_ibtracs_peak": 71.7,
+        "ibtracs_peak_time": "2021-05-17 00:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 120.0,
+        "ibtracs_newdelhi_peak_wind_kt": 100.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_test",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 1018,
+        "total_size_mb": 51082
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "KYARR",
+      "storm_year": 2019,
+      "canonical_sid_ibtracs": null,
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2019-10-24",
+      "target_window_end_utc": "2019-10-28",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": null,
+        "lon_at_ibtracs_peak": null,
+        "ibtracs_peak_time": null,
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": null,
+        "ibtracs_newdelhi_peak_wind_kt": null,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_test",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 451,
+        "total_size_mb": 22397
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "GATI",
+      "storm_year": 2020,
+      "canonical_sid_ibtracs": "2020326N11063",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2020-11-21",
+      "target_window_end_utc": "2020-11-24",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 10.4,
+        "lon_at_ibtracs_peak": 52.6,
+        "ibtracs_peak_time": "2020-11-22 06:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 100.0,
+        "ibtracs_newdelhi_peak_wind_kt": 75.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_test",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 581,
+        "total_size_mb": 25299
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "NIVAR",
+      "storm_year": 2020,
+      "canonical_sid_ibtracs": "2020327N08086",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2020-11-23",
+      "target_window_end_utc": "2020-11-27",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 11.5,
+        "lon_at_ibtracs_peak": 80.9,
+        "ibtracs_peak_time": "2020-11-25 12:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 70.0,
+        "ibtracs_newdelhi_peak_wind_kt": 65.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_val",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 898,
+        "total_size_mb": 36746
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "MANDOUS",
+      "storm_year": 2022,
+      "canonical_sid_ibtracs": "2022338N05100",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2022-12-07",
+      "target_window_end_utc": "2022-12-10",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 9.4,
+        "lon_at_ibtracs_peak": 84.3,
+        "ibtracs_peak_time": "2022-12-08 00:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 55.0,
+        "ibtracs_newdelhi_peak_wind_kt": 50.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_val",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 877,
+        "total_size_mb": 41495
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "HAMOON",
+      "storm_year": 2023,
+      "canonical_sid_ibtracs": "2023293N12089",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2023-10-22",
+      "target_window_end_utc": "2023-10-25",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 21.0,
+        "lon_at_ibtracs_peak": 91.2,
+        "ibtracs_peak_time": "2023-10-24 12:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 90.0,
+        "ibtracs_newdelhi_peak_wind_kt": 65.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_train",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 733,
+        "total_size_mb": 35837
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "MIDHILI",
+      "storm_year": 2023,
+      "canonical_sid_ibtracs": "2023317N10094",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2023-11-16",
+      "target_window_end_utc": "2023-11-18",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 21.4,
+        "lon_at_ibtracs_peak": 89.7,
+        "ibtracs_peak_time": "2023-11-17 06:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 40.0,
+        "ibtracs_newdelhi_peak_wind_kt": 50.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_train",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 142,
+        "total_size_mb": 12300
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "DANA",
+      "storm_year": 2024,
+      "canonical_sid_ibtracs": "2024295N15092",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2024-10-23",
+      "target_window_end_utc": "2024-10-26",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 19.3,
+        "lon_at_ibtracs_peak": 87.8,
+        "ibtracs_peak_time": "2024-10-24 06:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 65.0,
+        "ibtracs_newdelhi_peak_wind_kt": 60.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_test",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 153,
+        "total_size_mb": 13401
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "FENGAL",
+      "storm_year": 2024,
+      "canonical_sid_ibtracs": "2024329N04089",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2024-11-28",
+      "target_window_end_utc": "2024-12-01",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 12.4,
+        "lon_at_ibtracs_peak": 81.3,
+        "ibtracs_peak_time": "2024-11-30 00:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "four_channel_expected",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 45.0,
+        "ibtracs_newdelhi_peak_wind_kt": 45.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "candidate_train",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 186,
+        "total_size_mb": 16014
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "FANI",
+      "storm_year": 2019,
+      "canonical_sid_ibtracs": "2019116N02090",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2019-04-29",
+      "target_window_end_utc": "2019-05-04",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 17.6,
+        "lon_at_ibtracs_peak": 84.8,
+        "ibtracs_peak_time": "2019-05-02 12:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "already_ingested_subset",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 150.0,
+        "ibtracs_newdelhi_peak_wind_kt": 115.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "development_only",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 1157,
+        "total_size_mb": 44835
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "AMPHAN",
+      "storm_year": 2020,
+      "canonical_sid_ibtracs": "2020136N10088",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2020-05-16",
+      "target_window_end_utc": "2020-05-21",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 14.1,
+        "lon_at_ibtracs_peak": 86.4,
+        "ibtracs_peak_time": "2020-05-18 12:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "already_ingested_subset",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 145.0,
+        "ibtracs_newdelhi_peak_wind_kt": 130.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "development_only",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 942,
+        "total_size_mb": 36960
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "BIPARJOY",
+      "storm_year": 2023,
+      "canonical_sid_ibtracs": "2023156N10067",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2023-06-11",
+      "target_window_end_utc": "2023-06-16",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 16.9,
+        "lon_at_ibtracs_peak": 67.4,
+        "ibtracs_peak_time": "2023-06-10 09:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "already_ingested_subset",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 110.0,
+        "ibtracs_newdelhi_peak_wind_kt": 90.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "development_only",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 1447,
+        "total_size_mb": 69537
+      },
+      "download_authorized": false,
+      "downloaded": false
+    },
+    {
+      "storm_name": "REMAL",
+      "storm_year": 2024,
+      "canonical_sid_ibtracs": "2024145N14087",
+      "source_agency_primary": "IMD/RSMC New Delhi best track (authoritative)",
+      "secondary_evidence": "IBTracs NI v04r01 (archived in this repository)",
+      "expected_satellite": "INSAT-3DR",
+      "product_code": "3RIMG_L1C_SGP",
+      "target_window_start_utc": "2024-05-24",
+      "target_window_end_utc": "2024-05-29",
+      "estimated_storm_center": {
+        "lat_at_ibtracs_peak": 21.5,
+        "lon_at_ibtracs_peak": 89.0,
+        "ibtracs_peak_time": "2024-05-26 14:00:00",
+        "note": "IBTracs secondary evidence; replace with IMD best-track valid-time fix before labelling"
+      },
+      "expected_channels": [
+        "TIR1",
+        "TIR2",
+        "WV",
+        "VIS",
+        "SWIR",
+        "MIR"
+      ],
+      "four_channel_completeness": "already_ingested_subset",
+      "reference_intensity": {
+        "ibtracs_usa_peak_wind_kt": 60.0,
+        "ibtracs_newdelhi_peak_wind_kt": 60.0,
+        "wind_averaging_period": "pending IMD best-track extraction",
+        "reference_valid_time": null
+      },
+      "source_file_identity": null,
+      "proposed_research_partition": "development_only",
+      "eligibility_status": "candidate_pending_source_verification",
+      "availability_status": "catalog_search_confirmed",
+      "catalog_evidence": {
+        "total_files": 766,
+        "total_size_mb": 43422
+      },
+      "download_authorized": false,
+      "downloaded": false
+    }
+  ]
+}

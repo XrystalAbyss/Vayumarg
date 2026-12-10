@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-12-06T16:08:30Z",
+  "status": "PASSED",
+  "docker_engine_version": "29.9.2",
+  "docker_os_type": "linux",
+  "compose_service": "vayumarg-db",
+  "container_name": "vayumarg-postgis",
+  "container_status": "Up (healthy)",
+  "port_binding": "127.0.0.1:5433->5432/tcp",
+  "postgis_version": "3.4 USE_GEOS=1 USE_PROJ=1 USE_STATS=1",
+  "storms_count": 1860,
+  "test_database_integrity": "8 passed in 2.02s",
+  "windows_postgresql_5432": "Separate host Windows service; not substituted."
+}

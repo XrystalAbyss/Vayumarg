@@ -325,7 +325,9 @@ export const ForecastLabScreen: React.FC<ForecastLabScreenProps> = ({
                       </span>
                     </span>
                     <span className="px-2 py-0.5 rounded text-[10px] font-semibold bg-[#1D2B3D] text-[#EDF3F9] border border-[#1E2E42]">
-                      {pt.predicted_imd_category?.split(' ')[0] ?? pt.predicted_imd_category ?? 'N/A'}
+                      {pt.predicted_imd_category === 'NOT_COMPARABLE' || pt.predicted_imd_category === 'UNVERIFIED_WIND_CONVENTION'
+                        ? 'NOT_COMPARABLE'
+                        : (pt.predicted_imd_category?.split(' ')[0] ?? pt.predicted_imd_category ?? 'N/A')}
                     </span>
                   </div>
 
@@ -345,8 +347,8 @@ export const ForecastLabScreen: React.FC<ForecastLabScreenProps> = ({
                   </div>
 
                   <div className="flex items-center justify-between text-[11px] text-[#96A8BB] pt-1 border-t border-[#1E2E42]">
-                    <span>Cone Uncertainty Radius:</span>
-                    <span className="font-mono text-[#E7AD65]">±{pt.uncertainty_radius_km} km</span>
+                    <span>Illustrative Radius (Unvalidated):</span>
+                    <span className="font-mono text-[#E7AD65]">±{pt.uncertainty_radius_km} km [ILLUSTRATIVE_UNVALIDATED]</span>
                   </div>
 
                   {/* Independent Hindsight Verification Row */}

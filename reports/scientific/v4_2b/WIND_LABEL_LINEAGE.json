@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "title": "IBTrACS North Indian Ocean Wind Target Lineage Audit",
+    "period": "1980-2024",
+    "total_fixes": 18205,
+    "total_storms": 473,
+    "audit_date": "2026-11-22",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)"
+  },
+  "column_statistics": {
+    "WMO_WIND": {
+      "valid_count": 7620,
+      "coverage_pct": 41.86,
+      "missing_pct": 58.14,
+      "reporting_agencies": {
+        "tokyo": 578,
+        "newdelhi": 7042
+      },
+      "predominant_agency": "newdelhi (IMD)",
+      "averaging_period": "3-minute sustained (WMO standard for IMD)"
+    },
+    "USA_WIND": {
+      "valid_count": 13700,
+      "coverage_pct": 75.25,
+      "missing_pct": 24.75,
+      "reporting_agencies": {
+        "jtwc_io": 5490,
+        "": 6742,
+        "jtwc_wp": 1342,
+        "tcvitals": 126
+      },
+      "predominant_agency": "jtwc / USA",
+      "averaging_period": "1-minute sustained (JTWC / Saffir-Simpson standard)"
+    },
+    "NEWDELHI_WIND": {
+      "valid_count": 9467,
+      "coverage_pct": 52.0,
+      "missing_pct": 48.0,
+      "agency": "India Meteorological Department (IMD)",
+      "averaging_period": "3-minute sustained (Official IMD standard)"
+    },
+    "co_occurrence": {
+      "both_WMO_and_USA_present": 5495,
+      "both_WMO_and_USA_pct": 30.18,
+      "both_NEWDELHI_and_USA_present": 6231,
+      "neither_WMO_nor_USA_present": 2380
+    }
+  },
+  "model_b2_training_lineage_proof": {
+    "source_code_reference": "src/vayumarg/ml/track/dataset.py, lines 126-136",
+    "code_extract": "wind = None\\nfor w in [wmo_wind, usa_wind]:\\n    if w and w != \" \":\\n        try:\\n            wind = float(w)\\n            break\\n        except ValueError:\\n            pass\\nif wind is None:\\n    wind = 30.0",
+    "breakdown_of_b2_training_targets": {
+      "primary_from_wmo_wind": {
+        "count": 7620,
+        "pct": 41.86,
+        "averaging_convention": "3-minute sustained (IMD)"
+      },
+      "fallback_from_usa_wind": {
+        "count": 8205,
+        "pct": 45.07,
+        "averaging_convention": "1-minute sustained (JTWC)"
+      },
+      "fallback_from_synthetic_default": {
+        "count": 2380,
+        "pct": 13.07,
+        "averaging_convention": "SYNTHETIC_PLACEHOLDER (30.0 kt default)"
+      }
+    },
+    "scientific_consequence": "B2 was trained on a severely heterogeneous target distribution: ~65% IMD 3-minute sustained, ~18% JTWC 1-minute sustained, and ~17% synthetic default (30.0 kt). Any prior claim that B2 outputs pure 1-minute sustained wind is scientifically FALSE. B2's output convention is officially classified as UNVERIFIED_MIXED_AGENCY."
+  }
+}

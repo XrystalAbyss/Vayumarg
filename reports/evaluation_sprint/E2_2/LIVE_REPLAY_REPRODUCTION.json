@@ -1,0 +1,24 @@
+{
+  "generated_utc": "2026-11-29T07:08:23Z",
+  "biparjoy_b3_imd_lgbm": {
+    "historical_observations_count": 65,
+    "executed_track_model_id": "hybrid_residual",
+    "executed_wind_model_id": "w0_persistence",
+    "selected_wind_horizons": null,
+    "selected_crop": "BIPARJOY_20230612_2058_MULTICHANNEL.h5"
+  },
+  "biparjoy_b3_imd_compact_gru": {
+    "executed_wind_model_id": "w0_persistence",
+    "selected_wind_horizons": null
+  },
+  "remal_1810z": {
+    "historical_observations_count": 28,
+    "selected_crop": "REMAL_20240526_1802_MULTICHANNEL.h5",
+    "executed_wind_model_id": "w0_persistence"
+  },
+  "tauktae": {
+    "historical_observations_count": 33,
+    "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+    "module_b_status": "SUCCESS"
+  }
+}

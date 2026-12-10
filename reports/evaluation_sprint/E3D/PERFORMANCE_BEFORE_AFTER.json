@@ -1,0 +1,53 @@
+{
+  "generated_utc": "2026-11-30T08:18:22.331295+00:00",
+  "e3c_r2_baseline": {
+    "cold_b3_w0_ms": 39413.64,
+    "warm_b3_w0_ms": [
+      2474.38,
+      1892.3
+    ],
+    "expc_cold_ms": 9600.96,
+    "expc_warm_ms": 328.08
+  },
+  "e3d_after_singleton_wind_runner": {
+    "cold_b3_w0_ms": 29112.07,
+    "warm_b3_w0_batch_ms": [
+      291.72,
+      332.67,
+      427.07,
+      302.59,
+      212.97,
+      289.99,
+      229.04,
+      184.8,
+      219.21,
+      180.47
+    ],
+    "warm_b3_w0_p50_ms": 259.51,
+    "warm_b3_w0_p95_ms": 384.59,
+    "warm_lgbm_ms": 348.68,
+    "warm_compact_gru_ms": 189.08,
+    "expc_cold_ms": 3023.92,
+    "expc_warm_ms": 136.59
+  },
+  "memory_before": {
+    "backend_pid": 12396,
+    "process_name": "python",
+    "working_set_rss_mb": 538.78,
+    "private_bytes_mb": 1139.55,
+    "python_process_count": 16,
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_used_mb": 127.0,
+    "vram_total_mb": 6141.0
+  },
+  "memory_after": {
+    "backend_pid": 12396,
+    "process_name": "python",
+    "working_set_rss_mb": 1161.18,
+    "private_bytes_mb": 2443.12,
+    "python_process_count": 16,
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_used_mb": 465.0,
+    "vram_total_mb": 6141.0
+  }
+}

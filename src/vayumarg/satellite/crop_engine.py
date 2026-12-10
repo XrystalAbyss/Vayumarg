@@ -21,6 +21,11 @@ from vayumarg.core.logging import get_logger
 
 logger = get_logger("vayumarg.satellite.crop_engine")
 
+
+class GranuleCalibrationCorruptionError(RuntimeError):
+    """Raised when an authentic satellite granule has corrupted radiometric calibration tables."""
+    pass
+
 # Channel specifications in INSAT L1B HDF5
 CHANNEL_CONFIG = {
     "TIR-1": {
@@ -275,6 +280,31 @@ class MultiChannelCropEngine:
             qc_flags=qc_flags,
         )
 
+    @staticmethod
+    def _safe_read_dataset(ds: h5py.Dataset) -> np.ndarray:
+        """Resiliently read a chunked 2D dataset, skipping unreadable/corrupted peripheral chunks."""
+        fill_val = int(ds.attrs.get("_FillValue", [32767])[0])
+        out = np.full(ds.shape, fill_val, dtype=ds.dtype)
+        if not ds.chunks:
+            return out
+        chunk_h = ds.chunks[0]
+        n_chunks = ds.shape[0] // chunk_h + (1 if ds.shape[0] % chunk_h else 0)
+        for i in range(n_chunks):
+            r0 = i * chunk_h
+            r1 = min((i + 1) * chunk_h, ds.shape[0])
+            try:
+                out[r0:r1, :] = ds[r0:r1, :]
+            except Exception as exc:
+                logger.warning(
+                    "Skipping unreadable chunk %d [rows %d:%d] in %s: %s",
+                    i,
+                    r0,
+                    r1,
+                    ds.name,
+                    exc,
+                )
+        return out
+
     def _process_single_channel(
         self,
         h5: h5py.File,
@@ -298,8 +328,18 @@ class MultiChannelCropEngine:
 
         lat_ds = h5[lat_ds_name]
         lon_ds = h5[lon_ds_name]
-        lat_raw = lat_ds[:]
-        lon_raw = lon_ds[:]
+        try:
+            lat_raw = lat_ds[:]
+            lon_raw = lon_ds[:]
+        except Exception as exc:
+            logger.warning(
+                "Fast full-disk read failed for %s/%s (%s); applying resilient chunked read",
+                lat_ds_name,
+                lon_ds_name,
+                exc,
+            )
+            lat_raw = self._safe_read_dataset(lat_ds)
+            lon_raw = self._safe_read_dataset(lon_ds)
 
         lat_scale = float(lat_ds.attrs.get("scale_factor", [0.01])[0])
         lon_scale = float(lon_ds.attrs.get("scale_factor", [0.01])[0])
@@ -351,7 +391,14 @@ class MultiChannelCropEngine:
         native_shape = native_counts.shape
 
         # 3. Radiometric LUT Mapping
-        lut_temp = h5[cfg["lut_temp"]][:]
+        try:
+            lut_temp = h5[cfg["lut_temp"]][:]
+        except OSError as exc:
+            raise GranuleCalibrationCorruptionError(
+                f"Decompression failure reading radiometric calibration LUT '{cfg['lut_temp']}' "
+                f"in granule {getattr(h5, 'filename', '<unknown>')}: {exc}"
+            ) from exc
+
         # Clamped indexing (0..1023)
         valid_indices = np.clip(native_counts, 0, len(lut_temp) - 1)
         native_temps_k = lut_temp[valid_indices]

@@ -1,0 +1,8 @@
+{
+  "generated_utc": "2026-11-30",
+  "powershell_version": "Windows PowerShell 5.1",
+  "external_directory_launch_ms": 48025.31,
+  "preflight_checks_passed": "7/7",
+  "port_conflict_and_no_duplicate_verified": true,
+  "clean_stop_verified": true
+}

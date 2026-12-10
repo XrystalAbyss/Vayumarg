@@ -1,0 +1,20 @@
+{
+  "BIPARJOY": {
+    "b3_executed": true,
+    "w0_executed": true,
+    "lgbm_executed": true,
+    "gru_executed": true
+  },
+  "REMAL": {
+    "b3_executed": true,
+    "w0_executed": true,
+    "lgbm_executed": true,
+    "gru_executed": true
+  },
+  "TAUKTAE": {
+    "b3_executed": true,
+    "w0_executed": true,
+    "lgbm_executed": true,
+    "gru_executed": true
+  }
+}

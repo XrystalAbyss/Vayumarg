@@ -1,0 +1,72 @@
+{
+  "generated_utc": "2026-11-29",
+  "m3_parent_checkpoints": {
+    "m3_a1_resnet18_ir1_seed42": "9c5ab91cd8ee4862ff85bfac3e8dbec43d28aea1e5d2bc9a6cb94730a34e99e5",
+    "m3_a2_efficientnet_b0_ir1_seed42": "31596b950d14cf5416c5fcc49449c0c949c78fe2f9b45923e69f1c165a2f0d4e",
+    "m3_a3_resnet18_ir1_wv_seed42": "0dcf9d76bdbdbc14f2761947a0ff5f35d9f95022281987938f7161275496497b"
+  },
+  "m4b_selected_candidates": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": {
+      "parent_arch": "resnet18",
+      "channels": 2,
+      "freeze_mode": "partial_last",
+      "seeds": [
+        {
+          "seed": 42,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed42.pt",
+          "checkpoint_sha256": "2bc643f99b537339e8835a57e22995a4ca1f1c66aee6cf6e8ad0e7486dbe9bf5",
+          "size_mb": 42.7,
+          "best_epoch": 11,
+          "fold0_val_storm_equal_mae": 12.628
+        },
+        {
+          "seed": 123,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed123.pt",
+          "checkpoint_sha256": "06c7adacb3b8e42463332c2f25554492033b379efabe9a56895b265e47060c53",
+          "size_mb": 42.7,
+          "best_epoch": 8,
+          "fold0_val_storm_equal_mae": 13.567
+        },
+        {
+          "seed": 777,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed777.pt",
+          "checkpoint_sha256": "e0a848d1e0938aca784f6e34c8268c0103515d4ef7f3b8047990adfb6eaa4bd8",
+          "size_mb": 42.7,
+          "best_epoch": 24,
+          "fold0_val_storm_equal_mae": 13.018
+        }
+      ]
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": {
+      "parent_arch": "resnet18",
+      "channels": 2,
+      "freeze_mode": "full_bounded",
+      "seeds": [
+        {
+          "seed": 42,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed42.pt",
+          "checkpoint_sha256": "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+          "size_mb": 42.7,
+          "best_epoch": 22,
+          "fold0_val_storm_equal_mae": 12.997
+        },
+        {
+          "seed": 123,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed123.pt",
+          "checkpoint_sha256": "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+          "size_mb": 42.7,
+          "best_epoch": 13,
+          "fold0_val_storm_equal_mae": 13.31
+        },
+        {
+          "seed": 777,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed777.pt",
+          "checkpoint_sha256": "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968",
+          "size_mb": 42.7,
+          "best_epoch": 7,
+          "fold0_val_storm_equal_mae": 13.393
+        }
+      ]
+    }
+  }
+}

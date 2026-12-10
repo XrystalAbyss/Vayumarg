@@ -1,0 +1,150 @@
+{
+  "ledger_version": "1.0",
+  "total_artifacts": 18,
+  "artifacts": [
+    {
+      "artifact_id": "GRANULE_FANI_2019",
+      "relative_path": "data/raw/satellite/insat_real/3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+      "file_size_bytes": 303911822,
+      "sha256_checksum": "5850b9c489785196d8281ba5ec96b1d441abbb7c580811ee2555e75f10c9dcdc",
+      "category": "RAW_SATELLITE_GRANULE",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "GRANULE_TAUKTAE_2021",
+      "relative_path": "data/raw/satellite/insat_real/3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5",
+      "file_size_bytes": 301621093,
+      "sha256_checksum": "7ff7aefedf27576d1f5a837bbe85113f2a28f4c79d93a571a005e4a06c1e0ac4",
+      "category": "RAW_SATELLITE_GRANULE",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "GRANULE_BIPARJOY_1758",
+      "relative_path": "data/staging/satellite/mosdac_p12b/3RIMG_12JUN2023_1758_L1B_STD_V01R00.h5",
+      "file_size_bytes": 294490783,
+      "sha256_checksum": "a56110e54b4b9a8761976e618e10d1bc3ee9d58ac1d1366dc28a876402bd530a",
+      "category": "RAW_SATELLITE_GRANULE",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "GRANULE_BIPARJOY_2058",
+      "relative_path": "data/staging/satellite/mosdac_p12b/3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5",
+      "file_size_bytes": 296863157,
+      "sha256_checksum": "c6e7102a35296f076fa0090ef6f785618134a07aa4bad35dbb0b5ec74bf099a6",
+      "category": "RAW_SATELLITE_GRANULE",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "GRANULE_BIPARJOY_2358",
+      "relative_path": "data/raw/satellite/insat_real/3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+      "file_size_bytes": 303022442,
+      "sha256_checksum": "b2f15cae5139468e2bac1804fd25138bff402b266c7939a7f2cd91a4b5a15220",
+      "category": "RAW_SATELLITE_GRANULE",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "CROP_FANI_2019_MULTICHANNEL",
+      "relative_path": "data/processed/satellite/crops/FANI_20190502_2358_MULTICHANNEL.h5",
+      "file_size_bytes": 720860,
+      "sha256_checksum": "f3221a5147b9c87f75d2877b2d88b003cb2aae178664d5ee9f98a74f3fdab5f9",
+      "category": "STANDARDIZED_MULTICHANNEL_CROP",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "CROP_BIPARJOY_1758_MULTICHANNEL",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230612_1758_MULTICHANNEL.h5",
+      "file_size_bytes": 744898,
+      "sha256_checksum": "7ee0ffa047fe4b3ef3e8838aa6f70623848adfb856815d553dc1bdb72b1d67e5",
+      "category": "STANDARDIZED_MULTICHANNEL_CROP",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "CROP_BIPARJOY_2058_MULTICHANNEL",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+      "file_size_bytes": 701398,
+      "sha256_checksum": "b81e2a6266fc65916f78e479bd8cdb651349d163313ec179d6ddce1dc427782b",
+      "category": "STANDARDIZED_MULTICHANNEL_CROP",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "CROP_BIPARJOY_2358_MULTICHANNEL",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "file_size_bytes": 697937,
+      "sha256_checksum": "a4ce1ee39cb21cc016fb7d2cd929d775f31773ef4813d8cfc351f60cac1a835c",
+      "category": "STANDARDIZED_MULTICHANNEL_CROP",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "TENSOR_BIPARJOY_P12B_EXPLORATORY",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230612_3FRAME_CONVLSTM_INPUT.h5",
+      "file_size_bytes": 50464,
+      "sha256_checksum": "58112d133f5be2e382f0f3bc18f03e0023aa007496d0f044c3e2f191be9d16f3",
+      "category": "SPATIOTEMPORAL_INPUT_TENSOR",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "TENSOR_BIPARJOY_P12C_STANDARDIZED",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230612_3FRAME_CONVLSTM_STANDARDIZED.h5",
+      "file_size_bytes": 78782,
+      "sha256_checksum": "9369df411900c9c6180b661f04110fc419d544fe6faa479f7dabfa5289789d21",
+      "category": "SPATIOTEMPORAL_INPUT_TENSOR",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "MODEL_SATELLITE_CNN",
+      "relative_path": "models/vayumarg/vision/satellite_cnn_best.pt",
+      "file_size_bytes": 135432053,
+      "sha256_checksum": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "category": "TRAINED_MODEL_CHECKPOINT",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "MODEL_SATELLITE_CONVLSTM",
+      "relative_path": "models/vayumarg/vision/satellite_convlstm_best.pt",
+      "file_size_bytes": 4353804,
+      "sha256_checksum": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+      "category": "TRAINED_MODEL_CHECKPOINT",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "MODEL_TRACK_GRU",
+      "relative_path": "models/vayumarg/track_gru_best.pt",
+      "file_size_bytes": 1729622,
+      "sha256_checksum": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+      "category": "TRAINED_MODEL_CHECKPOINT",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "MODEL_TRACK_HYBRID_RESIDUAL",
+      "relative_path": "models/vayumarg/track_hybrid_residual_best.pt",
+      "file_size_bytes": 210882,
+      "sha256_checksum": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "category": "TRAINED_MODEL_CHECKPOINT",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "GRANULE_BIPARJOY_TARGET_0258",
+      "relative_path": "data/raw/satellite/3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+      "file_size_bytes": 309107199,
+      "sha256_checksum": "73968d1823493d4648cc927a6b167dfb066746bc3713d6aa70d91a4a6b6c0292",
+      "category": "RAW_SATELLITE_GRANULE",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "CROP_BIPARJOY_TARGET_ORACLE_0258",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230613_0258_MULTICHANNEL.h5",
+      "file_size_bytes": 705755,
+      "sha256_checksum": "f22d99ffdd9398e9d967a83a751f2b6d50800a870ee38d9306c295093654e891",
+      "category": "PROCESSED_SATELLITE_CROP",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    },
+    {
+      "artifact_id": "CROP_BIPARJOY_TARGET_EARTH_0258",
+      "relative_path": "data/processed/satellite/crops/BIPARJOY_20230613_0258_EARTH_FIXED_MULTICHANNEL.h5",
+      "file_size_bytes": 708644,
+      "sha256_checksum": "552317eb031d00510417b0be3b14997239e68e3ea1621f9fe87ba4c6fdb0c15f",
+      "category": "PROCESSED_SATELLITE_CROP",
+      "verification_status": "VERIFIED_CRYPTOGRAPHICALLY"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-11-29T20:38:55.129409+00:00",
+  "default_module_a_model": "satellite_cnn",
+  "opt_in_experimental_model": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+  "m5b_disclosure_shown": {
+    "storm_equal_mae_kt": 16.18,
+    "ge_64kt_mae_kt": 23.28,
+    "n_storms": 5,
+    "n_observations": 50,
+    "arnab_provisional": true,
+    "retrospective_only": true,
+    "mae_not_confidence_interval": true
+  },
+  "health_version": "4.0.0",
+  "available_satellite_crops": 17,
+  "satellite_crops_scope": "DEMO_AND_REPLAY_SHOWCASE_INVENTORY"
+}

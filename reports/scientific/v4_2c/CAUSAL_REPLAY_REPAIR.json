@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "title": "Causal Replay Repair and Satellite Frame Selection Audit",
+    "phase": "V4.2C",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23",
+    "affected_components": [
+      "src/vayumarg/services/replay_service.py",
+      "src/vayumarg/api/server.py",
+      "frontend/src/screens/HistoricalReplayScreen.tsx"
+    ]
+  },
+  "defect_diagnosis": {
+    "root_cause": "The historical replay service previously employed symmetric minimum absolute time difference `abs(crop_acquisition_time - issue_time) <= max_lookback` to associate satellite overpasses with forecast issuance times.",
+    "scientific_violation": "Temporal causality violation (future data leakage). An issuance at T0 could inadvertently bind to an authentic satellite crop acquired AFTER T0 (e.g., Cyclone REMAL at 2024-05-26 18:00:00Z bound to an overpass acquired at 18:02:00Z, 2 minutes in the future). In an operational environment, a frame not yet captured cannot exist at issue time.",
+    "severity": "CRITICAL_CAUSAL_DEFECT",
+    "epistemic_classification": "RETROSPECTIVE_ARCHIVAL_ANALYSIS"
+  },
+  "causal_repair_implementation": {
+    "invariants_enforced": [
+      "crop_acquisition_time <= issue_time_utc",
+      "0.0 <= (issue_time_utc - crop_acquisition_time) <= max_frame_age_seconds",
+      "max_frame_age_seconds = 21600 (6 hours nominal, default 3h / 10800s in timeline matching)",
+      "Strict chronological ordering: when multiple causal frames satisfy the criteria, the freshest frame (minimum age >= 0) is selected"
+    ],
+    "future_frame_rejection_shield": {
+      "mechanism": "Frames where crop_acquisition_time > issue_time_utc are explicitly recorded into `rejected_future_crops` with metadata: crop_filename, acquisition_time_utc, seconds_ahead_of_t0, and rejection_reason.",
+      "rejection_status": "FUTURE_FRAME_REJECTED",
+      "synthesized_data_policy": "Zero hallucination. When no causal frame exists, status is set to NO_CAUSAL_SATELLITE_FRAME and active_satellite_frame is None."
+    },
+    "provenance_and_metadata_exposure": {
+      "operational_ingest_status": "RETROSPECTIVE_ARCHIVAL_ANALYSIS",
+      "causal_status_enum": [
+        "AVAILABLE_HISTORICAL_FRAME",
+        "FUTURE_FRAME_REJECTED",
+        "NO_SATELLITE_AVAILABLE"
+      ]
+    }
+  },
+  "verification_summary": {
+    "test_a_remal_1800_future_frame_rejected": "PASSED (REMAL 18:02 crop rejected, seconds_ahead=120s)",
+    "test_b_remal_1802_crop_accepted": "PASSED (REMAL 18:02 crop accepted at T0=18:02, age=0s)",
+    "test_c_biparjoy_2300_future_rejected_past_accepted": "PASSED (23:58 rejected, 20:58 selected, age=7320s)",
+    "test_d_missing_satellite_frame_zero_synthesis": "PASSED (active_satellite_frame is None, no fallback fabrication)",
+    "test_e_all_input_timestamps_le_t0": "PASSED (100% of input track and satellite timestamps satisfy t <= T0)",
+    "test_f_future_verification_isolation": "PASSED (ground truth strictly confined to retrospective verification payload)"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-06T15:36:57.212405+00:00",
+  "url": "http://127.0.0.1:8000/#data-module",
+  "subviews_verified": [
+    "overview",
+    "library",
+    "models",
+    "gallery"
+  ],
+  "console_errors": 0,
+  "console_warnings": 0,
+  "expc_m5b_mae_kt_rendered": 16.1828,
+  "expc_ge_64kt_mae_kt_rendered": 23.2822,
+  "storage_badges_rendered": [
+    "EXTERNAL_ARCHIVED",
+    "LOCAL_CORE"
+  ],
+  "unintended_multi_gb_downloads": 0
+}

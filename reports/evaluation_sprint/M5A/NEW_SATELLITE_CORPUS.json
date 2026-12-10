@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-11-29",
+  "h5_path": "data\\processed\\satellite\\insat_l1c_crops_m5a.h5",
+  "h5_sha256": "d407c243e60230eb2179c705db65efc0db842759f429a682879bf6fcf4049295",
+  "csv_path": "data\\processed\\datasets_m5a\\dataset_a_insat_m5a_splits.csv",
+  "total_verified_granules": 70,
+  "usable_labelled_crops": 69,
+  "jtwc_usa_wind_completeness": "69/69",
+  "unique_storms": 7,
+  "excluded_count": 1,
+  "excluded_samples": [
+    {
+      "file": "3RIMG_08OCT2018_0015_L1C_SGP_V01R00.h5",
+      "reason": "high_missingness_0.393"
+    }
+  ],
+  "tir1_kelvin_min_max": [
+    179.86,
+    312.65
+  ],
+  "wv_kelvin_min_max": [
+    179.69,
+    265.86
+  ],
+  "wv_resolution_note": "INSAT WV native resolution is 8 km (resampled onto 4 km grid; does not add 4 km physical detail)."
+}

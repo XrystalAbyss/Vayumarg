@@ -1,0 +1,62 @@
+{
+  "audit_date_utc": "2026-11-22T20:30:45.112413+00:00",
+  "audited_representative_granule": "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+  "satellite": "INSAT-3DR",
+  "processing_level": "L1B",
+  "radiometric_resolution_bits": 10,
+  "raw_count_range": [
+    0,
+    1023
+  ],
+  "conversion_architecture": "Onboard/Ground 1024-element Physical LUTs (Raw DN -> Radiance -> Brightness Temp Kelvin)",
+  "channels": {
+    "IMG_TIR1": {
+      "central_wavelength_um": 10.78499984741211,
+      "bandwidth_um": 1.0,
+      "resolution_km": 4.0,
+      "fill_value": 1023,
+      "temp_lut_min_k": 179.85948181152344,
+      "temp_lut_max_k": 340.0597229003906,
+      "rad_lut_min": 0.0019020000472664833,
+      "rad_lut_max": 1.7388739585876465,
+      "gsics_scale_factor": 0.0025506599340587854,
+      "gsics_offset": -0.2078859955072403
+    },
+    "IMG_TIR2": {
+      "central_wavelength_um": 11.965999603271484,
+      "bandwidth_um": 1.0,
+      "resolution_km": 4.0,
+      "fill_value": 1023,
+      "temp_lut_min_k": 179.92617797851562,
+      "temp_lut_max_k": 340.0687255859375,
+      "rad_lut_min": 0.00029600001289509237,
+      "rad_lut_max": 1.6215399503707886,
+      "gsics_scale_factor": 0.002482400042936206,
+      "gsics_offset": -0.18909400701522827
+    },
+    "IMG_MIR": {
+      "central_wavelength_um": 3.9070000648498535,
+      "bandwidth_um": 0.20000000298023224,
+      "resolution_km": 4.0,
+      "fill_value": 1023,
+      "temp_lut_min_k": 179.69302368164062,
+      "temp_lut_max_k": 339.7874755859375,
+      "rad_lut_min": 0.00014200000441633165,
+      "rad_lut_max": 0.336342990398407,
+      "gsics_scale_factor": 0.00034236599458381534,
+      "gsics_offset": -0.01389519963413477
+    },
+    "IMG_WV": {
+      "central_wavelength_um": 6.866000175476074,
+      "bandwidth_um": 0.6000000238418579,
+      "resolution_km": 8.0,
+      "fill_value": 1023,
+      "temp_lut_min_k": 179.68826293945312,
+      "temp_lut_max_k": 324.346923828125,
+      "rad_lut_min": 0.0009769999887794256,
+      "rad_lut_max": 1.2255749702453613,
+      "gsics_scale_factor": 0.001513299997895956,
+      "gsics_offset": -0.03668469935655594
+    }
+  }
+}

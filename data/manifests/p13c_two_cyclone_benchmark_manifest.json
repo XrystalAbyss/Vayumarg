@@ -1,0 +1,106 @@
+{
+  "milestone": "P1.3C",
+  "title": "Two-Cyclone External Validation & Frozen ConvLSTM Benchmark",
+  "evaluated_at": "2026-11-15T02:00:00Z",
+  "branch": "feat/v3-p13c-two-cyclone-validation",
+  "base_commit": "3a2b6352172de111571dfce9f8cc759bed118901",
+  "verdict": "P1_3C_COMPLETED_TWO_CYCLONE_BENCHMARK",
+  "phase0_acceptance": {
+    "issue_a_hashes_verified": true,
+    "issue_b_anchor_reconciled": true,
+    "issue_c_lut_polarity_verified": true,
+    "derived_crops_accepted": true,
+    "unit_tests_passing": "17/17"
+  },
+  "governance": {
+    "models_retrained": false,
+    "checkpoints_unmutated": true,
+    "primary_database_unmutated": true,
+    "database_storms_count": 1860,
+    "database_observations_count": 104374,
+    "unauthorized_downloads": 0,
+    "checkpoints": {
+      "satellite_convlstm": {
+        "path": "models/vayumarg/vision/satellite_convlstm_best.pt",
+        "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+        "status": "UNMUTATED"
+      },
+      "satellite_cnn": {
+        "path": "models/vayumarg/vision/satellite_cnn_best.pt",
+        "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+        "status": "UNMUTATED"
+      },
+      "track_gru": {
+        "path": "models/vayumarg/track_gru_best.pt",
+        "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+        "status": "UNMUTATED"
+      },
+      "track_hybrid_residual": {
+        "path": "models/vayumarg/track_hybrid_residual_best.pt",
+        "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "status": "UNMUTATED"
+      }
+    }
+  },
+  "benchmark_events": {
+    "BIPARJOY_2023": {
+      "basin": "Arabian Sea",
+      "platform": "INSAT-3DR",
+      "channel": "TIR-1 (10.8 µm)",
+      "lead_time_minutes": 165.63,
+      "intensity": {
+        "model_pred_wind_kt": 77.69,
+        "model_pred_imd_eq_3min_kt": 68.37,
+        "imd_gt_3min_kt": 85.0,
+        "jtwc_gt_1min_kt": 88.0,
+        "delta_imd_eq_kt": -16.63,
+        "delta_jtwc_kt": -10.31
+      },
+      "suite_a_oracle": {
+        "convlstm": { "rmse_k": 17.50, "mae_k": 14.41, "ssim": 0.5332, "psnr_db": 17.42, "skill_score": -0.1293 },
+        "persistence_0": { "rmse_k": 16.47, "mae_k": 12.35, "ssim": 0.4713, "psnr_db": 17.95, "skill_score": 0.0000 },
+        "linear_trend": { "rmse_k": 23.93, "mae_k": 17.93, "ssim": 0.3264, "psnr_db": 14.70, "skill_score": -1.1114 },
+        "advective_persistence": { "rmse_k": 16.02, "mae_k": 12.35, "ssim": 0.4547, "psnr_db": 18.19, "skill_score": 0.0535 }
+      },
+      "suite_b_earth_fixed": {
+        "convlstm": { "rmse_k": 19.98, "mae_k": 16.60, "ssim": 0.5286, "psnr_db": 16.27, "skill_score": -0.0354 },
+        "persistence_0": { "rmse_k": 19.64, "mae_k": 15.00, "ssim": 0.4548, "psnr_db": 16.42, "skill_score": 0.0000 },
+        "linear_trend": { "rmse_k": 26.09, "mae_k": 19.28, "ssim": 0.2861, "psnr_db": 13.95, "skill_score": -0.7642 },
+        "advective_persistence": { "rmse_k": 15.77, "mae_k": 11.83, "ssim": 0.4810, "psnr_db": 18.32, "skill_score": 0.3553 }
+      }
+    },
+    "AMPHAN_2020": {
+      "basin": "Bay of Bengal",
+      "platform": "INSAT-3DR",
+      "channel": "TIR-1 (10.8 µm)",
+      "lead_time_minutes": 163.12,
+      "intensity": {
+        "model_pred_wind_kt": 74.55,
+        "model_pred_imd_eq_3min_kt": 65.61,
+        "imd_gt_3min_kt": 95.0,
+        "jtwc_gt_1min_kt": 100.0,
+        "delta_imd_eq_kt": -29.39,
+        "delta_jtwc_kt": -25.45
+      },
+      "suite_a_oracle": {
+        "convlstm": { "rmse_k": 20.47, "mae_k": 16.46, "ssim": 0.5041, "psnr_db": 16.06, "skill_score": 0.0012 },
+        "persistence_0": { "rmse_k": 20.48, "mae_k": 13.87, "ssim": 0.5108, "psnr_db": 16.05, "skill_score": 0.0000 },
+        "linear_trend": { "rmse_k": 31.10, "mae_k": 22.09, "ssim": 0.4155, "psnr_db": 12.42, "skill_score": -1.3057 },
+        "advective_persistence": { "rmse_k": 20.31, "mae_k": 14.72, "ssim": 0.4876, "psnr_db": 16.13, "skill_score": 0.0169 }
+      },
+      "suite_b_earth_fixed": {
+        "convlstm": { "rmse_k": 20.27, "mae_k": 16.42, "ssim": 0.5035, "psnr_db": 16.14, "skill_score": 0.1060 },
+        "persistence_0": { "rmse_k": 21.44, "mae_k": 15.36, "ssim": 0.4702, "psnr_db": 15.66, "skill_score": 0.0000 },
+        "linear_trend": { "rmse_k": 33.42, "mae_k": 23.54, "ssim": 0.3863, "psnr_db": 11.80, "skill_score": -1.4311 },
+        "advective_persistence": { "rmse_k": 18.08, "mae_k": 12.84, "ssim": 0.5455, "psnr_db": 17.14, "skill_score": 0.2890 }
+      }
+    }
+  },
+  "regression_testing": {
+    "total_tests": 280,
+    "passed": 280,
+    "failed": 0,
+    "skipped": 0,
+    "verdict": "PASSED"
+  }
+}

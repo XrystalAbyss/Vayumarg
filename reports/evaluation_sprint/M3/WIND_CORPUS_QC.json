@@ -1,0 +1,32 @@
+{
+  "total_sequences": 8590,
+  "splits": {
+    "train": {
+      "total": 5992,
+      "storms": 275,
+      "observed_t0_non_interpolated": 5990,
+      "interpolated_t0": 2,
+      "high_intensity_t0_ge_64kt": 710,
+      "valid_p24h": 4524,
+      "ri_p24h_ge_30kt": 236
+    },
+    "val": {
+      "total": 1371,
+      "storms": 59,
+      "observed_t0_non_interpolated": 1371,
+      "interpolated_t0": 0,
+      "high_intensity_t0_ge_64kt": 128,
+      "valid_p24h": 1047,
+      "ri_p24h_ge_30kt": 54
+    },
+    "test": {
+      "total": 1227,
+      "storms": 59,
+      "observed_t0_non_interpolated": 1227,
+      "interpolated_t0": 0,
+      "high_intensity_t0_ge_64kt": 165,
+      "valid_p24h": 918,
+      "ri_p24h_ge_30kt": 58
+    }
+  }
+}

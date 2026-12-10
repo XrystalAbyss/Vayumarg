@@ -89,8 +89,13 @@ class CycloneTrackDataset(Dataset):
 def load_ibtracs_storms(
     csv_path: str | Path,
     min_year: int = 1980,
+    allow_legacy_synthetic_fallback: bool = False,
 ) -> dict[str, dict]:
-    """Parse IBTrACS CSV into clean storm records."""
+    """Parse IBTrACS CSV into clean storm records.
+    
+    By default (allow_legacy_synthetic_fallback=False), unobserved wind values are
+    preserved strictly as None (zero synthetic data hallucination).
+    """
     import csv
 
     storms: dict[str, dict] = {}
@@ -131,7 +136,7 @@ def load_ibtracs_storms(
                         break
                     except ValueError:
                         pass
-            if wind is None:
+            if wind is None and allow_legacy_synthetic_fallback:
                 wind = 30.0
 
             if sid not in storms:
@@ -204,7 +209,9 @@ def extract_sliding_windows(
                 step_dt_h = 3.0 if t > 0 else 1.0
                 speed_kmh = math.sqrt(dx_prev**2 + dy_prev**2) / step_dt_h
                 bearing = math.atan2(dx_prev, dy_prev) if (dx_prev != 0 or dy_prev != 0) else 0.0
-                delta_wind = curr.wind_kt - prev.wind_kt
+                curr_w = curr.wind_kt if curr.wind_kt is not None else 0.0
+                prev_w = prev.wind_kt if prev.wind_kt is not None else curr_w
+                delta_wind = curr_w - prev_w
 
                 # 1. lat normalized
                 feature_matrix[t, 0] = curr.lat / 30.0
@@ -220,8 +227,8 @@ def extract_sliding_windows(
                 feature_matrix[t, 5] = math.sin(bearing)
                 # 7. bearing cosine
                 feature_matrix[t, 6] = math.cos(bearing)
-                # 8. wind_kt (normalized by 150 kt)
-                feature_matrix[t, 7] = curr.wind_kt / 150.0
+                # 8. wind_kt (normalized by 150 kt; 0.0 if missing/unobserved)
+                feature_matrix[t, 7] = curr_w / 150.0
                 # 9. delta_wind (normalized by 10 kt)
                 feature_matrix[t, 8] = delta_wind / 10.0
                 # 10. relative progression index [0, 1]
@@ -244,14 +251,14 @@ def extract_sliding_windows(
                 fdx, fdy = latlon_to_dxdy_km(origin_lat, origin_lon, future_fix.lat, future_fix.lon)
                 target_disp[h_idx, 0] = fdx
                 target_disp[h_idx, 1] = fdy
-                target_wind[h_idx] = future_fix.wind_kt
+                target_wind[h_idx] = future_fix.wind_kt if future_fix.wind_kt is not None else float("nan")
                 target_latlon[h_idx, 0] = future_fix.lat
                 target_latlon[h_idx, 1] = future_fix.lon
 
                 horizon_h = target_horizons_h[h_idx]
                 baseline_geodesic_disp[h_idx, 0] = vel_x_km_per_h * horizon_h
                 baseline_geodesic_disp[h_idx, 1] = vel_y_km_per_h * horizon_h
-                baseline_persistence_wind[h_idx] = origin_wind
+                baseline_persistence_wind[h_idx] = origin_wind if origin_wind is not None else float("nan")
 
             samples.append(
                 {

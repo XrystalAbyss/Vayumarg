@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "title": "Model and Data Convention Compatibility Verification",
+    "phase": "V4.2D",
+    "gate": "GATE_5",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23"
+  },
+  "agency_convention_matrix": {
+    "IMD_RSMC_New_Delhi": {
+      "standard_averaging_period": "3-minute sustained wind",
+      "speed_units": "knots",
+      "target_variable": "max_sustained_surface_wind",
+      "statutory_category_system": "IMD Classification (Depression, DD, CS, SCS, VSCS, ESCS, SuCS)",
+      "applicable_models": ["B0_Persistence (when origin fix is IMD 3-min)", "B1_Geodesic (track only)", "B3_Hybrid (track only)"],
+      "cross_comparison_policy": "Direct numerical comparison with 1-minute sustained wind is strictly invalid without boundary-layer turbulent gust modeling."
+    },
+    "JTWC_NOAA_USA": {
+      "standard_averaging_period": "1-minute sustained wind",
+      "speed_units": "knots",
+      "target_variable": "max_sustained_surface_wind",
+      "statutory_category_system": "Saffir-Simpson Scale (TS, Cat 1-5)",
+      "applicable_models": ["W0_Persistence (when origin fix is JTWC)", "W1_Bounded_Tendency", "W2_CLIPER_Ridge", "EXP_W1_Causal_GRU"],
+      "cross_comparison_policy": "Universal scalar conversion factors (0.88 or 0.94) are prohibited across all Vayumarg services."
+    },
+    "VAYUMARG_AI_NASA_RETRAINED": {
+      "standard_averaging_period": "1-minute sustained wind",
+      "speed_units": "knots",
+      "applicable_models": ["Module A Satellite CNN (ResNet-18)"],
+      "epistemic_status": "EXPERIMENTAL_CROSS_DOMAIN_ESTIMATE",
+      "cross_sensor_shift": "NASA GOES/Himawari 8-bit IR training to INSAT-3DR HDF5 inference",
+      "category_mapping": "NOT_COMPARABLE (IMD mapping barred)"
+    },
+    "LEGACY_MIXED_AGENCY": {
+      "status": "LEGACY_MIXED_AGENCY_UNVERIFIED",
+      "applicable_models": ["B2 Learned Track GRU / MLP"],
+      "provenance_breakdown": "41.86% WMO 3-min, 45.07% USA 1-min, 13.07% synthetic 30 kt",
+      "category_mapping": "NOT_COMPARABLE (barred from IMD category classification across UI and API)"
+    }
+  },
+  "clean_wind_models_provenance": {
+    "W2_CLIPER_Ridge": {
+      "input_features": ["origin_wind_kt / 100", "past_6h_intensification_rate_kt_per_h", "origin_lat / 30", "(origin_lon - 75) / 30"],
+      "input_provenance": "Strictly JTWC USA_WIND (1-minute)",
+      "output_convention": "1-minute sustained wind (knots)",
+      "regularization": "Ridge (alpha=1.0, unregularized bias)",
+      "parameter_digest_sha256": "4b5ce01a8ba5cb1947b19a187a2a5f5f4c5ee9180766e4a2e578c7c9339e083c",
+      "experimental_status": "EXPERIMENTAL_RESEARCH_BASELINE",
+      "imd_category_mapping": "NOT_COMPARABLE"
+    },
+    "EXP_W1_Causal_GRU": {
+      "input_features": ["8-step 3-hourly history tensor: wind/150, lat/30, (lon-75)/30, time_idx/7, delta_wind*15, translation_speed*10"],
+      "input_provenance": "Strictly JTWC USA_WIND (1-minute)",
+      "output_convention": "1-minute sustained wind (knots)",
+      "checkpoint_path": "models/vayumarg/candidates/v4/exp_w1_seed100.pt",
+      "checkpoint_sha256": "81c21dbf662c364c391c425a0dd7fb96d8a7c650cfdefb2b1fcb1710d5cb8794",
+      "experimental_status": "STAGED_RESEARCH_CANDIDATE",
+      "imd_category_mapping": "NOT_COMPARABLE"
+    }
+  },
+  "track_wind_composition_contract": {
+    "track_champion": "B3_Hybrid (v3.0, SHA-256: 81f9b313fa48cb5e5812d76d49ca7e0bce75c58b4f0b24040da45550a22cf8b7)",
+    "wind_production_baseline": "W0_Persistence (Zero Neural Leakage)",
+    "version_decoupling": "Track model and wind model maintain independent semantic versions, model IDs, and metadata blocks in all emitted GeoJSON and JSON packets.",
+    "ground_truth_alignment": "Verification scoring automatically matches the agency of the evaluated model: JTWC ground truth for 1-minute models; IMD ground truth for 3-minute models.",
+    "operational_disclaimer": "The composed model serves as a scientific research diagnostic tool and must not be represented as an operational tropical cyclone advisory."
+  }
+}

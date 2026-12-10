@@ -1,0 +1,200 @@
+{
+  "manifest_version": "1.0",
+  "milestone": "P1.3A",
+  "title": "Canonical Research Artifact & Provenance Manifest",
+  "generated_utc": "2026-11-14T14:00:00Z",
+  "software_commit": "8f575a8e85b0ef86a60313766e59728956cdb746",
+  "checkpoints": {
+    "satellite_cnn": {
+      "path": "models/vayumarg/vision/satellite_cnn_best.pt",
+      "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "size_bytes": 135432053,
+      "architecture": "ResNet-50 backbone, scalar intensity output [B, 1]",
+      "status": "VERIFIED"
+    },
+    "satellite_convlstm": {
+      "path": "models/vayumarg/vision/satellite_convlstm_best.pt",
+      "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+      "size_bytes": 4353804,
+      "architecture": "2-layer ConvLSTM + Conv2d, next-frame output [B, 1, 64, 64]",
+      "status": "VERIFIED"
+    },
+    "track_gru": {
+      "path": "models/vayumarg/track_gru_best.pt",
+      "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+      "size_bytes": 1729622,
+      "architecture": "2-layer BiGRU, track delta output [B, T, 7]",
+      "status": "VERIFIED"
+    },
+    "track_hybrid_residual": {
+      "path": "models/vayumarg/track_hybrid_residual_best.pt",
+      "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "size_bytes": 210882,
+      "architecture": "Residual MLP, drift correction output [B, 16]",
+      "status": "VERIFIED"
+    }
+  },
+  "raw_satellite_granules": {
+    "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+      "size_bytes": 309107199,
+      "sha256": "73968d1823493d4648cc927a6b167dfb066746bc3713d6aa70d91a4a6b6c0292",
+      "scan_start_utc": "13-JUN-2023T02:58:30",
+      "scan_end_utc": "13-JUN-2023T03:02:47",
+      "lut_status": "VALID"
+    },
+    "3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\insat_real\\3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 303911822,
+      "sha256": "5850b9c489785196d8281ba5ec96b1d441abbb7c580811ee2555e75f10c9dcdc",
+      "scan_start_utc": "02-MAY-2019T23:58:12",
+      "scan_end_utc": "03-MAY-2019T00:02:30",
+      "lut_status": "VALID"
+    },
+    "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\insat_real\\3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 303022442,
+      "sha256": "b2f15cae5139468e2bac1804fd25138bff402b266c7939a7f2cd91a4b5a15220",
+      "scan_start_utc": "12-JUN-2023T23:58:30",
+      "scan_end_utc": "13-JUN-2023T00:02:47",
+      "lut_status": "VALID"
+    },
+    "3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\insat_real\\3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 301621093,
+      "sha256": "7ff7aefedf27576d1f5a837bbe85113f2a28f4c79d93a571a005e4a06c1e0ac4",
+      "scan_start_utc": "16-MAY-2021T23:58:12",
+      "scan_end_utc": "17-MAY-2021T00:02:30",
+      "lut_status": "CORRUPT_FILTER_FAILURE"
+    },
+    "3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\insat_real\\3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 302500294,
+      "sha256": "032cde43fbd6741fd85e86e118144f63137c60f7ce023555cdf04ac38a3f0abb",
+      "scan_start_utc": "19-MAY-2020T23:58:07",
+      "scan_end_utc": "20-MAY-2020T00:02:24",
+      "lut_status": "VALID"
+    },
+    "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\insat_real\\3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+      "size_bytes": 294275518,
+      "sha256": "5cfa552f68cebd1ab6c387b457803634b3bc9b211f84ed8d313cf8c0d4a80807",
+      "scan_start_utc": "26-MAY-2024T18:02:58",
+      "scan_end_utc": "26-MAY-2024T18:07:16",
+      "lut_status": "VALID"
+    },
+    "3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\raw\\satellite\\insat_real\\3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5",
+      "size_bytes": 275275100,
+      "sha256": "98f3e5640bbc8c1d42da0fd090c0b93ead2d239718946ce69c25d59921ad4fcf",
+      "scan_start_utc": "25-OCT-2024T23:30:12",
+      "scan_end_utc": "25-OCT-2024T23:34:29",
+      "lut_status": "VALID"
+    },
+    "3RIMG_12JUN2023_1758_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\staging\\satellite\\mosdac_p12b\\3RIMG_12JUN2023_1758_L1B_STD_V01R00.h5",
+      "size_bytes": 294490783,
+      "sha256": "a56110e54b4b9a8761976e618e10d1bc3ee9d58ac1d1366dc28a876402bd530a",
+      "scan_start_utc": "12-JUN-2023T17:58:29",
+      "scan_end_utc": "12-JUN-2023T18:02:47",
+      "lut_status": "VALID"
+    },
+    "3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5": {
+      "relative_path": "data\\staging\\satellite\\mosdac_p12b\\3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5",
+      "size_bytes": 296863157,
+      "sha256": "c6e7102a35296f076fa0090ef6f785618134a07aa4bad35dbb0b5ec74bf099a6",
+      "scan_start_utc": "12-JUN-2023T20:58:31",
+      "scan_end_utc": "12-JUN-2023T21:02:49",
+      "lut_status": "VALID"
+    }
+  },
+  "processed_satellite_crops": {
+    "AMPHAN_20200519_2358_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\AMPHAN_20200519_2358_MULTICHANNEL.h5",
+      "size_bytes": 602279,
+      "sha256": "86a14fcb9109c32cf6955bc7739202b9a86d08928a6df1ee503e3ba9a3e28b12"
+    },
+    "BIPARJOY_20230612_1758_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230612_1758_MULTICHANNEL.h5",
+      "size_bytes": 744898,
+      "sha256": "7ee0ffa047fe4b3ef3e8838aa6f70623848adfb856815d553dc1bdb72b1d67e5"
+    },
+    "BIPARJOY_20230612_2058_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+      "size_bytes": 701398,
+      "sha256": "b81e2a6266fc65916f78e479bd8cdb651349d163313ec179d6ddce1dc427782b"
+    },
+    "BIPARJOY_20230612_2358_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "size_bytes": 697937,
+      "sha256": "a4ce1ee39cb21cc016fb7d2cd929d775f31773ef4813d8cfc351f60cac1a835c"
+    },
+    "BIPARJOY_20230612_3FRAME_CONVLSTM_INPUT.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230612_3FRAME_CONVLSTM_INPUT.h5",
+      "size_bytes": 50464,
+      "sha256": "58112d133f5be2e382f0f3bc18f03e0023aa007496d0f044c3e2f191be9d16f3"
+    },
+    "BIPARJOY_20230612_3FRAME_CONVLSTM_STANDARDIZED.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230612_3FRAME_CONVLSTM_STANDARDIZED.h5",
+      "size_bytes": 78782,
+      "sha256": "9369df411900c9c6180b661f04110fc419d544fe6faa479f7dabfa5289789d21"
+    },
+    "BIPARJOY_20230613_0258_EARTH_FIXED_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230613_0258_EARTH_FIXED_MULTICHANNEL.h5",
+      "size_bytes": 708644,
+      "sha256": "552317eb031d00510417b0be3b14997239e68e3ea1621f9fe87ba4c6fdb0c15f"
+    },
+    "BIPARJOY_20230613_0258_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\BIPARJOY_20230613_0258_MULTICHANNEL.h5",
+      "size_bytes": 705755,
+      "sha256": "f22d99ffdd9398e9d967a83a751f2b6d50800a870ee38d9306c295093654e891"
+    },
+    "DANA_20241025_2330_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\DANA_20241025_2330_MULTICHANNEL.h5",
+      "size_bytes": 683336,
+      "sha256": "71915613322d06949b43b6a6343359fad58c5e8c82603216ef4229efc12b9463"
+    },
+    "FANI_20190502_2358_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\FANI_20190502_2358_MULTICHANNEL.h5",
+      "size_bytes": 720860,
+      "sha256": "f3221a5147b9c87f75d2877b2d88b003cb2aae178664d5ee9f98a74f3fdab5f9"
+    },
+    "REMAL_20240526_1802_MULTICHANNEL.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\REMAL_20240526_1802_MULTICHANNEL.h5",
+      "size_bytes": 633554,
+      "sha256": "7649f8f0711dd88a146b33ec96b000bdf9819e65a5fe3552294f96b27faebd90"
+    },
+    "REMAL_20240526_1802_TIR1.h5": {
+      "relative_path": "data\\processed\\satellite\\crops\\REMAL_20240526_1802_TIR1.h5",
+      "size_bytes": 101758,
+      "sha256": "036b84007e9ab8395e8466d3b27c832ee0ac2a81e4e9b216117548959932fd9f"
+    }
+  },
+  "evaluation_arrays": {
+    "predicted_next_frame_norm01_sha256": "89a7950613b102e4107efcd06cc791c7421838acdbf7168edc8c9a8dc2db1717",
+    "predicted_next_frame_kelvin_sha256": "c091e19c1efca8022720c77d3a5eaec44425043df2dd10ce83a8d89fac1b9701",
+    "evaluation_mask_oracle_sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9",
+    "evaluation_mask_earth_fixed_sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9",
+    "valid_pixel_count": 4096,
+    "total_pixel_count": 4096,
+    "valid_fraction": 1.0
+  },
+  "biparjoy_frozen_scores": {
+    "oracle_centered": {
+      "convlstm_rmse_k": 17.49717,
+      "convlstm_mae_k": 14.40712,
+      "convlstm_ssim": 0.53317,
+      "radiometric_skill": -0.12929
+    },
+    "earth_fixed": {
+      "convlstm_rmse_k": 19.98355,
+      "convlstm_mae_k": 16.59762,
+      "convlstm_ssim": 0.5286,
+      "convlstm_skill": -0.03538,
+      "advective_persistence_rmse_k": 15.76899,
+      "advective_persistence_mae_k": 11.82904,
+      "advective_persistence_ssim": 0.48101,
+      "advective_persistence_skill": 0.3553
+    }
+  }
+}

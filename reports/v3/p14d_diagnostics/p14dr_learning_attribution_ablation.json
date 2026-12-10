@@ -1,0 +1,214 @@
+[
+  {
+    "config_id": "ORIG_P14C",
+    "name": "Original Config (Raw Targets, Random Init, lr=1e-4)",
+    "runtime_sec": 137.2,
+    "final_val_mae_kt": 43.49,
+    "final_pred_mean_kt": 1.93,
+    "final_pred_range": [
+      -4.93,
+      3.43
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "train_reg_loss": 41.3997,
+        "mean_backbone_grad_norm": 7.4602,
+        "mean_head_grad_norm": 4.8575,
+        "val_mae_kt": 44.98,
+        "pred_mean_kt": 0.45,
+        "pred_min_kt": -1.19,
+        "pred_max_kt": 1.64
+      },
+      {
+        "epoch": 2,
+        "train_reg_loss": 40.72,
+        "mean_backbone_grad_norm": 3.8617,
+        "mean_head_grad_norm": 4.5231,
+        "val_mae_kt": 44.44,
+        "pred_mean_kt": 0.99,
+        "pred_min_kt": -5.46,
+        "pred_max_kt": 2.81
+      },
+      {
+        "epoch": 3,
+        "train_reg_loss": 40.1395,
+        "mean_backbone_grad_norm": 3.2177,
+        "mean_head_grad_norm": 4.5609,
+        "val_mae_kt": 44.22,
+        "pred_mean_kt": 1.2,
+        "pred_min_kt": -6.09,
+        "pred_max_kt": 3.08
+      },
+      {
+        "epoch": 4,
+        "train_reg_loss": 39.694,
+        "mean_backbone_grad_norm": 3.1143,
+        "mean_head_grad_norm": 4.6659,
+        "val_mae_kt": 43.49,
+        "pred_mean_kt": 1.93,
+        "pred_min_kt": -4.93,
+        "pred_max_kt": 3.43
+      }
+    ]
+  },
+  {
+    "config_id": "TARGET_STD_ONLY",
+    "name": "Target Standardization Only (Std Targets, Random Init, lr=3e-4)",
+    "runtime_sec": 132.7,
+    "final_val_mae_kt": 12.72,
+    "final_pred_mean_kt": 38.67,
+    "final_pred_range": [
+      20.13,
+      115.84
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "train_reg_loss": 0.5786,
+        "mean_backbone_grad_norm": 4.9147,
+        "mean_head_grad_norm": 2.297,
+        "val_mae_kt": 16.55,
+        "pred_mean_kt": 54.12,
+        "pred_min_kt": 20.4,
+        "pred_max_kt": 116.39
+      },
+      {
+        "epoch": 2,
+        "train_reg_loss": 0.4489,
+        "mean_backbone_grad_norm": 3.1663,
+        "mean_head_grad_norm": 2.2267,
+        "val_mae_kt": 14.75,
+        "pred_mean_kt": 43.56,
+        "pred_min_kt": 16.7,
+        "pred_max_kt": 97.86
+      },
+      {
+        "epoch": 3,
+        "train_reg_loss": 0.3891,
+        "mean_backbone_grad_norm": 2.8933,
+        "mean_head_grad_norm": 2.1384,
+        "val_mae_kt": 16.39,
+        "pred_mean_kt": 31.45,
+        "pred_min_kt": 2.71,
+        "pred_max_kt": 88.16
+      },
+      {
+        "epoch": 4,
+        "train_reg_loss": 0.3504,
+        "mean_backbone_grad_norm": 2.906,
+        "mean_head_grad_norm": 2.1462,
+        "val_mae_kt": 12.72,
+        "pred_mean_kt": 38.67,
+        "pred_min_kt": 20.13,
+        "pred_max_kt": 115.84
+      }
+    ]
+  },
+  {
+    "config_id": "PRETRAINED_ONLY",
+    "name": "Pretrained Backbone Only (Raw Targets, Pretrained Init, lr=3e-4)",
+    "runtime_sec": 84.0,
+    "final_val_mae_kt": 38.51,
+    "final_pred_mean_kt": 6.91,
+    "final_pred_range": [
+      1.63,
+      9.45
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "train_reg_loss": 40.4829,
+        "mean_backbone_grad_norm": 3.2844,
+        "mean_head_grad_norm": 4.7994,
+        "val_mae_kt": 43.77,
+        "pred_mean_kt": 1.65,
+        "pred_min_kt": -4.45,
+        "pred_max_kt": 3.92
+      },
+      {
+        "epoch": 2,
+        "train_reg_loss": 38.7874,
+        "mean_backbone_grad_norm": 2.1353,
+        "mean_head_grad_norm": 4.9845,
+        "val_mae_kt": 41.83,
+        "pred_mean_kt": 3.59,
+        "pred_min_kt": 0.1,
+        "pred_max_kt": 5.37
+      },
+      {
+        "epoch": 3,
+        "train_reg_loss": 37.3523,
+        "mean_backbone_grad_norm": 4.1194,
+        "mean_head_grad_norm": 5.3702,
+        "val_mae_kt": 41.34,
+        "pred_mean_kt": 4.09,
+        "pred_min_kt": 1.0,
+        "pred_max_kt": 20.22
+      },
+      {
+        "epoch": 4,
+        "train_reg_loss": 35.6182,
+        "mean_backbone_grad_norm": 3.2619,
+        "mean_head_grad_norm": 5.914,
+        "val_mae_kt": 38.51,
+        "pred_mean_kt": 6.91,
+        "pred_min_kt": 1.63,
+        "pred_max_kt": 9.45
+      }
+    ]
+  },
+  {
+    "config_id": "BOTH_P14D",
+    "name": "Both Interventions (Std Targets + Pretrained Init, lr=3e-4)",
+    "runtime_sec": 42.3,
+    "final_val_mae_kt": 13.02,
+    "final_pred_mean_kt": 39.36,
+    "final_pred_range": [
+      18.2,
+      103.02
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "train_reg_loss": 0.5592,
+        "mean_backbone_grad_norm": 5.8522,
+        "mean_head_grad_norm": 2.8244,
+        "val_mae_kt": 15.15,
+        "pred_mean_kt": 39.7,
+        "pred_min_kt": 18.53,
+        "pred_max_kt": 107.78
+      },
+      {
+        "epoch": 2,
+        "train_reg_loss": 0.4163,
+        "mean_backbone_grad_norm": 2.6942,
+        "mean_head_grad_norm": 2.3313,
+        "val_mae_kt": 13.48,
+        "pred_mean_kt": 42.66,
+        "pred_min_kt": 20.95,
+        "pred_max_kt": 120.74
+      },
+      {
+        "epoch": 3,
+        "train_reg_loss": 0.3455,
+        "mean_backbone_grad_norm": 2.4132,
+        "mean_head_grad_norm": 2.3199,
+        "val_mae_kt": 14.71,
+        "pred_mean_kt": 41.53,
+        "pred_min_kt": 24.99,
+        "pred_max_kt": 85.43
+      },
+      {
+        "epoch": 4,
+        "train_reg_loss": 0.316,
+        "mean_backbone_grad_norm": 2.1,
+        "mean_head_grad_norm": 2.3658,
+        "val_mae_kt": 13.02,
+        "pred_mean_kt": 39.36,
+        "pred_min_kt": 18.2,
+        "pred_max_kt": 103.02
+      }
+    ]
+  }
+]

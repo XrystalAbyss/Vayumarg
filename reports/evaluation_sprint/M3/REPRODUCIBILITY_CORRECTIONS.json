@@ -1,0 +1,69 @@
+{
+  "generated_utc": "2026-11-29",
+  "biparjoy_reconciliation": {
+    "root_cause_of_44_vs_105": "PostgreSQL had 105 IMD 3-min rows, 97 JTWC 1-min rows, and 97 IBTrACS rows; validate_and_clean_observations deduplicated by timestamp without agency priority, dropping 61 IMD rows (leaving 44 IMD, 21 causal at T0 ending 2023-06-12T00:00Z at 90 kt). Prioritizing IMD 3-min rows in CycloneService.get_storm restores all 105 IMD rows (57 causal at T0 ending 2023-06-13T00:00Z at 85 kt).",
+    "postgresql_db": {
+      "total_obs": 113,
+      "imd_3min_count": 105,
+      "causal_imd_3min_at_t0": 57,
+      "last_causal_utc": "2023-06-13 00:00:00+00:00",
+      "last_causal_wind_kt": 85.0,
+      "subbasin": "NI",
+      "lgbm": [
+        83.5,
+        78.5,
+        77.4
+      ],
+      "gru": [
+        82.8,
+        79.0,
+        67.3
+      ]
+    },
+    "ibtracs_csv": {
+      "total_obs": 113,
+      "imd_3min_count": 105,
+      "causal_imd_3min_at_t0": 57,
+      "last_causal_utc": "2023-06-13T00:00:00+00:00",
+      "last_causal_wind_kt": 85.0,
+      "subbasin": "AS",
+      "lgbm": [
+        83.5,
+        78.5,
+        77.4
+      ],
+      "gru": [
+        82.8,
+        79.0,
+        67.2
+      ]
+    },
+    "offline_demo_cache": {
+      "total_obs": 113,
+      "imd_3min_count": 105,
+      "causal_imd_3min_at_t0": 57,
+      "last_causal_utc": "2023-06-13T00:00:00+00:00",
+      "last_causal_wind_kt": 85.0,
+      "subbasin": "AS",
+      "lgbm": [
+        83.5,
+        78.5,
+        77.4
+      ],
+      "gru": [
+        82.8,
+        79.0,
+        67.3
+      ]
+    }
+  },
+  "part_a_repairs": [
+    "Prioritized IMD 3-min rows in CycloneService.get_storm DB path and attached subbasin/source_dataset_mode",
+    "Removed unsafe torch.load fallback in SatelliteInferenceEngine._safe_torch_load",
+    "Fixed checkpoint integrity test in test_e2_2r_runtime_corrections.py to assert checkpoint_path and trusted_sha256",
+    "Removed hardcoded P13E_BENCHMARK_GROUND_TRUTH from normal ReplayService.get_replay_step output",
+    "Fixed FANI/FENGAL/TAUKTAE/YAAS SID resolution in enrich_offline_demo_cache.py using profile SIDs (0 UNVERIFIED)",
+    "Preferred MULTICHANNEL over TIR1 in ReplayService and reported channel_degradation_status from actual HDF5 keys",
+    "Marked ReplayService operational_ingest_status and availability_status as RETROSPECTIVE_HINDCAST / ingestion_availability=UNVERIFIED"
+  ]
+}

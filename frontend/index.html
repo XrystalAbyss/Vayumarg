@@ -4,9 +4,26 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VAYUMARG — Cyclone Intelligence Studio</title>
+    <title>VAYUMARG 3.0 — Atmospheric Atlas & Cyclone Trajectory Studio</title>
+    <!--
+      Web fonts load NON-BLOCKING and are purely cosmetic. The app is offline-first:
+      if fonts.googleapis.com is unreachable (air-gapped demo, projector laptop, blocked
+      network) first paint is not delayed and the local stack in src/index.css is used.
+      No scientific data or API call depends on these requests.
+    -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne:wght@400..800&display=swap"
+      rel="stylesheet" media="print" onload="this.media='all'"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet" media="print" onload="this.media='all'"
+    />
+    <script>
+      window.CESIUM_BASE_URL = '/cesium/';
+    </script>
   </head>
-  <body>
+  <body class="bg-[#FAF9F4] text-[#1B1C19] antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

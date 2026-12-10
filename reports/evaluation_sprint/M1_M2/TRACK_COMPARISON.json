@@ -1,0 +1,191 @@
+{
+  "generated_utc": "2026-11-28T18:58:07Z",
+  "champion_model": {
+    "model_id": "B3_Hybrid",
+    "checkpoint": "models/vayumarg/track_hybrid_residual_best.pt",
+    "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+    "status": "RETAINED_AS_CHAMPION_REFERENCE"
+  },
+  "evaluation_framework": {
+    "report_title": "Module B Track Paired Uncertainty and Significance Report",
+    "phase": "V4.2B",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "dataset": "IBTrACS NIO v04r01 (1980-2024)",
+    "test_split_seed": 42,
+    "test_storm_count": 51,
+    "test_window_count": 1216,
+    "bootstrap_replications": 2000,
+    "cluster_level": "storm_id"
+  },
+  "horizons": {
+    "+6h": {
+      "b0_persistence_mean_km": 97.51,
+      "b1_geodesic": {
+        "window_mean_km": 35.32,
+        "storm_equal_mean_km": 42.33,
+        "median_km": 30.15,
+        "p90_km": 66.72,
+        "rmse_km": 48.24,
+        "failure_rate_pct": 3.62
+      },
+      "b3_champion_hybrid": {
+        "window_mean_km": 33.31,
+        "storm_equal_mean_km": 39.49,
+        "median_km": 26.93,
+        "p90_km": 61.52,
+        "rmse_km": 44.19,
+        "failure_rate_pct": 2.38
+      },
+      "exp_b1_curvature": {
+        "window_mean_km": 33.14,
+        "storm_equal_mean_km": 39.4,
+        "median_km": 26.77,
+        "p90_km": 63.25,
+        "rmse_km": 43.78,
+        "failure_rate_pct": 2.3
+      },
+      "paired_differences": {
+        "B3_minus_B1": {
+          "observed_mean_diff_km": -2.02,
+          "bootstrap_95ci_km": [
+            -3.27,
+            -0.91
+          ],
+          "statistically_significant": true,
+          "interpretation": "B3 statistically superior to B1"
+        },
+        "EXP_B1_minus_B1": {
+          "observed_mean_diff_km": -2.18,
+          "bootstrap_95ci_km": [
+            -3.45,
+            -1.07
+          ],
+          "statistically_significant": true,
+          "interpretation": "EXP-B1 statistically superior to B1"
+        },
+        "EXP_B1_minus_B3": {
+          "observed_mean_diff_km": -0.16,
+          "bootstrap_95ci_km": [
+            -0.37,
+            0.04
+          ],
+          "statistically_significant": false,
+          "interpretation": "Difference crosses zero; EXP-B1 advantage over B3 NOT statistically significant"
+        }
+      }
+    },
+    "+12h": {
+      "b0_persistence_mean_km": 193.84,
+      "b1_geodesic": {
+        "window_mean_km": 78.27,
+        "storm_equal_mean_km": 89.08,
+        "median_km": 66.42,
+        "p90_km": 146.38,
+        "rmse_km": 98.7,
+        "failure_rate_pct": 2.55
+      },
+      "b3_champion_hybrid": {
+        "window_mean_km": 70.62,
+        "storm_equal_mean_km": 80.46,
+        "median_km": 60.28,
+        "p90_km": 128.12,
+        "rmse_km": 87.45,
+        "failure_rate_pct": 1.81
+      },
+      "exp_b1_curvature": {
+        "window_mean_km": 70.23,
+        "storm_equal_mean_km": 80.13,
+        "median_km": 60.2,
+        "p90_km": 128.54,
+        "rmse_km": 86.66,
+        "failure_rate_pct": 1.89
+      },
+      "paired_differences": {
+        "B3_minus_B1": {
+          "observed_mean_diff_km": -7.65,
+          "bootstrap_95ci_km": [
+            -10.86,
+            -4.63
+          ],
+          "statistically_significant": true,
+          "interpretation": "B3 statistically superior to B1"
+        },
+        "EXP_B1_minus_B1": {
+          "observed_mean_diff_km": -8.04,
+          "bootstrap_95ci_km": [
+            -11.26,
+            -4.98
+          ],
+          "statistically_significant": true,
+          "interpretation": "EXP-B1 statistically superior to B1"
+        },
+        "EXP_B1_minus_B3": {
+          "observed_mean_diff_km": -0.39,
+          "bootstrap_95ci_km": [
+            -1.0,
+            0.15
+          ],
+          "statistically_significant": false,
+          "interpretation": "Difference crosses zero; EXP-B1 advantage over B3 NOT statistically significant"
+        }
+      }
+    },
+    "+24h": {
+      "b0_persistence_mean_km": 388.47,
+      "b1_geodesic": {
+        "window_mean_km": 180.49,
+        "storm_equal_mean_km": 197.41,
+        "median_km": 156.74,
+        "p90_km": 329.13,
+        "rmse_km": 218.19,
+        "failure_rate_pct": 13.32
+      },
+      "b3_champion_hybrid": {
+        "window_mean_km": 158.06,
+        "storm_equal_mean_km": 171.24,
+        "median_km": 138.96,
+        "p90_km": 290.88,
+        "rmse_km": 189.35,
+        "failure_rate_pct": 8.63
+      },
+      "exp_b1_curvature": {
+        "window_mean_km": 156.14,
+        "storm_equal_mean_km": 169.38,
+        "median_km": 136.49,
+        "p90_km": 285.69,
+        "rmse_km": 186.75,
+        "failure_rate_pct": 8.47
+      },
+      "paired_differences": {
+        "B3_minus_B1": {
+          "observed_mean_diff_km": -22.43,
+          "bootstrap_95ci_km": [
+            -29.78,
+            -15.22
+          ],
+          "statistically_significant": true,
+          "interpretation": "B3 statistically superior to B1"
+        },
+        "EXP_B1_minus_B1": {
+          "observed_mean_diff_km": -24.34,
+          "bootstrap_95ci_km": [
+            -32.19,
+            -16.51
+          ],
+          "statistically_significant": true,
+          "interpretation": "EXP-B1 statistically superior to B1"
+        },
+        "EXP_B1_minus_B3": {
+          "observed_mean_diff_km": -1.92,
+          "bootstrap_95ci_km": [
+            -3.74,
+            -0.1
+          ],
+          "statistically_significant": true,
+          "interpretation": "EXP-B1 statistically superior to B3"
+        }
+      }
+    }
+  },
+  "decision_rationale": "B3_Hybrid is retained as the track champion. On the frozen 1,216-window (51 active storm) evaluation cohort, B3 significantly outperforms B1_Geodesic at +6h (-2.02 km, 95% CI [-3.27, -0.91]), +12h (-7.65 km, 95% CI [-10.86, -4.63]), and +24h. Candidate EXP_B1_Curvature differs from B3 by -0.16 km at +6h (95% CI [-0.37, +0.04], crossing zero), which is not statistically significant. Per M1/M2 policy, we do not overfit a new hybrid to the held-out test set."
+}

@@ -1,0 +1,62 @@
+{
+  "started_utc": "2026-12-06T10:00:50.917652+00:00",
+  "repo_id": "XrystalAbyss/Vayumarg-Research-Archive",
+  "already_remote_count": 2503,
+  "pending_count": 60,
+  "pending_bytes": 21325889439,
+  "total_batches": 5,
+  "batches": [
+    {
+      "batch": 1,
+      "file_count": 56,
+      "bytes": 998197575,
+      "commit_oid": "0824165587f8ada31dd247b21e0f179da25c280c",
+      "completed_utc": "2026-12-06T10:06:20.317275+00:00"
+    },
+    {
+      "batch": 2,
+      "file_count": 1,
+      "bytes": 101680477,
+      "commit_oid": "077d3aa21c3e565fb8ee14a6751245af53836884",
+      "completed_utc": "2026-12-06T10:07:33.327937+00:00"
+    },
+    {
+      "batch": 3,
+      "file_count": 1,
+      "bytes": 834068244,
+      "commit_oid": "4ba041d1d707d7d82b0cdeb936e5df5e02fb4395",
+      "completed_utc": "2026-12-06T10:14:00.339091+00:00"
+    },
+    {
+      "batch": 4,
+      "file_count": 1,
+      "bytes": 4444961287,
+      "commit_oid": "c321210c56471b30f132ecdc4949bfd255a38c32",
+      "completed_utc": "2026-12-06T11:18:57.576115+00:00"
+    },
+    {
+      "batch": 5,
+      "file_count": 1,
+      "bytes": 14946981856,
+      "commit_oid": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+      "completed_utc": "2026-12-06T12:35:36.306604+00:00"
+    }
+  ],
+  "errors": [
+    {
+      "batch": 1,
+      "error": "attempt 1: Error while uploading 'models/vayumarg/candidates/evaluation/model_a_A4_temporal_t3_seed42.pt' to the Hub."
+    },
+    {
+      "batch": 4,
+      "error": "attempt 1: Error while uploading 'data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5.tar.gz' to the Hub."
+    },
+    {
+      "batch": 5,
+      "error": "attempt 1: Error while uploading 'data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5' to the Hub."
+    }
+  ],
+  "finished_utc": "2026-12-06T12:35:37.695249+00:00",
+  "final_pinned_revision": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+  "used_storage_bytes": null
+}

@@ -1,0 +1,1563 @@
+{
+  "generated_from": "immutable HDF5 bytes on disk",
+  "p15d_a": {
+    "verified": 112,
+    "problems": []
+  },
+  "p15b": {
+    "verified": 60,
+    "problems": []
+  },
+  "total_verified": 172,
+  "total_problems": 0,
+  "rows": [
+    {
+      "identifier": "3RIMG_01DEC2024_1115_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14695033",
+      "size": 93441527,
+      "sha256": "88056707ba60dbdfae2518a9fa33a66799200e6c25e23408c4b63e6a7f822a0f",
+      "stored": "88056707ba60dbdfae2518a9fa33a66799200e6c25e23408c4b63e6a7f822a0f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2024_2045_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14697113",
+      "size": 80676279,
+      "sha256": "cf4952364ba848ca1bb74f1fed0ee17329a1671223727093febd46ad22ebfa84",
+      "stored": "cf4952364ba848ca1bb74f1fed0ee17329a1671223727093febd46ad22ebfa84",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_06DEC2022_1215_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10872376",
+      "size": 90585237,
+      "sha256": "eab7d748f3271e311ff7de228e5d14b2077ebb0fee8099c9bb9e737b3fcdc7de",
+      "stored": "eab7d748f3271e311ff7de228e5d14b2077ebb0fee8099c9bb9e737b3fcdc7de",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_06DEC2022_1915_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10873602",
+      "size": 80126762,
+      "sha256": "f9f487a9d9b93c16b459580195e7232d433c3d77a6ec8a232a3e9aab57971272",
+      "stored": "f9f487a9d9b93c16b459580195e7232d433c3d77a6ec8a232a3e9aab57971272",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_07DEC2022_0245_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10875160",
+      "size": 49832387,
+      "sha256": "d3397ae4bf14519cbd279794f6582d8fa093b404fd38c4d0f27e425e6b85394d",
+      "stored": "d3397ae4bf14519cbd279794f6582d8fa093b404fd38c4d0f27e425e6b85394d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_07DEC2022_1007_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10876910",
+      "size": 50920497,
+      "sha256": "47eeba6c55d4a3c6afe5b883cfb36903a30f00ce6fa3de1d3d9af214ae81665c",
+      "stored": "47eeba6c55d4a3c6afe5b883cfb36903a30f00ce6fa3de1d3d9af214ae81665c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_07DEC2022_1732_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10911772",
+      "size": 43070827,
+      "sha256": "9821f1e530b18c0d8f5ef2a42650b1f3462bf9b1377871eb30c580dd3d1a6b84",
+      "stored": "9821f1e530b18c0d8f5ef2a42650b1f3462bf9b1377871eb30c580dd3d1a6b84",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_0054_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10917910",
+      "size": 46771833,
+      "sha256": "00ccfb0b2221b8b2275f5779cd41ff8e2ea4be4a281638b1872f8519aa12534a",
+      "stored": "00ccfb0b2221b8b2275f5779cd41ff8e2ea4be4a281638b1872f8519aa12534a",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_0819_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10927424",
+      "size": 53876603,
+      "sha256": "6a89867edf1bdd9051e778467fbca58982d8efae17dc14dd860cd88870d3a206",
+      "stored": "6a89867edf1bdd9051e778467fbca58982d8efae17dc14dd860cd88870d3a206",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_1545_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10881660",
+      "size": 43244036,
+      "sha256": "772983e7aa4beb8f282070958a37f58dde1849104419fd326862e263a4584a0e",
+      "stored": "772983e7aa4beb8f282070958a37f58dde1849104419fd326862e263a4584a0e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_2307_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10883522",
+      "size": 44314838,
+      "sha256": "58ac4c7b6681df74374fe50875b4e2bb81c0efb0b27180ee8875a3b030061c69",
+      "stored": "58ac4c7b6681df74374fe50875b4e2bb81c0efb0b27180ee8875a3b030061c69",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09DEC2022_0628_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10885376",
+      "size": 54265430,
+      "sha256": "2a5b8812a2e3f5a3fe8ad7135c2121109976d46c394d2d1b1aa438b8b0fbca79",
+      "stored": "2a5b8812a2e3f5a3fe8ad7135c2121109976d46c394d2d1b1aa438b8b0fbca79",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09DEC2022_1349_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10887208",
+      "size": 44869340,
+      "sha256": "c6900bc946ac3f8bf396801843ee2df56d65506357a45be53c417e0c9edbfdd1",
+      "stored": "c6900bc946ac3f8bf396801843ee2df56d65506357a45be53c417e0c9edbfdd1",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09DEC2022_2115_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10889150",
+      "size": 42968650,
+      "sha256": "88985b65b2b97fa3a5c4b4202addfa0636970fd5fbdbdf9fffda74f6a9080b16",
+      "stored": "88985b65b2b97fa3a5c4b4202addfa0636970fd5fbdbdf9fffda74f6a9080b16",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10DEC2022_0515_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10890796",
+      "size": 101187535,
+      "sha256": "fc32cb5815cd33db78c62993703a7f5beede20f8800946e66e034e7ffb63b16b",
+      "stored": "fc32cb5815cd33db78c62993703a7f5beede20f8800946e66e034e7ffb63b16b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10DEC2022_0845_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10891464",
+      "size": 101047678,
+      "sha256": "925f683c5aa693ec1ff95324d58264b9980926dd360f3bd9a34da0c1b9cdc37b",
+      "stored": "925f683c5aa693ec1ff95324d58264b9980926dd360f3bd9a34da0c1b9cdc37b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_14MAY2021_0315_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9288058",
+      "size": 97244146,
+      "sha256": "7ff19c46cb1f85157f4324ebf2757034d43c58f6bf08c70f48f34b7388bd5bb6",
+      "stored": "7ff19c46cb1f85157f4324ebf2757034d43c58f6bf08c70f48f34b7388bd5bb6",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_14MAY2021_1253_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9289270",
+      "size": 46626865,
+      "sha256": "1ddca58c1c0d854a02c4dfdec8f92e1826513356633ff991a7bcfb5905fff51e",
+      "stored": "1ddca58c1c0d854a02c4dfdec8f92e1826513356633ff991a7bcfb5905fff51e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_14MAY2021_2249_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9289817",
+      "size": 44449040,
+      "sha256": "d7f72c326a53468eb468b797c80138a7f5e794b2af1280de1cac619d681c5142",
+      "stored": "d7f72c326a53468eb468b797c80138a7f5e794b2af1280de1cac619d681c5142",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15MAY2021_0845_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9290960",
+      "size": 55370665,
+      "sha256": "f96656926bbd81c07913bb2e5a43a08bd204c205c5d24820f3663016437b211b",
+      "stored": "f96656926bbd81c07913bb2e5a43a08bd204c205c5d24820f3663016437b211b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15MAY2021_1836_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9291799",
+      "size": 44064813,
+      "sha256": "1ad95b88f2f23d758aa596004aceacf3430edeea16ccb0ceda1103a92aa810be",
+      "stored": "1ad95b88f2f23d758aa596004aceacf3430edeea16ccb0ceda1103a92aa810be",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15MAY2021_2353_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9292107",
+      "size": 46238028,
+      "sha256": "052af46fab49d5cad4251ca9061a18ef1b1ed25debf0c5284f8f34109e01361d",
+      "stored": "052af46fab49d5cad4251ca9061a18ef1b1ed25debf0c5284f8f34109e01361d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_0615_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12614555",
+      "size": 103212577,
+      "sha256": "e09e3f28e1c80039ee177c17f8fc739099cae54e36b3bad2d2753ea64136275b",
+      "stored": "e09e3f28e1c80039ee177c17f8fc739099cae54e36b3bad2d2753ea64136275b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_1115_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12615509",
+      "size": 93766598,
+      "sha256": "a33cfec92c26eceeb2b7b177320bbc4d126a21b39df5c924f6b409e6bddc0f0c",
+      "stored": "a33cfec92c26eceeb2b7b177320bbc4d126a21b39df5c924f6b409e6bddc0f0c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_1645_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12616599",
+      "size": 80731287,
+      "sha256": "3144c45d71b8edba5372f306d7f211709deba17a93491d884bcdf0ba93936612",
+      "stored": "3144c45d71b8edba5372f306d7f211709deba17a93491d884bcdf0ba93936612",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_2145_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12617525",
+      "size": 82872302,
+      "sha256": "d6632e0b83dd6c3bdf2021759b53467cde6cb70df1699e6063c381e5e4ca1cad",
+      "stored": "d6632e0b83dd6c3bdf2021759b53467cde6cb70df1699e6063c381e5e4ca1cad",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_16MAY2021_1432_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9293166",
+      "size": 45556893,
+      "sha256": "93ce79fab520e7597896fec4e3830be0d581c104acf710fc9a31e5d2985d9534",
+      "stored": "93ce79fab520e7597896fec4e3830be0d581c104acf710fc9a31e5d2985d9534",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_0315_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12618523",
+      "size": 96766641,
+      "sha256": "6800881665bf3e9e85f3ea0c4eb490857a442a191f369c6d61d50abd731750b5",
+      "stored": "6800881665bf3e9e85f3ea0c4eb490857a442a191f369c6d61d50abd731750b5",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_0845_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12620039",
+      "size": 101660191,
+      "sha256": "c0585e2ac31dce863a2a6b0a6d43aed5be12a55ed0782444ea21a16e08e26ddc",
+      "stored": "c0585e2ac31dce863a2a6b0a6d43aed5be12a55ed0782444ea21a16e08e26ddc",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_1345_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12621599",
+      "size": 87200875,
+      "sha256": "0048fb9ecd8092c021541a1e3f54df53fdfab9f5495e401919ce19317ba8903e",
+      "stored": "0048fb9ecd8092c021541a1e3f54df53fdfab9f5495e401919ce19317ba8903e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_1915_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12622683",
+      "size": 79764057,
+      "sha256": "d4a4d82bfc0f9f245a9621aababbbade527e48376231a57c0bff7ffc29743cc4",
+      "stored": "d4a4d82bfc0f9f245a9621aababbbade527e48376231a57c0bff7ffc29743cc4",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17MAY2021_0028_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9293890",
+      "size": 47070293,
+      "sha256": "426d025bed86f92725dfd5f7eca7ffb3613ca807f82ca312902c4970e8cfdf91",
+      "stored": "426d025bed86f92725dfd5f7eca7ffb3613ca807f82ca312902c4970e8cfdf91",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17MAY2021_1023_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9294961",
+      "size": 52694546,
+      "sha256": "a418b55b6bab1d412d4dcb1367a07995431c5ba7fb04dff7173ed0b05963596f",
+      "stored": "a418b55b6bab1d412d4dcb1367a07995431c5ba7fb04dff7173ed0b05963596f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17MAY2021_2019_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9295743",
+      "size": 43663525,
+      "sha256": "79742739badd88bc00b8f5fbda2e19a7188301445f09c27d943c1d076fa14e0d",
+      "stored": "79742739badd88bc00b8f5fbda2e19a7188301445f09c27d943c1d076fa14e0d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_0015_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12624167",
+      "size": 88787239,
+      "sha256": "5ae95765ba402eaaa2486078f86d06894e3691bb3d2a1ba56a3cbcc75fde8143",
+      "stored": "5ae95765ba402eaaa2486078f86d06894e3691bb3d2a1ba56a3cbcc75fde8143",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_0545_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12625323",
+      "size": 102957688,
+      "sha256": "58a954739fd70f074bf210dbf16a11223a246ae752eb3887fd4142e416629f1c",
+      "stored": "58a954739fd70f074bf210dbf16a11223a246ae752eb3887fd4142e416629f1c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_1115_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12626755",
+      "size": 94456722,
+      "sha256": "ced9484684daab1d25398bd9699c842d5e08257c7c90c250169d7531effe9257",
+      "stored": "ced9484684daab1d25398bd9699c842d5e08257c7c90c250169d7531effe9257",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_1615_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12627875",
+      "size": 81904292,
+      "sha256": "46b7ae1acbf92198bd13e4539ac6b57001baf0cbac322f8284363e71a45e184b",
+      "stored": "46b7ae1acbf92198bd13e4539ac6b57001baf0cbac322f8284363e71a45e184b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_2145_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12629353",
+      "size": 83088287,
+      "sha256": "f6484bf0a763d2bad2a5eeabc0672f8a94ec04ee11c229a7f034199346fc7df0",
+      "stored": "f6484bf0a763d2bad2a5eeabc0672f8a94ec04ee11c229a7f034199346fc7df0",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_18MAY2021_0615_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9296535",
+      "size": 56134935,
+      "sha256": "43195523b514a0077d4bdc3189336153384ae866fd30c1b255bb4a00bb6f2e3e",
+      "stored": "43195523b514a0077d4bdc3189336153384ae866fd30c1b255bb4a00bb6f2e3e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_18MAY2021_1615_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9297498",
+      "size": 82898959,
+      "sha256": "5ee4485c3ec2a628488477930b9cdbf0d37a613cc22f823acc59b9ffd0699c38",
+      "stored": "5ee4485c3ec2a628488477930b9cdbf0d37a613cc22f823acc59b9ffd0699c38",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_18NOV2023_0245_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12630429",
+      "size": 95555727,
+      "sha256": "d0144e3d5c8f59dc52a1be261ce2e232be894c110de9909ac46e0dc6e15a5fd0",
+      "stored": "d0144e3d5c8f59dc52a1be261ce2e232be894c110de9909ac46e0dc6e15a5fd0",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_19MAY2021_0215_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9298202",
+      "size": 94580161,
+      "sha256": "272cad737dcea04c22fb0e97b2e741032a4af26dfc4cafb5858dcf84dbbd145d",
+      "stored": "272cad737dcea04c22fb0e97b2e741032a4af26dfc4cafb5858dcf84dbbd145d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_19MAY2021_0845_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9299173",
+      "size": 103665264,
+      "sha256": "b9f709b7a371b3259cd335c16044e785e831ccf66947e821b211de8d5c4d1655",
+      "stored": "b9f709b7a371b3259cd335c16044e785e831ccf66947e821b211de8d5c4d1655",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_21NOV2020_1815_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8821392",
+      "size": 71680803,
+      "sha256": "153aa221563b6bcd7d554dd6d07f6e23a295006da923bc87c8bdfb6debe07f15",
+      "stored": "153aa221563b6bcd7d554dd6d07f6e23a295006da923bc87c8bdfb6debe07f15",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_21NOV2020_2245_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8821790",
+      "size": 75818485,
+      "sha256": "d00ba1f0e31ce129123a0d838d18a2dd9400b474021eb68eba6efbeb67f99285",
+      "stored": "d00ba1f0e31ce129123a0d838d18a2dd9400b474021eb68eba6efbeb67f99285",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_21OCT2023_1707_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12480189",
+      "size": 43455289,
+      "sha256": "67145f4561fa8a5da99767e7857b11c46360ab4539f37612c61efe385538fa08",
+      "stored": "67145f4561fa8a5da99767e7857b11c46360ab4539f37612c61efe385538fa08",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_0315_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8822203",
+      "size": 86823248,
+      "sha256": "64e9d613f897267d0fc25109d83b24bfe7e86c94cc58145b3174b8190935940b",
+      "stored": "64e9d613f897267d0fc25109d83b24bfe7e86c94cc58145b3174b8190935940b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_0745_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8822774",
+      "size": 92334375,
+      "sha256": "0cf257e6cae31417047a11f54649d9a209bffcd5f8d9376e26ccb40bf0c5dce3",
+      "stored": "0cf257e6cae31417047a11f54649d9a209bffcd5f8d9376e26ccb40bf0c5dce3",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_1215_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8823265",
+      "size": 81934689,
+      "sha256": "aaf82a371d346b189f67e60ef38e642829bb129d1ab03bbfc4c5363fb5e54c36",
+      "stored": "aaf82a371d346b189f67e60ef38e642829bb129d1ab03bbfc4c5363fb5e54c36",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_1715_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8823761",
+      "size": 71377390,
+      "sha256": "a7dd956e2db3716adf976bc5a49415734bcf0eed616420c3fe55f9e4d20f64f3",
+      "stored": "a7dd956e2db3716adf976bc5a49415734bcf0eed616420c3fe55f9e4d20f64f3",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_2115_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8824072",
+      "size": 72811295,
+      "sha256": "ac7116a8821aee8f2ac6ad7e806de90210b1d26a6d10ee3b5e9bf4f910f777d4",
+      "stored": "ac7116a8821aee8f2ac6ad7e806de90210b1d26a6d10ee3b5e9bf4f910f777d4",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_2145_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8824121",
+      "size": 73735117,
+      "sha256": "75754e05f8e6aa8593947c511f9c879d18244e1c19042baed961c9b7b1e11cf4",
+      "stored": "75754e05f8e6aa8593947c511f9c879d18244e1c19042baed961c9b7b1e11cf4",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_0054_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12481787",
+      "size": 47342435,
+      "sha256": "2bf09b1f1165f0ddce11b74be0ea1f748d4ced37dcd28c5848d167788d0072d5",
+      "stored": "2bf09b1f1165f0ddce11b74be0ea1f748d4ced37dcd28c5848d167788d0072d5",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_0749_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12483797",
+      "size": 55154525,
+      "sha256": "bf32fd6aabfecb43d6870b1662916a3966f47a7ef1f55f23d2bd0cf56b17458a",
+      "stored": "bf32fd6aabfecb43d6870b1662916a3966f47a7ef1f55f23d2bd0cf56b17458a",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_1445_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12485807",
+      "size": 44395019,
+      "sha256": "d4efeddaa94c6038ba9c71e7469bb862fea27f23e2b57b0a6ad2f5c54078c0d7",
+      "stored": "d4efeddaa94c6038ba9c71e7469bb862fea27f23e2b57b0a6ad2f5c54078c0d7",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_2237_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12491949",
+      "size": 44561070,
+      "sha256": "6bebd921c0721a87ac2369b6fb63a40f00d9172ff2ac4f9b6d8891ee7520cc9f",
+      "stored": "6bebd921c0721a87ac2369b6fb63a40f00d9172ff2ac4f9b6d8891ee7520cc9f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_0015_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14487681",
+      "size": 88564151,
+      "sha256": "1057b68cb9b6388e54c71cc3bc050712c3df7b60b3cc399310a32f88754ba0f5",
+      "stored": "1057b68cb9b6388e54c71cc3bc050712c3df7b60b3cc399310a32f88754ba0f5",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_0715_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14489041",
+      "size": 103734286,
+      "sha256": "0acbb39e7f1f7ba9fc8bc4e729079a55cd213408978eb05c7322c2aeded0238f",
+      "stored": "0acbb39e7f1f7ba9fc8bc4e729079a55cd213408978eb05c7322c2aeded0238f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_1445_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14490743",
+      "size": 84107587,
+      "sha256": "d518c14d173cfe43667798062401de30e1959f2fd2b3bd0397fa7a81860a836c",
+      "stored": "d518c14d173cfe43667798062401de30e1959f2fd2b3bd0397fa7a81860a836c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_2215_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14492131",
+      "size": 83805943,
+      "sha256": "425d749deae8ec350fc7608c6155840846bff5dbd87d2fe9de53fab3e4471645",
+      "stored": "425d749deae8ec350fc7608c6155840846bff5dbd87d2fe9de53fab3e4471645",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_0215_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8824507",
+      "size": 84675191,
+      "sha256": "129d1e1c4e77f8f14f7c8715c83543e337a29e73d49b518b31dd92f6365c2aef",
+      "stored": "129d1e1c4e77f8f14f7c8715c83543e337a29e73d49b518b31dd92f6365c2aef",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_0445_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8824770",
+      "size": 90657875,
+      "sha256": "3e3ab6955c5d01eb173319f5169a062949ff1c14cc487f6a3d42be2f5999d068",
+      "stored": "3e3ab6955c5d01eb173319f5169a062949ff1c14cc487f6a3d42be2f5999d068",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_0645_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8824959",
+      "size": 92682878,
+      "sha256": "6112adc8ed7725c5f09783ac94a918266005d6b38979155716f9a5c3096d7191",
+      "stored": "6112adc8ed7725c5f09783ac94a918266005d6b38979155716f9a5c3096d7191",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1132_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8825914",
+      "size": 39110940,
+      "sha256": "ee2eb383222b7302a4c88e7ec737fe6ed71e80ebcdb2bc14ec6f469b07265fa9",
+      "stored": "ee2eb383222b7302a4c88e7ec737fe6ed71e80ebcdb2bc14ec6f469b07265fa9",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1215_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8826056",
+      "size": 37994987,
+      "sha256": "68e88940d5a02ed4a728f36048300eba9981716e748f8f2745fd1c69806253f9",
+      "stored": "68e88940d5a02ed4a728f36048300eba9981716e748f8f2745fd1c69806253f9",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1606_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8826859",
+      "size": 33538368,
+      "sha256": "2081867b3abd2b0b1c41b0b4355a1f29916abf9df4244148dad4172a4db0115d",
+      "stored": "2081867b3abd2b0b1c41b0b4355a1f29916abf9df4244148dad4172a4db0115d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1949_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8827411",
+      "size": 33692744,
+      "sha256": "04cc92bae0855c3f1e85501829321321ee86a86e1d1aa6ad5f5d30dfd87789aa",
+      "stored": "04cc92bae0855c3f1e85501829321321ee86a86e1d1aa6ad5f5d30dfd87789aa",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_2045_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8827556",
+      "size": 33554049,
+      "sha256": "f0f8eb8441c03a301cf348adcb280c9c290192612bfd95791b648f9e20a50caf",
+      "stored": "f0f8eb8441c03a301cf348adcb280c9c290192612bfd95791b648f9e20a50caf",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23OCT2023_0437_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12488403",
+      "size": 54305954,
+      "sha256": "2a34f5022a7803b0a819147a07b6f3b48c7a960325f686d3e890e9e3687e5e5e",
+      "stored": "2a34f5022a7803b0a819147a07b6f3b48c7a960325f686d3e890e9e3687e5e5e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23OCT2023_1132_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12490433",
+      "size": 48550413,
+      "sha256": "c7d3d52bd84f286a3a847d7c340913b232bcb05e95a58ca4d369233d69a06edc",
+      "stored": "c7d3d52bd84f286a3a847d7c340913b232bcb05e95a58ca4d369233d69a06edc",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23OCT2023_1707_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12491877",
+      "size": 43257791,
+      "sha256": "af5bd0939f626bc0d52466d58ff52f2766a1799e44963419f5baaf2f5d4fdedf",
+      "stored": "af5bd0939f626bc0d52466d58ff52f2766a1799e44963419f5baaf2f5d4fdedf",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23OCT2024_0615_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14493613",
+      "size": 103900270,
+      "sha256": "2cfd9ba39dec645725f6f1de5b103c2bcf09ef4982d2a592d162cc93b5590d26",
+      "stored": "2cfd9ba39dec645725f6f1de5b103c2bcf09ef4982d2a592d162cc93b5590d26",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23OCT2024_1245_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14494897",
+      "size": 89817503,
+      "sha256": "b84f075dc8ba822c4fe79a22a8b4bbc5eddda3c1357dad7cacf89ac80ce94678",
+      "stored": "b84f075dc8ba822c4fe79a22a8b4bbc5eddda3c1357dad7cacf89ac80ce94678",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_23OCT2024_2045_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14496041",
+      "size": 81016419,
+      "sha256": "c59febd1331d710184ca9faec66a97a0305c6f72d31e6734c4fb44870257e0fe",
+      "stored": "c59febd1331d710184ca9faec66a97a0305c6f72d31e6734c4fb44870257e0fe",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_0123_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8828426",
+      "size": 38581838,
+      "sha256": "7c9eb60db075c08620f4f27a7ace8193aa40876d97f4de178d54eae2190d6bd8",
+      "stored": "7c9eb60db075c08620f4f27a7ace8193aa40876d97f4de178d54eae2190d6bd8",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_0328_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8828836",
+      "size": 41466300,
+      "sha256": "96d43d0fd4c183db10d4a013754834b025273d982bb86f60cf7bfa1b82e6becb",
+      "stored": "96d43d0fd4c183db10d4a013754834b025273d982bb86f60cf7bfa1b82e6becb",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_0558_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8829454",
+      "size": 43665058,
+      "sha256": "010d11e5cce2e5ef7ebda5be4ace7601c84f5fefe17280c69b98a00f9f69af70",
+      "stored": "010d11e5cce2e5ef7ebda5be4ace7601c84f5fefe17280c69b98a00f9f69af70",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_1106_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8830555",
+      "size": 39758715,
+      "sha256": "76a617668ee46c6041671f1d4a8d2c3d51df07c923250a7042535915c29702f6",
+      "stored": "76a617668ee46c6041671f1d4a8d2c3d51df07c923250a7042535915c29702f6",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_1845_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8832013",
+      "size": 31819963,
+      "sha256": "183223b4543f87b3bbbf0d6dd4771f83cc6b94e25e2d078042bfa01fcc55af29",
+      "stored": "183223b4543f87b3bbbf0d6dd4771f83cc6b94e25e2d078042bfa01fcc55af29",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_0124_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12493765",
+      "size": 48823383,
+      "sha256": "f9236e1dc47c72ba48f7286b1e61f1ab63f763790986775f3a4db6b4387f6c90",
+      "stored": "f9236e1dc47c72ba48f7286b1e61f1ab63f763790986775f3a4db6b4387f6c90",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_0819_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12495687",
+      "size": 55974414,
+      "sha256": "1bf0c900c8e67f213bdcff87cdddac31f8f5d2223f2427a9318f57b27fc10d6c",
+      "stored": "1bf0c900c8e67f213bdcff87cdddac31f8f5d2223f2427a9318f57b27fc10d6c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_1515_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12497459",
+      "size": 44419679,
+      "sha256": "514ec42143ecb814fd39f5f2d5bf6ef13042b6829c22ac6de4187c49d83563f2",
+      "stored": "514ec42143ecb814fd39f5f2d5bf6ef13042b6829c22ac6de4187c49d83563f2",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_2207_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12498787",
+      "size": 44527086,
+      "sha256": "1bce14ae15425c3361bf8fbaaf6cbc2ea7169ae2654b7f65ef94b3a03498ea40",
+      "stored": "1bce14ae15425c3361bf8fbaaf6cbc2ea7169ae2654b7f65ef94b3a03498ea40",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2024_0345_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14497433",
+      "size": 99395776,
+      "sha256": "795c6a2d0f5c507e977a5bc94ac5a0da0039095455de94d46757f425a0c1c568",
+      "stored": "795c6a2d0f5c507e977a5bc94ac5a0da0039095455de94d46757f425a0c1c568",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2024_1115_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14499445",
+      "size": 94204878,
+      "sha256": "f1458b0b76cfd50de440390d236a88e608e5893641511c8c71d5b24078115193",
+      "stored": "f1458b0b76cfd50de440390d236a88e608e5893641511c8c71d5b24078115193",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2024_1645_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14501995",
+      "size": 79955205,
+      "sha256": "f0fb929f88a34d204db791b73f0615eedca0a8ee5425aaedcf7caa5792baf4b3",
+      "stored": "f0fb929f88a34d204db791b73f0615eedca0a8ee5425aaedcf7caa5792baf4b3",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25NOV2020_0219_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8833322",
+      "size": 39728617,
+      "sha256": "51ca12f506b3f319599eccfbf11445de779e222d71b2162af3b1acdb0dce9553",
+      "stored": "51ca12f506b3f319599eccfbf11445de779e222d71b2162af3b1acdb0dce9553",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25NOV2020_0953_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8835060",
+      "size": 41743930,
+      "sha256": "5cf0482bc6140dfa7b112750d038b38c9e9accab1866df08e4dd6b4d27c5f485",
+      "stored": "5cf0482bc6140dfa7b112750d038b38c9e9accab1866df08e4dd6b4d27c5f485",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25NOV2020_1732_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8836571",
+      "size": 30659330,
+      "sha256": "e06aac0caa47ca1a764b7217797af2205cdb62dff6cdf4d1e7c4ae2843071d83",
+      "stored": "e06aac0caa47ca1a764b7217797af2205cdb62dff6cdf4d1e7c4ae2843071d83",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25NOV2024_0315_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14663079",
+      "size": 96739141,
+      "sha256": "17eecea0b87a94d33ba7d91488d3109bc28a61bc743087db0f1507f0a9ac187c",
+      "stored": "17eecea0b87a94d33ba7d91488d3109bc28a61bc743087db0f1507f0a9ac187c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25NOV2024_1545_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14665767",
+      "size": 82491592,
+      "sha256": "a401e1181ee6ae800686097c83b5f82b2f226052390ad6c0bbc954437f502c54",
+      "stored": "a401e1181ee6ae800686097c83b5f82b2f226052390ad6c0bbc954437f502c54",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2023_0515_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12500783",
+      "size": 102047753,
+      "sha256": "ae7680d3ab634d261470bd5cc94a4c99da56ee370e02e493607266ee4e0bff52",
+      "stored": "ae7680d3ab634d261470bd5cc94a4c99da56ee370e02e493607266ee4e0bff52",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2023_0845_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12501567",
+      "size": 102262278,
+      "sha256": "1ffa1f8a1c40cb0171fc27032544de9e111e789210c892ea462d75aa54850a45",
+      "stored": "1ffa1f8a1c40cb0171fc27032544de9e111e789210c892ea462d75aa54850a45",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_0145_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14505569",
+      "size": 92334227,
+      "sha256": "1d4596467999bf7241a83c02dbf28b09b6bc6f2758e3d2a95f9c8f90ca5cb4b8",
+      "stored": "1d4596467999bf7241a83c02dbf28b09b6bc6f2758e3d2a95f9c8f90ca5cb4b8",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_0915_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14507785",
+      "size": 100914736,
+      "sha256": "2cfaad0ff8a8bdd57ecb0143e07b3dbf03989078e0209fc676e2d7a7dd67bafe",
+      "stored": "2cfaad0ff8a8bdd57ecb0143e07b3dbf03989078e0209fc676e2d7a7dd67bafe",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_1645_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14511975",
+      "size": 79708924,
+      "sha256": "441f1e9ce3a334c285c7a2d9d61a71ca8261ca11c889af023e1c79dc28aa22a6",
+      "stored": "441f1e9ce3a334c285c7a2d9d61a71ca8261ca11c889af023e1c79dc28aa22a6",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_2045_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14513743",
+      "size": 80481831,
+      "sha256": "875c63cbe7b1d2d13a39ae1212065f53eaa24840c380549476ef6c3c53869f99",
+      "stored": "875c63cbe7b1d2d13a39ae1212065f53eaa24840c380549476ef6c3c53869f99",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_0106_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8837744",
+      "size": 38453562,
+      "sha256": "777d92a6677653b2ec80d1c2e041f001b6d4b3b757e8400d70be7b755ac99f19",
+      "stored": "777d92a6677653b2ec80d1c2e041f001b6d4b3b757e8400d70be7b755ac99f19",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_0845_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8838950",
+      "size": 91429535,
+      "sha256": "8dc9688dd84262246895c65af750ff1c965b8b4bf58e525cd73246de864f0c3e",
+      "stored": "8dc9688dd84262246895c65af750ff1c965b8b4bf58e525cd73246de864f0c3e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_1615_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8839734",
+      "size": 72682080,
+      "sha256": "9c43d52b308c90da28118b8ec9d36142163ae049c6d8c6e6b6329be8ce3ab06f",
+      "stored": "9c43d52b308c90da28118b8ec9d36142163ae049c6d8c6e6b6329be8ce3ab06f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_2045_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8840122",
+      "size": 72822372,
+      "sha256": "ca238d30cfcaa7634ba530b5b04ca893e1c086648474781f58c68d162b05c022",
+      "stored": "ca238d30cfcaa7634ba530b5b04ca893e1c086648474781f58c68d162b05c022",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26NOV2024_0415_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14668113",
+      "size": 99327632,
+      "sha256": "10a4928d6411025b7df1a87899675d408cbb7aea70907e8b46fa1eef08df35aa",
+      "stored": "10a4928d6411025b7df1a87899675d408cbb7aea70907e8b46fa1eef08df35aa",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26NOV2024_1715_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14670837",
+      "size": 80548020,
+      "sha256": "c18bf610605b39b9e6c55d8d0c42a7f7bb4407e0133e647d1d05917254cfc31f",
+      "stored": "c18bf610605b39b9e6c55d8d0c42a7f7bb4407e0133e647d1d05917254cfc31f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27NOV2024_0545_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14673761",
+      "size": 102775507,
+      "sha256": "c7b8d99f2d4a2e5ea4d34c7314e5b9a764b6246ca938d5c4bc10e7948fe37d81",
+      "stored": "c7b8d99f2d4a2e5ea4d34c7314e5b9a764b6246ca938d5c4bc10e7948fe37d81",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27NOV2024_1815_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14676283",
+      "size": 81321405,
+      "sha256": "fc15cb103c10d54568f8bc591cb8e7d56a313242f5782979662afd529170a051",
+      "stored": "fc15cb103c10d54568f8bc591cb8e7d56a313242f5782979662afd529170a051",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28NOV2024_0715_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14679105",
+      "size": 103536705,
+      "sha256": "c02ffa2dc2dfd5226a82977faba15b59169abeb7caaf91a88490a70f70914225",
+      "stored": "c02ffa2dc2dfd5226a82977faba15b59169abeb7caaf91a88490a70f70914225",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28NOV2024_1945_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14681877",
+      "size": 81137674,
+      "sha256": "190475f91178d9403b0306fa613ee9bfb8ce3ac4e19d2a9d7b1512faecc6301b",
+      "stored": "190475f91178d9403b0306fa613ee9bfb8ce3ac4e19d2a9d7b1512faecc6301b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_29NOV2024_0845_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14684575",
+      "size": 101512475,
+      "sha256": "e117cf03dab7bbc37a9896ded65976c8015246c400fecbe98844ae05f0ef9267",
+      "stored": "e117cf03dab7bbc37a9896ded65976c8015246c400fecbe98844ae05f0ef9267",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_29NOV2024_2115_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14687111",
+      "size": 82269177,
+      "sha256": "8ce91669eb81cc911b1b787d7e17ce238e44a32edcf713e6c661a712b6406e56",
+      "stored": "8ce91669eb81cc911b1b787d7e17ce238e44a32edcf713e6c661a712b6406e56",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2024_0945_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14689697",
+      "size": 98332984,
+      "sha256": "3d13c6506e3b20089e3848e8e7d5a725bde80fca08d0ec46c3c1880591722cda",
+      "stored": "3d13c6506e3b20089e3848e8e7d5a725bde80fca08d0ec46c3c1880591722cda",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2024_2245_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14692405",
+      "size": 84647510,
+      "sha256": "d5e3dad35bb6c48ea57c82fd1a962a17540658ddddfd9a28852fe3970356ba37",
+      "stored": "d5e3dad35bb6c48ea57c82fd1a962a17540658ddddfd9a28852fe3970356ba37",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_29NOV2017_0014_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5613062",
+      "size": 80927946,
+      "sha256": "945b14261d803c87a55c44eefca09ff6a4cf3e94c3d70edf5621cc5644a6fb57",
+      "stored": "945b14261d803c87a55c44eefca09ff6a4cf3e94c3d70edf5621cc5644a6fb57",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_29NOV2017_1615_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5614708",
+      "size": 74102851,
+      "sha256": "5f82dd00ef8ccb7eed184ae6293e0ff8ae686dab32df949c5a04361c7a080f82",
+      "stored": "5f82dd00ef8ccb7eed184ae6293e0ff8ae686dab32df949c5a04361c7a080f82",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_29NOV2017_2015_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5615072",
+      "size": 73437531,
+      "sha256": "8ed5e99f2bb898f9c1d931814ea61e3d0b45881411dbd13439f05f04e2aed24c",
+      "stored": "8ed5e99f2bb898f9c1d931814ea61e3d0b45881411dbd13439f05f04e2aed24c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2017_0015_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5615623",
+      "size": 80508002,
+      "sha256": "b2e60d79120acb37875b81d116c499a6988a5b9ccae8d0943d095fd13e24943c",
+      "stored": "b2e60d79120acb37875b81d116c499a6988a5b9ccae8d0943d095fd13e24943c",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2017_0345_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5616057",
+      "size": 88480402,
+      "sha256": "887ae836e00e51a65838d76c60d3c137e18205ca8d58bc3a3abaa21077e9ce2e",
+      "stored": "887ae836e00e51a65838d76c60d3c137e18205ca8d58bc3a3abaa21077e9ce2e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2017_0745_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5616417",
+      "size": 90567744,
+      "sha256": "126494d5047bebb779615815f380d71e2601db0305eb48597938c2ca62b4989f",
+      "stored": "126494d5047bebb779615815f380d71e2601db0305eb48597938c2ca62b4989f",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2017_1215_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5616916",
+      "size": 82700540,
+      "sha256": "3418c72ac7952d4ec108e312ee523e58e8857e97e0c137d02de5608c675aa295",
+      "stored": "3418c72ac7952d4ec108e312ee523e58e8857e97e0c137d02de5608c675aa295",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_30NOV2017_1615_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5617458",
+      "size": 73696095,
+      "sha256": "9a498c4447f21f34aa45b97d34c922274aa515b5aa607a4ea8d04d54ff0f18c9",
+      "stored": "9a498c4447f21f34aa45b97d34c922274aa515b5aa607a4ea8d04d54ff0f18c9",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2017_0245_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5618157",
+      "size": 85909047,
+      "sha256": "c0e7597fbedeb077db89680d0fb01a853e11eda1611220c79a2435def4581ea8",
+      "stored": "c0e7597fbedeb077db89680d0fb01a853e11eda1611220c79a2435def4581ea8",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2017_0715_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5618614",
+      "size": 90342496,
+      "sha256": "ec6b67b5dfc7e82fe680ef82a7a8a6cce67cf4a135f55978ef396877cedad013",
+      "stored": "ec6b67b5dfc7e82fe680ef82a7a8a6cce67cf4a135f55978ef396877cedad013",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2017_1045_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5618987",
+      "size": 85746008,
+      "sha256": "ee77f5574e4ad1b49003dc990d92202916472d61b9a514d84b98d2e987405779",
+      "stored": "ee77f5574e4ad1b49003dc990d92202916472d61b9a514d84b98d2e987405779",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2017_1445_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5619307",
+      "size": 76330950,
+      "sha256": "66855394f49f9b9d09b02ded30c827bbaf2045f736d064b6149e668fd4771c5d",
+      "stored": "66855394f49f9b9d09b02ded30c827bbaf2045f736d064b6149e668fd4771c5d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2017_1845_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5619767",
+      "size": 72539188,
+      "sha256": "4f367781ccd46dbac4f05f0025011a383147d1ae34ea6ed9662c543fa74c2a0b",
+      "stored": "4f367781ccd46dbac4f05f0025011a383147d1ae34ea6ed9662c543fa74c2a0b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_01DEC2017_2245_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5620200",
+      "size": 76739702,
+      "sha256": "54ab971d368cbda27df14ff7e45d076a88325952f5360fd04fb6950a778b7718",
+      "stored": "54ab971d368cbda27df14ff7e45d076a88325952f5360fd04fb6950a778b7718",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_02DEC2017_0245_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5620574",
+      "size": 85921524,
+      "sha256": "792e142a1d9dde6d5f41f8936feb27ae9077367ba910c036a0714a8f14811949",
+      "stored": "792e142a1d9dde6d5f41f8936feb27ae9077367ba910c036a0714a8f14811949",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_02DEC2017_0645_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5620877",
+      "size": 90015716,
+      "sha256": "8241d12c2fcaeb2dbc506e674c2cc07e94af93c97f2ae89a21eb070ca8396428",
+      "stored": "8241d12c2fcaeb2dbc506e674c2cc07e94af93c97f2ae89a21eb070ca8396428",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_02DEC2017_1145_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5621425",
+      "size": 83124991,
+      "sha256": "840a02c76aa56b7cb506c7310b5dd70d089c41cd001e8a0e2ae36b50e949808a",
+      "stored": "840a02c76aa56b7cb506c7310b5dd70d089c41cd001e8a0e2ae36b50e949808a",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_02DEC2017_1415_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5621648",
+      "size": 77761636,
+      "sha256": "240ffc109895b82dd30959e32a690fde8e1d3357ff877470739c809dde1063e5",
+      "stored": "240ffc109895b82dd30959e32a690fde8e1d3357ff877470739c809dde1063e5",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_02DEC2017_1815_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5622012",
+      "size": 72871322,
+      "sha256": "d103a501de3b3f95ecf4be5fb9525528eb89ee0d4137d27da168192cc29c00a4",
+      "stored": "d103a501de3b3f95ecf4be5fb9525528eb89ee0d4137d27da168192cc29c00a4",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_02DEC2017_2345_L1C_SGP_V01R00.h5",
+      "storm": "OCKHI",
+      "gId": "5622221",
+      "size": 79543849,
+      "sha256": "9fb103e69ef4be896099b53da09bd99b86370e50755efb7cf3793d80ddba6ae0",
+      "stored": "9fb103e69ef4be896099b53da09bd99b86370e50755efb7cf3793d80ddba6ae0",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_0015_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6588841",
+      "size": 36942053,
+      "sha256": "274d6b1f658996ecac7a23e31d843be0eccf8640d024d4ac1e113d6c50768825",
+      "stored": "274d6b1f658996ecac7a23e31d843be0eccf8640d024d4ac1e113d6c50768825",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_0319_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6590050",
+      "size": 41948119,
+      "sha256": "4014c2cdd9339d7bbcc70e87771d2b21bc1c2c1894c4c199bb4296aabc56c1bc",
+      "stored": "4014c2cdd9339d7bbcc70e87771d2b21bc1c2c1894c4c199bb4296aabc56c1bc",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_0619_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6590938",
+      "size": 44622041,
+      "sha256": "21c135de3d8355b51361272279bfea8b6b3c9d2d14ff9be5c5b970f6a7327e6b",
+      "stored": "21c135de3d8355b51361272279bfea8b6b3c9d2d14ff9be5c5b970f6a7327e6b",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_0923_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6591988",
+      "size": 43508102,
+      "sha256": "62817bb59cfc9851d6f8ed378c564f200c43b6c9bfdefc97361980579c626093",
+      "stored": "62817bb59cfc9851d6f8ed378c564f200c43b6c9bfdefc97361980579c626093",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_1223_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6592803",
+      "size": 37479742,
+      "sha256": "1f103af4db4ff1063844aa2e16c19a755ccc02f3967aff4ec979db8e8b828e23",
+      "stored": "1f103af4db4ff1063844aa2e16c19a755ccc02f3967aff4ec979db8e8b828e23",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_1528_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6593708",
+      "size": 34383366,
+      "sha256": "9b9e275298c18f43ca701c788e389365faa695c158d1927307bc2b7230e97f75",
+      "stored": "9b9e275298c18f43ca701c788e389365faa695c158d1927307bc2b7230e97f75",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_08OCT2018_2158_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6594580",
+      "size": 34620688,
+      "sha256": "0951ec191c94ca59764078655f2f0f3713672038e403fe911526d10948f9bc43",
+      "stored": "0951ec191c94ca59764078655f2f0f3713672038e403fe911526d10948f9bc43",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_0102_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6595414",
+      "size": 38408403,
+      "sha256": "51d586ce3702ad7f4907dc7db02299a2e1c38876295b0f62634f7cc5752bb0e2",
+      "stored": "51d586ce3702ad7f4907dc7db02299a2e1c38876295b0f62634f7cc5752bb0e2",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_0402_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6596274",
+      "size": 43216556,
+      "sha256": "0758677f8f2d4d28ae4245bb2662c40d38e8844833058d00225fc8462e89e585",
+      "stored": "0758677f8f2d4d28ae4245bb2662c40d38e8844833058d00225fc8462e89e585",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_0706_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6597216",
+      "size": 11222146,
+      "sha256": "4dae5ae1a46f5fef0d7f26d106d27d293993f373cda67dca4e139bae5c038dfa",
+      "stored": "4dae5ae1a46f5fef0d7f26d106d27d293993f373cda67dca4e139bae5c038dfa",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_1006_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6598129",
+      "size": 10765195,
+      "sha256": "f469d283439b338b6e9cd6145098a73b2ea1297a43c493074432b09ae7efa7e2",
+      "stored": "f469d283439b338b6e9cd6145098a73b2ea1297a43c493074432b09ae7efa7e2",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_1315_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6598981",
+      "size": 36533955,
+      "sha256": "df6b5cb1e27fa382a7617bdcb8675f9e4b2a38031bf6bad107cf39726da3be3d",
+      "stored": "df6b5cb1e27fa382a7617bdcb8675f9e4b2a38031bf6bad107cf39726da3be3d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_1615_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6599849",
+      "size": 33837296,
+      "sha256": "86d97cf99cd9c52fdd335924a0373165e9ca5296d6a5b9db6f552c12ca8bccdf",
+      "stored": "86d97cf99cd9c52fdd335924a0373165e9ca5296d6a5b9db6f552c12ca8bccdf",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_09OCT2018_2249_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6600844",
+      "size": 35495987,
+      "sha256": "a00d9aaae590590b48bc07ee15854318aab0e0d4c25e801059110dcd97a21d33",
+      "stored": "a00d9aaae590590b48bc07ee15854318aab0e0d4c25e801059110dcd97a21d33",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10OCT2018_0149_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6601867",
+      "size": 39370602,
+      "sha256": "afd911a7a8d4fa5ab9b4b974ad03d42c0ee66102ae10bc3a01c6c4748e867d4d",
+      "stored": "afd911a7a8d4fa5ab9b4b974ad03d42c0ee66102ae10bc3a01c6c4748e867d4d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10OCT2018_0453_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6603072",
+      "size": 43985407,
+      "sha256": "dbe3de3153eae41724c8ea48e4e0ed185c32ee8efeb1d73950b37c5dbce8e906",
+      "stored": "dbe3de3153eae41724c8ea48e4e0ed185c32ee8efeb1d73950b37c5dbce8e906",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10OCT2018_0753_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6604287",
+      "size": 44582617,
+      "sha256": "19d7ded4b3226e8682bccaf3d8108bea2005db82d58490fa3e9c970ab7aa81af",
+      "stored": "19d7ded4b3226e8682bccaf3d8108bea2005db82d58490fa3e9c970ab7aa81af",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10OCT2018_1058_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6605628",
+      "size": 40723275,
+      "sha256": "9d2d33828bfd20c10a1681da791e4465430f63a794364c94d5bfc48da39ef769",
+      "stored": "9d2d33828bfd20c10a1681da791e4465430f63a794364c94d5bfc48da39ef769",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10OCT2018_1358_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6606472",
+      "size": 36088618,
+      "sha256": "68fe56611e93cf42a6c4f00cbe9a5d47e67a2cb4429be172942a6da8e0174dbd",
+      "stored": "68fe56611e93cf42a6c4f00cbe9a5d47e67a2cb4429be172942a6da8e0174dbd",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_10OCT2018_1706_L1C_SGP_V01R00.h5",
+      "storm": "TITLI",
+      "gId": "6607338",
+      "size": 8825892,
+      "sha256": "fbcba36f5c2e3fdb5d57bf2cc46f52a775324f90465e84d2cb04126234795826",
+      "stored": "fbcba36f5c2e3fdb5d57bf2cc46f52a775324f90465e84d2cb04126234795826",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2019_0015_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7745354",
+      "size": 80348315,
+      "sha256": "101cc6ba1d1ea62e30c0da2386bcb151177152af7f148c7e545a6d1a1c791712",
+      "stored": "101cc6ba1d1ea62e30c0da2386bcb151177152af7f148c7e545a6d1a1c791712",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_24OCT2019_1245_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7746867",
+      "size": 81663578,
+      "sha256": "c368436ce5a63c431120ac3dfc00a947056fb2f9efead0608702f25659c14405",
+      "stored": "c368436ce5a63c431120ac3dfc00a947056fb2f9efead0608702f25659c14405",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2019_0445_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7748197",
+      "size": 91669871,
+      "sha256": "e38e0c9b278a8298e0e500be1a5ec5ba942ceb6107fa584701f09eaa03d1383d",
+      "stored": "e38e0c9b278a8298e0e500be1a5ec5ba942ceb6107fa584701f09eaa03d1383d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_25OCT2019_1645_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7749536",
+      "size": 71206041,
+      "sha256": "b541b9cc5b14fb279544ea35a1a3423ca2aa6ef2c0d6460dbba04db6f4e421b1",
+      "stored": "b541b9cc5b14fb279544ea35a1a3423ca2aa6ef2c0d6460dbba04db6f4e421b1",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26OCT2019_0945_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7750814",
+      "size": 89950369,
+      "sha256": "f955c70d7a7a3b071ca4656114621e787cf182df7dcfe503224377d35689d1ea",
+      "stored": "f955c70d7a7a3b071ca4656114621e787cf182df7dcfe503224377d35689d1ea",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_26OCT2019_2345_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7751911",
+      "size": 78490510,
+      "sha256": "d23bc6999481fe87b4c2cf69f11872702fb1ac5ce70e0308cac6d725427a1296",
+      "stored": "d23bc6999481fe87b4c2cf69f11872702fb1ac5ce70e0308cac6d725427a1296",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27OCT2019_0815_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7752832",
+      "size": 44534692,
+      "sha256": "3e211285b1bb094529b2eeb94fa158079c3399292d857027d7f205ddd253ef02",
+      "stored": "3e211285b1bb094529b2eeb94fa158079c3399292d857027d7f205ddd253ef02",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27OCT2019_1015_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7753429",
+      "size": 42025087,
+      "sha256": "d03ce23b8955e5ef10a6c7f378ccfb44905aa565784de2d4da931d5ec67fd1b1",
+      "stored": "d03ce23b8955e5ef10a6c7f378ccfb44905aa565784de2d4da931d5ec67fd1b1",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27OCT2019_1219_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7753966",
+      "size": 38624811,
+      "sha256": "33b8866e770c880078207140943d22e9d9fec92d8f7e7d5b6051dd8f6bba0d4e",
+      "stored": "33b8866e770c880078207140943d22e9d9fec92d8f7e7d5b6051dd8f6bba0d4e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27OCT2019_1432_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7754504",
+      "size": 35507818,
+      "sha256": "0088be04298c82e794c312caefc2e5d3bb2a62295e62f191428e7c26d7599306",
+      "stored": "0088be04298c82e794c312caefc2e5d3bb2a62295e62f191428e7c26d7599306",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27OCT2019_1649_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7755095",
+      "size": 34029189,
+      "sha256": "e38c6ea0cf1db916a64886d6a6276987407f65bfe467a6b47909053e0d92c148",
+      "stored": "e38c6ea0cf1db916a64886d6a6276987407f65bfe467a6b47909053e0d92c148",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_27OCT2019_2236_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7755714",
+      "size": 35476343,
+      "sha256": "283d56fa6a7c6e7d8b19069b83b24d0ca39de3e02fc74a6677390420f07db4ae",
+      "stored": "283d56fa6a7c6e7d8b19069b83b24d0ca39de3e02fc74a6677390420f07db4ae",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_0045_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7756225",
+      "size": 38365479,
+      "sha256": "eb3743f1ffa8501ad5de72f0d396993087f6e4bc37ccb489967e0daf780ee008",
+      "stored": "eb3743f1ffa8501ad5de72f0d396993087f6e4bc37ccb489967e0daf780ee008",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_0523_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7756850",
+      "size": 44408169,
+      "sha256": "46430c8adf9183af03cfd87cf4e56d6e5bae49d2d8fd0b54a932519ad791a51e",
+      "stored": "46430c8adf9183af03cfd87cf4e56d6e5bae49d2d8fd0b54a932519ad791a51e",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_0745_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7757480",
+      "size": 44737503,
+      "sha256": "0c1da0db06a0896b8c40eb4be9b550d58194165c8e332cc24b45651b41f06043",
+      "stored": "0c1da0db06a0896b8c40eb4be9b550d58194165c8e332cc24b45651b41f06043",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_0949_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7758140",
+      "size": 42826490,
+      "sha256": "6d02ec846692c20edd685d7cf37be15b437882087b377d3378cc1675aa9b66bf",
+      "stored": "6d02ec846692c20edd685d7cf37be15b437882087b377d3378cc1675aa9b66bf",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_1206_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7758692",
+      "size": 38897801,
+      "sha256": "5077342e160f415e9ce78ef0f5347e764cd4cbe5e5f5301c873bc91422f25a9a",
+      "stored": "5077342e160f415e9ce78ef0f5347e764cd4cbe5e5f5301c873bc91422f25a9a",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_1428_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7759280",
+      "size": 35612116,
+      "sha256": "a75c7cb0ba146729da9f184a0ce01487873291e960f8421b43546070ce6f7867",
+      "stored": "a75c7cb0ba146729da9f184a0ce01487873291e960f8421b43546070ce6f7867",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_1628_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7759789",
+      "size": 33875954,
+      "sha256": "c6661c0f3f5bdbd54e88c7ca1b2bf6159fed43fd87efe50e48551173c443ef5d",
+      "stored": "c6661c0f3f5bdbd54e88c7ca1b2bf6159fed43fd87efe50e48551173c443ef5d",
+      "match": true
+    },
+    {
+      "identifier": "3RIMG_28OCT2019_2219_L1C_SGP_V01R00.h5",
+      "storm": "KYARR",
+      "gId": "7762220",
+      "size": 35338150,
+      "sha256": "db6141b323fb05d62307dc5404815bd4fa87414978cc7dbcddec5aeb7f894c63",
+      "stored": "db6141b323fb05d62307dc5404815bd4fa87414978cc7dbcddec5aeb7f894c63",
+      "match": true
+    }
+  ]
+}

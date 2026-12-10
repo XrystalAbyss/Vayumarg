@@ -1,0 +1,708 @@
+{
+  "milestone": "P1.3E",
+  "title": "Module A Satellite Classification & Current Intensity Benchmark",
+  "generated_at_utc": "2026-11-14T22:01:50.647073Z",
+  "model_id": "satellite_cnn",
+  "model_architecture": "CycloneCNNRegressor (ResNet-18 IR Single-Channel)",
+  "model_checkpoint_sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+  "sample_size_eligible": 10,
+  "total_cases_evaluated": 11,
+  "native_space_metrics": {
+    "ground_truth_standard": "JTWC 1-minute sustained wind in knots (10m elevation)",
+    "sample_count": 10,
+    "mae_knots": 23.97,
+    "rmse_knots": 31.0,
+    "mean_bias_knots": -23.97,
+    "pearson_r": 0.1504,
+    "exact_category_accuracy_pct": 70.0,
+    "within_one_category_accuracy_pct": 90.0,
+    "macro_f1": 0.6947,
+    "per_class_metrics": {
+      "Tropical Depression (<28 kt)": {
+        "samples": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "Deep Depression (28-33 kt)": {
+        "samples": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "Cyclonic Storm (34-47 kt)": {
+        "samples": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "Severe Cyclonic Storm (48-63 kt)": {
+        "samples": 1,
+        "recall": 1.0,
+        "precision": 0.5,
+        "f1": 0.667
+      },
+      "Very Severe Cyclonic Storm (64-89 kt)": {
+        "samples": 4,
+        "recall": 0.75,
+        "precision": 0.75,
+        "f1": 0.75
+      },
+      "Extremely Severe / Super Cyclone (>=90 kt)": {
+        "samples": 5,
+        "recall": 0.6,
+        "precision": 0.75,
+        "f1": 0.667
+      }
+    },
+    "confusion_matrix_6x6": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        3
+      ]
+    ]
+  },
+  "intensity_category_breakdown": {
+    "Severe Cyclonic Storm (48-63 kt)": {
+      "sample_count": 1,
+      "mae_knots": 13.1,
+      "rmse_knots": 13.1,
+      "mean_bias_knots": -13.1,
+      "storms": [
+        "REMAL"
+      ]
+    },
+    "Very Severe Cyclonic Storm (64-89 kt)": {
+      "sample_count": 4,
+      "mae_knots": 12.25,
+      "rmse_knots": 13.09,
+      "mean_bias_knots": -12.25,
+      "storms": [
+        "BIPARJOY"
+      ]
+    },
+    "Extremely Severe / Super Cyclone (>=90 kt)": {
+      "sample_count": 5,
+      "mae_knots": 35.52,
+      "rmse_knots": 41.84,
+      "mean_bias_knots": -35.52,
+      "storms": [
+        "FANI",
+        "AMPHAN"
+      ]
+    }
+  },
+  "descriptive_imd_target_comparison": {
+    "ground_truth_standard": "IMD 3-minute sustained wind in knots (RSMC New Delhi)",
+    "comparison_qualification": "NOT_DIRECTLY_COMPARABLE (Averaging periods differ)",
+    "sample_count": 10,
+    "mean_absolute_difference_knots": 20.87,
+    "harper_2010_marine_conversion_factor_range": [
+      0.93,
+      0.95
+    ]
+  },
+  "severe_underestimation_cases": [
+    {
+      "case_id": "FANI_2358",
+      "storm_name": "FANI",
+      "jtwc_wind_kt": 135.0,
+      "imd_wind_kt": 115.0,
+      "predicted_wind_kt": 55.7,
+      "underestimation_kt": -79.3,
+      "analysis": "Severe saturation/underestimation on Category 5 cyclone making landfall. Model caps predictions in 70-80 kt range."
+    },
+    {
+      "case_id": "AMPHAN_T1",
+      "storm_name": "AMPHAN",
+      "jtwc_wind_kt": 105.0,
+      "imd_wind_kt": 100.0,
+      "predicted_wind_kt": 79.7,
+      "underestimation_kt": -25.3,
+      "analysis": "Super cyclone near peak intensity underestimated by ~25 kt."
+    },
+    {
+      "case_id": "AMPHAN_T3",
+      "storm_name": "AMPHAN",
+      "jtwc_wind_kt": 98.0,
+      "imd_wind_kt": 95.0,
+      "predicted_wind_kt": 76.1,
+      "underestimation_kt": -21.9,
+      "analysis": "Underestimation by 21.9 kt native (18.9 kt IMD). Ranking inverted with Biparjoy (80.3 kt)."
+    }
+  ],
+  "detailed_observations": [
+    {
+      "case_id": "BIPARJOY_T1",
+      "storm_name": "BIPARJOY",
+      "observation_timestamp_utc": "2023-06-12T17:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "BIPARJOY_20230612_1758_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 72.4,
+      "predicted_category_index": 4,
+      "predicted_category_name": "Very Severe Cyclonic Storm (64-89 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0018,
+        "Deep Depression (28-33 kt)": 0.003,
+        "Cyclonic Storm (34-47 kt)": 0.0323,
+        "Severe Cyclonic Storm (48-63 kt)": 0.1959,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.4095,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.3575
+      },
+      "dual_head_agreement": true,
+      "dual_head_discrepancy_note": null,
+      "harper_equivalent_range_kt": [
+        67.4,
+        68.8
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 296.52,
+        "mean_kelvin": 235.42,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 1239.57,
+      "jtwc_wind_kt": 85.0,
+      "jtwc_category": "Category 2 (1-min sustained)",
+      "imd_wind_kt": 85.0,
+      "imd_category": "Very Severe Cyclonic Storm (VSCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -12.599999999999994,
+      "imd_numerical_diff_kt": -12.599999999999994
+    },
+    {
+      "case_id": "BIPARJOY_T2",
+      "storm_name": "BIPARJOY",
+      "observation_timestamp_utc": "2023-06-12T20:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 70.1,
+      "predicted_category_index": 4,
+      "predicted_category_name": "Very Severe Cyclonic Storm (64-89 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0024,
+        "Deep Depression (28-33 kt)": 0.004,
+        "Cyclonic Storm (34-47 kt)": 0.0397,
+        "Severe Cyclonic Storm (48-63 kt)": 0.214,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.4083,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.3317
+      },
+      "dual_head_agreement": true,
+      "dual_head_discrepancy_note": null,
+      "harper_equivalent_range_kt": [
+        65.2,
+        66.6
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 296.02,
+        "mean_kelvin": 233.25,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 24.3,
+      "jtwc_wind_kt": 85.0,
+      "jtwc_category": "Category 2 (1-min sustained)",
+      "imd_wind_kt": 85.0,
+      "imd_category": "Very Severe Cyclonic Storm (VSCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -14.900000000000006,
+      "imd_numerical_diff_kt": -14.900000000000006
+    },
+    {
+      "case_id": "BIPARJOY_T3",
+      "storm_name": "BIPARJOY",
+      "observation_timestamp_utc": "2023-06-12T23:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 80.3,
+      "predicted_category_index": 5,
+      "predicted_category_name": "Extremely Severe / Super Cyclone (>=90 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0004,
+        "Deep Depression (28-33 kt)": 0.0007,
+        "Cyclonic Storm (34-47 kt)": 0.0097,
+        "Severe Cyclonic Storm (48-63 kt)": 0.099,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.3309,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.5592
+      },
+      "dual_head_agreement": false,
+      "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted Extremely Severe / Super Cyclone (>=90 kt) (55.9% confidence), whereas continuous regression head predicted 80.3 kt which implies Very Severe Cyclonic Storm (64-89 kt).",
+      "harper_equivalent_range_kt": [
+        74.7,
+        76.3
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 296.84,
+        "mean_kelvin": 231.39,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 19.65,
+      "jtwc_wind_kt": 85.0,
+      "jtwc_category": "Category 2 (1-min sustained)",
+      "imd_wind_kt": 85.0,
+      "imd_category": "Very Severe Cyclonic Storm (VSCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -4.700000000000003,
+      "imd_numerical_diff_kt": -4.700000000000003
+    },
+    {
+      "case_id": "BIPARJOY_T4",
+      "storm_name": "BIPARJOY",
+      "observation_timestamp_utc": "2023-06-13T02:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "BIPARJOY_20230613_0258_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 71.2,
+      "predicted_category_index": 4,
+      "predicted_category_name": "Very Severe Cyclonic Storm (64-89 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0021,
+        "Deep Depression (28-33 kt)": 0.0034,
+        "Cyclonic Storm (34-47 kt)": 0.0327,
+        "Severe Cyclonic Storm (48-63 kt)": 0.1897,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.3999,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.3722
+      },
+      "dual_head_agreement": true,
+      "dual_head_discrepancy_note": null,
+      "harper_equivalent_range_kt": [
+        66.2,
+        67.6
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 300.03,
+        "mean_kelvin": 230.32,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 20.44,
+      "jtwc_wind_kt": 88.0,
+      "jtwc_category": "Category 2 (1-min sustained)",
+      "imd_wind_kt": 85.0,
+      "imd_category": "Very Severe Cyclonic Storm (VSCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -16.799999999999997,
+      "imd_numerical_diff_kt": -13.799999999999997
+    },
+    {
+      "case_id": "AMPHAN_T1",
+      "storm_name": "AMPHAN",
+      "observation_timestamp_utc": "2020-05-19T17:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "AMPHAN_20200519_1758_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 79.7,
+      "predicted_category_index": 5,
+      "predicted_category_name": "Extremely Severe / Super Cyclone (>=90 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0003,
+        "Deep Depression (28-33 kt)": 0.0006,
+        "Cyclonic Storm (34-47 kt)": 0.0064,
+        "Severe Cyclonic Storm (48-63 kt)": 0.0711,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.2624,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.6592
+      },
+      "dual_head_agreement": false,
+      "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted Extremely Severe / Super Cyclone (>=90 kt) (65.9% confidence), whereas continuous regression head predicted 79.7 kt which implies Very Severe Cyclonic Storm (64-89 kt).",
+      "harper_equivalent_range_kt": [
+        74.1,
+        75.7
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 277.11,
+        "mean_kelvin": 199.61,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 21.1,
+      "jtwc_wind_kt": 105.0,
+      "jtwc_category": "Category 3 (1-min sustained)",
+      "imd_wind_kt": 100.0,
+      "imd_category": "Extremely Severe Cyclonic Storm (ESCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -25.299999999999997,
+      "imd_numerical_diff_kt": -20.299999999999997
+    },
+    {
+      "case_id": "AMPHAN_T2",
+      "storm_name": "AMPHAN",
+      "observation_timestamp_utc": "2020-05-19T20:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "AMPHAN_20200519_2058_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 78.9,
+      "predicted_category_index": 5,
+      "predicted_category_name": "Extremely Severe / Super Cyclone (>=90 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0004,
+        "Deep Depression (28-33 kt)": 0.0008,
+        "Cyclonic Storm (34-47 kt)": 0.0087,
+        "Severe Cyclonic Storm (48-63 kt)": 0.0852,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.2874,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.6175
+      },
+      "dual_head_agreement": false,
+      "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted Extremely Severe / Super Cyclone (>=90 kt) (61.8% confidence), whereas continuous regression head predicted 78.9 kt which implies Very Severe Cyclonic Storm (64-89 kt).",
+      "harper_equivalent_range_kt": [
+        73.4,
+        75.0
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 283.46,
+        "mean_kelvin": 208.08,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 46.35,
+      "jtwc_wind_kt": 100.0,
+      "jtwc_category": "Category 3 (1-min sustained)",
+      "imd_wind_kt": 100.0,
+      "imd_category": "Extremely Severe Cyclonic Storm (ESCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -21.099999999999994,
+      "imd_numerical_diff_kt": -21.099999999999994
+    },
+    {
+      "case_id": "AMPHAN_T3",
+      "storm_name": "AMPHAN",
+      "observation_timestamp_utc": "2020-05-19T23:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "AMPHAN_20200519_2358_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 76.1,
+      "predicted_category_index": 5,
+      "predicted_category_name": "Extremely Severe / Super Cyclone (>=90 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0004,
+        "Deep Depression (28-33 kt)": 0.0009,
+        "Cyclonic Storm (34-47 kt)": 0.0106,
+        "Severe Cyclonic Storm (48-63 kt)": 0.099,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.3004,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.5887
+      },
+      "dual_head_agreement": false,
+      "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted Extremely Severe / Super Cyclone (>=90 kt) (58.9% confidence), whereas continuous regression head predicted 76.1 kt which implies Very Severe Cyclonic Storm (64-89 kt).",
+      "harper_equivalent_range_kt": [
+        70.8,
+        72.3
+      ],
+      "imd_category_operational": "Very Severe Cyclonic Storm (VSCS, 64-89 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 288.33,
+        "mean_kelvin": 207.52,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 36.61,
+      "jtwc_wind_kt": 98.0,
+      "jtwc_category": "Category 3 (1-min sustained)",
+      "imd_wind_kt": 95.0,
+      "imd_category": "Extremely Severe Cyclonic Storm (ESCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -21.900000000000006,
+      "imd_numerical_diff_kt": -18.900000000000006
+    },
+    {
+      "case_id": "AMPHAN_T4",
+      "storm_name": "AMPHAN",
+      "observation_timestamp_utc": "2020-05-20T02:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "AMPHAN_20200520_0258_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 60.0,
+      "predicted_category_index": 4,
+      "predicted_category_name": "Very Severe Cyclonic Storm (64-89 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0034,
+        "Deep Depression (28-33 kt)": 0.0072,
+        "Cyclonic Storm (34-47 kt)": 0.0786,
+        "Severe Cyclonic Storm (48-63 kt)": 0.3124,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.3746,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.2238
+      },
+      "dual_head_agreement": false,
+      "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted Very Severe Cyclonic Storm (64-89 kt) (37.5% confidence), whereas continuous regression head predicted 60.0 kt which implies Severe Cyclonic Storm (48-63 kt).",
+      "harper_equivalent_range_kt": [
+        55.8,
+        57.0
+      ],
+      "imd_category_operational": "Severe Cyclonic Storm (SCS, 48-63 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 287.3,
+        "mean_kelvin": 211.43,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 14.86,
+      "jtwc_wind_kt": 90.0,
+      "jtwc_category": "Category 2 (1-min sustained)",
+      "imd_wind_kt": 90.0,
+      "imd_category": "Extremely Severe Cyclonic Storm (ESCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "PREVIOUSLY_EXPOSED_BENCHMARK_CASE",
+      "jtwc_error_kt": -30.0,
+      "imd_numerical_diff_kt": -30.0
+    },
+    {
+      "case_id": "REMAL_1802",
+      "storm_name": "REMAL",
+      "observation_timestamp_utc": "2024-05-26T18:02:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "REMAL_20240526_1802_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 46.9,
+      "predicted_category_index": 3,
+      "predicted_category_name": "Severe Cyclonic Storm (48-63 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0285,
+        "Deep Depression (28-33 kt)": 0.0454,
+        "Cyclonic Storm (34-47 kt)": 0.3054,
+        "Severe Cyclonic Storm (48-63 kt)": 0.3909,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.1898,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.04
+      },
+      "dual_head_agreement": false,
+      "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted Severe Cyclonic Storm (48-63 kt) (39.1% confidence), whereas continuous regression head predicted 46.9 kt which implies Cyclonic Storm (34-47 kt).",
+      "harper_equivalent_range_kt": [
+        43.6,
+        44.6
+      ],
+      "imd_category_operational": "Cyclonic Storm (CS, 34-47 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 290.24,
+        "mean_kelvin": 211.05,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 14.17,
+      "jtwc_wind_kt": 60.0,
+      "jtwc_category": "Tropical Storm (1-min sustained)",
+      "imd_wind_kt": 60.0,
+      "imd_category": "Severe Cyclonic Storm (SCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "UNEXPOSED_HISTORICAL_CASE",
+      "jtwc_error_kt": -13.100000000000001,
+      "imd_numerical_diff_kt": -13.100000000000001
+    },
+    {
+      "case_id": "FANI_2358",
+      "storm_name": "FANI",
+      "observation_timestamp_utc": "2019-05-02T23:58:00Z",
+      "satellite": "INSAT-3DR",
+      "crop_filename": "FANI_20190502_2358_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "SUCCESS",
+      "predicted_native_wind_kt": 55.7,
+      "predicted_category_index": 3,
+      "predicted_category_name": "Severe Cyclonic Storm (48-63 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.0088,
+        "Deep Depression (28-33 kt)": 0.0157,
+        "Cyclonic Storm (34-47 kt)": 0.1407,
+        "Severe Cyclonic Storm (48-63 kt)": 0.3818,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.3337,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.1193
+      },
+      "dual_head_agreement": true,
+      "dual_head_discrepancy_note": null,
+      "harper_equivalent_range_kt": [
+        51.8,
+        52.9
+      ],
+      "imd_category_operational": "Severe Cyclonic Storm (SCS, 48-63 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 179.86,
+        "max_kelvin": 292.58,
+        "mean_kelvin": 228.33,
+        "is_clamped_lut_floor": true,
+        "is_overland_dissipated": false,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Radiometric brightness temperature saturated at ISRO LUT lower bound (179.86 K)."
+        ]
+      },
+      "inference_latency_ms": 19.0,
+      "jtwc_wind_kt": 135.0,
+      "jtwc_category": "Category 4/5 (1-min sustained)",
+      "imd_wind_kt": 115.0,
+      "imd_category": "Extremely Severe Cyclonic Storm (ESCS, 3-min)",
+      "primary_eligible": true,
+      "exposure_status": "UNEXPOSED_HISTORICAL_CASE",
+      "jtwc_error_kt": -79.3,
+      "imd_numerical_diff_kt": -59.3
+    },
+    {
+      "case_id": "DANA_2330",
+      "storm_name": "DANA",
+      "observation_timestamp_utc": "2024-10-25T23:30:00Z",
+      "satellite": "INSAT-3DS",
+      "crop_filename": "DANA_20241025_2330_MULTICHANNEL.h5",
+      "channel": "TIR-1",
+      "status": "QUALITY_DEGRADED",
+      "predicted_native_wind_kt": 35.6,
+      "predicted_category_index": 2,
+      "predicted_category_name": "Cyclonic Storm (34-47 kt)",
+      "category_probabilities": {
+        "Tropical Depression (<28 kt)": 0.1341,
+        "Deep Depression (28-33 kt)": 0.1696,
+        "Cyclonic Storm (34-47 kt)": 0.5634,
+        "Severe Cyclonic Storm (48-63 kt)": 0.1168,
+        "Very Severe Cyclonic Storm (64-89 kt)": 0.0148,
+        "Extremely Severe / Super Cyclone (>=90 kt)": 0.0013
+      },
+      "dual_head_agreement": true,
+      "dual_head_discrepancy_note": null,
+      "harper_equivalent_range_kt": [
+        33.1,
+        33.8
+      ],
+      "imd_category_operational": "Deep Depression (DD, 28-33 kt)",
+      "input_quality": {
+        "quality_passed": true,
+        "min_kelvin": 180.0,
+        "max_kelvin": 293.38,
+        "mean_kelvin": 275.83,
+        "is_clamped_lut_floor": false,
+        "is_overland_dissipated": true,
+        "missing_pixels_fraction": 0.0,
+        "quality_notes": [
+          "Cyclone dissipated overland into a deep depression; strictly ineligible for primary maritime IMD evaluation."
+        ]
+      },
+      "inference_latency_ms": 26.23,
+      "jtwc_wind_kt": 20.0,
+      "jtwc_category": "Tropical Depression remnant (1-min)",
+      "imd_wind_kt": null,
+      "imd_category": "INELIGIBLE (Post-landfall overland remnant)",
+      "primary_eligible": false,
+      "exposure_status": "UNEXPOSED_HISTORICAL_CASE",
+      "jtwc_error_kt": 15.600000000000001,
+      "imd_numerical_diff_kt": null
+    }
+  ]
+}

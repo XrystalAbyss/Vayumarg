@@ -20,8 +20,11 @@ import os
 import re
 import sys
 from typing import NoReturn
+from dotenv import load_dotenv
 import psycopg
 from psycopg import sql
+
+load_dotenv()
 
 
 # Strict naming patterns (PostgreSQL identifier constraints)
@@ -114,7 +117,9 @@ def is_allowed_clone_target(target_name: str) -> bool:
     return any(p.fullmatch(target_name) for p in ALLOWED_CLONE_TARGET_PATTERNS)
 
 
-def verify_primary_database_identity(cur: psycopg.Cursor, source_db: str) -> None:
+def verify_primary_database_identity(
+    cur: psycopg.Cursor, source_db: str, conn_params: dict[str, str | int] | None = None
+) -> None:
     """Verify that the source database exists, is connectable, and is authentic."""
     cur.execute(
         "SELECT datname, datistemplate, datallowconn FROM pg_database WHERE datname = %s;",
@@ -123,26 +128,30 @@ def verify_primary_database_identity(cur: psycopg.Cursor, source_db: str) -> Non
     row = cur.fetchone()
     if not row:
         raise DatabaseNotFoundError(f"Source database '{source_db}' does not exist on this server.")
-    
+
     datname, is_template, allow_conn = row
     if is_template:
         raise CloneSecurityError(f"Database '{source_db}' is marked as template; invalid normal source.")
     if not allow_conn:
         raise CloneSecurityError(f"Database '{source_db}' does not allow user connections.")
 
-    # If source is primary 'vayumarg', verify core schema authenticity
-    if source_db == "vayumarg":
-        cur.execute(
-            """
-            SELECT count(*) FROM information_schema.tables 
-            WHERE table_schema = 'public' AND table_name IN ('storms', 'track_observations');
-            """
-        )
-        found_tables = cur.fetchone()[0]
-        if found_tables < 1:
-            raise CloneSecurityError(
-                f"Source database '{source_db}' exists but lacks primary Vayumarg tables. Refusing clone."
-            )
+    # If source is primary 'vayumarg', verify core schema authenticity by connecting to source_db
+    if source_db == "vayumarg" and conn_params:
+        src_params = dict(conn_params)
+        src_params["dbname"] = source_db
+        with psycopg.connect(**src_params) as src_conn:
+            with src_conn.cursor() as src_cur:
+                src_cur.execute(
+                    """
+                    SELECT count(*) FROM information_schema.tables 
+                    WHERE table_schema = 'public' AND table_name IN ('storms', 'track_observations');
+                    """
+                )
+                found_tables = src_cur.fetchone()[0]
+                if found_tables < 1:
+                    raise CloneSecurityError(
+                        f"Source database '{source_db}' exists but lacks primary Vayumarg tables. Refusing clone."
+                    )
 
 
 def clone_database(
@@ -154,6 +163,7 @@ def clone_database(
     port: int = 5433,
     user: str = "vayumarg_user",
     password: str = "",
+    connect_timeout: int = 3,
 ) -> dict[str, str | int]:
     """Safely clone source_db into clone_db using PostgreSQL template mode."""
     # 1. Strict re.fullmatch name validation
@@ -190,6 +200,7 @@ def clone_database(
         "port": port,
         "user": user,
         "dbname": "postgres",
+        "connect_timeout": connect_timeout,
     }
     if password:
         conn_params["password"] = password
@@ -198,7 +209,7 @@ def clone_database(
         with psycopg.connect(**conn_params, autocommit=True) as conn:
             with conn.cursor() as cur:
                 # 6. Verify source database identity
-                verify_primary_database_identity(cur, clean_source)
+                verify_primary_database_identity(cur, clean_source, conn_params)
 
                 # 7. Check if target clone already exists
                 cur.execute(

@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2026-12-06T14:15:39.572894+00:00",
+  "expected_files": 2563,
+  "verified_files": 2563,
+  "expected_bytes": 21369358031,
+  "verified_bytes": 21369358031,
+  "hf_remote_total_bytes": 21369360535,
+  "manifest_total_bytes": 21369358031,
+  "reconciled_difference_bytes": 2504,
+  "reconciled_difference_reason": "Hugging Face remote repository includes a 2,504-byte .gitattributes file created by HF Hub; all 2,563 research files match byte-for-byte.",
+  "all_sha256_equal": true
+}

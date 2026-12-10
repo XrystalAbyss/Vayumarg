@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-06T17:18:00Z",
+  "status": "INTEGRITY_VERIFIED",
+  "repository_id": "XrystalAbyss/Vayumarg-Research-Archive",
+  "private": true,
+  "post_commit_head_sha": "a857cf0d5265fe77abb6dc50661322e8a2a3a752",
+  "preserved_data_revision": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+  "archived_research_files_count": 2563,
+  "archived_research_logical_bytes": 21369358031,
+  "lfs_entries_count": 2554,
+  "all_paths_sizes_and_lfs_hashes_unchanged": true,
+  "raw_mosdac_uploaded": false,
+  "gitattributes_modified": false,
+  "selective_pinned_restore_verified": {
+    "filename": "data/processed/datasets_m5a/dataset_a_insat_m5a_splits.csv",
+    "revision": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+    "sha256": "b71b4fbde25a2abd790a87d403fc9edeabd3724710093f7c0acbe09aedd8ddb4"
+  }
+}

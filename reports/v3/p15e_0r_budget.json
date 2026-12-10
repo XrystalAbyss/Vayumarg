@@ -1,0 +1,39 @@
+{
+  "units": "bytes unless suffixed; GiB = 2**30",
+  "physical_on_disk": {
+    "p15b_raw_bytes": 3355415886,
+    "p15b_raw_gib": 3.125,
+    "p15d_a_raw_bytes": 7945074456,
+    "p15d_a_raw_gib": 7.3994,
+    "current_raw_total_bytes": 11300490342,
+    "current_raw_total_gib": 10.5244,
+    "derived_crops_bytes": 120725071,
+    "derived_crops_mib": 115.1
+  },
+  "network_transfer": {
+    "p15d_a_accounted_transfer_bytes": 7945074456,
+    "p15d_a_accounted_transfer_gib": 7.3994,
+    "note": "accounted *network* bytes from the P1.5D-A milestone; this is what the P1.5E-0 report mistakenly reused as the physical archive size"
+  },
+  "proposed": {
+    "granules": 112,
+    "sizing_basis": "catalog query-level day mean (per-granule size not published)",
+    "estimated_raw_bytes": 5991521320,
+    "estimated_raw_gib": 5.58,
+    "retry_headroom_20pct_bytes": 1198304264,
+    "planning_transfer_gib": 6.696,
+    "temporary_download_allowance_gib": 6.696
+  },
+  "after_acquisition": {
+    "projected_raw_total_gib": 16.1044,
+    "derived_expansion_estimate_gib": 0.2,
+    "free_space_now_gib": 138.1,
+    "free_space_after_gib": 132.6,
+    "reserve_gib": 40.0
+  },
+  "corrections": [
+    "7.3994 GiB is the P1.5D-A accounted network transfer, not the on-disk archive size",
+    "physical raw total is the sum of measured source-file bytes from the two ledgers",
+    "provider MB are treated as binary MiB; the estimate is labelled uncertain"
+  ]
+}

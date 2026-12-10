@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "evaluation_timestamp": "2026-11-22T21:46:00Z",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "device": "cuda",
+    "test_sample_count": 1216,
+    "test_storm_count": 72,
+    "status": "REPRODUCED_VERIFIED"
+  },
+  "horizons": {
+    "+6h": {
+      "samples": 1216,
+      "B0_Persistence": {
+        "mean_km": 97.51,
+        "median_km": 93.71,
+        "rmse_km": 108.68
+      },
+      "B1_Constant_Motion": {
+        "mean_km": 35.32,
+        "median_km": 30.15,
+        "rmse_km": 48.24,
+        "skill_vs_b0_pct": 63.78
+      },
+      "B2_Learned_GRU": {
+        "mean_km": 42.19,
+        "median_km": 36.0,
+        "rmse_km": 50.77,
+        "skill_vs_b0_pct": 56.73,
+        "skill_vs_b1_pct": -19.44
+      },
+      "B3_Hybrid_Residual": {
+        "mean_km": 33.31,
+        "median_km": 26.93,
+        "rmse_km": 44.19,
+        "skill_vs_b0_pct": 65.84,
+        "skill_vs_b1_pct": 5.71
+      }
+    },
+    "+12h": {
+      "samples": 1216,
+      "B0_Persistence": {
+        "mean_km": 193.84,
+        "median_km": 186.89,
+        "rmse_km": 213.73
+      },
+      "B1_Constant_Motion": {
+        "mean_km": 78.27,
+        "median_km": 66.42,
+        "rmse_km": 98.7,
+        "skill_vs_b0_pct": 59.62
+      },
+      "B2_Learned_GRU": {
+        "mean_km": 89.77,
+        "median_km": 77.5,
+        "rmse_km": 105.49,
+        "skill_vs_b0_pct": 53.69,
+        "skill_vs_b1_pct": -14.7
+      },
+      "B3_Hybrid_Residual": {
+        "mean_km": 70.62,
+        "median_km": 60.28,
+        "rmse_km": 87.45,
+        "skill_vs_b0_pct": 63.57,
+        "skill_vs_b1_pct": 9.78
+      }
+    },
+    "+24h": {
+      "samples": 1216,
+      "B0_Persistence": {
+        "mean_km": 388.47,
+        "median_km": 380.5,
+        "rmse_km": 425.58
+      },
+      "B1_Constant_Motion": {
+        "mean_km": 180.49,
+        "median_km": 156.74,
+        "rmse_km": 218.19,
+        "skill_vs_b0_pct": 53.54
+      },
+      "B2_Learned_GRU": {
+        "mean_km": 239.35,
+        "median_km": 217.93,
+        "rmse_km": 276.14,
+        "skill_vs_b0_pct": 38.39,
+        "skill_vs_b1_pct": -32.61
+      },
+      "B3_Hybrid_Residual": {
+        "mean_km": 158.06,
+        "median_km": 138.96,
+        "rmse_km": 189.35,
+        "skill_vs_b0_pct": 59.31,
+        "skill_vs_b1_pct": 12.43
+      }
+    }
+  }
+}

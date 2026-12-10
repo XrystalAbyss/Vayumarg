@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "experiment_id": "EXP-A1",
+    "timestamp_iso": "2026-11-22T21:56:00Z",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "status": "COMPLETED_CANDIDATE_EVALUATED"
+  },
+  "training_configuration": {
+    "model_architecture": "CycloneCNNRegressor (ResNet-18 Backbone)",
+    "base_checkpoint_init": "models/vayumarg/vision/satellite_cnn_best.pt",
+    "candidate_output_path": "models/vayumarg/candidates/v4/v4_candidate_satellite_cnn.pt",
+    "candidate_sha256": "0bdc116a3828df6d8450dd7ff72559deb9399f055736cf0a23918af946ba690c",
+    "loss_function": "WeightedSmoothL1Loss(threshold=64kt, weight=2.2) + 0.1 * CrossEntropy",
+    "optimizer": "AdamW(lr=1e-4, weight_decay=0.01)",
+    "batch_size": 32,
+    "mixed_precision": "torch.amp.autocast(fp16)",
+    "total_epochs": 5,
+    "total_training_duration_seconds": 90.1,
+    "peak_vram_mb": 441.3
+  },
+  "epoch_traces": [
+    {
+      "epoch": 1,
+      "train_loss": 11.6001,
+      "val_mae_knots": 8.77,
+      "val_rmse_knots": 12.21,
+      "epoch_duration_seconds": 22.21,
+      "peak_vram_mb": 441.3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 11.4851,
+      "val_mae_knots": 8.8,
+      "val_rmse_knots": 12.62,
+      "epoch_duration_seconds": 17.58,
+      "peak_vram_mb": 441.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 10.7576,
+      "val_mae_knots": 8.93,
+      "val_rmse_knots": 12.75,
+      "epoch_duration_seconds": 16.61,
+      "peak_vram_mb": 441.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 10.2097,
+      "val_mae_knots": 8.67,
+      "val_rmse_knots": 11.93,
+      "epoch_duration_seconds": 16.65,
+      "peak_vram_mb": 441.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 10.5812,
+      "val_mae_knots": 9.01,
+      "val_rmse_knots": 12.33,
+      "epoch_duration_seconds": 16.56,
+      "peak_vram_mb": 441.3
+    }
+  ],
+  "frozen_test_evaluation": {
+    "test_sample_count": 414,
+    "candidate_metrics": {
+      "mae_knots": 9.59,
+      "rmse_knots": 13.4,
+      "pearson_r": 0.8804,
+      "category_accuracy_pct": 46.86,
+      "within_one_category_pct": 88.65
+    },
+    "baseline_a1_comparison": {
+      "baseline_mae": 10.0,
+      "candidate_mae": 9.59,
+      "baseline_rmse": 14.26,
+      "candidate_rmse": 13.4,
+      "baseline_severe_bin_mae": 15.64,
+      "candidate_severe_bin_mae": 13.59
+    },
+    "intensity_bins": {
+      "Tropical Depression (<28 kt)": {
+        "range": [
+          0,
+          27
+        ],
+        "count": 44,
+        "mae": 3.96
+      },
+      "Deep Depression (28-33 kt)": {
+        "range": [
+          28,
+          33
+        ],
+        "count": 59,
+        "mae": 5.38
+      },
+      "Cyclonic Storm (34-47 kt)": {
+        "range": [
+          34,
+          47
+        ],
+        "count": 93,
+        "mae": 9.88
+      },
+      "Severe Cyclonic Storm (48-63 kt)": {
+        "range": [
+          48,
+          63
+        ],
+        "count": 78,
+        "mae": 9.66
+      },
+      "Very Severe Cyclonic Storm (64-89 kt)": {
+        "range": [
+          64,
+          89
+        ],
+        "count": 70,
+        "mae": 13.59
+      },
+      "Extremely Severe / Super Cyclone (>=90 kt)": {
+        "range": [
+          90,
+          200
+        ],
+        "count": 70,
+        "mae": 12.21
+      }
+    }
+  }
+}

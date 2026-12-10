@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "title": "Satellite Time-Leakage Regression Test Suite Execution",
+    "phase": "V4.2C",
+    "gate": "GATE_1",
+    "test_suite": "tests/unit/test_v4_2c_causal_replay_and_contracts.py",
+    "date": "2026-11-23",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)"
+  },
+  "test_cases": [
+    {
+      "test_id": "TEST_A",
+      "name": "REMAL Issuance at 18:00 UTC Rejects 18:02 UTC Frame",
+      "scenario": {
+        "storm_name": "REMAL",
+        "issue_time_utc": "2024-05-26T18:00:00Z",
+        "candidate_frame": "REMAL_20240526_1802_MULTICHANNEL.h5",
+        "time_offset_seconds": 120.0
+      },
+      "expected_outcome": {
+        "active_satellite_frame": null,
+        "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+        "causal_status": "FUTURE_FRAME_REJECTED",
+        "rejected_future_crops_count": 1,
+        "first_rejected_file": "REMAL_20240526_1802_MULTICHANNEL.h5"
+      },
+      "actual_outcome": {
+        "active_satellite_frame": null,
+        "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+        "causal_status": "FUTURE_FRAME_REJECTED",
+        "rejected_future_crops_count": 1,
+        "first_rejected_file": "REMAL_20240526_1802_MULTICHANNEL.h5"
+      },
+      "verdict": "PASSED"
+    },
+    {
+      "test_id": "TEST_B",
+      "name": "REMAL Issuance at 18:02 UTC Accepts 18:02 UTC Frame",
+      "scenario": {
+        "storm_name": "REMAL",
+        "issue_time_utc": "2024-05-26T18:02:00Z",
+        "candidate_frame": "REMAL_20240526_1802_MULTICHANNEL.h5",
+        "time_offset_seconds": 0.0
+      },
+      "expected_outcome": {
+        "active_satellite_frame_filename": "REMAL_20240526_1802_MULTICHANNEL.h5",
+        "causal_status": "AVAILABLE_HISTORICAL_FRAME",
+        "frame_age_seconds": 0.0
+      },
+      "actual_outcome": {
+        "active_satellite_frame_filename": "REMAL_20240526_1802_MULTICHANNEL.h5",
+        "causal_status": "AVAILABLE_HISTORICAL_FRAME",
+        "frame_age_seconds": 0.0
+      },
+      "verdict": "PASSED"
+    },
+    {
+      "test_id": "TEST_C",
+      "name": "BIPARJOY Issuance at 23:00 UTC Rejects 23:58 UTC and Selects 20:58 UTC Frame",
+      "scenario": {
+        "storm_name": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T23:00:00Z",
+        "candidate_frames": [
+          "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+          "BIPARJOY_20230612_2358_MULTICHANNEL.h5"
+        ]
+      },
+      "expected_outcome": {
+        "active_satellite_frame_filename": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+        "rejected_future_crops_contains": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+        "frame_age_seconds": 7320.0
+      },
+      "actual_outcome": {
+        "active_satellite_frame_filename": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+        "rejected_future_crops_contains": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+        "frame_age_seconds": 7320.0
+      },
+      "verdict": "PASSED"
+    },
+    {
+      "test_id": "TEST_D",
+      "name": "Missing Satellite Frame Produces Clean Non-Hallucinatory Payload",
+      "scenario": {
+        "storm_name": "BIPARJOY",
+        "issue_time_utc": "2023-06-11T00:00:00Z"
+      },
+      "expected_outcome": {
+        "active_satellite_frame": null,
+        "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+        "epistemic_status": "UNAVAILABLE"
+      },
+      "actual_outcome": {
+        "active_satellite_frame": null,
+        "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+        "epistemic_status": "UNAVAILABLE"
+      },
+      "verdict": "PASSED"
+    },
+    {
+      "test_id": "TEST_E",
+      "name": "Strict Invariance: All Input Timestamps <= T0",
+      "scenario": {
+        "storm_name": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T18:00:00Z"
+      },
+      "expected_outcome": {
+        "max_track_input_time_le_t0": true,
+        "satellite_acquisition_time_le_t0": true
+      },
+      "actual_outcome": {
+        "max_track_input_time_le_t0": true,
+        "satellite_acquisition_time_le_t0": true
+      },
+      "verdict": "PASSED"
+    },
+    {
+      "test_id": "TEST_F",
+      "name": "Isolation of Future Verification Truth from Predictive Pipeline",
+      "scenario": {
+        "storm_name": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T18:00:00Z"
+      },
+      "expected_outcome": {
+        "prediction_points_contain_ground_truth": false,
+        "verification_block_isolated": true
+      },
+      "actual_outcome": {
+        "prediction_points_contain_ground_truth": false,
+        "verification_block_isolated": true
+      },
+      "verdict": "PASSED"
+    }
+  ],
+  "overall_summary": {
+    "total_tests": 6,
+    "passed_tests": 6,
+    "failed_tests": 0,
+    "temporal_leakage_prevented": true
+  }
+}

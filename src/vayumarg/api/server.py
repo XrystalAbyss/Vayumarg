@@ -20,9 +20,12 @@ from fastapi.staticfiles import StaticFiles
 
 from vayumarg.api.routers.forecast import router as forecast_router
 from vayumarg.api.routers.health import router as health_router
+from vayumarg.api.routers.replay import router as replay_router
 from vayumarg.api.routers.satellite import router as satellite_router
 from vayumarg.api.routers.storms import router as storms_router
+from vayumarg.api.routers.unified_v1 import router as unified_v1_router
 from vayumarg.api.routes_dataset import router as dataset_router
+from vayumarg.api.routers.datamodule import router as datamodule_router
 from vayumarg.api.routes_ml import router as ml_router
 from vayumarg.api.routes_satellite import router as satellite_v1_router
 from vayumarg.services.cyclone_service import populate_initial_registry
@@ -61,12 +64,15 @@ app.add_middleware(
 
 # Register modular subrouters
 app.include_router(dataset_router)
+app.include_router(datamodule_router)
 app.include_router(ml_router)
 app.include_router(satellite_v1_router)
 app.include_router(health_router)
 app.include_router(storms_router)
 app.include_router(forecast_router)
 app.include_router(satellite_router)
+app.include_router(replay_router)
+app.include_router(unified_v1_router)
 
 # Mount static asset directories
 if (FRONTEND_DIST / "assets").is_dir():
@@ -74,6 +80,12 @@ if (FRONTEND_DIST / "assets").is_dir():
 
 if UI_DIR.is_dir():
     app.mount("/ui", StaticFiles(directory=UI_DIR), name="ui")
+
+# Cesium asset tree (terrain heights, NaturalEarthII textures). The SPA sets
+# CESIUM_BASE_URL = "/cesium/", so without this mount every 3D screen 404s its
+# own assets and Cesium raises an unhandled "Request has failed" rejection.
+if (FRONTEND_DIST / "cesium").is_dir():
+    app.mount("/cesium", StaticFiles(directory=FRONTEND_DIST / "cesium"), name="cesium")
 
 
 @app.get("/favicon.svg")
@@ -92,15 +104,29 @@ def get_favicon_ico():
     raise HTTPException(status_code=404)
 
 
+class NoCacheHTML(FileResponse):
+    """index.html must always be revalidated.
+
+    Fingerprinted asset filenames in /assets are safe to cache indefinitely, but the
+    HTML that references them must never be served stale: after a rebuild the old
+    filenames no longer exist and a cached HTML would point the browser at deleted
+    chunks, producing a blank SPA.
+    """
+
+    def __init__(self, path: str | Path, **kwargs):
+        super().__init__(path, **kwargs)
+        self.headers["Cache-Control"] = "no-cache, must-revalidate"
+
+
 @app.get("/", response_class=FileResponse)
 def get_index():
     """Serve Vayumarg Cyclone Intelligence Studio Single-Page Application."""
     if (FRONTEND_DIST / "index.html").is_file():
-        return FileResponse(FRONTEND_DIST / "index.html")
+        return NoCacheHTML(FRONTEND_DIST / "index.html")
     index_file = UI_DIR / "index.html"
     if not index_file.is_file():
         raise HTTPException(status_code=404, detail="UI index.html not found.")
-    return FileResponse(index_file)
+    return NoCacheHTML(index_file)
 
 
 if __name__ == "__main__":

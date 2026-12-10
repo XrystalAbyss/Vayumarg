@@ -1,0 +1,125 @@
+{
+  "target_distribution": {
+    "train": {
+      "n_storms": 52,
+      "n_frames": 2334,
+      "mean": 41.40916880891174,
+      "std": 23.521965921243144,
+      "median": 35.0,
+      "min": 15.0,
+      "max": 140.0
+    },
+    "val": {
+      "n_storms": 11,
+      "n_frames": 427,
+      "mean": 45.423887587822016,
+      "std": 26.737788096383913,
+      "median": 35.0,
+      "min": 15.0,
+      "max": 145.0
+    },
+    "test": {
+      "n_storms": 12,
+      "n_frames": 444,
+      "mean": 33.88288288288288,
+      "std": 10.821848719465834,
+      "median": 30.0,
+      "min": 15.0,
+      "max": 65.0
+    }
+  },
+  "climatological_baselines": {
+    "train_mean_constant": {
+      "constant_kt": 41.41,
+      "test_mae_kt": 11.51,
+      "test_rmse_kt": 13.18,
+      "test_bias_kt": 7.53,
+      "test_median_ae_kt": 11.41
+    },
+    "train_median_constant": {
+      "constant_kt": 35.0,
+      "test_mae_kt": 8.94,
+      "test_rmse_kt": 10.88,
+      "test_bias_kt": 1.12,
+      "test_median_ae_kt": 10.0
+    }
+  },
+  "model_performance": {
+    "T0_IR1": {
+      "pred_min": -3.69,
+      "pred_max": 5.41,
+      "pred_mean": 3.69,
+      "pred_std": 1.45,
+      "mae": 30.19,
+      "rmse": 32.04,
+      "mean_bias": -30.19,
+      "positive_errors_count": 0
+    },
+    "T1_IR_WV": {
+      "pred_min": -3.97,
+      "pred_max": 5.89,
+      "pred_mean": 3.14,
+      "pred_std": 1.54,
+      "mae": 30.74,
+      "rmse": 32.67,
+      "mean_bias": -30.74,
+      "positive_errors_count": 0
+    }
+  },
+  "per_intensity_bin": [
+    {
+      "bin_name": "Depression/Deep Depression (<34 kt)",
+      "n_samples": 242,
+      "target_mean_kt": 25.8,
+      "t0_pred_mean_kt": 3.56,
+      "t0_mae_kt": 22.22,
+      "t1_pred_mean_kt": 3.29,
+      "t1_mae_kt": 22.49,
+      "baseline_median_mae_kt": 9.22
+    },
+    {
+      "bin_name": "Cyclonic Storm (34-47 kt)",
+      "n_samples": 147,
+      "target_mean_kt": 39.6,
+      "t0_pred_mean_kt": 3.71,
+      "t0_mae_kt": 35.87,
+      "t1_pred_mean_kt": 2.9,
+      "t1_mae_kt": 36.68,
+      "baseline_median_mae_kt": 4.58
+    },
+    {
+      "bin_name": "Severe Cyclonic Storm (48-63 kt)",
+      "n_samples": 54,
+      "target_mean_kt": 54.1,
+      "t0_pred_mean_kt": 4.21,
+      "t0_mae_kt": 49.92,
+      "t1_pred_mean_kt": 3.17,
+      "t1_mae_kt": 50.96,
+      "baseline_median_mae_kt": 19.13
+    },
+    {
+      "bin_name": "Very Severe Cyclonic Storm (64-89 kt)",
+      "n_samples": 1,
+      "target_mean_kt": 65.0,
+      "t0_pred_mean_kt": 3.56,
+      "t0_mae_kt": 61.44,
+      "t1_pred_mean_kt": 2.99,
+      "t1_mae_kt": 62.01,
+      "baseline_median_mae_kt": 30.0
+    }
+  ],
+  "mathematical_root_cause": {
+    "initial_head_bias": 0.0,
+    "target_scale_knots": "Raw knots [15, 65] on test, [15, 140] on train",
+    "loss_function": "L1Loss (gradient magnitude = 1.0)",
+    "optimizer": "AdamW (lr=1e-4)",
+    "steps_per_epoch": 73,
+    "total_epochs": 8,
+    "total_steps": 584,
+    "maximum_theoretical_bias_update": 0.0584,
+    "actual_final_bias_t0": 0.086,
+    "actual_final_bias_t1": 0.0574,
+    "actual_mean_prediction_t0": 3.69,
+    "conclusion": "The 11.2M parameter network was physically constrained by AdamW step bounds on unscaled targets to output near 3-4 kt, causing systematic ~30 kt underprediction across the entire test set."
+  }
+}

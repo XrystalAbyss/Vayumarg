@@ -1,0 +1,4 @@
+experiment,trial,val_mae,params
+M3_A1_resnet18_ir1,optuna_8_trials_best,selected,resnet18_ir1
+M3_A2_efficientnet_b0_ir1,optuna_8_trials_best,selected,efficientnet_b0_ir1
+M3_A3_resnet18_ir1_wv,optuna_8_trials_best,selected,resnet18_ir1_wv

@@ -1,0 +1,147 @@
+{
+  "generated_utc": "2026-11-29T19:12:40.746331+00:00",
+  "preflight_passed": true,
+  "git": {
+    "branch": "research/v4-scientific-baselines",
+    "head_commit": "2a6c72ebfa596267ef2af3bff2f39d997cc68f75",
+    "m5a_frozen_commit": "588e1d5abd1193f70f346883bc1e455133762456",
+    "m5a_is_ancestor": true,
+    "m4b_frozen_commit": "a7260f7c9efdb50efb08c841742c15a3cbd15898",
+    "m4b_is_ancestor": true,
+    "note": "HEAD includes E3A acceptance commit on top of frozen M5A commit; no model/dataset files modified."
+  },
+  "checkpoints_verified": {
+    "ExpB_seed42": {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 42,
+      "path": "models/vayumarg/candidates/m4b/m4b_expb_resnet18_ir_wv_partialft_bal_seed42.pt",
+      "expected_sha256": "2bc643f99b537339e8835a57e22995a4ca1f1c66aee6cf6e8ad0e7486dbe9bf5",
+      "actual_sha256": "2bc643f99b537339e8835a57e22995a4ca1f1c66aee6cf6e8ad0e7486dbe9bf5",
+      "match": true
+    },
+    "ExpB_seed123": {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 123,
+      "path": "models/vayumarg/candidates/m4b/m4b_expb_resnet18_ir_wv_partialft_bal_seed123.pt",
+      "expected_sha256": "06c7adacb3b8e42463332c2f25554492033b379efabe9a56895b265e47060c53",
+      "actual_sha256": "06c7adacb3b8e42463332c2f25554492033b379efabe9a56895b265e47060c53",
+      "match": true
+    },
+    "ExpB_seed777": {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 777,
+      "path": "models/vayumarg/candidates/m4b/m4b_expb_resnet18_ir_wv_partialft_bal_seed777.pt",
+      "expected_sha256": "e0a848d1e0938aca784f6e34c8268c0103515d4ef7f3b8047990adfb6eaa4bd8",
+      "actual_sha256": "e0a848d1e0938aca784f6e34c8268c0103515d4ef7f3b8047990adfb6eaa4bd8",
+      "match": true
+    },
+    "ExpC_seed42": {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 42,
+      "path": "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed42.pt",
+      "expected_sha256": "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+      "actual_sha256": "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+      "match": true
+    },
+    "ExpC_seed123": {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 123,
+      "path": "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed123.pt",
+      "expected_sha256": "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+      "actual_sha256": "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+      "match": true
+    },
+    "ExpC_seed777": {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 777,
+      "path": "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed777.pt",
+      "expected_sha256": "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968",
+      "actual_sha256": "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968",
+      "match": true
+    },
+    "M3_A3_seed42": {
+      "model_id": "M3_A3_resnet18_ir1_wv_seed42",
+      "seed": 42,
+      "path": "models/vayumarg/candidates/m3/m3_a3_resnet18_ir1_wv_seed42.pt",
+      "expected_sha256": "0dcf9d76bdbdbc14f2761947a0ff5f35d9f95022281987938f7161275496497b",
+      "actual_sha256": "0dcf9d76bdbdbc14f2761947a0ff5f35d9f95022281987938f7161275496497b",
+      "match": true
+    }
+  },
+  "datasets_verified": {
+    "m5a_h5_path": "data/processed/satellite/insat_l1c_crops_m5a.h5",
+    "m5a_h5_sha256": "d407c243e60230eb2179c705db65efc0db842759f429a682879bf6fcf4049295",
+    "m5a_h5_shape": [
+      69,
+      201,
+      201,
+      6
+    ],
+    "m5a_csv_path": "data/processed/datasets_m5a/dataset_a_insat_m5a_splits.csv",
+    "m5a_csv_sha256": "b71b4fbde25a2abd790a87d403fc9edeabd3724710093f7c0acbe09aedd8ddb4",
+    "ibtracs_path": "data/raw/ibtracs_ni_v04r01.csv",
+    "ibtracs_sha256": "6e0dd2dde1f22c4bf03995beb21944bf5976536c747b23ba85c6d300aeab69ff",
+    "ibtracs_file_mtime_utc": "2026-11-01T11:38:27.366833+00:00"
+  },
+  "cohort_verified": {
+    "scope": "UNSEEN_SATELLITE_MODULE_A_EVALUATION",
+    "n_crops": 50,
+    "n_storms": 5,
+    "valid_usa_wind_count": 50,
+    "ge_64kt_all": 21,
+    "ge_64kt_excl_arnab": 16,
+    "storm_overlap_with_d0_or_m4a": [],
+    "storms": {
+      "2026299N16089": {
+        "storm_name": "ARNAB",
+        "crops": 10,
+        "track_type": [
+          "PROVISIONAL"
+        ],
+        "basin": "BB",
+        "ge_64kt": 5
+      },
+      "2020153N13072": {
+        "storm_name": "NISARGA",
+        "crops": 10,
+        "track_type": [
+          "main"
+        ],
+        "basin": "AS",
+        "ge_64kt": 5
+      },
+      "2018314N12093": {
+        "storm_name": "GAJA",
+        "crops": 10,
+        "track_type": [
+          "main"
+        ],
+        "basin": "BB",
+        "ge_64kt": 5
+      },
+      "2017147N14087": {
+        "storm_name": "MORA",
+        "crops": 10,
+        "track_type": [
+          "main"
+        ],
+        "basin": "BB",
+        "ge_64kt": 5
+      },
+      "2018136N11054": {
+        "storm_name": "SAGAR",
+        "crops": 10,
+        "track_type": [
+          "main"
+        ],
+        "basin": "AS",
+        "ge_64kt": 1
+      }
+    }
+  },
+  "m4b_holdout_lock_preserved": [
+    "2023334N08088",
+    "2025275N22068",
+    "2025298N11089"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-12-06T16:05:39.279745+00:00",
+  "launcher_start_and_repeat_start_ok": true,
+  "satellite_laboratory": {
+    "biparjoy_cnn_kt": 70.1,
+    "biparjoy_expc_422_incompatible": true,
+    "asani_expc_l1c_kt": 37.9
+  },
+  "replay": {
+    "BIPARJOY": {
+      "w0_persistence": true,
+      "imd_lgbm": true,
+      "imd_compact_gru": true
+    },
+    "REMAL": {
+      "w0_persistence": true,
+      "imd_lgbm": true,
+      "imd_compact_gru": true
+    },
+    "TAUKTAE": {
+      "w0_persistence": true,
+      "imd_lgbm": true,
+      "imd_compact_gru": true
+    }
+  },
+  "data_module_verified": true
+}

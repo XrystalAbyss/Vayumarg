@@ -1,0 +1,276 @@
+{
+  "git_head": "0c11d8d",
+  "branch": "feat/v3-p15d-a-insat-acquisition",
+  "sha256": {
+    "total_verified": 172,
+    "total_problems": 0,
+    "malformed_in_json_ledgers": 0,
+    "markdown_inline_digests": 112,
+    "markdown_malformed": [],
+    "flagged_files": {
+      "3RIMG_23NOV2020_0215_L1C_SGP_V01R00.h5": {
+        "stored": "129d1e1c4e77f8f14f7c8715c83543e337a29e73d49b518b31dd92f6365c2aef",
+        "valid_hex": true,
+        "size": 84675191
+      },
+      "3RIMG_23OCT2023_1707_L1C_SGP_V01R00.h5": {
+        "stored": "af5bd0939f626bc0d52466d58ff52f2766a1799e44963419f5baaf2f5d4fdedf",
+        "valid_hex": true,
+        "size": 43257791
+      },
+      "3RIMG_08DEC2022_0054_L1C_SGP_V01R00.h5": {
+        "stored": "00ccfb0b2221b8b2275f5779cd41ff8e2ea4be4a281638b1872f8519aa12534a",
+        "valid_hex": true,
+        "size": 46771833
+      },
+      "3RIMG_17NOV2023_0015_L1C_SGP_V01R00.h5": {
+        "stored": "5ae95765ba402eaaa2486078f86d06894e3691bb3d2a1ba56a3cbcc75fde8143",
+        "valid_hex": true,
+        "size": 88787239
+      },
+      "3RIMG_17NOV2023_0545_L1C_SGP_V01R00.h5": {
+        "stored": "58a954739fd70f074bf210dbf16a11223a246ae752eb3887fd4142e416629f1c",
+        "valid_hex": true,
+        "size": 102957688
+      },
+      "3RIMG_19MAY2021_0845_L1C_SGP_V01R00.h5": {
+        "stored": "b9f709b7a371b3259cd335c16044e785e831ccf66947e821b211de8d5c4d1655",
+        "valid_hex": true,
+        "size": 103665264
+      }
+    },
+    "identifier_mismatches": []
+  },
+  "imd_categories": {
+    "Low Pressure Area": "LPA",
+    "Depression": "D",
+    "Deep Depression": "DD",
+    "Cyclonic Storm": "CS",
+    "Severe Cyclonic Storm": "SCS",
+    "Very Severe Cyclonic Storm": "VSCS",
+    "Extremely Severe Cyclonic Storm": "ESCS",
+    "Super Cyclonic Storm": "SUCS"
+  },
+  "populations": {
+    "raw": 172,
+    "qualified": 166,
+    "partial": 6,
+    "cyclones": 11,
+    "raw_tiers": {
+      "Depression": 40,
+      "Deep Depression": 35,
+      "Cyclonic Storm": 37,
+      "Severe Cyclonic Storm": 18,
+      "Very Severe Cyclonic Storm": 25,
+      "Super Cyclonic Storm": 15,
+      "Extremely Severe Cyclonic Storm": 2
+    }
+  },
+  "partition": {
+    "candidate_train": {
+      "storms": [
+        "HAMOON",
+        "MIDHILI",
+        "FENGAL"
+      ],
+      "storm_peaks_kt": {
+        "HAMOON": 65.0,
+        "MIDHILI": 50.0,
+        "FENGAL": 45.0
+      },
+      "observations": 42,
+      "valid_four_channel": 40,
+      "partial_channel": 2,
+      "wind_min_kt": 20.0,
+      "wind_max_kt": 65.0,
+      "wind_median_kt": 30.0,
+      "obs_ge_48kt_severe_cs": 3,
+      "obs_ge_64kt_very_severe_cs": 1,
+      "obs_ge_90kt_extremely_severe_cs": 0,
+      "obs_ge_120kt_super_cs": 0,
+      "storms_ge_48kt": [
+        "HAMOON"
+      ],
+      "storms_ge_64kt": [
+        "HAMOON"
+      ],
+      "storms_ge_90kt": [],
+      "storms_ge_120kt": [],
+      "storms_by_peak_category": {
+        "Very Severe Cyclonic Storm": 1,
+        "Severe Cyclonic Storm": 1,
+        "Cyclonic Storm": 1
+      },
+      "label_offset_bins": {
+        "30-90min": 20,
+        "0-30min": 12,
+        "90-180min": 10
+      },
+      "daytime": 22,
+      "nighttime": 20,
+      "basins": {
+        "BOB": 42
+      }
+    },
+    "candidate_val": {
+      "storms": [
+        "NIVAR",
+        "MANDOUS"
+      ],
+      "storm_peaks_kt": {
+        "NIVAR": 65.0,
+        "MANDOUS": 50.0
+      },
+      "observations": 28,
+      "valid_four_channel": 27,
+      "partial_channel": 1,
+      "wind_min_kt": 20.0,
+      "wind_max_kt": 65.0,
+      "wind_median_kt": 35.0,
+      "obs_ge_48kt_severe_cs": 7,
+      "obs_ge_64kt_very_severe_cs": 2,
+      "obs_ge_90kt_extremely_severe_cs": 0,
+      "obs_ge_120kt_super_cs": 0,
+      "storms_ge_48kt": [
+        "MANDOUS",
+        "NIVAR"
+      ],
+      "storms_ge_64kt": [
+        "NIVAR"
+      ],
+      "storms_ge_90kt": [],
+      "storms_ge_120kt": [],
+      "storms_by_peak_category": {
+        "Very Severe Cyclonic Storm": 1,
+        "Severe Cyclonic Storm": 1
+      },
+      "label_offset_bins": {
+        "0-30min": 10,
+        "30-90min": 13,
+        "90-180min": 5
+      },
+      "daytime": 14,
+      "nighttime": 14,
+      "basins": {
+        "BOB": 28
+      }
+    },
+    "candidate_test": {
+      "storms": [
+        "TAUKTAE",
+        "GATI",
+        "DANA",
+        "OCKHI",
+        "TITLI",
+        "KYARR"
+      ],
+      "storm_peaks_kt": {
+        "TAUKTAE": 100.0,
+        "GATI": 75.0,
+        "DANA": 60.0,
+        "OCKHI": 85.0,
+        "TITLI": 80.0,
+        "KYARR": 130.0
+      },
+      "observations": 102,
+      "valid_four_channel": 99,
+      "partial_channel": 3,
+      "wind_min_kt": 20.0,
+      "wind_max_kt": 130.0,
+      "wind_median_kt": 45.0,
+      "obs_ge_48kt_severe_cs": 50,
+      "obs_ge_64kt_very_severe_cs": 39,
+      "obs_ge_90kt_extremely_severe_cs": 17,
+      "obs_ge_120kt_super_cs": 15,
+      "storms_ge_48kt": [
+        "DANA",
+        "GATI",
+        "KYARR",
+        "OCKHI",
+        "TAUKTAE",
+        "TITLI"
+      ],
+      "storms_ge_64kt": [
+        "GATI",
+        "KYARR",
+        "OCKHI",
+        "TAUKTAE",
+        "TITLI"
+      ],
+      "storms_ge_90kt": [
+        "KYARR",
+        "TAUKTAE"
+      ],
+      "storms_ge_120kt": [
+        "KYARR"
+      ],
+      "storms_by_peak_category": {
+        "Extremely Severe Cyclonic Storm": 1,
+        "Very Severe Cyclonic Storm": 3,
+        "Severe Cyclonic Storm": 1,
+        "Super Cyclonic Storm": 1
+      },
+      "label_offset_bins": {
+        "0-30min": 14,
+        "30-90min": 21,
+        "90-180min": 7
+      },
+      "daytime": 20,
+      "nighttime": 22,
+      "basins": {
+        "AS": 48,
+        "BOB": 54
+      }
+    },
+    "development_only": {
+      "storms": [
+        "FANI",
+        "AMPHAN",
+        "BIPARJOY",
+        "REMAL"
+      ],
+      "storm_peaks_kt": {
+        "FANI": null,
+        "AMPHAN": null,
+        "BIPARJOY": null,
+        "REMAL": null
+      },
+      "observations": 0,
+      "valid_four_channel": 0,
+      "partial_channel": 0,
+      "wind_min_kt": null,
+      "wind_max_kt": null,
+      "wind_median_kt": null,
+      "obs_ge_48kt_severe_cs": 0,
+      "obs_ge_64kt_very_severe_cs": 0,
+      "obs_ge_90kt_extremely_severe_cs": 0,
+      "obs_ge_120kt_super_cs": 0,
+      "storms_ge_48kt": [],
+      "storms_ge_64kt": [],
+      "storms_ge_90kt": [],
+      "storms_ge_120kt": [],
+      "storms_by_peak_category": {},
+      "label_offset_bins": {},
+      "daytime": 0,
+      "nighttime": 0,
+      "basins": {}
+    }
+  },
+  "labels": {
+    "total": 112,
+    "direct": 112,
+    "interpolated": 0,
+    "offset_bins": {
+      "0-30min": 36,
+      "30-90min": 54,
+      "90-180min": 22
+    }
+  },
+  "tests": {
+    "milestone_passed": 88,
+    "wider_passed": 217,
+    "wider_failed": 37,
+    "wider_skipped": 16,
+    "collection_errors": 15
+  }
+}

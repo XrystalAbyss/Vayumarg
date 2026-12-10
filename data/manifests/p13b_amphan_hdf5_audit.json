@@ -1,0 +1,386 @@
+[
+  {
+    "gid": "8352670",
+    "role": "INPUT_T1_MINUS_6H",
+    "filename": "3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+    "is_anchor": false,
+    "file_size_bytes": 290904381,
+    "sha256": "f4d3b197d6d2eedf4c8b4f4a56aae940bade7e1142ae177dba3a792578222b02",
+    "channels": {
+      "IMG_VIS": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_SWIR": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_MIR": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR1": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR2": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_WV": {
+        "shape": [
+          1,
+          1408,
+          1402
+        ],
+        "dtype": "uint16"
+      }
+    },
+    "luts": {
+      "IMG_TIR1_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.85948181152344,
+        "max_kelvin": 340.0597229003906,
+        "monotonic": true
+      },
+      "IMG_TIR2_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.92617797851562,
+        "max_kelvin": 340.0687255859375,
+        "monotonic": true
+      },
+      "IMG_WV_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.68826293945312,
+        "max_kelvin": 322.72149658203125,
+        "monotonic": true
+      },
+      "IMG_MIR_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.69302368164062,
+        "max_kelvin": 339.7874755859375,
+        "monotonic": true
+      }
+    },
+    "global_attributes": {
+      "Satellite_Name": "INSAT-3DR",
+      "Sensor_Name": "IMAGER"
+    }
+  },
+  {
+    "gid": "8353049",
+    "role": "INPUT_T2_MINUS_3H",
+    "filename": "3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+    "is_anchor": false,
+    "file_size_bytes": 295396209,
+    "sha256": "d2b9166642b9a0d12fea3b859632a57f187ab3419fe2fe2832aa59f6de44883e",
+    "channels": {
+      "IMG_VIS": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_SWIR": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_MIR": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR1": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR2": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_WV": {
+        "shape": [
+          1,
+          1408,
+          1402
+        ],
+        "dtype": "uint16"
+      }
+    },
+    "luts": {
+      "IMG_TIR1_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.85948181152344,
+        "max_kelvin": 340.0597229003906,
+        "monotonic": true
+      },
+      "IMG_TIR2_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.92617797851562,
+        "max_kelvin": 340.0687255859375,
+        "monotonic": true
+      },
+      "IMG_WV_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.68826293945312,
+        "max_kelvin": 325.43634033203125,
+        "monotonic": true
+      },
+      "IMG_MIR_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.69302368164062,
+        "max_kelvin": 339.7874755859375,
+        "monotonic": true
+      }
+    },
+    "global_attributes": {
+      "Satellite_Name": "INSAT-3DR",
+      "Sensor_Name": "IMAGER"
+    }
+  },
+  {
+    "gid": "8353650",
+    "role": "INPUT_T3_T0",
+    "filename": "3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+    "is_anchor": true,
+    "file_size_bytes": 302500294,
+    "sha256": "032cde43fbd6741fd85e86e118144f63137c60f7ce023555cdf04ac38a3f0abb",
+    "channels": {
+      "IMG_VIS": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_SWIR": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_MIR": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR1": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR2": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_WV": {
+        "shape": [
+          1,
+          1408,
+          1402
+        ],
+        "dtype": "uint16"
+      }
+    },
+    "luts": {
+      "IMG_TIR1_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.85948181152344,
+        "max_kelvin": 340.0597229003906,
+        "monotonic": true
+      },
+      "IMG_TIR2_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.92617797851562,
+        "max_kelvin": 340.0687255859375,
+        "monotonic": true
+      },
+      "IMG_WV_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.68826293945312,
+        "max_kelvin": 323.970947265625,
+        "monotonic": true
+      },
+      "IMG_MIR_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.69302368164062,
+        "max_kelvin": 339.7874755859375,
+        "monotonic": true
+      }
+    },
+    "global_attributes": {
+      "Satellite_Name": "INSAT-3DR",
+      "Sensor_Name": "IMAGER"
+    }
+  },
+  {
+    "gid": "8354282",
+    "role": "TARGET_T4_PLUS_3H",
+    "filename": "3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+    "is_anchor": false,
+    "file_size_bytes": 307619443,
+    "sha256": "c415d2958fdf63f56bbffcc9f6ee50643fc84f629e9b5c95936b56005efe2283",
+    "channels": {
+      "IMG_VIS": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_SWIR": {
+        "shape": [
+          1,
+          11264,
+          11220
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_MIR": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR1": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_TIR2": {
+        "shape": [
+          1,
+          2816,
+          2805
+        ],
+        "dtype": "uint16"
+      },
+      "IMG_WV": {
+        "shape": [
+          1,
+          1408,
+          1402
+        ],
+        "dtype": "uint16"
+      }
+    },
+    "luts": {
+      "IMG_TIR1_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.85948181152344,
+        "max_kelvin": 340.0597229003906,
+        "monotonic": true
+      },
+      "IMG_TIR2_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.92617797851562,
+        "max_kelvin": 340.0687255859375,
+        "monotonic": true
+      },
+      "IMG_WV_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.68826293945312,
+        "max_kelvin": 322.4209899902344,
+        "monotonic": true
+      },
+      "IMG_MIR_TEMP": {
+        "shape": [
+          1024
+        ],
+        "min_kelvin": 179.69302368164062,
+        "max_kelvin": 339.7874755859375,
+        "monotonic": true
+      }
+    },
+    "global_attributes": {
+      "Satellite_Name": "INSAT-3DR",
+      "Sensor_Name": "IMAGER"
+    }
+  }
+]

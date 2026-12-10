@@ -1,0 +1,42 @@
+====================================================================================================
+VAYUMARG 3.0 - P1.5A GATE 0: MACHINE-GENERATED CHECKPOINT PROVENANCE
+Scope: 34 verified checkpoint records
+====================================================================================================
+[VERIFIED_VALID] satellite_cnn_best.pt | Size: 135,432,053 bytes | SHA256: 2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865 | Experiment: PRODUCTION_NASA_CNN | Fold: None
+[VERIFIED_VALID] satellite_convlstm_best.pt | Size: 4,353,804 bytes | SHA256: 007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d | Experiment: PRODUCTION_CONVLSTM | Fold: None
+[VERIFIED_VALID] satellite_cnn_candidate_t0_corrected.pt | Size: 135,908,198 bytes | SHA256: 710062d9030880bf972e4f8f977024844c104168b2934f3957c754a352397df3 | Experiment: B0_corrected | Fold: None
+[VERIFIED_VALID] satellite_cnn_candidate_t1_corrected.pt | Size: 136,059,024 bytes | SHA256: e4f129cdacca1a204de7d4b81576e22ae6492978a8bb12a31a88f6a113b2d6b7 | Experiment: B0_corrected | Fold: None
+[VERIFIED_VALID] p14f_t0_fold0.pt | Size: 45,338,082 bytes | SHA256: f79697d04c2709059955b61b716fad9cb0792acd0666225cb62dd5d2a0b5251d | Experiment: B0_P1_4F_5fold | Fold: 0
+[VERIFIED_VALID] p14f_t1_fold0.pt | Size: 45,389,266 bytes | SHA256: 5801ece432f2abc8534d4dc832ce62b02f3ec909973fa38bcc40b1fea54de567 | Experiment: B0_P1_4F_5fold | Fold: 0
+[VERIFIED_VALID] p14f_t0_fold1.pt | Size: 45,338,082 bytes | SHA256: 581992bdd1b4b8b0a01a30e9e15f72c39b59716f459883f4f07929d33a86dbc1 | Experiment: B0_P1_4F_5fold | Fold: 1
+[VERIFIED_VALID] p14f_t1_fold1.pt | Size: 45,389,266 bytes | SHA256: 6fe57b7d767385905c9754418a4d106d8f284449773f438196d1404b58398457 | Experiment: B0_P1_4F_5fold | Fold: 1
+[VERIFIED_VALID] p14f_t0_fold2.pt | Size: 45,338,082 bytes | SHA256: f56dc64045c091fdf4644046cbf21cdd3c93a70bad07305717f4328b9a1e5b70 | Experiment: B0_P1_4F_5fold | Fold: 2
+[VERIFIED_VALID] p14f_t1_fold2.pt | Size: 45,389,266 bytes | SHA256: c68ee73f6027394d2aba743b451b967b3605a27057830236eb49e9b51e813527 | Experiment: B0_P1_4F_5fold | Fold: 2
+[VERIFIED_VALID] p14f_t0_fold3.pt | Size: 45,338,082 bytes | SHA256: 04673157d515e8dbfc45ef86ee72da04875f67e3480f6932374537c00d139af7 | Experiment: B0_P1_4F_5fold | Fold: 3
+[VERIFIED_VALID] p14f_t1_fold3.pt | Size: 45,389,266 bytes | SHA256: 369a61311b0e5f7694cc0d2e690403d63f3d8921d7c4aee738d52ae2564e24e1 | Experiment: B0_P1_4F_5fold | Fold: 3
+[VERIFIED_VALID] p14f_t0_fold4.pt | Size: 45,338,082 bytes | SHA256: 49226bda5d6e6faf3d19cbb4fe9e921986dfb98e86c295df456395c9707cbbb7 | Experiment: B0_P1_4F_5fold | Fold: 4
+[VERIFIED_VALID] p14f_t1_fold4.pt | Size: 45,389,266 bytes | SHA256: aa29791b0f12484f5f324fcad85c10747c03832c34763c1d5a3e2804569c2a7d | Experiment: B0_P1_4F_5fold | Fold: 4
+[VERIFIED_VALID] p15a_b1_t0_fold0.pt | Size: 45,338,608 bytes | SHA256: 1b161847f3577b6eebbae766fd458200937055eda508b88ce75dcdc8a4622594 | Experiment: B1_P1_5A_5fold | Fold: 0
+[VERIFIED_VALID] p15a_b1_t1_fold0.pt | Size: 45,389,828 bytes | SHA256: 93b611114a900664973f89285fb23fcb2f2305eadf54f50a9d6be472f2ac8534 | Experiment: B1_P1_5A_5fold | Fold: 0
+[VERIFIED_VALID] p15a_b1_t0_fold1.pt | Size: 45,338,608 bytes | SHA256: 0310b54e1ab6a93c6d41feb9b78d4f2cc26096903df50970a7d3d4757f52401c | Experiment: B1_P1_5A_5fold | Fold: 1
+[VERIFIED_VALID] p15a_b1_t1_fold1.pt | Size: 45,389,828 bytes | SHA256: 04a85b4a16b206e3829c4e4254a239f8bbf72771b5d6b384c4eac487f0239515 | Experiment: B1_P1_5A_5fold | Fold: 1
+[VERIFIED_VALID] p15a_b1_t0_fold2.pt | Size: 45,338,608 bytes | SHA256: 59787bba31fab84419dc405887376c1ad09cf8fdf08f33f72e70c7b14a9bb3d7 | Experiment: B1_P1_5A_5fold | Fold: 2
+[VERIFIED_VALID] p15a_b1_t1_fold2.pt | Size: 45,389,828 bytes | SHA256: 50fffd21203ca9bd8d7dc24840a15375186abe168d116a4a26a937ad082e95ed | Experiment: B1_P1_5A_5fold | Fold: 2
+[VERIFIED_VALID] p15a_b1_t0_fold3.pt | Size: 45,338,608 bytes | SHA256: 22a0c0eb51043d36b85d60fb89399b8be6e79f2c56c0e17f007adc9b7854ec32 | Experiment: B1_P1_5A_5fold | Fold: 3
+[VERIFIED_VALID] p15a_b1_t1_fold3.pt | Size: 45,389,828 bytes | SHA256: e08d3ab6239adb418ba57d9c84fa703ea66a292b5dbaa4123116eb421c0d1cf9 | Experiment: B1_P1_5A_5fold | Fold: 3
+[VERIFIED_VALID] p15a_b1_t0_fold4.pt | Size: 45,338,608 bytes | SHA256: 84f4c4c8b5e7aed5f4eb6052596bc412f5e0b62b33f6b4f1b480e2ccb71a8dc6 | Experiment: B1_P1_5A_5fold | Fold: 4
+[VERIFIED_VALID] p15a_b1_t1_fold4.pt | Size: 45,389,828 bytes | SHA256: 70526f9bd60a40fccc1819f23ca6f38d60da88c52ceda8151b690eb2ba8a0400 | Experiment: B1_P1_5A_5fold | Fold: 4
+[VERIFIED_VALID] p15a_b2_t0_fold0.pt | Size: 45,338,608 bytes | SHA256: 1505c5e0a3cf23e3ae52cdf5683d8e255911fcd22ff2eaae74fa84feccddf2c9 | Experiment: B2_P1_5A_5fold | Fold: 0
+[VERIFIED_VALID] p15a_b2_t1_fold0.pt | Size: 45,389,828 bytes | SHA256: 99e54f8b7ceba6ab3f25b8bd0b82598184c9d8345472e4ee0938cfece562ae14 | Experiment: B2_P1_5A_5fold | Fold: 0
+[VERIFIED_VALID] p15a_b2_t0_fold1.pt | Size: 45,338,608 bytes | SHA256: a08ae1400c5dd4e2db0256d52b6d43a0e025c77c1579b5dfaeb8094b9b626c7f | Experiment: B2_P1_5A_5fold | Fold: 1
+[VERIFIED_VALID] p15a_b2_t1_fold1.pt | Size: 45,389,828 bytes | SHA256: 222a6195eb861816e12930148991b6cde46b8c4e8ce18494e6605ad04865f131 | Experiment: B2_P1_5A_5fold | Fold: 1
+[VERIFIED_VALID] p15a_b2_t0_fold2.pt | Size: 45,338,608 bytes | SHA256: c204eecd9eac2e107f788ac139bb1060bdf7fd5e09ffbcc7d9e5671da309d137 | Experiment: B2_P1_5A_5fold | Fold: 2
+[VERIFIED_VALID] p15a_b2_t1_fold2.pt | Size: 45,389,828 bytes | SHA256: 6e682927ca8c4cef27a811c00bff475d045b5bfbfe3932ee3e790b3bba3f16b2 | Experiment: B2_P1_5A_5fold | Fold: 2
+[VERIFIED_VALID] p15a_b2_t0_fold3.pt | Size: 45,338,608 bytes | SHA256: 393a1d46e0fd240825208a545bbb740dde1a4e29e5316b5c70c49c539b145e6c | Experiment: B2_P1_5A_5fold | Fold: 3
+[VERIFIED_VALID] p15a_b2_t1_fold3.pt | Size: 45,389,828 bytes | SHA256: d2a5d86f843194b75792e7473b7519deee4a00c624c5ba5c4455f705f75ee911 | Experiment: B2_P1_5A_5fold | Fold: 3
+[VERIFIED_VALID] p15a_b2_t0_fold4.pt | Size: 45,338,608 bytes | SHA256: 3cfe993b87159833aae8cf4286060c90c83d94f39d8e58ea9b4d4a9ee674d924 | Experiment: B2_P1_5A_5fold | Fold: 4
+[VERIFIED_VALID] p15a_b2_t1_fold4.pt | Size: 45,389,828 bytes | SHA256: 57ffee6ea4a9678c682bd9454e96fe2889a63f500457900c03823ba070701bca | Experiment: B2_P1_5A_5fold | Fold: 4
+
+====================================================================================================
+34 checkpoint records verified with strict lowercase 64-hex SHA-256 (hashlib == PowerShell).
+====================================================================================================

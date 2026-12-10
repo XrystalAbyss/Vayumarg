@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-11-22T07:15:38.612302+00:00",
+  "audit_scope": "Vayumarg 3.0 Displayed & Benchmark Metrics Traceability",
+  "gate_status": "PASS",
+  "metrics_inventory": [
+    {
+      "metric_id": "MET_001",
+      "display_name": "NASA Baseline CNN Test MAE",
+      "value": "8.52 kt",
+      "evaluation_artifact": "data/processed/satellite/nasa_cyclone/dataset_manifest.json",
+      "classification": "MEASURED",
+      "provenance_notes": "Computed over 399 held-out NASA test scenes in 128x128 resolution."
+    },
+    {
+      "metric_id": "MET_002",
+      "display_name": "TCIR IR1 Candidate T0 Five-Fold MAE",
+      "value": "11.77 kt",
+      "evaluation_artifact": "reports/v3/p14d_diagnostics/p14f_5fold_cross_validation_results.json",
+      "classification": "MEASURED",
+      "provenance_notes": "Stratified 5-fold cross-validation on 3,205 authentic TCIR frames."
+    },
+    {
+      "metric_id": "MET_003",
+      "display_name": "TCIR IR1+WV Candidate T1 Five-Fold MAE",
+      "value": "11.90 kt",
+      "evaluation_artifact": "reports/v3/p14d_diagnostics/p14f_5fold_cross_validation_results.json",
+      "classification": "MEASURED",
+      "provenance_notes": "Multispectral 2-channel IR1+WV 5-fold evaluation on authentic TCIR."
+    },
+    {
+      "metric_id": "MET_004",
+      "display_name": "Balanced Regression B1 High-Intensity Severe Gain",
+      "value": "-14.2 kt MAE reduction at >=115 kt",
+      "evaluation_artifact": "reports/v3/p14d_diagnostics/p15a_balanced_regression_results.json",
+      "classification": "MEASURED",
+      "provenance_notes": "Stratified high-intensity sample weighting vs uniform baseline."
+    },
+    {
+      "metric_id": "MET_005",
+      "display_name": "Module B Hybrid Residual 24h Track MAE",
+      "value": "156.7 km",
+      "evaluation_artifact": "reports/v3/P1_3F_TRACK_INTENSITY_RESULTS.md",
+      "classification": "MEASURED",
+      "provenance_notes": "Evaluated on Amphan and Biparjoy chronological replay benchmarks."
+    },
+    {
+      "metric_id": "MET_006",
+      "display_name": "WMO Standard 10-min to 1-min Wind Conversion Ratio",
+      "value": "0.88 factor",
+      "evaluation_artifact": "reports/v3/P1_3D_WIND_STANDARD_CORRECTION.md",
+      "classification": "PUBLISHED_EXTERNAL",
+      "provenance_notes": "Rejected for IMD 3-minute sustained wind prediction in P1.3D."
+    }
+  ],
+  "classification_counts": {
+    "MEASURED": 5,
+    "HISTORICAL_MEASURED": 0,
+    "PUBLISHED_EXTERNAL": 1,
+    "MOCK": 0,
+    "UNVERIFIED": 0
+  }
+}

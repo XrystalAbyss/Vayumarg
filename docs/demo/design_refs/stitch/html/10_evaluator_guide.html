@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-secondary-container":"#006f7b","on-error":"#ffffff","on-error-container":"#93000a","on-secondary-fixed":"#001f24","primary-fixed":"#d3e4ff","surface-dim":"#cbdbf5","error-container":"#ffdad6","surface-container-highest":"#d3e4fe","tertiary":"#00162e","surface":"#f8f9ff","error":"#ba1a1a","on-tertiary-fixed-variant":"#0a487e","on-background":"#0b1c30","background":"#f8f9ff","inverse-primary":"#b2c8e9","surface-bright":"#f8f9ff","surface-container-high":"#dce9ff","surface-container":"#e5eeff","on-tertiary":"#ffffff","on-tertiary-container":"#6594ce","primary-container":"#142b45","on-primary-fixed-variant":"#334863","on-surface-variant":"#43474d","secondary-fixed":"#95f1ff","inverse-surface":"#213145","on-primary-container":"#7d93b2","tertiary-container":"#002b50","on-secondary-fixed-variant":"#004f57","on-primary":"#ffffff","secondary-container":"#95f1ff","inverse-on-surface":"#eaf1ff","surface-variant":"#d3e4fe","primary":"#00162e","on-primary-fixed":"#031c36","on-secondary":"#ffffff","secondary-fixed-dim":"#79d4e2","surface-container-low":"#eff4ff","surface-tint":"#4a607c","outline-variant":"#c4c6ce","on-surface":"#0b1c30","tertiary-fixed":"#d3e4ff","primary-fixed-dim":"#b2c8e9","surface-container-lowest":"#ffffff","secondary":"#006874","tertiary-fixed-dim":"#a1c9ff","on-tertiary-fixed":"#001c38","outline":"#74777e"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","gutter":"1rem","space-xl":"2rem","gutter-compact":"0.5rem","margin-mobile":"1rem","space-sm":"0.5rem","space-xs":"0.25rem","margin":"1.5rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"label-sm":["JetBrains Mono"],"data-display":["JetBrains Mono"],"headline-lg":["Inter"],"data-metric":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"data-code":["JetBrains Mono"]},"fontSize":{"label-md":["13px",{"lineHeight":"16px","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"data-display":["22px",{"lineHeight":"28px","letterSpacing":"-0.02em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"data-metric":["14px",{"lineHeight":"18px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-code":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">VAYUMARG <span class="text-secondary font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high">V3.0</span></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider hidden xl:inline">Atmospheric &amp; Marine Intelligence Laboratory</span></div></div><nav class="hidden lg:flex items-center gap-1 xl:gap-2 px-space-xs" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="atlas" href="#">Atlas</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="ocean-atlas-3d" href="#">Ocean Atlas 3D</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="trajectory-studio" href="#">Trajectory Studio</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="satellite-laboratory" href="#">Satellite Laboratory</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="model-observatory" href="#">Model Observatory</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="cyclone-explorer" href="#">Cyclone Explorer</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="scientific-evidence" href="#">Scientific Evidence</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="overview" href="#">Data Module</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="flex items-center gap-2 px-2.5 py-1 rounded bg-surface-container-low"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">CLUSTER-04 ONLINE</span></div><div class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-low"><span class="material-symbols-outlined text-[15px] text-secondary">speed</span><span class="font-label-sm text-label-sm text-on-surface-variant">RTT</span><span class="font-label-sm text-label-sm text-primary font-medium">14ms</span></div><button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[18px]">help</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-[220px] bg-surface-container-lowest z-40 flex flex-col justify-between p-space-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-sm"><div class="px-space-xs py-space-xs flex items-center justify-between"><span class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">DATA WORKBENCH</span><span class="font-label-sm text-label-sm text-on-surface-variant px-1.5 py-0.5 rounded bg-surface-container-high">v3.2</span></div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span><span>Overview</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dataset-library" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span>Dataset Library</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="models-and-training" href="#"><span class="material-symbols-outlined text-[18px]">model_training</span><span>Models &amp; Training</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="data-explorer" href="#"><span class="material-symbols-outlined text-[18px]">explore</span><span>Data Explorer</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="image-gallery-lab" href="#"><span class="material-symbols-outlined text-[18px]">photo_library</span><span>Image Gallery / Lab</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="eda" href="#"><span class="material-symbols-outlined text-[18px]">insights</span><span>EDA</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="processing-pipeline" href="#"><span class="material-symbols-outlined text-[18px]">account_tree</span><span>Processing Pipeline</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="splits-and-readiness" href="#"><span class="material-symbols-outlined text-[18px]">flaky</span><span>Splits &amp; Readiness</span></a><a aria-current="page" class="flex items-center gap-2.5 px-space-xs py-1.5 transition-colors bg-primary-container text-on-primary font-medium rounded-lg" data-path="evaluator-qa" href="#"><span class="material-symbols-outlined text-[18px]">fact_check</span><span>Evaluator Q&amp;A</span></a></nav></div><div class="rounded-lg bg-surface-container-low p-space-xs flex flex-col gap-1.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant">NODE</span><span class="font-label-sm text-label-sm text-secondary font-medium">SYNCED</span></div><div class="font-data-code text-data-code text-on-surface truncate">ap-south-1a NCAR-ERA5</div><div class="flex justify-between items-center"><span class="font-label-sm text-label-sm text-on-surface-variant">Sync Tier-1</span><span class="font-data-code text-data-code text-primary font-medium">99.4%</span></div><div class="flex justify-between items-center"><span class="font-label-sm text-label-sm text-on-surface-variant">Ingest</span><span class="font-data-code text-data-code text-primary font-medium">4.2 Gbps</span></div></div></aside><div class="pl-[220px] flex-1 flex flex-col"><main class="w-full pt-16 flex-1 bg-surface px-space-lg py-space-md"><div class="flex flex-col w-full gap-space-lg">
+<!-- Top Command & Header Strip -->
+<section class="flex flex-col gap-space-sm">
+<!-- Breadcrumb Hierarchy -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">DATA WORKBENCH</span>
+<span class="font-label-sm text-label-sm text-outline-variant">//</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">SCIENTIFIC GOVERNANCE</span>
+<span class="font-label-sm text-label-sm text-outline-variant">//</span>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold tracking-wide">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        EVALUATOR KNOWLEDGE BASE
+      </span>
+<span class="ml-auto font-data-code text-data-code text-on-surface-variant">SPEC-VER: 3.2.4-GOV // BUILD 09A2</span>
+</div>
+<!-- Title and Interactive Action Row -->
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-md pt-space-xs">
+<div class="flex flex-col gap-1 max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary tracking-tight font-bold">Evaluator's Guide</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold uppercase tracking-wider">PEER REVIEW READY</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Answers to the most critical scientific, data engineering, machine-learning, and operational validation questions about VAYUMARG. All answers derive directly from reproducible training artifacts and audited datasets.
+        </p>
+</div>
+<!-- Action Panel -->
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<!-- Search Trigger Field -->
+<div class="relative flex items-center min-w-[260px]">
+<span class="material-symbols-outlined absolute left-2.5 text-on-surface-variant text-[18px] pointer-events-none">search</span>
+<input class="w-full h-8 pl-8 pr-3 bg-surface-container-lowest rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-secondary/30 transition-all shadow-sm" id="faq-search-input" placeholder="Search evaluator questions..." type="text"/>
+</div>
+<!-- Export Trigger -->
+<button class="h-8 px-3.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-2 hover:bg-tertiary-container active:scale-[0.99] transition-all shadow-sm" id="export-faq-btn">
+<span class="material-symbols-outlined text-[16px]">sim_card_download</span>
+<span>Export Governance FAQ (PDF/JSON)</span>
+</button>
+</div>
+</div>
+<!-- Topic Category Filter Strip -->
+<div class="flex items-center gap-1.5 overflow-x-auto py-1 mt-1 scrollbar-none" id="category-pills">
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm font-semibold transition-all bg-primary text-on-primary shadow-sm flex items-center gap-1.5 whitespace-nowrap" data-cat="all">
+<span>All Questions</span>
+<span class="px-1.5 py-0.2 rounded-full bg-white/20 font-data-code text-[10px]">24</span>
+</button>
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface flex items-center gap-1.5 whitespace-nowrap" data-cat="provenance">
+<span>Dataset Provenance</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-highest text-on-surface-variant font-data-code text-[10px]">5</span>
+</button>
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface flex items-center gap-1.5 whitespace-nowrap" data-cat="preprocessing">
+<span>Preprocessing &amp; Calibration</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-highest text-on-surface-variant font-data-code text-[10px]">4</span>
+</button>
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface flex items-center gap-1.5 whitespace-nowrap" data-cat="architecture">
+<span>Model Architecture</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-highest text-on-surface-variant font-data-code text-[10px]">4</span>
+</button>
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface flex items-center gap-1.5 whitespace-nowrap" data-cat="validation">
+<span>Training &amp; Validation</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-highest text-on-surface-variant font-data-code text-[10px]">4</span>
+</button>
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface flex items-center gap-1.5 whitespace-nowrap" data-cat="track">
+<span>Track Forecasting</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-highest text-on-surface-variant font-data-code text-[10px]">4</span>
+</button>
+<button class="cat-pill px-3 py-1 rounded-full font-label-sm text-label-sm transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface flex items-center gap-1.5 whitespace-nowrap" data-cat="limitations">
+<span>Scientific Limitations</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-highest text-on-surface-variant font-data-code text-[10px]">3</span>
+</button>
+</div>
+</section>
+<!-- Metric Telemetry Micro-Bar -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Benchmark Baseline</span>
+<span class="font-data-display text-data-display text-primary font-bold">8.42 <span class="font-label-sm text-label-sm text-secondary font-normal">kt MAE</span></span>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Track Skill (+24h)</span>
+<span class="font-data-display text-data-display text-primary font-bold">+50.3% <span class="font-label-sm text-label-sm text-secondary font-normal">vs CLIPER</span></span>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">timeline</span>
+</div>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Spatial Shield</span>
+<span class="font-data-display text-data-display text-primary font-bold">100% <span class="font-label-sm text-label-sm text-secondary font-normal">Storm Disjoint</span></span>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Temporal Lookahead</span>
+<span class="font-data-display text-data-display text-primary font-bold">T ≤ T₀ <span class="font-label-sm text-label-sm text-secondary font-normal">Strict Causal</span></span>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">history_toggle_off</span>
+</div>
+</div>
+</div>
+<!-- Section Header for Highlight Cards -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">CORE PILLARS</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">// Top Featured Evaluator Inquiries</span>
+</div>
+<span class="font-data-code text-data-code text-on-surface-variant">5 AUDIT BRIEFS DOCKED</span>
+</div>
+<!-- Top Featured Highlight Cards (Asymmetric High-Impact Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Card 1: Datasets Trained (Spans 2 cols on lg) -->
+<div class="lg:col-span-2 p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-secondary-container/20 pointer-events-none group-hover:scale-110 transition-transform"></div>
+<div class="flex flex-col gap-3 relative z-10">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold">01 // PROVENANCE</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">CORE ARCHITECTURE</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">database</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+          Which datasets actually trained the models?
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Strict separation prevents conflation: The production satellite intensity estimator is a ResNet-50 trained exclusively on the <strong class="text-on-surface">NASA Tropical Cyclone Benchmark (2,500 curated TC image-label pairs)</strong>. Trajectory forecasting models (B1 Baseline, B2 GRU, B3 Physics-Residual) are trained on <strong class="text-on-surface">NOAA IBTrACS (1,861 historical tropical storms across 62,886 trajectory fixes)</strong>. 
+        </p>
+<!-- Detailed provenance sub-grid -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs p-space-xs rounded-lg bg-surface-container-low font-data-code text-data-code">
+<div class="p-2 rounded bg-surface-container-lowest flex flex-col">
+<span class="text-[10px] text-on-surface-variant uppercase font-sans">Intensity ResNet-50</span>
+<span class="text-primary font-bold">NASA TC-Bench</span>
+<span class="text-secondary text-[11px]">2,500 images • L2 Gridded</span>
+</div>
+<div class="p-2 rounded bg-surface-container-lowest flex flex-col">
+<span class="text-[10px] text-on-surface-variant uppercase font-sans">Tracks B1 / B2 / B3</span>
+<span class="text-primary font-bold">NOAA IBTrACS</span>
+<span class="text-secondary text-[11px]">1,861 storms • 62.8k fixes</span>
+</div>
+<div class="p-2 rounded bg-surface-container-lowest flex flex-col">
+<span class="text-[10px] text-on-surface-variant uppercase font-sans">INSAT-3DR Geostationary</span>
+<span class="text-on-error-container font-bold bg-error-container/40 px-1 py-0.2 rounded w-fit">Zero-Shot Audit</span>
+<span class="text-on-surface-variant text-[11px]">No fine-tuning (N=3 cases)</span>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between relative z-10">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-primary font-semibold transition-colors" href="#">
+<span>Inspect Models &amp; Training</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Audit Doc ID: PROV-2025-01</span>
+</div>
+</div>
+<!-- Card 2: Data Leakage Prevention -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex flex-col gap-3">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold">02 // INTEGRITY</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">LEAK SHIELD</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">shield_lock</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+          How do you prevent data leakage?
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          We enforce a dual-layer firewall:
+        </p>
+<ul class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">Storm-Disjoint Splitting:</strong> Entire cyclonic lifecycles are held out completely into Train (70%), Val (15%), or Test (15%). No frames from the same storm ever cross split boundaries.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">Causal Temporal Shield (T ≤ T₀):</strong> Evaluators strictly quarantine future fixes; inference tensors never receive re-analyzed post-storm tracks.</span>
+</li>
+</ul>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-primary font-semibold transition-colors" href="#">
+<span>View Partition Architecture</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Model Accuracy Scorecards -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-3">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold">03 // BENCHMARK</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">METRICS</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">bar_chart</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+          How accurate are the intensity and trajectory models?
+        </h3>
+<div class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">ResNet-50 Intensity (NASA Val)</span>
+<span class="font-data-code font-bold text-primary">8.42 kt MAE</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">Direct Dvorak equivalent baseline RMSE: 11.2 kt</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">INSAT-3DR Zero-Shot (N=3 cases)</span>
+<span class="font-data-code font-bold text-primary">13.7 kt MAE</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">-2.8 kt cold bias caused by unresolved sensor delta</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">B3 Hybrid Residual Track (+24h)</span>
+<span class="font-data-code font-bold text-secondary">58.7 km error</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">+50.3% error reduction over standard CLIPER persistence</span>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-primary font-semibold transition-colors" href="#">
+<span>View Verification Scorecards</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 4: Multi-Satellite Sources Rationalization -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-3">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold">04 // SENSORS</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">SYNTHESIS</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">satellite_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+          Why use multiple satellite sources (NASA, TCIR, INSAT-3DR)?
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          No single instrument provides all required properties:
+        </p>
+<div class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-start gap-2">
+<span class="font-data-code text-[11px] font-bold text-primary shrink-0">NASA:</span>
+<span>Calibrated ground truth &amp; clean bounding boxes for stable initial CNN parameter convergence.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="font-data-code text-[11px] font-bold text-primary shrink-0">TCIR:</span>
+<span>High-diversity multi-spectral library spanning global ocean basins across 15+ convective seasons.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="font-data-code text-[11px] font-bold text-primary shrink-0">INSAT:</span>
+<span>Authentic 30-minute rapid-refresh imagery specifically over the North Indian Ocean (Bay of Bengal / Arabian Sea).</span>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-primary font-semibold transition-colors" href="#">
+<span>Explore Dataset Library</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 5: Core Scientific Limitations -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-3">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-data-code text-data-code font-bold">05 // GOVERNANCE</span>
+<span class="font-label-sm text-label-sm text-error font-semibold">CAVEATS</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-error">warning</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+          What are the core scientific limitations of VAYUMARG?
+        </h3>
+<div class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="p-2 rounded bg-surface-container-low flex items-start gap-2">
+<span class="font-data-code text-error text-[11px] font-bold mt-0.5">LIM-1</span>
+<span><strong>Low INSAT Sample Count:</strong> Only N=3 fully documented NIO cyclone events audited to date (Biparjoy, Tej, Michaung).</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex items-start gap-2">
+<span class="font-data-code text-error text-[11px] font-bold mt-0.5">LIM-2</span>
+<span><strong>Wind Averaging Standards:</strong> IMD records 3-minute sustained winds, whereas JTWC uses 1-minute sustained. Conversion multipliers (~0.88) require operational nuance.</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex items-start gap-2">
+<span class="font-data-code text-error text-[11px] font-bold mt-0.5">LIM-3</span>
+<span><strong>WV Channel Artifacts:</strong> Upper-tropospheric water vapor without ambient vertical wind shear features can inject false convection noise into CNNs.</span>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-primary font-semibold transition-colors" href="#">
+<span>Read Governance Limitations</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Deep Technical Questions Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-space-md">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Technical Validation &amp; Specification Deep-Dive</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-medium">10 Detailed Explanations</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="font-label-sm text-label-sm text-secondary hover:text-primary font-medium transition-colors" id="expand-all-btn">Expand All</button>
+<span class="text-outline-variant">•</span>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface font-medium transition-colors" id="collapse-all-btn">Collapse All</button>
+</div>
+</div>
+<!-- Two-Column Accordion Layout for 10 Deep Technical Questions -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-md" id="accordion-container">
+<!-- LEFT COLUMN (Questions 1 - 5) -->
+<div class="flex flex-col gap-space-sm" id="column-left">
+<!-- Q1: Radiometric Calibration -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="preprocessing">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.01</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">How is radiometric calibration handled for raw INSAT-3DR Level-1B data?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md border-t-0">
+<p>
+            Raw INSAT-3DR Imager payloads deliver Level-1B data in 10-bit digital count grids ($DN \in [0, 1023]$). The ingestion engine executes a rigorous three-step radiometric transformation before feeding tensors into spatial models:
+          </p>
+<div class="flex flex-col gap-2 p-space-xs rounded-lg bg-surface-container-low font-data-code text-data-code">
+<div class="flex items-start gap-2">
+<span class="text-secondary font-bold">1. Linear LUT:</span>
+<span>Spectral Radiance $L = \text{Gain} \times DN + \text{Offset}$ using embedded ISRO calibration tables refreshed per scan.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="text-secondary font-bold">2. Planck Inversion:</span>
+<span>$T_b = \frac{c_2 \nu}{\ln(1 + \frac{c_1 \nu^3}{L})}$, yielding Brightness Temperature in Kelvin ($K$).</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="text-secondary font-bold">3. Sensor Residual:</span>
+<span>We apply an empirical sensor offset of <code class="text-primary font-bold">-0.42 K</code> derived from inter-calibration against MetOp-B IASI cross-over observations in the Indian Ocean.</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant pt-1">
+<span>Payload: TIR-1 (10.8 μm) &amp; TIR-2 (12.0 μm)</span>
+<span class="font-data-code text-primary font-medium">Standard: GSICS-ISRO-2024</span>
+</div>
+</div>
+</div>
+<!-- Q2: Spatial Cropping Protocol -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="preprocessing">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.02</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">What is the spatial cropping and coordinate centering protocol?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            Vortex bounding boxes must remain invariant to earth curvature distortions across equatorial and mid-latitude trajectories. To eliminate edge distortions:
+          </p>
+<ul class="list-disc pl-5 space-y-1.5 font-body-sm text-body-sm">
+<li>The cyclone center is grounded on the official Regional Specialized Meteorological Centre (RSMC / IMD New Delhi) designated center coordinate $(\phi_0, \lambda_0)$.</li>
+<li>Raw geostationary projections are re-projected on-the-fly into a <strong class="text-on-surface">Lambert Azimuthal Equal Area (LAEA)</strong> projection centered at $(\phi_0, \lambda_0)$.</li>
+<li>A fixed <strong class="text-on-surface">201 × 201 pixel crop</strong> is sampled at exactly <strong class="text-on-surface">4.0 km/pixel</strong> uniform spatial resolution, forming an invariant <strong class="text-on-surface">804 × 804 km</strong> synoptic domain covering the central dense overcast (CDO) and primary rainbands.</li>
+</ul>
+<div class="p-2 rounded bg-surface-container-low font-data-code text-data-code flex items-center justify-between">
+<span class="text-on-surface-variant">Output Tensor Dimension:</span>
+<span class="text-primary font-bold">[Batch, 201, 201, C]</span>
+</div>
+</div>
+</div>
+<!-- Q3: Satellite CNN Fine-Tuning Status -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="architecture">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.03</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Why is the Satellite CNN not fine-tuned on INSAT-3DR data yet?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            This is a deliberate scientific governance constraint, not an oversight:
+          </p>
+<div class="flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">verified_user</span>
+<span><strong>Cross-Sensor Radiometric Transfer:</strong> Prematurely tuning weights on unstandardized Level-1B counts causes catastrophic forgetting of generalized cloud-top thermal gradient representations learned from the NASA TC-Bench.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">verified_user</span>
+<span><strong>Sample Scarcity Risks:</strong> Fine-tuning a 25.6M parameter ResNet on only N=3 North Indian Ocean storms with ~250 scans creates severe overfitting and memorization of specific storm geometries.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">verified_user</span>
+<span><strong>Transparent Baseline:</strong> Reporting zero-shot performance (13.7 kt MAE) establishes an unvarnished baseline before applying adapter-based transfer learning.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q4: Trajectory B3 Model -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="track">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.04</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">How does the B3 Hybrid Physics-Residual trajectory model work?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            Pure ML models often violate physical kinematics, while simple numerical advection models suffer from persistent drift. B3 marries both paradigms:
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs font-data-code text-data-code">
+<div class="p-2.5 rounded bg-surface-container-low flex flex-col gap-1">
+<span class="font-semibold text-primary">Analytical Geodesic Core</span>
+<span class="text-[11px] text-on-surface-variant">Computes great-circle forward advection combined with planetary vorticity beta-drift equations ($\beta = \frac{2\Omega \cos \phi}{R_E}$).</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container-low flex flex-col gap-1">
+<span class="font-semibold text-secondary">Recurrent GRU Residual Corrector</span>
+<span class="text-[11px] text-on-surface-variant">2-layer GRU ingesting past 24h fixes, intensity deltas, and steering wind fields to output bounded $(\Delta x, \Delta y)$ trajectory corrections.</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm">
+            Result: B3 prevents unphysical jumps, respects conservation of momentum, and drops the 24-hour mean track error from 118 km (B1 Persistence) down to 58.7 km.
+          </p>
+</div>
+</div>
+<!-- Q5: IMD vs JTWC Wind Speed Standards -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="provenance">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.05</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">What is the difference between IMD and JTWC wind speed records?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            A common failure mode in academic cyclone modeling is directly evaluating models against mixed wind standards without normalization:
+          </p>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-data-code text-[12px] bg-surface-container-low rounded-lg overflow-hidden">
+<thead class="bg-surface-container font-semibold text-on-surface">
+<tr>
+<th class="p-2">Agency</th>
+<th class="p-2">Averaging Standard</th>
+<th class="p-2">Operational Scope</th>
+<th class="p-2 text-right">Standard Conversion</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40">
+<tr>
+<td class="p-2 font-bold text-primary">IMD (India)</td>
+<td class="p-2">3-minute sustained</td>
+<td class="p-2">North Indian Ocean</td>
+<td class="p-2 text-right font-bold text-secondary">V_3min ≈ 0.88 × V_1min</td>
+</tr>
+<tr>
+<td class="p-2 font-bold text-primary">JTWC / NOAA</td>
+<td class="p-2">1-minute sustained</td>
+<td class="p-2">Global &amp; US Basins</td>
+<td class="p-2 text-right font-bold text-secondary">V_1min ≈ 1.14 × V_3min</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="font-body-sm text-body-sm">
+            VAYUMARG's dataset ingestion layer tags every intensity label with its native agency standard and explicitly applies Atkinson-Holliday wind-pressure adjustments during cross-dataset benchmarking.
+          </p>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN (Questions 6 - 10) -->
+<div class="flex flex-col gap-space-sm" id="column-right">
+<!-- Q6: Satellite Scan vs Bulletin Offsets -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="preprocessing">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.06</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">How do you handle observation time offsets between satellite scans and IMD bulletins?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            INSAT geostationary sector scans take roughly 15-20 minutes to complete rastering from south to north, while official IMD synoptic bulletins are published at 3-hourly synoptic intervals (00, 03, 06, 09, 12, 15, 18, 21 UTC).
+          </p>
+<ul class="list-disc pl-5 space-y-1.5 font-body-sm text-body-sm">
+<li><strong class="text-on-surface">Collocation Window:</strong> Scans are paired to bulletins if $|\Delta t| \le 15\text{ minutes}$.</li>
+<li><strong class="text-on-surface">Strictly Backward Interpolation:</strong> If an exact synoptic bulletin is not aligned with the center time of the scan, VAYUMARG applies geodesic spline interpolation using only prior fixes ($t \le t_{\text{scan}}$) to estimate vortex center coordinates. Forward interpolation is strictly quarantined.</li>
+</ul>
+<div class="p-2 rounded bg-surface-container-low font-data-code text-data-code flex items-center justify-between text-secondary">
+<span>Audit Protocol:</span>
+<span>NO FORWARD REANALYSIS OVERRIDE</span>
+</div>
+</div>
+</div>
+<!-- Q7: ConvLSTM Cloud-Top Nowcasting -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="architecture">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.07</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">What is the purpose of the ConvLSTM cloud-top nowcasting model?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            The ConvLSTM nowcasting network is not an intensity regressor; it is a spatiotemporal field predictor. It ingests sequences of 4 prior half-hourly INSAT TIR images $[t-90m, t-60m, t-30m, t_0]$ and forecasts future infrared brightness temperature fields at $[t+1h, t+2h, t+3h]$.
+          </p>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">radar</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-primary font-semibold">Operational Eyewall Burst Early Warning</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Provides human forecasters with direct visual simulation of eyewall replacement cycles (ERC) and sudden inner-core convective bursts 1 to 3 hours before they reflect in barometric drops.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q8: Zero Lookahead Mandate -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="validation">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.08</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">How does VAYUMARG enforce the Zero Lookahead (T ≤ T₀) mandate?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            Every feature engineering pipeline, tensor generator, and track aggregator is governed by an automated assertion guard in the data-loader layer:
+          </p>
+<div class="p-space-xs rounded bg-surface-container font-data-code text-[11px] text-on-surface leading-tight">
+<code>assert all(record.timestamp &lt;= forecast_origin_T0 for record in tensor_inputs), "Leakage: Future observation detected!"</code>
+</div>
+<p class="font-body-sm text-body-sm">
+            Operational retrospective track archives (like IBTrACS 'final best track') frequently update historical cyclone centers based on post-landfall radar or barometer data that was unavailable at $T_0$. VAYUMARG isolates real-time operational bulletins from smoothed post-storm reanalysis.
+          </p>
+</div>
+</div>
+<!-- Q9: Multispectral A0-A3 Configurations -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="architecture">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.09</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">What are the proposed A0–A3 multispectral configurations?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p>
+            The research roadmap explores incremental spectral channel expansions to determine the exact value-of-information for cyclone intensity regression:
+          </p>
+<div class="grid grid-cols-2 gap-2 font-data-code text-[11px]">
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-bold text-primary">A0 (Single Band)</span>
+<span class="text-on-surface-variant">TIR-1 (10.8 μm) clean IR window</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-bold text-primary">A1 (Dual Split-Window)</span>
+<span class="text-on-surface-variant">TIR-1 + TIR-2 (12.0 μm) moisture diff</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-bold text-primary">A2 (Tri-Band)</span>
+<span class="text-on-surface-variant">TIR-1 + TIR-2 + WV (6.8 μm) troposphere</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-bold text-primary">A3 (Quad-Spectral)</span>
+<span class="text-on-surface-variant">TIR-1 + TIR-2 + WV + MIR (3.9 μm)</span>
+</div>
+</div>
+<span class="text-[11px] text-on-surface-variant">Production ResNet is currently pinned to A0 to match the verified NASA TC-Bench single-channel IR format.</span>
+</div>
+</div>
+<!-- Q10: Operational Landfall Warning Status -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm transition-all overflow-hidden" data-category="limitations">
+<button class="faq-trigger w-full px-space-md py-space-sm text-left flex items-start justify-between gap-3 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-2.5">
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-code text-data-code text-primary font-bold mt-0.5 shrink-0">Q.10</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Can VAYUMARG be deployed for real-time operational landfall warning?</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200 faq-icon shrink-0 mt-1">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-1 flex flex-col gap-3 text-on-surface-variant font-body-md text-body-md">
+<p class="font-semibold text-primary">
+            No. VAYUMARG is an AI-native research workbench and scientific validation laboratory, not a sovereign operational early warning system.
+          </p>
+<div class="p-2.5 rounded-lg bg-surface-container-high/60 flex items-start gap-2 text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">policy</span>
+<p class="font-body-sm text-body-sm">
+              Official cyclone tracks, cone of uncertainty graphics, landfall point predictions, and public safety evacuation advisories over the North Indian Ocean remain the sole constitutional and statutory mandate of the <strong class="text-primary">India Meteorological Department (IMD / RSMC New Delhi)</strong> and the WMO Tropical Cyclone Programme.
+            </p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            VAYUMARG's analytical output is structured purely for meteorological model evaluation, rapid experimental hypothesis testing, and academic machine learning reproducibility.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Evaluator Governance Footer & Signature Card -->
+<section class="mt-space-md p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[22px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">WMO Technical Compliance &amp; Reproducibility Audit</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+          Complies with WMO-No. 1198 (Global Data-processing and Forecasting System) spatial integrity and reproducibility benchmarks.
+        </span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<a class="px-3.5 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>Scientific Evidence Module</span>
+</a>
+<a class="px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-tertiary-container transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span>Run Pipeline Verifier</span>
+</a>
+</div>
+</section>
+</div>
+<script>
+  (function initEvaluatorQA() {
+    // 1. Accordion Toggle Logic
+    const triggers = document.querySelectorAll('.faq-trigger');
+    triggers.forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const content = item.querySelector('.faq-content');
+        const icon = item.querySelector('.faq-icon');
+        
+        const isOpen = !content.classList.contains('hidden');
+        if (isOpen) {
+          content.classList.add('hidden');
+          icon.style.transform = 'rotate(0deg)';
+          item.classList.remove('bg-surface-container-low/40');
+        } else {
+          content.classList.remove('hidden');
+          icon.style.transform = 'rotate(180deg)';
+          item.classList.add('bg-surface-container-low/40');
+        }
+      });
+    });
+
+    // Expand All / Collapse All
+    const expandAllBtn = document.getElementById('expand-all-btn');
+    const collapseAllBtn = document.getElementById('collapse-all-btn');
+
+    if (expandAllBtn && collapseAllBtn) {
+      expandAllBtn.addEventListener('click', () => {
+        document.querySelectorAll('.faq-item').forEach(item => {
+          const content = item.querySelector('.faq-content');
+          const icon = item.querySelector('.faq-icon');
+          if (content && !item.classList.contains('hidden')) {
+            content.classList.remove('hidden');
+            if (icon) icon.style.transform = 'rotate(180deg)';
+            item.classList.add('bg-surface-container-low/40');
+          }
+        });
+      });
+
+      collapseAllBtn.addEventListener('click', () => {
+        document.querySelectorAll('.faq-item').forEach(item => {
+          const content = item.querySelector('.faq-content');
+          const icon = item.querySelector('.faq-icon');
+          if (content) {
+            content.classList.add('hidden');
+            if (icon) icon.style.transform = 'rotate(0deg)';
+            item.classList.remove('bg-surface-container-low/40');
+          }
+        });
+      });
+    }
+
+    // 2. Category Filter Pills Logic
+    const pills = document.querySelectorAll('.cat-pill');
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        // Update active pill visual
+        pills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          p.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+
+        const selectedCat = pill.getAttribute('data-cat');
+
+        faqItems.forEach(item => {
+          const itemCat = item.getAttribute('data-category');
+          if (selectedCat === 'all' || itemCat === selectedCat) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 3. Live Search Input Filter
+    const searchInput = document.getElementById('faq-search-input');
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        faqItems.forEach(item => {
+          const text = item.innerText.toLowerCase();
+          if (text.includes(query)) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    }
+
+    // 4. Export button micro-interaction
+    const exportBtn = document.getElementById('export-faq-btn');
+    if (exportBtn) {
+      exportBtn.addEventListener('click', () => {
+        const originalText = exportBtn.innerHTML;
+        exportBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin">refresh</span><span>Compiling SHA-256 Digest...</span>';
+        setTimeout(() => {
+          exportBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">done</span><span>Exported 24 Q&amp;A Items</span>';
+          setTimeout(() => {
+            exportBtn.innerHTML = originalText;
+          }, 2400);
+        }, 900);
+      });
+    }
+  })();
+</script></main><footer class="w-full bg-surface-container-lowest py-space-sm px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full flex flex-col md:flex-row items-center justify-between gap-2 font-label-sm text-label-sm text-on-surface-variant"><div class="flex flex-wrap items-center gap-2"><span>Governance SHA: <span class="font-data-code text-data-code text-primary">9f8a3c2e17b8</span></span><span>•</span><span>WMO Spatial-Temporal Compliant</span><span>•</span><span>Geospatial Ref: <span class="font-data-code text-data-code text-primary">WGS 84 / EPSG:4326</span></span></div><div>© 2025 Atmospheric &amp; Marine Intelligence Laboratory</div></div></footer></div></body></html>

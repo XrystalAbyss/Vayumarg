@@ -1,0 +1,110 @@
+{
+  "generated_utc": "2026-11-28T18:58:08Z",
+  "status": "M2_TRAINED_MODELS_READY_FOR_ACCEPTANCE",
+  "production_checkpoints_preserved": true,
+  "candidate_checkpoints": [
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed123.pt",
+      "size_mb": 42.687,
+      "sha256": "d3993f80b14e18b00668d7113400e3a1759c2dfdb7b2dd2764d336e214999e6b"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed42.pt",
+      "size_mb": 42.687,
+      "sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed777.pt",
+      "size_mb": 42.687,
+      "sha256": "e588f016e70ded541be6e48d1fc7fa462e6e16510475966c8aa0a7acc5e461ea"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed123.pt",
+      "size_mb": 42.699,
+      "sha256": "ccb3a0604d42a55a8d3a77c6fdfa10e8d40750b0b331dd3fcc25fc6126d82d47"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed42.pt",
+      "size_mb": 42.699,
+      "sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed777.pt",
+      "size_mb": 42.699,
+      "sha256": "fe830498dfbdb0ce640c321f29e2081d461709df095ba9d7058c2b1b07483afa"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A4_temporal_t3_seed42.pt",
+      "size_mb": 43.632,
+      "sha256": "18e6414f5628ef68cf75771b30d5f1d14471759f5ef1d8456d8f26771f2b59f7"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_a_A5_insat_finetuned.pt",
+      "size_mb": 42.703,
+      "sha256": "d8e85c039586d25ec54348fccd26fdd579d5d05a35e6991b18704d242ce546d4"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed123.pt",
+      "size_mb": 0.13,
+      "sha256": "4a80a86ac98ed158aaeb800e96a67a6c239c194c21cca493fdf1d894ef769e95"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed42.pt",
+      "size_mb": 0.13,
+      "sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed777.pt",
+      "size_mb": 0.13,
+      "sha256": "8749fce5ba882651b8e81f8c97418f2174a7f52e3390fc2f0dc5ccc3e2f2e5f7"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed123.pt",
+      "size_mb": 0.017,
+      "sha256": "820898e8ad3f519c57f8ca23ba701a9e6e71b2081ce025acad5f43ff48ed1c11"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed42.pt",
+      "size_mb": 0.017,
+      "sha256": "8ff09ea7d38889ab00fff378b062503ece132e009bd487b9cc77823eb5c0a602"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed777.pt",
+      "size_mb": 0.017,
+      "sha256": "eb6ee8442f30a89e72bdc3817d41d6fe36988e828403b424e96d1671cc732dab"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed123.pkl",
+      "size_mb": 1.679,
+      "sha256": "e051d775f0451faffd45751ba2dc093682214dc5364213254b1a5678cf9cb371"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed42.pkl",
+      "size_mb": 1.679,
+      "sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e"
+    },
+    {
+      "path": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed777.pkl",
+      "size_mb": 1.679,
+      "sha256": "b0db910ae2647fa5a6adc16ac57e38000f58515e333d17dbed542af81697cda3"
+    }
+  ],
+  "compatibility": {
+    "module_a": {
+      "sensor": "TCIR IR1/WV (10.8/6.8 um) & INSAT-3DR L1C_SGP TIR1/WV",
+      "units": "Kelvin (K), normalized (clip(T, 170..320) - 245) / 35",
+      "wind_convention": "JTWC_1min_sustained_kt (TCIR) / separate IMD_3min vs JTWC_1min (INSAT)",
+      "mode": "EXPERIMENTAL_CANDIDATE_ONLY"
+    },
+    "module_b": {
+      "horizons": [
+        "+6h",
+        "+12h",
+        "+24h"
+      ],
+      "wind_convention": "IMD_3min_ONLY (NEWDELHI_WIND)",
+      "track_champion": "B3_Hybrid (track_hybrid_residual_best.pt)",
+      "mode": "EXPERIMENTAL_CANDIDATE_ONLY"
+    }
+  }
+}

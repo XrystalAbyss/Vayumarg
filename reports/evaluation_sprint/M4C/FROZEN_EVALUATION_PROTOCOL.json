@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-11-29",
+  "primary_model": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+  "secondary_model": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+  "baseline_model": "M3_A3_resnet18_ir1_wv_seed42",
+  "ensemble_rule": "Arithmetic mean of 3 frozen seed predictions (42, 123, 777) in knots; fixed prior to test access.",
+  "primary_metric": "storm_equal_mae_kt",
+  "secondary_metrics": [
+    "sample_mae_kt",
+    "rmse_kt",
+    "bias_kt",
+    "per_storm_mae_kt",
+    "high_intensity_ge_64kt_mae_kt",
+    "pearson_r",
+    "prediction_failures",
+    "cpu_cuda_latency_ms"
+  ],
+  "paired_difference_convention": "ExpB MAE minus comparison-model MAE (negative = ExpB lower error)",
+  "bootstrap_methodology": {
+    "resamples": 2000,
+    "seed": 42,
+    "level": "storm_cluster",
+    "status": "EXPLORATORY_N3_STORMS"
+  },
+  "high_intensity_rule": "Report NOT_ESTIMABLE if 0 samples >= 64 kt exist.",
+  "preprocessing_contract": {
+    "grid_size": [
+      224,
+      224
+    ],
+    "ir1_norm": "(clip(TIR1, 170, 320) - 245) / 35",
+    "wv_norm": "(clip(WV, 180, 270) - 235) / 18",
+    "label_convention": "USA_WIND (JTWC 1-min sustained wind, kt)"
+  },
+  "input_processing_hash": "607a591271a8ee1d4c04c0c483e2de82c599ca99531419c9603258e1a52f54ef"
+}

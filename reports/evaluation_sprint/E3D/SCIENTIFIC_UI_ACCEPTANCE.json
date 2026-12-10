@@ -1,0 +1,8 @@
+{
+  "generated_utc": "2026-11-30T08:18:22.389567+00:00",
+  "jtwc_1min_imd_3min_separated": true,
+  "historical_vs_operational_distinguished": true,
+  "experimental_status_shown": true,
+  "no_silent_fallback": true,
+  "no_future_leakage": true
+}

@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-12-06T14:00:00Z",
+  "drive_letter": "D:",
+  "disk_number": 1,
+  "friendly_name": "WDC WD50 00LPLX-75ZNTT0",
+  "bus_type": "USB",
+  "filesystem": "NTFS",
+  "volume_label": "Study",
+  "volume_unique_id": "\\\\?\\Volume{9ea64e8a-9fa7-4978-ab29-9c444513850c}\\",
+  "size_bytes": 499985149952,
+  "free_bytes": 454206771200,
+  "min_required_free_bytes": 59055800320,
+  "health_status": "Healthy",
+  "operational_status": "OK",
+  "ntfs_dirty_bit": "NOT_DIRTY",
+  "writable_verified": true
+}

@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-11-29T07:12:00Z",
+  "full_pytest_run": {
+    "command": ".venv\\Scripts\\pytest.exe tests/unit/test_e2_2_integrity.py tests/unit/test_e2_1_acceptance.py tests/unit/test_e2_integration.py tests/unit/test_m1_m2_acceptance.py tests/unit/test_d0_acceptance.py tests/unit/test_d0_mosdac_downloader.py tests/unit/test_p15b_batch_recovery.py tests/unit/test_mosdac_date_utils.py tests/unit/test_contracts.py tests/unit/test_export_contracts.py tests/unit/test_modular_server_api.py tests/unit/test_module_a_inference.py tests/unit/test_module_b_forecast.py -v",
+    "exit_code": 0,
+    "passed": 78,
+    "failed": 0,
+    "duration_sec": 95.36
+  },
+  "frontend_build": {
+    "command": "cd frontend && npm run build",
+    "exit_code": 0,
+    "status": "PASSED"
+  },
+  "windows_launcher": {
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File demo\\Launch-Vayumarg-Demo.ps1 -NoBrowser -ForceRestart -Detach",
+    "exit_code": 0,
+    "status": "PASSED"
+  },
+  "production_checkpoints_preserved": true,
+  "candidate_checkpoints_verified": 17
+}

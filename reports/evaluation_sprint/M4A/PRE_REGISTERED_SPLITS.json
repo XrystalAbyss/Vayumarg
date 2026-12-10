@@ -1,0 +1,42 @@
+{
+  "generated_utc": "2026-11-29",
+  "pre_registered_before_training": true,
+  "label_conventions_separated": [
+    "NEWDELHI_WIND (IMD 3-min)",
+    "USA_WIND (JTWC 1-min)"
+  ],
+  "protected_holdout_storms": [
+    "2023334N08088",
+    "2025275N22068",
+    "2025298N11089"
+  ],
+  "protected_holdout_note": "Untouched chronological/independent storms (2023 MICHAUNG, 2025 SHAKHTI, 2025 MONTHA) never used in D0/M1/M2/M3 or QA/demo.",
+  "splits": {
+    "train": [
+      "2021143N15090",
+      "2021267N18094",
+      "2022126N07095",
+      "2024238N25077"
+    ],
+    "val": [
+      "2025331N06083"
+    ],
+    "test": [
+      "2023334N08088",
+      "2025275N22068",
+      "2025298N11089"
+    ]
+  },
+  "quality_thresholds": {
+    "max_ibtracs_dt_min": 25.0,
+    "max_missing_pixel_fraction": 0.25,
+    "required_channels": [
+      "IMG_TIR1",
+      "IMG_TIR2",
+      "IMG_WV",
+      "IMG_MIR",
+      "IMG_VIS",
+      "IMG_SWIR"
+    ]
+  }
+}

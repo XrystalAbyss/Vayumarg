@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-12-06T13:26:00Z",
+  "status": "BACKUP_NOT_VERIFIED",
+  "confirm_backup_verified": false,
+  "attached_filesystems": [
+    "C:\\"
+  ],
+  "independent_offline_backup_detected": false,
+  "blocking_reason": "No independent secondary or offline backup medium was detected or verified. Per Gate 3 safety rules, sole irreplaceable local copies (e.g., TCIR corpus and derived research artifacts) must not be deleted based solely on a single private cloud upload without an independent verified backup."
+}

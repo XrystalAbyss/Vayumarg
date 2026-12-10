@@ -1,0 +1,53 @@
+{
+  "generated_utc": "2026-11-29T07:04:56Z",
+  "cohort_description": "Matched 49 held-out INSAT-3DR L1C_SGP test crops across 3 test storms (JTWC 1-min labels).",
+  "zero_shot_source_checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed42.pt",
+  "finetuned_checkpoint": "models/vayumarg/candidates/evaluation/model_a_A5_insat_finetuned.pt",
+  "storm_frame_counts": {
+    "2018279N11069": 20,
+    "2019296N15066": 28,
+    "2023129N08091": 1
+  },
+  "single_frame_storms": [
+    "2023129N08091"
+  ],
+  "zero_shot_on_49_test_crops": {
+    "n_samples": 49,
+    "n_storms": 3,
+    "mae_kt": 26.587,
+    "rmse_kt": 33.841,
+    "bias_kt": -22.859,
+    "pearson_r": 0.8722,
+    "storm_equal_mae_kt": 17.128,
+    "per_storm_mae_kt": {
+      "2018279N11069": 16.965,
+      "2019296N15066": 34.409,
+      "2023129N08091": 0.009
+    }
+  },
+  "finetuned_on_49_test_crops": {
+    "n_samples": 49,
+    "n_storms": 3,
+    "mae_kt": 13.905,
+    "rmse_kt": 17.963,
+    "bias_kt": -4.726,
+    "pearson_r": 0.9275,
+    "storm_equal_mae_kt": 9.03,
+    "per_storm_mae_kt": {
+      "2018279N11069": 8.757,
+      "2019296N15066": 18.07,
+      "2023129N08091": 0.262
+    }
+  },
+  "paired_finetuned_minus_zeroshot": {
+    "mean_diff_kt": -12.682,
+    "bootstrap_95ci_kt": [
+      -16.34,
+      0.253
+    ],
+    "statistically_significant": false,
+    "n_storms": 3,
+    "n_boot": 2000
+  },
+  "scientific_conclusion": "Matched evaluation on identical 49 frames / 3 storms. Only 3 independent storm units exist (including a 1-frame storm), so storm-level statistical power is low; keep result strictly EXPERIMENTAL."
+}

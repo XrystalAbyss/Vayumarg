@@ -1,0 +1,13 @@
+{
+  "granules": 60,
+  "status_counts": {
+    "VALID_FOUR_CHANNEL_LABELED": 58,
+    "PARTIAL_CHANNEL": 2
+  },
+  "four_channel_valid": 58,
+  "valid_crops": 58,
+  "direct_labels": 60,
+  "interpolated_labels": 0,
+  "independent_cyclones": 3,
+  "unique_acquisition_times": 60
+}

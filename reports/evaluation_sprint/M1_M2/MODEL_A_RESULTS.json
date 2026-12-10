@@ -1,0 +1,1118 @@
+{
+  "generated_utc": "2026-11-28T18:26:26Z",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "temp_c": 63.77,
+    "mem_used_mb": 5196.0,
+    "mem_total_mb": 6141.0
+  },
+  "a0_baselines": {
+    "p14c_t0_ir1_test_mae_kt": 30.19,
+    "p14c_t1_ir_wv_test_mae_kt": 30.74,
+    "tcir_d0_climatology_mean": {
+      "n_samples": 427,
+      "n_storms": 11,
+      "mae_kt": 14.428,
+      "rmse_kt": 20.013,
+      "bias_kt": 0.764,
+      "pearson_r": NaN,
+      "storm_macro_mae_kt": 12.828,
+      "mae_95ci_cluster_bootstrap": [
+        10.308,
+        19.317
+      ],
+      "regime_errors": {
+        "lt_34kt": {
+          "count": 219,
+          "mae_kt": 13.749,
+          "bias_kt": 13.749
+        },
+        "34_to_63kt": {
+          "count": 165,
+          "mae_kt": 7.009,
+          "bias_kt": -4.194
+        },
+        "ge_64kt": {
+          "count": 43,
+          "mae_kt": 46.351,
+          "bias_kt": -46.351
+        }
+      },
+      "per_storm": {
+        "200303I": {
+          "count": 39,
+          "peak_true_kt": 55.0,
+          "mae_kt": 9.797,
+          "bias_kt": 3.55
+        },
+        "200403I": {
+          "count": 77,
+          "peak_true_kt": 35.0,
+          "mae_kt": 13.981,
+          "bias_kt": 13.981
+        },
+        "200802I": {
+          "count": 25,
+          "peak_true_kt": 45.0,
+          "mae_kt": 8.382,
+          "bias_kt": 6.85
+        },
+        "200902I": {
+          "count": 27,
+          "peak_true_kt": 65.0,
+          "mae_kt": 11.022,
+          "bias_kt": 1.0
+        },
+        "201003I": {
+          "count": 61,
+          "peak_true_kt": 125.0,
+          "mae_kt": 29.335,
+          "bias_kt": -21.827
+        },
+        "201102I": {
+          "count": 21,
+          "peak_true_kt": 35.0,
+          "mae_kt": 16.418,
+          "bias_kt": 16.418
+        },
+        "201306I": {
+          "count": 61,
+          "peak_true_kt": 85.0,
+          "mae_kt": 17.278,
+          "bias_kt": -9.581
+        },
+        "201501I": {
+          "count": 47,
+          "peak_true_kt": 55.0,
+          "mae_kt": 7.37,
+          "bias_kt": -2.545
+        },
+        "201503I": {
+          "count": 33,
+          "peak_true_kt": 35.0,
+          "mae_kt": 11.37,
+          "bias_kt": 11.37
+        },
+        "201602I": {
+          "count": 15,
+          "peak_true_kt": 40.0,
+          "mae_kt": 9.037,
+          "bias_kt": 9.037
+        },
+        "201604I": {
+          "count": 21,
+          "peak_true_kt": 45.0,
+          "mae_kt": 7.123,
+          "bias_kt": 4.418
+        }
+      }
+    }
+  },
+  "optuna_family_best_val_mae_kt": {
+    "A1_resnet18_ir1": 8.849,
+    "A3_resnet18_ir1_wv": 9.147,
+    "A2_efficientnet_b0_ir1": 9.85,
+    "A2_convnext_tiny_ir1": 11.503
+  },
+  "finalists": {
+    "A1_resnet18_ir1": {
+      "arch": "resnet18",
+      "in_channels": 1,
+      "best_params": {
+        "lr": 0.0002398170380295995,
+        "weight_decay": 0.0071144760093434225,
+        "optimizer": "adamw",
+        "batch_size": 32,
+        "loss_type": "mae",
+        "severity_alpha": 1.0,
+        "aug_rot_deg": 0.0
+      },
+      "mean_val_mae_kt": 9.303,
+      "mean_test_mae_kt": 8.526,
+      "std_test_mae_kt": 0.283,
+      "mean_test_rmse_kt": 13.315,
+      "mean_test_pearson_r": 0.7637,
+      "seed_runs": [
+        {
+          "seed": 42,
+          "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed42.pt",
+          "sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+          "size_mb": 42.69,
+          "best_epoch": 7,
+          "epochs_ran": 15,
+          "elapsed_sec": 165.58,
+          "peak_vram_mb": 555.5,
+          "latency_ms_per_frame": 4.236,
+          "val_mae_kt": 9.209,
+          "test_metrics": {
+            "n_samples": 427,
+            "n_storms": 11,
+            "mae_kt": 8.413,
+            "rmse_kt": 13.077,
+            "bias_kt": -0.731,
+            "pearson_r": 0.7641,
+            "storm_macro_mae_kt": 7.727,
+            "mae_95ci_cluster_bootstrap": [
+              5.979,
+              11.509
+            ],
+            "regime_errors": {
+              "lt_34kt": {
+                "count": 219,
+                "mae_kt": 4.824,
+                "bias_kt": 1.893
+              },
+              "34_to_63kt": {
+                "count": 165,
+                "mae_kt": 9.292,
+                "bias_kt": 0.186
+              },
+              "ge_64kt": {
+                "count": 43,
+                "mae_kt": 23.316,
+                "bias_kt": -17.616
+              }
+            },
+            "per_storm": {
+              "200303I": {
+                "count": 39,
+                "peak_true_kt": 55.0,
+                "mae_kt": 4.421,
+                "bias_kt": 3.044
+              },
+              "200403I": {
+                "count": 77,
+                "peak_true_kt": 35.0,
+                "mae_kt": 5.327,
+                "bias_kt": 2.443
+              },
+              "200802I": {
+                "count": 25,
+                "peak_true_kt": 45.0,
+                "mae_kt": 9.924,
+                "bias_kt": 9.466
+              },
+              "200902I": {
+                "count": 27,
+                "peak_true_kt": 65.0,
+                "mae_kt": 9.184,
+                "bias_kt": 4.654
+              },
+              "201003I": {
+                "count": 61,
+                "peak_true_kt": 125.0,
+                "mae_kt": 17.23,
+                "bias_kt": -13.024
+              },
+              "201102I": {
+                "count": 21,
+                "peak_true_kt": 35.0,
+                "mae_kt": 6.315,
+                "bias_kt": 3.782
+              },
+              "201306I": {
+                "count": 61,
+                "peak_true_kt": 85.0,
+                "mae_kt": 9.798,
+                "bias_kt": -1.007
+              },
+              "201501I": {
+                "count": 47,
+                "peak_true_kt": 55.0,
+                "mae_kt": 8.217,
+                "bias_kt": -2.88
+              },
+              "201503I": {
+                "count": 33,
+                "peak_true_kt": 35.0,
+                "mae_kt": 4.802,
+                "bias_kt": 1.381
+              },
+              "201602I": {
+                "count": 15,
+                "peak_true_kt": 40.0,
+                "mae_kt": 2.955,
+                "bias_kt": -1.159
+              },
+              "201604I": {
+                "count": 21,
+                "peak_true_kt": 45.0,
+                "mae_kt": 6.821,
+                "bias_kt": -4.65
+              }
+            }
+          }
+        },
+        {
+          "seed": 123,
+          "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed123.pt",
+          "sha256": "d3993f80b14e18b00668d7113400e3a1759c2dfdb7b2dd2764d336e214999e6b",
+          "size_mb": 42.69,
+          "best_epoch": 6,
+          "epochs_ran": 14,
+          "elapsed_sec": 153.75,
+          "peak_vram_mb": 639.9,
+          "latency_ms_per_frame": 1.509,
+          "val_mae_kt": 9.442,
+          "test_metrics": {
+            "n_samples": 427,
+            "n_storms": 11,
+            "mae_kt": 8.249,
+            "rmse_kt": 13.238,
+            "bias_kt": -0.323,
+            "pearson_r": 0.7531,
+            "storm_macro_mae_kt": 7.846,
+            "mae_95ci_cluster_bootstrap": [
+              5.652,
+              11.353
+            ],
+            "regime_errors": {
+              "lt_34kt": {
+                "count": 219,
+                "mae_kt": 4.821,
+                "bias_kt": 3.561
+              },
+              "34_to_63kt": {
+                "count": 165,
+                "mae_kt": 8.823,
+                "bias_kt": -0.772
+              },
+              "ge_64kt": {
+                "count": 43,
+                "mae_kt": 23.509,
+                "bias_kt": -18.381
+              }
+            },
+            "per_storm": {
+              "200303I": {
+                "count": 39,
+                "peak_true_kt": 55.0,
+                "mae_kt": 4.964,
+                "bias_kt": 4.345
+              },
+              "200403I": {
+                "count": 77,
+                "peak_true_kt": 35.0,
+                "mae_kt": 4.289,
+                "bias_kt": 3.73
+              },
+              "200802I": {
+                "count": 25,
+                "peak_true_kt": 45.0,
+                "mae_kt": 8.709,
+                "bias_kt": 8.348
+              },
+              "200902I": {
+                "count": 27,
+                "peak_true_kt": 65.0,
+                "mae_kt": 8.074,
+                "bias_kt": 5.281
+              },
+              "201003I": {
+                "count": 61,
+                "peak_true_kt": 125.0,
+                "mae_kt": 16.427,
+                "bias_kt": -11.714
+              },
+              "201102I": {
+                "count": 21,
+                "peak_true_kt": 35.0,
+                "mae_kt": 11.626,
+                "bias_kt": 11.202
+              },
+              "201306I": {
+                "count": 61,
+                "peak_true_kt": 85.0,
+                "mae_kt": 10.314,
+                "bias_kt": -1.922
+              },
+              "201501I": {
+                "count": 47,
+                "peak_true_kt": 55.0,
+                "mae_kt": 8.11,
+                "bias_kt": -5.823
+              },
+              "201503I": {
+                "count": 33,
+                "peak_true_kt": 35.0,
+                "mae_kt": 3.448,
+                "bias_kt": 1.118
+              },
+              "201602I": {
+                "count": 15,
+                "peak_true_kt": 40.0,
+                "mae_kt": 4.14,
+                "bias_kt": -2.165
+              },
+              "201604I": {
+                "count": 21,
+                "peak_true_kt": 45.0,
+                "mae_kt": 6.206,
+                "bias_kt": -3.809
+              }
+            }
+          }
+        },
+        {
+          "seed": 777,
+          "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed777.pt",
+          "sha256": "e588f016e70ded541be6e48d1fc7fa462e6e16510475966c8aa0a7acc5e461ea",
+          "size_mb": 42.69,
+          "best_epoch": 7,
+          "epochs_ran": 15,
+          "elapsed_sec": 143.96,
+          "peak_vram_mb": 725.8,
+          "latency_ms_per_frame": 1.175,
+          "val_mae_kt": 9.257,
+          "test_metrics": {
+            "n_samples": 427,
+            "n_storms": 11,
+            "mae_kt": 8.915,
+            "rmse_kt": 13.629,
+            "bias_kt": 1.017,
+            "pearson_r": 0.774,
+            "storm_macro_mae_kt": 8.558,
+            "mae_95ci_cluster_bootstrap": [
+              6.23,
+              11.852
+            ],
+            "regime_errors": {
+              "lt_34kt": {
+                "count": 219,
+                "mae_kt": 4.941,
+                "bias_kt": 2.522
+              },
+              "34_to_63kt": {
+                "count": 165,
+                "mae_kt": 10.347,
+                "bias_kt": 1.424
+              },
+              "ge_64kt": {
+                "count": 43,
+                "mae_kt": 23.662,
+                "bias_kt": -8.214
+              }
+            },
+            "per_storm": {
+              "200303I": {
+                "count": 39,
+                "peak_true_kt": 55.0,
+                "mae_kt": 6.007,
+                "bias_kt": 3.067
+              },
+              "200403I": {
+                "count": 77,
+                "peak_true_kt": 35.0,
+                "mae_kt": 4.399,
+                "bias_kt": 3.116
+              },
+              "200802I": {
+                "count": 25,
+                "peak_true_kt": 45.0,
+                "mae_kt": 9.906,
+                "bias_kt": 9.616
+              },
+              "200902I": {
+                "count": 27,
+                "peak_true_kt": 65.0,
+                "mae_kt": 12.198,
+                "bias_kt": 7.385
+              },
+              "201003I": {
+                "count": 61,
+                "peak_true_kt": 125.0,
+                "mae_kt": 15.098,
+                "bias_kt": -6.248
+              },
+              "201102I": {
+                "count": 21,
+                "peak_true_kt": 35.0,
+                "mae_kt": 9.749,
+                "bias_kt": 9.626
+              },
+              "201306I": {
+                "count": 61,
+                "peak_true_kt": 85.0,
+                "mae_kt": 13.374,
+                "bias_kt": 1.479
+              },
+              "201501I": {
+                "count": 47,
+                "peak_true_kt": 55.0,
+                "mae_kt": 8.176,
+                "bias_kt": -3.028
+              },
+              "201503I": {
+                "count": 33,
+                "peak_true_kt": 35.0,
+                "mae_kt": 3.649,
+                "bias_kt": -0.844
+              },
+              "201602I": {
+                "count": 15,
+                "peak_true_kt": 40.0,
+                "mae_kt": 5.432,
+                "bias_kt": -2.868
+              },
+              "201604I": {
+                "count": 21,
+                "peak_true_kt": 45.0,
+                "mae_kt": 6.154,
+                "bias_kt": -3.017
+              }
+            }
+          }
+        }
+      ]
+    },
+    "A3_resnet18_ir1_wv": {
+      "arch": "resnet18",
+      "in_channels": 2,
+      "best_params": {
+        "lr": 0.0002398170380295995,
+        "weight_decay": 0.0071144760093434225,
+        "optimizer": "adamw",
+        "batch_size": 32,
+        "loss_type": "mae",
+        "severity_alpha": 1.0,
+        "aug_rot_deg": 0.0
+      },
+      "mean_val_mae_kt": 9.332,
+      "mean_test_mae_kt": 8.65,
+      "std_test_mae_kt": 0.507,
+      "mean_test_rmse_kt": 12.956,
+      "mean_test_pearson_r": 0.7871,
+      "seed_runs": [
+        {
+          "seed": 42,
+          "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed42.pt",
+          "sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+          "size_mb": 42.7,
+          "best_epoch": 11,
+          "epochs_ran": 19,
+          "elapsed_sec": 204.55,
+          "peak_vram_mb": 735.1,
+          "latency_ms_per_frame": 1.939,
+          "val_mae_kt": 9.052,
+          "test_metrics": {
+            "n_samples": 427,
+            "n_storms": 11,
+            "mae_kt": 7.933,
+            "rmse_kt": 12.384,
+            "bias_kt": -1.71,
+            "pearson_r": 0.7902,
+            "storm_macro_mae_kt": 7.787,
+            "mae_95ci_cluster_bootstrap": [
+              5.722,
+              10.581
+            ],
+            "regime_errors": {
+              "lt_34kt": {
+                "count": 219,
+                "mae_kt": 4.767,
+                "bias_kt": 2.279
+              },
+              "34_to_63kt": {
+                "count": 165,
+                "mae_kt": 8.605,
+                "bias_kt": -2.466
+              },
+              "ge_64kt": {
+                "count": 43,
+                "mae_kt": 21.474,
+                "bias_kt": -19.125
+              }
+            },
+            "per_storm": {
+              "200303I": {
+                "count": 39,
+                "peak_true_kt": 55.0,
+                "mae_kt": 4.507,
+                "bias_kt": -1.51
+              },
+              "200403I": {
+                "count": 77,
+                "peak_true_kt": 35.0,
+                "mae_kt": 4.644,
+                "bias_kt": 2.796
+              },
+              "200802I": {
+                "count": 25,
+                "peak_true_kt": 45.0,
+                "mae_kt": 8.104,
+                "bias_kt": 7.38
+              },
+              "200902I": {
+                "count": 27,
+                "peak_true_kt": 65.0,
+                "mae_kt": 9.093,
+                "bias_kt": 5.203
+              },
+              "201003I": {
+                "count": 61,
+                "peak_true_kt": 125.0,
+                "mae_kt": 15.227,
+                "bias_kt": -11.955
+              },
+              "201102I": {
+                "count": 21,
+                "peak_true_kt": 35.0,
+                "mae_kt": 9.509,
+                "bias_kt": 9.213
+              },
+              "201306I": {
+                "count": 61,
+                "peak_true_kt": 85.0,
+                "mae_kt": 8.899,
+                "bias_kt": -5.672
+              },
+              "201501I": {
+                "count": 47,
+                "peak_true_kt": 55.0,
+                "mae_kt": 7.123,
+                "bias_kt": -4.504
+              },
+              "201503I": {
+                "count": 33,
+                "peak_true_kt": 35.0,
+                "mae_kt": 3.716,
+                "bias_kt": -0.408
+              },
+              "201602I": {
+                "count": 15,
+                "peak_true_kt": 40.0,
+                "mae_kt": 5.734,
+                "bias_kt": -0.228
+              },
+              "201604I": {
+                "count": 21,
+                "peak_true_kt": 45.0,
+                "mae_kt": 9.097,
+                "bias_kt": -4.822
+              }
+            }
+          }
+        },
+        {
+          "seed": 123,
+          "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed123.pt",
+          "sha256": "ccb3a0604d42a55a8d3a77c6fdfa10e8d40750b0b331dd3fcc25fc6126d82d47",
+          "size_mb": 42.7,
+          "best_epoch": 13,
+          "epochs_ran": 21,
+          "elapsed_sec": 229.96,
+          "peak_vram_mb": 649.7,
+          "latency_ms_per_frame": 1.66,
+          "val_mae_kt": 9.445,
+          "test_metrics": {
+            "n_samples": 427,
+            "n_storms": 11,
+            "mae_kt": 9.033,
+            "rmse_kt": 13.439,
+            "bias_kt": 3.212,
+            "pearson_r": 0.7859,
+            "storm_macro_mae_kt": 8.677,
+            "mae_95ci_cluster_bootstrap": [
+              6.743,
+              11.556
+            ],
+            "regime_errors": {
+              "lt_34kt": {
+                "count": 219,
+                "mae_kt": 6.564,
+                "bias_kt": 5.302
+              },
+              "34_to_63kt": {
+                "count": 165,
+                "mae_kt": 8.843,
+                "bias_kt": 2.815
+              },
+              "ge_64kt": {
+                "count": 43,
+                "mae_kt": 22.342,
+                "bias_kt": -5.909
+              }
+            },
+            "per_storm": {
+              "200303I": {
+                "count": 39,
+                "peak_true_kt": 55.0,
+                "mae_kt": 5.582,
+                "bias_kt": 3.963
+              },
+              "200403I": {
+                "count": 77,
+                "peak_true_kt": 35.0,
+                "mae_kt": 6.845,
+                "bias_kt": 6.59
+              },
+              "200802I": {
+                "count": 25,
+                "peak_true_kt": 45.0,
+                "mae_kt": 10.5,
+                "bias_kt": 9.754
+              },
+              "200902I": {
+                "count": 27,
+                "peak_true_kt": 65.0,
+                "mae_kt": 12.67,
+                "bias_kt": 9.703
+              },
+              "201003I": {
+                "count": 61,
+                "peak_true_kt": 125.0,
+                "mae_kt": 14.677,
+                "bias_kt": -2.649
+              },
+              "201102I": {
+                "count": 21,
+                "peak_true_kt": 35.0,
+                "mae_kt": 13.388,
+                "bias_kt": 13.201
+              },
+              "201306I": {
+                "count": 61,
+                "peak_true_kt": 85.0,
+                "mae_kt": 11.941,
+                "bias_kt": 2.482
+              },
+              "201501I": {
+                "count": 47,
+                "peak_true_kt": 55.0,
+                "mae_kt": 6.091,
+                "bias_kt": -1.78
+              },
+              "201503I": {
+                "count": 33,
+                "peak_true_kt": 35.0,
+                "mae_kt": 4.397,
+                "bias_kt": 1.319
+              },
+              "201602I": {
+                "count": 15,
+                "peak_true_kt": 40.0,
+                "mae_kt": 4.161,
+                "bias_kt": 0.241
+              },
+              "201604I": {
+                "count": 21,
+                "peak_true_kt": 45.0,
+                "mae_kt": 5.199,
+                "bias_kt": -1.271
+              }
+            }
+          }
+        },
+        {
+          "seed": 777,
+          "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed777.pt",
+          "sha256": "fe830498dfbdb0ce640c321f29e2081d461709df095ba9d7058c2b1b07483afa",
+          "size_mb": 42.7,
+          "best_epoch": 12,
+          "epochs_ran": 20,
+          "elapsed_sec": 199.77,
+          "peak_vram_mb": 733.3,
+          "latency_ms_per_frame": 1.477,
+          "val_mae_kt": 9.5,
+          "test_metrics": {
+            "n_samples": 427,
+            "n_storms": 11,
+            "mae_kt": 8.983,
+            "rmse_kt": 13.045,
+            "bias_kt": 3.021,
+            "pearson_r": 0.7851,
+            "storm_macro_mae_kt": 8.703,
+            "mae_95ci_cluster_bootstrap": [
+              6.923,
+              11.389
+            ],
+            "regime_errors": {
+              "lt_34kt": {
+                "count": 219,
+                "mae_kt": 6.866,
+                "bias_kt": 5.475
+              },
+              "34_to_63kt": {
+                "count": 165,
+                "mae_kt": 8.75,
+                "bias_kt": 3.237
+              },
+              "ge_64kt": {
+                "count": 43,
+                "mae_kt": 20.654,
+                "bias_kt": -10.306
+              }
+            },
+            "per_storm": {
+              "200303I": {
+                "count": 39,
+                "peak_true_kt": 55.0,
+                "mae_kt": 4.488,
+                "bias_kt": 2.028
+              },
+              "200403I": {
+                "count": 77,
+                "peak_true_kt": 35.0,
+                "mae_kt": 7.835,
+                "bias_kt": 7.546
+              },
+              "200802I": {
+                "count": 25,
+                "peak_true_kt": 45.0,
+                "mae_kt": 12.862,
+                "bias_kt": 12.604
+              },
+              "200902I": {
+                "count": 27,
+                "peak_true_kt": 65.0,
+                "mae_kt": 12.215,
+                "bias_kt": 7.792
+              },
+              "201003I": {
+                "count": 61,
+                "peak_true_kt": 125.0,
+                "mae_kt": 15.065,
+                "bias_kt": -3.564
+              },
+              "201102I": {
+                "count": 21,
+                "peak_true_kt": 35.0,
+                "mae_kt": 10.474,
+                "bias_kt": 10.072
+              },
+              "201306I": {
+                "count": 61,
+                "peak_true_kt": 85.0,
+                "mae_kt": 9.447,
+                "bias_kt": -0.169
+              },
+              "201501I": {
+                "count": 47,
+                "peak_true_kt": 55.0,
+                "mae_kt": 6.873,
+                "bias_kt": 0.049
+              },
+              "201503I": {
+                "count": 33,
+                "peak_true_kt": 35.0,
+                "mae_kt": 4.604,
+                "bias_kt": 3.082
+              },
+              "201602I": {
+                "count": 15,
+                "peak_true_kt": 40.0,
+                "mae_kt": 5.558,
+                "bias_kt": 2.938
+              },
+              "201604I": {
+                "count": 21,
+                "peak_true_kt": 45.0,
+                "mae_kt": 6.307,
+                "bias_kt": -1.307
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "a4_temporal_t3": {
+    "n_sequences": {
+      "train": 2204,
+      "val": 445,
+      "test": 405
+    },
+    "best_val_mae_kt": 13.718,
+    "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A4_temporal_t3_seed42.pt",
+    "sha256": "18e6414f5628ef68cf75771b30d5f1d14471759f5ef1d8456d8f26771f2b59f7",
+    "test_metrics": {
+      "n_samples": 405,
+      "n_storms": 11,
+      "mae_kt": 9.425,
+      "rmse_kt": 15.3,
+      "bias_kt": -2.967,
+      "pearson_r": 0.6738,
+      "storm_macro_mae_kt": 8.539,
+      "mae_95ci_cluster_bootstrap": [
+        5.75,
+        14.088
+      ],
+      "regime_errors": {
+        "lt_34kt": {
+          "count": 199,
+          "mae_kt": 5.421,
+          "bias_kt": 3.533
+        },
+        "34_to_63kt": {
+          "count": 163,
+          "mae_kt": 8.212,
+          "bias_kt": -3.099
+        },
+        "ge_64kt": {
+          "count": 43,
+          "mae_kt": 32.552,
+          "bias_kt": -32.552
+        }
+      },
+      "per_storm": {
+        "200303I": {
+          "count": 37,
+          "peak_true_kt": 55.0,
+          "mae_kt": 4.066,
+          "bias_kt": 2.53
+        },
+        "200403I": {
+          "count": 75,
+          "peak_true_kt": 35.0,
+          "mae_kt": 5.113,
+          "bias_kt": 3.181
+        },
+        "200802I": {
+          "count": 23,
+          "peak_true_kt": 45.0,
+          "mae_kt": 10.438,
+          "bias_kt": 10.438
+        },
+        "200902I": {
+          "count": 25,
+          "peak_true_kt": 65.0,
+          "mae_kt": 6.589,
+          "bias_kt": 3.405
+        },
+        "201003I": {
+          "count": 59,
+          "peak_true_kt": 125.0,
+          "mae_kt": 23.236,
+          "bias_kt": -20.199
+        },
+        "201102I": {
+          "count": 19,
+          "peak_true_kt": 35.0,
+          "mae_kt": 9.316,
+          "bias_kt": 8.863
+        },
+        "201306I": {
+          "count": 59,
+          "peak_true_kt": 85.0,
+          "mae_kt": 10.853,
+          "bias_kt": -9.092
+        },
+        "201501I": {
+          "count": 45,
+          "peak_true_kt": 55.0,
+          "mae_kt": 8.495,
+          "bias_kt": -3.978
+        },
+        "201503I": {
+          "count": 31,
+          "peak_true_kt": 35.0,
+          "mae_kt": 3.261,
+          "bias_kt": 0.731
+        },
+        "201602I": {
+          "count": 13,
+          "peak_true_kt": 40.0,
+          "mae_kt": 5.312,
+          "bias_kt": -3.178
+        },
+        "201604I": {
+          "count": 19,
+          "peak_true_kt": 45.0,
+          "mae_kt": 7.252,
+          "bias_kt": -5.354
+        }
+      }
+    }
+  },
+  "a5_insat_transfer": {
+    "source_tcir_model": "A3_resnet18_ir1_wv_seed42",
+    "wind_convention": "JTWC_1min (usa_wind_kt)",
+    "zero_shot_all_201_crops": {
+      "n_samples": 201,
+      "n_storms": 17,
+      "mae_kt": 18.704,
+      "rmse_kt": 25.646,
+      "bias_kt": -16.029,
+      "pearson_r": 0.8089,
+      "storm_macro_mae_kt": 15.774,
+      "mae_95ci_cluster_bootstrap": [
+        12.593,
+        24.457
+      ],
+      "regime_errors": {
+        "lt_34kt": {
+          "count": 53,
+          "mae_kt": 5.549,
+          "bias_kt": 0.676
+        },
+        "34_to_63kt": {
+          "count": 76,
+          "mae_kt": 9.716,
+          "bias_kt": -6.984
+        },
+        "ge_64kt": {
+          "count": 72,
+          "mae_kt": 37.875,
+          "bias_kt": -37.875
+        }
+      },
+      "per_storm": {
+        "2017333N06082": {
+          "count": 20,
+          "peak_true_kt": 100.0,
+          "mae_kt": 26.095,
+          "bias_kt": -25.551
+        },
+        "2018141N08059": {
+          "count": 16,
+          "peak_true_kt": 100.0,
+          "mae_kt": 21.899,
+          "bias_kt": -18.185
+        },
+        "2018279N11069": {
+          "count": 20,
+          "peak_true_kt": 85.0,
+          "mae_kt": 16.966,
+          "bias_kt": -14.425
+        },
+        "2019160N11073": {
+          "count": 1,
+          "peak_true_kt": 30.0,
+          "mae_kt": 4.688,
+          "bias_kt": 4.688
+        },
+        "2019264N19071": {
+          "count": 1,
+          "peak_true_kt": 28.0,
+          "mae_kt": 12.812,
+          "bias_kt": 12.812
+        },
+        "2019296N15066": {
+          "count": 28,
+          "peak_true_kt": 135.0,
+          "mae_kt": 34.413,
+          "bias_kt": -29.703
+        },
+        "2019301N05081": {
+          "count": 7,
+          "peak_true_kt": 105.0,
+          "mae_kt": 25.411,
+          "bias_kt": -25.411
+        },
+        "2020326N11063": {
+          "count": 20,
+          "peak_true_kt": 95.0,
+          "mae_kt": 16.384,
+          "bias_kt": -15.653
+        },
+        "2020327N08086": {
+          "count": 7,
+          "peak_true_kt": 65.0,
+          "mae_kt": 9.759,
+          "bias_kt": -9.759
+        },
+        "2021133N10071": {
+          "count": 12,
+          "peak_true_kt": 120.0,
+          "mae_kt": 25.922,
+          "bias_kt": -25.922
+        },
+        "2022338N05100": {
+          "count": 14,
+          "peak_true_kt": 55.0,
+          "mae_kt": 5.953,
+          "bias_kt": -4.475
+        },
+        "2023129N08091": {
+          "count": 1,
+          "peak_true_kt": 25.0,
+          "mae_kt": 0.0,
+          "bias_kt": 0.0
+        },
+        "2023292N11063": {
+          "count": 11,
+          "peak_true_kt": 105.0,
+          "mae_kt": 27.497,
+          "bias_kt": -27.415
+        },
+        "2023293N12089": {
+          "count": 3,
+          "peak_true_kt": 75.0,
+          "mae_kt": 23.5,
+          "bias_kt": -23.5
+        },
+        "2023317N10094": {
+          "count": 12,
+          "peak_true_kt": 40.0,
+          "mae_kt": 5.262,
+          "bias_kt": -0.936
+        },
+        "2024295N15092": {
+          "count": 14,
+          "peak_true_kt": 65.0,
+          "mae_kt": 7.092,
+          "bias_kt": 3.46
+        },
+        "2024329N04089": {
+          "count": 14,
+          "peak_true_kt": 45.0,
+          "mae_kt": 4.511,
+          "bias_kt": -3.529
+        }
+      }
+    },
+    "finetuned_insat_test_3storms": {
+      "n_samples": 49,
+      "n_storms": 3,
+      "mae_kt": 13.907,
+      "rmse_kt": 17.964,
+      "bias_kt": -4.729,
+      "pearson_r": 0.9275,
+      "storm_macro_mae_kt": 9.032,
+      "mae_95ci_cluster_bootstrap": [
+        0.266,
+        18.071
+      ],
+      "regime_errors": {
+        "lt_34kt": {
+          "count": 8,
+          "mae_kt": 12.176,
+          "bias_kt": 12.109
+        },
+        "34_to_63kt": {
+          "count": 17,
+          "mae_kt": 7.967,
+          "bias_kt": 3.684
+        },
+        "ge_64kt": {
+          "count": 24,
+          "mae_kt": 18.691,
+          "bias_kt": -16.301
+        }
+      },
+      "per_storm": {
+        "2018279N11069": {
+          "count": 20,
+          "peak_true_kt": 85.0,
+          "mae_kt": 8.759,
+          "bias_kt": 2.547
+        },
+        "2019296N15066": {
+          "count": 28,
+          "peak_true_kt": 135.0,
+          "mae_kt": 18.071,
+          "bias_kt": -10.085
+        },
+        "2023129N08091": {
+          "count": 1,
+          "peak_true_kt": 25.0,
+          "mae_kt": 0.266,
+          "bias_kt": -0.266
+        }
+      }
+    },
+    "finetuned_checkpoint": "models/vayumarg/candidates/evaluation/model_a_A5_insat_finetuned.pt",
+    "finetuned_sha256": "d8e85c039586d25ec54348fccd26fdd579d5d05a35e6991b18704d242ce546d4"
+  },
+  "elapsed_sec": 7772.28
+}

@@ -1,0 +1,94 @@
+{
+  "part_a_tcir_fov": {
+    "T0_1560km_native": {
+      "mae": 7.14,
+      "rmse": 9.04,
+      "bias": 1.01,
+      "median_ae": 5.99
+    },
+    "T0_800km_cropped": {
+      "mae": 9.12,
+      "rmse": 11.84,
+      "bias": 4.87,
+      "median_ae": 7.53
+    },
+    "T1_1560km_native": {
+      "mae": 8.06,
+      "rmse": 10.16,
+      "bias": 1.11,
+      "median_ae": 6.79
+    },
+    "T1_800km_cropped": {
+      "mae": 8.62,
+      "rmse": 10.92,
+      "bias": 3.03,
+      "median_ae": 7.05
+    }
+  },
+  "part_b_insat_fov": {
+    "n_cases": 5,
+    "mae_800km": 41.94,
+    "rmse_800km": 46.19,
+    "bias_800km": -41.94,
+    "mae_1560km": 42.21,
+    "rmse_1560km": 44.15,
+    "bias_1560km": -42.21,
+    "cases": [
+      {
+        "cyclone_name": "BIPARJOY",
+        "granule": "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+        "truth_kt": 85.0,
+        "pred_800km_kt": 47.37,
+        "err_800km_kt": -37.63,
+        "abs_err_800km_kt": 37.63,
+        "pred_1560km_kt": 31.31,
+        "err_1560km_kt": -53.69,
+        "abs_err_1560km_kt": 53.69
+      },
+      {
+        "cyclone_name": "AMPHAN",
+        "granule": "3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+        "truth_kt": 105.0,
+        "pred_800km_kt": 42.53,
+        "err_800km_kt": -62.47,
+        "abs_err_800km_kt": 62.47,
+        "pred_1560km_kt": 51.86,
+        "err_1560km_kt": -53.14,
+        "abs_err_1560km_kt": 53.14
+      },
+      {
+        "cyclone_name": "FANI",
+        "granule": "3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+        "truth_kt": 100.0,
+        "pred_800km_kt": 34.52,
+        "err_800km_kt": -65.48,
+        "abs_err_800km_kt": 65.48,
+        "pred_1560km_kt": 49.34,
+        "err_1560km_kt": -50.66,
+        "abs_err_1560km_kt": 50.66
+      },
+      {
+        "cyclone_name": "REMAL",
+        "granule": "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+        "truth_kt": 60.0,
+        "pred_800km_kt": 44.51,
+        "err_800km_kt": -15.49,
+        "abs_err_800km_kt": 15.49,
+        "pred_1560km_kt": 37.57,
+        "err_1560km_kt": -22.43,
+        "abs_err_1560km_kt": 22.43
+      },
+      {
+        "cyclone_name": "DANA",
+        "granule": "3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5",
+        "truth_kt": 60.0,
+        "pred_800km_kt": 31.37,
+        "err_800km_kt": -28.63,
+        "abs_err_800km_kt": 28.63,
+        "pred_1560km_kt": 28.86,
+        "err_1560km_kt": -31.14,
+        "abs_err_1560km_kt": 31.14
+      }
+    ]
+  }
+}

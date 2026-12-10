@@ -295,18 +295,30 @@ def infer_convlstm(req: ConvLSTMInferenceRequest) -> dict[str, Any]:
 
         # 3. Load Authentic Frames
         from PIL import Image
+        from vayumarg.data.resolver import DataResolver, OfflineAssetUnavailableError
 
+        resolver = DataResolver(repo_root=PROJECT_ROOT)
         input_paths = selected_seq["input_frames"]
         frame_imgs = []
         frame_urls = []
         for p_str in input_paths:
             p = PROJECT_ROOT / p_str
             if not p.exists():
+                try:
+                    p = resolver.resolve(p_str, verify_hash=False, allow_remote=True)
+                except OfflineAssetUnavailableError:
+                    pass
+            if not p.exists():
                 raise FileNotFoundError(f"Sequence frame file missing: {p}")
             frame_imgs.append(Image.open(p))
             frame_urls.append(f"/api/ml/image/{p.name}")
 
         target_p = PROJECT_ROOT / selected_seq["target_frame"]
+        if not target_p.exists():
+            try:
+                target_p = resolver.resolve(selected_seq["target_frame"], verify_hash=False, allow_remote=True)
+            except OfflineAssetUnavailableError:
+                pass
         target_url = f"/api/ml/image/{target_p.name}" if target_p.exists() else None
 
         # 4. Run Inference

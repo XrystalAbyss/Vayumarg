@@ -1,0 +1,8 @@
+{
+  "generated_utc": "2026-11-29",
+  "zero_storm_leakage_d0_m4a_vs_m5a": true,
+  "jtwc_100pct_complete": true,
+  "high_intensity_ge_64kt_present": true,
+  "production_checkpoints_unchanged": true,
+  "candidates_not_evaluated_on_m5a": true
+}

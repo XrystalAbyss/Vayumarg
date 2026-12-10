@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-11-28T19:50:22Z",
+  "before_fix_notes": "Threshold=2 meant 2 consecutive connection timeouts (~2-4s+) before circuit opened, and no explicit offline env flag.",
+  "after_fix": {
+    "first_unreachable_db_timeout_ms": 0.56,
+    "second_call_circuit_breaker_ms": 4.59,
+    "offline_cache_only_flag_ms": 0.02,
+    "demo_cache_get_storm_ms": 113.28
+  }
+}

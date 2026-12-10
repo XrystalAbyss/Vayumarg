@@ -1,0 +1,32 @@
+{
+  "satellite_cnn_candidate_t0_corrected.pt": {
+    "path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t0_corrected.pt",
+    "size_bytes": 135908198,
+    "sha256": "710062d9030880bf972e4f8f977024844c104168b2934f3957c754a352397df3"
+  },
+  "satellite_cnn_candidate_t1_corrected.pt": {
+    "path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t1_corrected.pt",
+    "size_bytes": 136059024,
+    "sha256": "e4f129cdacca1a204de7d4b81576e22ae6492978a8bb12a31a88f6a113b2d6b7"
+  },
+  "satellite_cnn_best.pt": {
+    "path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\satellite_cnn_best.pt",
+    "size_bytes": 135432053,
+    "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865"
+  },
+  "satellite_convlstm_best.pt": {
+    "path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\satellite_convlstm_best.pt",
+    "size_bytes": 4353804,
+    "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d"
+  },
+  "satellite_cnn_candidate_t0_ir1.pt": {
+    "path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t0_ir1.pt",
+    "size_bytes": 135905614,
+    "sha256": "d3944c30ca19e8e4db3dfeaeef212071dd02651dc75c0a9f7eca080d4badb7fa"
+  },
+  "satellite_cnn_candidate_t1_ir_wv.pt": {
+    "path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t1_ir_wv.pt",
+    "size_bytes": 136057096,
+    "sha256": "81e958de170e6e8e939d8cfc5f90b11059f39e43adfaa1f1f7c25c58bb6e0ae1"
+  }
+}

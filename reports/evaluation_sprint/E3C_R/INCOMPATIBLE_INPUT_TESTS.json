@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-30T07:05:03.663897+00:00",
+  "tests": {
+    "expc_on_biparjoy_l1b": {
+      "status_code": 422,
+      "detail": {
+        "status": "INCOMPATIBLE_INPUT",
+        "message": "INCOMPATIBLE_INPUT: ExpC_ResNet18_IR_WV_BoundedFullFT requires genuine INSAT L1C_SGP Mercator imagery, but 'BIPARJOY_20230612_2358_MULTICHANNEL.h5' is 'L1B_STD' (3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5). Select a genuine L1C_SGP asset such as 'ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5' or use the production 'satellite_cnn' baseline.",
+        "requested_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+        "source_granule": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+        "compatible_sample_suggestion": "ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5"
+      }
+    },
+    "expc_on_remal_l1b": {
+      "status_code": 422,
+      "detail": {
+        "status": "INCOMPATIBLE_INPUT",
+        "message": "INCOMPATIBLE_INPUT: ExpC_ResNet18_IR_WV_BoundedFullFT requires genuine INSAT L1C_SGP Mercator imagery, but 'REMAL_20240526_1802_MULTICHANNEL.h5' is 'L1B_STD' (3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5). Select a genuine L1C_SGP asset such as 'ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5' or use the production 'satellite_cnn' baseline.",
+        "requested_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+        "source_granule": "REMAL_20240526_1802_MULTICHANNEL.h5",
+        "compatible_sample_suggestion": "ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5"
+      }
+    },
+    "unknown_model_id": {
+      "status_code": 422,
+      "detail": {
+        "status": "UNKNOWN_MODEL_ID",
+        "message": "Unsupported Module A model_id 'nonexistent_model'. Allowed: ['satellite_cnn', 'a1_resnet18_ir1', 'a3_resnet18_ir1_wv', 'ExpC_ResNet18_IR_WV_BoundedFullFT']",
+        "requested_model_id": "nonexistent_model"
+      }
+    },
+    "path_traversal": {
+      "status_code": 422,
+      "detail": {
+        "status": "INVALID_SATELLITE_ASSET_REF",
+        "message": "satellite_asset_ref must be a plain approved .h5 filename without path separators or traversal."
+      }
+    }
+  }
+}

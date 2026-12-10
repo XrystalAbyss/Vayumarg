@@ -1,0 +1,29 @@
+{
+  "generated_utc": "2026-11-30T07:37:13.161066+00:00",
+  "l1b_2058_issuance_rejected_422": {
+    "status": "SCAN_END_UNVERIFIED",
+    "requested_model_id": "satellite_cnn",
+    "satellite_asset_ref": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+    "analysis_mode": "ISSUANCE_AWARE_ANALYSIS",
+    "metadata_provenance_status": "INFERRED_NOMINAL",
+    "reason": "Verified measured scan_end_time_utc is unavailable for 'BIPARJOY_20230612_2058_MULTICHANNEL.h5' (provenance=INFERRED_NOMINAL). Nominal filename timestamps or synthetic durations cannot be used for issuance-time causality.",
+    "recommended_action": "Use RETROSPECTIVE_IMAGE_ANALYSIS for archival L1B demonstrations, or select a granule with MEASURED_SOURCE scan-end metadata (e.g., ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5)."
+  },
+  "asani_l1c_future_rejected_422": {
+    "status": "FUTURE_FRAME_REJECTED",
+    "causal_status": "FUTURE_FRAME_REJECTED",
+    "message": "Satellite crop 'ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5' scan_end_time_utc (2022-05-08T06:07:10+00:00) is after issue_time_utc (2022-05-08T06:05:00+00:00).",
+    "requested_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+    "satellite_asset_ref": "ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5",
+    "metadata_provenance_status": "MEASURED_SOURCE",
+    "scan_start_time_utc": "2022-05-08T06:02:53+00:00",
+    "scan_end_time_utc": "2022-05-08T06:07:10+00:00",
+    "product_creation_time_utc": "2022-05-08T11:39:29+00:00",
+    "issue_time_utc": "2022-05-08T06:05:00+00:00"
+  },
+  "asani_l1c_valid_accepted_200": {
+    "prediction_knots": 37.9,
+    "metadata_provenance_status": "MEASURED_SOURCE",
+    "scan_end_time_utc": "2022-05-08T06:07:10+00:00"
+  }
+}

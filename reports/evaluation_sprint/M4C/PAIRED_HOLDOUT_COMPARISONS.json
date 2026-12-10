@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-29",
+  "convention": "ExpB MAE minus comparison-model MAE (negative = ExpB lower error)",
+  "ExpB_vs_ZeroShot_M3_A3": {
+    "n_paired_samples": 11,
+    "n_storms": 3,
+    "mae_a_sample_kt": 6.021,
+    "mae_b_sample_kt": 6.766,
+    "mean_diff_a_minus_b_sample_kt": -0.745,
+    "mean_diff_a_minus_b_storm_equal_kt": -2.663,
+    "per_storm_diff_a_minus_b_kt": {
+      "2023334N08088": 0.829,
+      "2025275N22068": -2.588,
+      "2025298N11089": -6.231
+    },
+    "exploratory_bootstrap_ci95_kt": [
+      -6.231,
+      0.829
+    ],
+    "uncertainty_note": "EXPLORATORY_N3_STORMS: With only n=3 storms, bootstrap CIs are exploratory and do not establish statistical significance."
+  },
+  "ExpB_vs_ExpC": {
+    "n_paired_samples": 11,
+    "n_storms": 3,
+    "mae_a_sample_kt": 6.021,
+    "mae_b_sample_kt": 5.352,
+    "mean_diff_a_minus_b_sample_kt": 0.668,
+    "mean_diff_a_minus_b_storm_equal_kt": -0.175,
+    "per_storm_diff_a_minus_b_kt": {
+      "2023334N08088": 0.803,
+      "2025275N22068": 1.53,
+      "2025298N11089": -2.856
+    },
+    "exploratory_bootstrap_ci95_kt": [
+      -2.856,
+      1.53
+    ],
+    "uncertainty_note": "EXPLORATORY_N3_STORMS: With only n=3 storms, bootstrap CIs are exploratory and do not establish statistical significance."
+  }
+}

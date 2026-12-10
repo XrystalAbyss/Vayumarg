@@ -1,0 +1,117 @@
+{
+  "timestamp_utc": "2026-11-22T07:07:01.835383+00:00",
+  "reconciliation_scope": "Phase U2-R Task 3 Comprehensive Scientific Asset Reconciliation",
+  "gate_status": "PASS",
+  "sections": {
+    "A_INSAT": {
+      "total_physical_files_on_disk": 205,
+      "hdf5_granules_count": 204,
+      "partial_download_files_count": 1,
+      "partial_filename": "3RIMG_27MAY2024_1915_L1B_STD_V01R00.h5.part",
+      "discrepancy_explanation": "Hermes observed 204 .h5 files by filtering for extension .h5, while the disk contains 205 physical files (204 complete .h5 granules and 1 .part incomplete download). Both counts are verified and reconciled with zero missing data.",
+      "status": "RECONCILED"
+    },
+    "B_MODELS": {
+      "physical_checkpoint_files_on_disk": 42,
+      "registry_entries_initial": 41,
+      "registry_entries_final": 42,
+      "reconciled_checkpoint": "models/vayumarg/track_hybrid_residual_best.pt",
+      "reconciled_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "reconciled_checkpoint_role": "Module B Hybrid Residual Trajectory Forecasting Model",
+      "status": "RECONCILED"
+    },
+    "C_NASA": {
+      "identified_in_initial_manifest": 2503,
+      "total_physical_files_restored": 2504,
+      "breakdown": {
+        "manifest_metadata_files": 3,
+        "manifest_paths": [
+          "data/processed/satellite/nasa_cyclone/dataset_manifest.csv",
+          "data/processed/satellite/nasa_cyclone/dataset_manifest.json",
+          "data/processed/satellite/nasa_cyclone/sequences_manifest.json"
+        ],
+        "authentic_images": 2500,
+        "acquisition_script": 1,
+        "acquisition_script_path": "scripts/ml/acquire_nasa_cyclone_data.py"
+      },
+      "discrepancy_explanation": "Initial count of 2,503 accounted for the 3 metadata manifests and 2,500 image frames. Total restoration included 2,504 files by restoring the paired data acquisition script AST_000460. All 2,504 files pass SHA-256 validation.",
+      "status": "RECONCILED"
+    },
+    "D_DEMO_ASSETS": {
+      "root_untracked_initial_count": 16,
+      "p13h_untracked_initial_count": 31,
+      "total_accounted": 47,
+      "root_untracked_disposition": {
+        "screenshots_and_layout": "11 PNG files committed to docs/demo/assets/screenshots/ in Batch 5 (ACTIVE_RESTORED)",
+        "p13d_manifest": "data/manifests/p13d_review_closure_manifest.json committed in Batch 1 (PRESERVED_IN_GIT)",
+        "p14_prompt": "p14_prompt_extracted.txt preserved in backup protected dirty state (HISTORICAL_ARCHIVED)",
+        "test_logs": "2 test log files regenerable via pytest execution (REGENERABLE)",
+        "tcir_scrape": "tcir_ntu_page.html preserved in backup protected dirty state (HISTORICAL_ARCHIVED)"
+      },
+      "p13h_untracked_disposition": {
+        "stitch_html_specs": "10 HTML specs committed to docs/demo/design_refs/stitch/html/ (ACTIVE_RESTORED)",
+        "stitch_previews": "10 PNG previews committed to docs/demo/design_refs/stitch/previews/ (ACTIVE_RESTORED)",
+        "stitch_readme": "README_DESIGN_REFERENCES.txt committed to docs/demo/design_refs/stitch/ (ACTIVE_RESTORED)",
+        "layout_evidence": "8 responsive layout screenshots committed to docs/demo/layout_evidence/ (ACTIVE_RESTORED)",
+        "sqlite_wal_ephemeral": "2 ephemeral SQLite journal files (.sqlite-shm, .sqlite-wal) regenerable at runtime (REGENERABLE)"
+      },
+      "status": "RECONCILED"
+    },
+    "E_ZERO_BYTE_FILES": {
+      "total_zero_byte_entries_in_manifest": 10,
+      "unique_zero_byte_assets": 3,
+      "breakdown": {
+        "data/derived/.gitkeep": "Preserved in Git and restored to maintain empty derived directory structure (ACTIVE_RESTORED)",
+        "server.log": "Empty runtime server log (REGENERABLE)",
+        "vayumarg_files.sqlite-wal": "Empty SQLite write-ahead log (REGENERABLE)"
+      },
+      "status": "RECONCILED"
+    },
+    "F_DIRTY_STATE": {
+      "modified_tracked_root_files_count": 7,
+      "untracked_source_files_count": 47,
+      "staged_files": [
+        {
+          "path": "data/manifests/p13d_scientific_correction_manifest.json",
+          "backup_object_id": "AST_000436",
+          "content_sha256": "d99e2cc2579b29e2f9d68249fc4da42bcdd4bf9c0cb4a4b2a30b8054b7ae2ef2",
+          "integration_commit": "b6059ba",
+          "disposition": "PRESERVED_IN_GIT"
+        }
+      ],
+      "unstaged_files": [
+        {
+          "path": "reports/v3/P1_3D_CAUSALITY_AND_ORACLE_AUDIT.md",
+          "integration_commit": "b6059ba",
+          "disposition": "PRESERVED_IN_GIT"
+        },
+        {
+          "path": "reports/v3/P1_3D_FINAL_RESEARCH_DECISION.md",
+          "integration_commit": "b6059ba",
+          "disposition": "PRESERVED_IN_GIT"
+        },
+        {
+          "path": "reports/v3/P1_3D_SCIENTIFIC_CLAIM_AUDIT.md",
+          "integration_commit": "b6059ba",
+          "disposition": "PRESERVED_IN_GIT"
+        },
+        {
+          "path": "reports/v3/P1_3D_WIND_STANDARD_CORRECTION.md",
+          "integration_commit": "b6059ba",
+          "disposition": "PRESERVED_IN_GIT"
+        },
+        {
+          "path": "tests/unit/test_p13d_scientific_correction.py",
+          "integration_commit": "b6059ba",
+          "disposition": "PRESERVED_IN_GIT"
+        },
+        {
+          "path": "uv.lock",
+          "integration_commit": "014006e",
+          "disposition": "PRESERVED_IN_GIT"
+        }
+      ],
+      "status": "RECONCILED"
+    }
+  }
+}

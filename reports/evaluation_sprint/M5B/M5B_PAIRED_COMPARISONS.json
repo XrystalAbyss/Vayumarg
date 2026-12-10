@@ -1,0 +1,124 @@
+{
+  "convention": "A minus B (negative means A has lower MAE than B)",
+  "all_5_storms": {
+    "ExpB_minus_ZeroShot": {
+      "n_storms": 5,
+      "n_resamples": 2000,
+      "seed": 42,
+      "observed_diff_kt": -2.6026,
+      "bootstrap_mean_kt": -2.5271,
+      "ci_95_kt": [
+        -7.565,
+        0.801
+      ],
+      "p_a_better_than_b": 0.867,
+      "per_storm_diffs_kt": {
+        "2017147N14087": -0.2053,
+        "2018136N11054": 2.1706,
+        "2018314N12093": -0.397,
+        "2020153N13072": -2.11,
+        "2026299N16089": -12.4715
+      },
+      "note": "Exploratory only (n=5 storm clusters)."
+    },
+    "ExpB_minus_ExpC": {
+      "n_storms": 5,
+      "n_resamples": 2000,
+      "seed": 42,
+      "observed_diff_kt": 1.9425,
+      "bootstrap_mean_kt": 1.986,
+      "ci_95_kt": [
+        -0.0008,
+        3.9134
+      ],
+      "p_a_better_than_b": 0.026,
+      "per_storm_diffs_kt": {
+        "2017147N14087": 1.5686,
+        "2018136N11054": 1.7625,
+        "2018314N12093": 5.3439,
+        "2020153N13072": 2.3747,
+        "2026299N16089": -1.3369
+      },
+      "note": "Exploratory only (n=5 storm clusters)."
+    },
+    "ExpC_minus_ZeroShot": {
+      "n_storms": 5,
+      "n_resamples": 2000,
+      "seed": 42,
+      "observed_diff_kt": -4.5452,
+      "bootstrap_mean_kt": -4.5131,
+      "ci_95_kt": [
+        -7.8983,
+        -1.4432
+      ],
+      "p_a_better_than_b": 0.9995,
+      "per_storm_diffs_kt": {
+        "2017147N14087": -1.7738,
+        "2018136N11054": 0.4081,
+        "2018314N12093": -5.7409,
+        "2020153N13072": -4.4847,
+        "2026299N16089": -11.1346
+      },
+      "note": "Exploratory only (n=5 storm clusters)."
+    }
+  },
+  "final_4_storms_excl_arnab": {
+    "ExpB_minus_ZeroShot": {
+      "n_storms": 4,
+      "n_resamples": 2000,
+      "seed": 42,
+      "observed_diff_kt": -0.1354,
+      "bootstrap_mean_kt": -0.1237,
+      "ci_95_kt": [
+        -1.6338,
+        1.5287
+      ],
+      "p_a_better_than_b": 0.6095,
+      "per_storm_diffs_kt": {
+        "2017147N14087": -0.2053,
+        "2018136N11054": 2.1706,
+        "2018314N12093": -0.397,
+        "2020153N13072": -2.11
+      },
+      "note": "Exploratory only (n=4 storm clusters)."
+    },
+    "ExpB_minus_ExpC": {
+      "n_storms": 4,
+      "n_resamples": 2000,
+      "seed": 42,
+      "observed_diff_kt": 2.7624,
+      "bootstrap_mean_kt": 2.7431,
+      "ci_95_kt": [
+        1.6655,
+        4.4485
+      ],
+      "p_a_better_than_b": 0.0,
+      "per_storm_diffs_kt": {
+        "2017147N14087": 1.5686,
+        "2018136N11054": 1.7625,
+        "2018314N12093": 5.3439,
+        "2020153N13072": 2.3747
+      },
+      "note": "Exploratory only (n=4 storm clusters)."
+    },
+    "ExpC_minus_ZeroShot": {
+      "n_storms": 4,
+      "n_resamples": 2000,
+      "seed": 42,
+      "observed_diff_kt": -2.8978,
+      "bootstrap_mean_kt": -2.8667,
+      "ci_95_kt": [
+        -5.1128,
+        -0.6828
+      ],
+      "p_a_better_than_b": 0.998,
+      "per_storm_diffs_kt": {
+        "2017147N14087": -1.7738,
+        "2018136N11054": 0.4081,
+        "2018314N12093": -5.7409,
+        "2020153N13072": -4.4847
+      },
+      "note": "Exploratory only (n=4 storm clusters)."
+    }
+  }
+}

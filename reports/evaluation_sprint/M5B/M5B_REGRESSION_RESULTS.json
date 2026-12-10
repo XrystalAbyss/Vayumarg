@@ -1,0 +1,15 @@
+{
+  "generated_utc": "2026-11-29T19:21:38.663381+00:00",
+  "production_checkpoints_verified": 42,
+  "production_checkpoint_mismatches": 0,
+  "m4b_and_m3_checkpoints_intact": true,
+  "src_and_models_unchanged_since_m5a": true,
+  "api_smoke": {
+    "health_status": "OPERATIONAL",
+    "analysis_native_averaging_period": "1-min",
+    "analysis_availability_status": "RETROSPECTIVE_HINDCAST",
+    "forecast_executed_track": "hybrid_residual",
+    "forecast_executed_wind": "imd_lgbm"
+  },
+  "e3a_launcher_health_verified_on_head": true
+}

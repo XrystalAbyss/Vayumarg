@@ -1,10 +1,10 @@
-name: Vayumarg 3.0 Continuous Integration & Scientific Verification
+name: VAYUMARG 4.0 Public CI & Scientific Contract Checks
 
 on:
   push:
     branches:
       - main
-      - 'feat/**'
+      - 'release/**'
   pull_request:
     branches:
       - main
@@ -13,8 +13,8 @@ permissions:
   contents: read
 
 jobs:
-  UNIT_NO_EXTERNAL_DB:
-    name: Unit Tests (Isolated / Zero External DB)
+  public-unit-tests:
+    name: Public Isolated Unit Tests
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -26,21 +26,22 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
-      - name: Install dependencies
+      - name: Install package and CPU test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -e .[dev,test] torch torchvision --extra-index-url https://download.pytorch.org/whl/cpu fastapi uvicorn httpx
+          pip install -e ".[dev,test]" --extra-index-url https://download.pytorch.org/whl/cpu
 
-      - name: Run isolated unit tests (19 suites / 91 tests)
+      - name: Run isolated public unit suites (no DB / checkpoints / private data)
         run: |
           pytest -v -p no:cov \
             tests/unit/test_config.py \
             tests/unit/test_contracts.py \
             tests/unit/test_export_contracts.py \
-            tests/unit/test_f2_3_verification.py \
             tests/unit/test_hashing.py \
             tests/unit/test_ibtracs_parser.py \
+            tests/unit/test_imd_categories.py \
             tests/unit/test_module_b_forecast.py \
+            tests/unit/test_mosdac_date_utils.py \
             tests/unit/test_mosdac_recovery.py \
             tests/unit/test_mosdac_security.py \
             tests/unit/test_mosdac_specs.py \
@@ -48,21 +49,94 @@ jobs:
             tests/unit/test_quality_validation.py \
             tests/unit/test_reconciliation.py \
             tests/unit/test_satellite_alignment.py \
-            tests/unit/test_satellite_analytics.py \
-            tests/unit/test_satellite_provenance.py \
-            tests/unit/test_satellite_visualizer.py \
-            tests/unit/test_tcir_adapter.py \
-            tests/unit/test_wdac_compatibility.py
+            tests/unit/test_storm_ordering.py
 
-  POSTGIS_INTEGRATION:
-    name: PostGIS Integration Tests
+  scientific-contracts:
+    name: Scientific Contracts, Causality & Frozen Evidence
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install package and CPU test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,test]" --extra-index-url https://download.pytorch.org/whl/cpu
+
+      - name: Run public causal & storage-contract unit tests
+        run: |
+          pytest -v -p no:cov \
+            tests/unit/test_p13d_scientific_correction.py -k "not test_checkpoints_unmutated and not test_primary_database_untouched"
+          pytest -v -p no:cov \
+            tests/unit/test_p13f_forecast_causality.py -k "not test_adapter_b2_learned_gru and not test_adapter_hybrid_residual and not test_adapter_unsupported_horizon_rejection"
+          pytest -v -p no:cov \
+            tests/unit/test_v4_scientific_leakage.py
+          pytest -v -p no:cov \
+            tests/unit/test_wind_conversion_regression.py -k "test_cnn_transform_resolution_is_128"
+          pytest -v -p no:cov \
+            tests/unit/test_storage_resolver_and_migration.py -k "not test_offline_demo_assets_resolve_locally"
+
+      - name: Verify OpenAPI semantic parity & public math/shape parity (Layers E1 & E2)
+        run: |
+          python scripts/backup/openapi_semantic_diff.py
+          python scripts/backup/verify_scientific_numerical_parity.py
+
+      - name: Verify frozen V4 M5B and Module B track evidence JSONs
+        run: |
+          python -c "
+          import json
+          m5b = json.load(open('reports/evaluation_sprint/M5B/M5B_ENSEMBLE_RESULTS.json', encoding='utf-8'))['all_5_storms_50_crops']
+          assert m5b['M3_A3_resnet18_ir1_wv_seed42']['storm_equal_mae_kt'] == 20.728
+          assert m5b['ExpB_ResNet18_IR_WV_PartialFT_Bal']['storm_equal_mae_kt'] == 18.1254
+          assert m5b['ExpC_ResNet18_IR_WV_BoundedFullFT']['storm_equal_mae_kt'] == 16.1828
+          assert m5b['ExpC_ResNet18_IR_WV_BoundedFullFT']['ge_64kt_mae_kt'] == 23.2822
+          track = json.load(open('reports/scientific/v4/MODULE_B_BASELINE_RESULTS.json', encoding='utf-8'))['horizons']
+          assert track['+6h']['B3_Hybrid_Residual']['mean_km'] == 33.31
+          assert track['+24h']['B3_Hybrid_Residual']['mean_km'] == 158.06
+          print('Frozen V4 scientific evidence JSONs verified.')
+          "
+
+  frontend-build-lint:
+    name: Frontend Lint & Vite Production Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: 'frontend/package-lock.json'
+
+      - name: Install frontend dependencies deterministically
+        working-directory: frontend
+        run: npm ci
+
+      - name: Lint frontend source
+        working-directory: frontend
+        run: npx oxlint src
+
+      - name: Typecheck and build frontend
+        working-directory: frontend
+        run: npm run build
+
+  postgis-synthetic-integration:
+    name: PostGIS Synthetic Integration Tests
     runs-on: ubuntu-latest
     services:
       postgis:
         image: postgis/postgis:16-3.4
         env:
           POSTGRES_USER: vayumarg
-          POSTGRES_PASSWORD: vayumarg_secure_password
+          POSTGRES_PASSWORD: ci_ephemeral_test_password
           POSTGRES_DB: vayumarg_ci
         ports:
           - 5433:5432
@@ -81,89 +155,43 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
-      - name: Install dependencies
+      - name: Install package and CPU test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -e .[dev,test] torch torchvision --extra-index-url https://download.pytorch.org/whl/cpu fastapi uvicorn httpx
+          pip install -e ".[dev,test]" --extra-index-url https://download.pytorch.org/whl/cpu
 
-      - name: Verify PostGIS Runtime & Connectivity
+      - name: Initialize isolated vayumarg_test PostGIS database
         env:
-          PGPASSWORD: vayumarg_secure_password
+          PGPASSWORD: ci_ephemeral_test_password
         run: |
           sudo apt-get update && sudo apt-get install -y postgresql-client
-          psql -h 127.0.0.1 -p 5433 -U vayumarg -d vayumarg_ci -c "SELECT version();"
-          psql -h 127.0.0.1 -p 5433 -U vayumarg -d vayumarg_ci -c "CREATE EXTENSION IF NOT EXISTS postgis;"
-          psql -h 127.0.0.1 -p 5433 -U vayumarg -d vayumarg_ci -c "SELECT PostGIS_Full_Version();"
           psql -h 127.0.0.1 -p 5433 -U vayumarg -d vayumarg_ci -c "CREATE DATABASE vayumarg_test OWNER vayumarg;"
           psql -h 127.0.0.1 -p 5433 -U vayumarg -d vayumarg_test -c "CREATE EXTENSION IF NOT EXISTS postgis;"
 
-      - name: Run Schema Migrations
+      - name: Run Alembic migrations & synthetic PostGIS integration suite
         env:
-          ALEMBIC_DB_URL: postgresql+psycopg://vayumarg:vayumarg_secure_password@127.0.0.1:5433/vayumarg_test
-          DATABASE_URL: postgresql+psycopg://vayumarg:vayumarg_secure_password@127.0.0.1:5433/vayumarg_test
-        run: |
-          alembic upgrade head
-
-      - name: Run PostGIS Synthetic Integration Tests
-        env:
-          DATABASE_URL: postgresql+psycopg://vayumarg:vayumarg_secure_password@127.0.0.1:5433/vayumarg_test
-          TEST_DATABASE_URL: postgresql+psycopg://vayumarg:vayumarg_secure_password@127.0.0.1:5433/vayumarg_test
+          ALEMBIC_DB_URL: postgresql+psycopg://vayumarg:ci_ephemeral_test_password@127.0.0.1:5433/vayumarg_test
+          DATABASE_URL: postgresql+psycopg://vayumarg:ci_ephemeral_test_password@127.0.0.1:5433/vayumarg_test
+          TEST_DATABASE_URL: postgresql+psycopg://vayumarg:ci_ephemeral_test_password@127.0.0.1:5433/vayumarg_test
           POSTGRES_DB: vayumarg
           POSTGRES_TEST_DB: vayumarg_test
           POSTGRES_HOST: 127.0.0.1
           POSTGRES_PORT: 5433
           POSTGRES_USER: vayumarg
-          POSTGRES_PASSWORD: vayumarg_secure_password
+          POSTGRES_PASSWORD: ci_ephemeral_test_password
         run: |
+          alembic upgrade head
           pytest -v -p no:cov \
             tests/integration/test_database_integrity.py \
+            tests/integration/test_database_safety.py \
             tests/integration/test_satellite_database.py \
             tests/integration/test_satellite_provenance.py \
             tests/integration/test_snapshot_and_quality.py \
             tests/integration/test_storm_identity_and_revisions.py \
             tests/unit/test_multichannel_export_contract.py
 
-      - name: Evaluate Historical Pre-populated Database Gate Tests (Dataset Isolation Preflight)
-        env:
-          DATABASE_URL: postgresql+psycopg://vayumarg:vayumarg_secure_password@127.0.0.1:5433/vayumarg_test
-          TEST_DATABASE_URL: postgresql+psycopg://vayumarg:vayumarg_secure_password@127.0.0.1:5433/vayumarg_test
-          POSTGRES_DB: vayumarg
-          POSTGRES_TEST_DB: vayumarg_test
-          POSTGRES_HOST: 127.0.0.1
-          POSTGRES_PORT: 5433
-          POSTGRES_USER: vayumarg
-          POSTGRES_PASSWORD: vayumarg_secure_password
-        run: |
-          echo "Evaluating gate suites (tests requiring uncommitted historical research rows report SKIPPED with NOT_EXECUTED_PRIVATE_DATA)..."
-          pytest -v -p no:cov \
-            tests/unit/test_f2_4_gate_c1r_metadata_closure.py \
-            tests/unit/test_f2_4_gate_c_readiness.py \
-            tests/unit/test_f2_4_gate_d1_preflight.py
-
-  FRONTEND_BUILD:
-    name: Frontend Build & Verification
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node 20
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: 'npm'
-          cache-dependency-path: 'frontend/package-lock.json'
-
-      - name: Install frontend dependencies
-        working-directory: frontend
-        run: npm ci
-
-      - name: Build frontend application
-        working-directory: frontend
-        run: npm run build
-
-  SCIENTIFIC_CONTRACT_CHECKS:
-    name: Scientific Parity & Contract Verification
+  docs-and-publication-hygiene:
+    name: Documentation Links & Security Hygiene Checks
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -175,31 +203,30 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
-      - name: Install dependencies
+      - name: Install lightweight test tools
         run: |
           python -m pip install --upgrade pip
-          pip install -e .[dev,test] torch torchvision --extra-index-url https://download.pytorch.org/whl/cpu fastapi uvicorn httpx
+          pip install pytest
 
-      - name: Verify OpenAPI Semantic Parity against Baseline
+      - name: Verify documentation index and test metadata
         run: |
-          python scripts/backup/openapi_semantic_diff.py
+          python scripts/maintenance/docs_index.py verify
+          pytest -v -p no:cov tests/unit/test_docs_index.py
 
-      - name: Verify 13 Scientific Numerical Parity Invariants
+      - name: Check formatting, disallowed extensions, and secret patterns in tracked files
         run: |
-          python scripts/backup/verify_scientific_numerical_parity.py
-
-      - name: Verify Scientific Evidence JSON Structure & Metrics
-        run: |
+          git diff --check
           python -c "
-          import json
-          with open('docs/evidence/hybrid_track_evaluation_summary.json') as f:
-              data = json.load(f)
-          assert 'summary_metrics' in data
-          m = data['summary_metrics']
-          assert '+6h' in m and '+12h' in m and '+24h' in m
-          assert m['+6h']['pure_gru']['mean_km'] == 42.19
-          assert m['+6h']['geodesic_baseline']['mean_km'] == 35.32
-          assert m['+6h']['hybrid_forecaster']['mean_km'] == 33.31
-          assert m['+24h']['hybrid_forecaster']['mean_km'] == 158.06
-          print('Scientific evidence metrics validated successfully.')
+          import pathlib, re, subprocess
+          bad_ext = {'.pt', '.pth', '.pkl', '.bin', '.h5', '.hdf5', '.nc', '.nc4', '.grib', '.tif', '.tiff', '.env', '.pem', '.key', '.sql', '.sqlite'}
+          pats = [re.compile(r'gh[pousr]_[A-Za-z0-9]{20,}'), re.compile(r'hf_[A-Za-z0-9]{20,}'), re.compile(r'AKIA[0-9A-Z]{16}'), re.compile(r'-----BEGIN [A-Z ]*PRIVATE KEY-----')]
+          files = [f for f in subprocess.check_output(['git', 'ls-files', '-z']).decode('utf-8').split('\0') if f]
+          for f in files:
+              p = pathlib.Path(f)
+              assert p.suffix.lower() not in bad_ext, f'Disallowed tracked file extension: {f}'
+              if p.is_file() and p.suffix.lower() not in {'.png', '.jpg', '.gif', '.wasm', '.svg', '.ico'}:
+                  txt = p.read_text(encoding='utf-8', errors='ignore')
+                  for pat in pats:
+                      assert not pat.search(txt), f'Secret token match in {f}'
+          print(f'Verified {len(files)} tracked files free of disallowed extensions and token literals.')
           "

@@ -1,0 +1,74 @@
+{
+  "timestamp_utc": "2026-11-22T08:28:31.557415+00:00",
+  "directory": "data/indexes/",
+  "total_files": 3,
+  "total_bytes": 8482816,
+  "governance_summary": {
+    "status": "CLASSIFIED_AND_PRESERVED",
+    "do_not_delete": true,
+    "do_not_commit_binaries": true,
+    "regeneration_verified": true,
+    "reproducibility": "Fully regenerable from repository source trees via scripts/build_file_catalog.py"
+  },
+  "artifacts": [
+    {
+      "filename": "vayumarg_files.sqlite",
+      "relative_path": "data/indexes/vayumarg_files.sqlite",
+      "byte_size": 8450048,
+      "sha256": "4b6f5d0f794d0df39aac262e99950d8e91b006f8e64af3306efbb11b757008a8",
+      "last_modified_utc": "2026-11-20T12:51:06.088138+00:00",
+      "classification_category": "Regenerable Local Catalog Index / Runtime SQLite Database",
+      "disposition": "PRESERVE_LOCALLY_IGNORE_IN_GIT",
+      "description": "Local SQLite metadata index cataloging satellite, model, and track files across the project for sub-millisecond querying by the FastAPI backend and demo tools.",
+      "regeneration_instructions": {
+        "command": "python scripts/build_file_catalog.py",
+        "optional_flags": "--no-hash (fast stat-only indexing), --db data/indexes/vayumarg_files.sqlite",
+        "source_script": "scripts/build_file_catalog.py",
+        "catalog_module": "src/vayumarg/catalog/"
+      },
+      "git_policy": {
+        "tracked": false,
+        "git_rule": "*.sqlite*",
+        "action_taken": "Preserve locally on disk for runtime access; add *.sqlite-shm and *.sqlite-wal to .gitignore to prevent accidental tracking"
+      }
+    },
+    {
+      "filename": "vayumarg_files.sqlite-shm",
+      "relative_path": "data/indexes/vayumarg_files.sqlite-shm",
+      "byte_size": 32768,
+      "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+      "last_modified_utc": "2026-11-21T17:43:58.405475+00:00",
+      "classification_category": "Ephemeral SQLite Shared Memory / WAL Index",
+      "disposition": "EPHEMERAL_RUNTIME_ARTIFACT_IGNORE_IN_GIT",
+      "description": "Temporary shared-memory index file created automatically by SQLite when operating in Write-Ahead Log (WAL) mode for concurrency.",
+      "regeneration_instructions": {
+        "command": "Automatically regenerated on SQLite database open in WAL mode",
+        "manual_cleanup": "Safe to delete when no processes have the SQLite database open"
+      },
+      "git_policy": {
+        "tracked": false,
+        "git_rule": "*.sqlite*",
+        "action_taken": "Preserve locally on disk for runtime access; add *.sqlite-shm and *.sqlite-wal to .gitignore to prevent accidental tracking"
+      }
+    },
+    {
+      "filename": "vayumarg_files.sqlite-wal",
+      "relative_path": "data/indexes/vayumarg_files.sqlite-wal",
+      "byte_size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "last_modified_utc": "2026-11-22T06:46:54.787974+00:00",
+      "classification_category": "Ephemeral SQLite Write-Ahead Log",
+      "disposition": "EPHEMERAL_RUNTIME_ARTIFACT_IGNORE_IN_GIT",
+      "description": "Temporary write-ahead log containing uncommitted or recently committed transactions before checkpointing into the main .sqlite database.",
+      "regeneration_instructions": {
+        "command": "Automatically managed by SQLite runtime; checkpointed into .sqlite on clean close",
+        "manual_cleanup": "Flushed and removed automatically on clean shutdown"
+      },
+      "git_policy": {
+        "tracked": false,
+        "git_rule": "*.sqlite*",
+        "action_taken": "Preserve locally on disk for runtime access; add *.sqlite-shm and *.sqlite-wal to .gitignore to prevent accidental tracking"
+      }
+    }
+  ]
+}

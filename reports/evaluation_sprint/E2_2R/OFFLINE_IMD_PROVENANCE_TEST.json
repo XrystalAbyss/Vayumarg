@@ -1,0 +1,18 @@
+{
+  "storm": "BIPARJOY",
+  "total_observations": 113,
+  "verified_imd_observations": 44,
+  "sample_verified_observation": {
+    "observation_time_utc": "2023-06-18 18:00:00+00:00",
+    "source_dataset": "IBTrACS_v04r01",
+    "source_column": "NEWDELHI_WIND",
+    "source_agency": "IMD",
+    "wind_averaging_period": "3-min",
+    "track_type": "main",
+    "interpolation_status": "OBSERVED",
+    "subbasin": null,
+    "wind_speed_knots": 20.0,
+    "source_sha256": null
+  },
+  "unverified_fani_sample_status": null
+}

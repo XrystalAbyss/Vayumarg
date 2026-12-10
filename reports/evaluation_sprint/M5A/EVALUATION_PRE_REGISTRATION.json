@@ -1,0 +1,34 @@
+{
+  "generated_utc": "2026-11-29",
+  "candidates_evaluated_in_m5a": false,
+  "storm_overlap_with_d0_or_m4a": [],
+  "scope_note": "All 7 M5A storms are genuinely unseen in Module A. ARNAB (2026) is also unseen in Module B; the remaining 6 appeared in Module B IBTrACS history, so the 5-storm test split is scoped as UNSEEN_SATELLITE_MODULE_A_EVALUATION (non-chronological).",
+  "splits": {
+    "val": [
+      "2016341N08092",
+      "2018281N14088"
+    ],
+    "test": [
+      "2017147N14087",
+      "2018136N11054",
+      "2018314N12093",
+      "2020153N13072",
+      "2026299N16089"
+    ]
+  },
+  "label_eligibility_rule": "USA_WIND > 0 (JTWC 1-min) within <= 25.0 min of INSAT-3DR L1C scan.",
+  "frozen_preprocessing": {
+    "grid_size": [
+      224,
+      224
+    ],
+    "ir1_norm": "(clip(TIR1, 170, 320) - 245) / 35",
+    "wv_norm": "(clip(WV, 180, 270) - 235) / 18"
+  },
+  "intended_comparison_models": [
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal (3-seed ens)",
+    "ExpC_ResNet18_IR_WV_BoundedFullFT (3-seed ens)",
+    "M3_A3_resnet18_ir1_wv_seed42 (zero-shot)"
+  ],
+  "planned_primary_metric": "storm_equal_mae_kt"
+}

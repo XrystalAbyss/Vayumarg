@@ -1,0 +1,54 @@
+{
+  "dataset": "3RIMG_L1C_SGP",
+  "bounding_box": "60.0,-10.0,100.0,35.0",
+  "storms": {
+    "OCKHI": {
+      "window_start": "2017-11-29",
+      "window_end": "2017-12-02",
+      "catalog_total_results": 172,
+      "catalog_total_size_mb": 13439,
+      "pages_fetched": 2,
+      "raw_entries_after_page_merge": 172,
+      "duplicate_page_entries": 0,
+      "unique_granule_identities": 172,
+      "identity_duplicates": {},
+      "unique_acquisition_utc": 172,
+      "acquisition_utc_collisions": {},
+      "catalog_size_mb_for_unique_identities": 13439.0,
+      "earliest": "2017-11-29T00:14:00Z",
+      "latest": "2017-12-02T23:45:00Z"
+    },
+    "TITLI": {
+      "window_start": "2018-10-08",
+      "window_end": "2018-10-11",
+      "catalog_total_results": 976,
+      "catalog_total_size_mb": 32316,
+      "pages_fetched": 10,
+      "raw_entries_after_page_merge": 976,
+      "duplicate_page_entries": 0,
+      "unique_granule_identities": 976,
+      "identity_duplicates": {},
+      "unique_acquisition_utc": 976,
+      "acquisition_utc_collisions": {},
+      "catalog_size_mb_for_unique_identities": 32316.0,
+      "earliest": "2018-10-08T00:15:00Z",
+      "latest": "2018-10-11T23:58:00Z"
+    },
+    "KYARR": {
+      "window_start": "2019-10-24",
+      "window_end": "2019-10-28",
+      "catalog_total_results": 451,
+      "catalog_total_size_mb": 22397,
+      "pages_fetched": 5,
+      "raw_entries_after_page_merge": 451,
+      "duplicate_page_entries": 0,
+      "unique_granule_identities": 451,
+      "identity_duplicates": {},
+      "unique_acquisition_utc": 451,
+      "acquisition_utc_collisions": {},
+      "catalog_size_mb_for_unique_identities": 22397.0,
+      "earliest": "2019-10-24T00:15:00Z",
+      "latest": "2019-10-28T22:19:00Z"
+    }
+  }
+}

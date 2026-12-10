@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "Legacy Wind Lineage Forensic Audit & Discrepancy Reconciliation",
+    "phase": "V4.2C",
+    "gate": "GATE_2",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23",
+    "target_dataset": "IBTrACS North Indian Ocean v04r01",
+    "canonical_file_path": "data/raw/ibtracs_ni_v04r01.csv",
+    "canonical_sha256": "6e0dd2dde1f22c4bf03995beb21944bf5976536c747b23ba85c6d300aeab69ff"
+  },
+  "forensic_audit_results": {
+    "total_storms_analyzed": 473,
+    "total_fixes_analyzed": 18205,
+    "exact_wind_source_counts": {
+      "primary_wmo_wind_source": {
+        "count": 7620,
+        "percentage": 41.8566,
+        "nominal_agency": "WMO / New Delhi RSMC (IMD)",
+        "averaging_period": "3-minute sustained wind (knots)"
+      },
+      "fallback_usa_wind_source": {
+        "count": 8205,
+        "percentage": 45.0699,
+        "nominal_agency": "JTWC / USA",
+        "averaging_period": "1-minute sustained wind (knots)"
+      },
+      "synthetic_default_fallback": {
+        "count": 2380,
+        "percentage": 13.0733,
+        "source": "Hardcoded 30.0 kt default fallback injected for unobserved wind records",
+        "averaging_period": "SYNTHETIC_DEFAULT"
+      }
+    }
+  },
+  "hermes_verification_alignment": {
+    "hermes_finding": "Hermes reported that the legacy dataset construction pipeline drew 41.9% from WMO_WIND, 45.1% from USA_WIND, and 13.1% from synthetic 30 kt fallbacks across 18,205 fixes, directly contradicting a narrative draft sentence in V4.2B.",
+    "verification_verdict": "HERMES_FINDING_100_PERCENT_CONFIRMED",
+    "explanation_of_prior_discrepancy": {
+      "numerical_record": "In Phase V4.2B, the machine-readable JSON file `reports/scientific/v4_2b/WIND_LABEL_LINEAGE.json` correctly stored the exact numerical breakdown: primary_from_wmo_wind: 7,620 (41.86%), fallback_from_usa_wind: 8,205 (45.07%), fallback_from_synthetic_default: 2,380 (13.07%).",
+      "textual_draft_error": "However, in line 69 of the explanatory text block, an early rough draft sentence ('~65% IMD 3-minute, ~18% JTWC 1-minute, ~17% synthetic default') was erroneously left unedited during document consolidation. This textual slip was accurately caught by Hermes.",
+      "reconciliation": "The exact SHA-256 verified counts are unequivocally 7,620 (41.86%) WMO, 8,205 (45.07%) USA, and 2,380 (13.07%) synthetic 30 kt."
+    }
+  },
+  "remediation_actions": {
+    "action_1_pipeline_purification": "In `src/vayumarg/ml/track/dataset.py`, the silent fallback `wind = 30.0` has been decommissioned. In `load_ibtracs_storms()`, `allow_legacy_synthetic_fallback` defaults to False. Unobserved wind remains strictly `None`.",
+    "action_2_clean_modeling_manifest": "All new wind research models (W0, W1, W2, EXP-W1) are trained and evaluated strictly on `data/processed/wind/wind_forecast_manifest_v4_2b.csv`, which draws exclusively from verified JTWC 1-minute sustained wind (USA_WIND) with zero missing entries and zero synthetic injection.",
+    "action_3_legacy_b2_classification": "The legacy B2 MLP model trained on the unverified mixed-agency dataset is permanently classified as `LEGACY_MIXED_AGENCY_UNVERIFIED`. Its wind output is barred from official IMD category mapping and labeled `NOT_COMPARABLE` across backend and frontend."
+  }
+}

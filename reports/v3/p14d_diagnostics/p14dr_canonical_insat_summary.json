@@ -1,0 +1,42 @@
+{
+  "NASA_CNN": {
+    "mae": 18.53,
+    "rmse": 20.66,
+    "bias": -18.53,
+    "min_pred": 50.38,
+    "max_pred": 83.18,
+    "mean_pred": 71.27
+  },
+  "T0_P14C": {
+    "mae": 86.17,
+    "rmse": 87.1,
+    "bias": -86.17,
+    "min_pred": 3.53,
+    "max_pred": 3.74,
+    "mean_pred": 3.63
+  },
+  "T1_P14C": {
+    "mae": 89.7,
+    "rmse": 90.57,
+    "bias": -89.7,
+    "min_pred": -2.63,
+    "max_pred": 5.18,
+    "mean_pred": 0.1
+  },
+  "T0_CORRECTED": {
+    "mae": 46.19,
+    "rmse": 48.59,
+    "bias": -46.19,
+    "min_pred": 34.25,
+    "max_pred": 48.32,
+    "mean_pred": 43.61
+  },
+  "T1_CORRECTED": {
+    "mae": 57.6,
+    "rmse": 59.32,
+    "bias": -57.6,
+    "min_pred": 24.95,
+    "max_pred": 40.3,
+    "mean_pred": 32.2
+  }
+}

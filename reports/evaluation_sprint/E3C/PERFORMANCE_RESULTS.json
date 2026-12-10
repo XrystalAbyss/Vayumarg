@@ -1,0 +1,65 @@
+{
+  "generated_utc": "2026-11-30T05:33:25.724750+00:00",
+  "health_ms": 759.23,
+  "expc_first_call_ms": 4116.46,
+  "expc_cached_repeat_ms": 73.79,
+  "expc_biparjoy_2358_repeat_ms": 1293.75,
+  "expc_remal_repeat_ms": 402.65,
+  "unknown_model_rejection_ms": 44.9,
+  "replay_latencies": [
+    {
+      "endpoint": "GET /api/replay/timeline (BIPARJOY)",
+      "ms": 316.81
+    },
+    {
+      "endpoint": "POST /api/replay/step (BIPARJOY, w0_persistence)",
+      "ms": 21690.61
+    },
+    {
+      "endpoint": "POST /api/replay/step (BIPARJOY, imd_lgbm)",
+      "ms": 4071.09
+    },
+    {
+      "endpoint": "POST /api/replay/step (BIPARJOY, imd_compact_gru)",
+      "ms": 6583.14
+    },
+    {
+      "endpoint": "GET /api/replay/timeline (REMAL)",
+      "ms": 373.51
+    },
+    {
+      "endpoint": "POST /api/replay/step (REMAL, w0_persistence)",
+      "ms": 5869.74
+    },
+    {
+      "endpoint": "POST /api/replay/step (REMAL, imd_lgbm)",
+      "ms": 4970.15
+    },
+    {
+      "endpoint": "POST /api/replay/step (REMAL, imd_compact_gru)",
+      "ms": 4001.95
+    },
+    {
+      "endpoint": "GET /api/replay/timeline (TAUKTAE)",
+      "ms": 86.97
+    },
+    {
+      "endpoint": "POST /api/replay/step (TAUKTAE, w0_persistence)",
+      "ms": 191.15
+    },
+    {
+      "endpoint": "POST /api/replay/step (TAUKTAE, imd_lgbm)",
+      "ms": 188.83
+    },
+    {
+      "endpoint": "POST /api/replay/step (TAUKTAE, imd_compact_gru)",
+      "ms": 238.37
+    }
+  ],
+  "server_rss_mb_start": 4.19,
+  "server_rss_mb_end": 4.19,
+  "gpu_memory": {
+    "used_mb": 839.0,
+    "total_mb": 6141.0
+  }
+}

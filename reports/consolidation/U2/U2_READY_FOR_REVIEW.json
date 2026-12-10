@@ -1,0 +1,121 @@
+{
+  "timestamp_utc": "2026-11-22T07:20:40.426083+00:00",
+  "milestone": "VAYUMARG 3.0 \u2014 PHASE U2-R TARGETED INTEGRATION CLOSURE",
+  "status": "U2_INTEGRATED_READY_FOR_REVIEW",
+  "isolated_worktree": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_U2_Integration",
+  "git_state": {
+    "branch": "integration/v3-single-root",
+    "head_commit": "ecaf1e68e74150c4e36f32c30493100f397b09f1",
+    "base_commit": "52538b7",
+    "remote_push_disabled": true
+  },
+  "evidence_manifest_digest_sha256": "8dc495865e118be303980bad4055df7ff1aef67609d3fa7781e2ceb47028c360",
+  "evidence_manifest": {
+    "U2_EXECUTION_SUMMARY.md": {
+      "size_bytes": 7266,
+      "sha256": "d3fe5406d330df1c45bde17d446bb68824819d6e1965fb29a1ad6da233104254",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "ENVIRONMENT_REPRODUCIBILITY.json": {
+      "size_bytes": 3404,
+      "sha256": "2b6bda5d2c3150b9009f9800e29796f588b187b54aca0ae6de703336a71ba8fe",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "SOURCE_INTEGRATION_LEDGER.csv": {
+      "size_bytes": 1940,
+      "sha256": "bc616bd2d25febc0156f9c911b9ac3338e15240a132fb1b64cb228aa50e6ac9d",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "SOURCE_HISTORY_POLICY.md": {
+      "size_bytes": 4488,
+      "sha256": "69fdf839005a9c460ff570c61e973539fe2347ce8149d363c230a2e68960eb20",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "ASSET_RESTORATION_LEDGER.csv": {
+      "size_bytes": 1255506,
+      "sha256": "622a57d8a71befed5bb066f2206cde697bbf95106ca46a2b62c8bb0d2d19e8a2",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "ASSET_RECONCILIATION.json": {
+      "size_bytes": 5561,
+      "sha256": "8b6519eb3ffd8f9cd1a5c3c19f8ea04a984e0b46d7117250283162bfc3e4c91d",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "MODEL_REGISTRY.json": {
+      "size_bytes": 50517,
+      "sha256": "4029ad603a863c5cd8dd7bbe527f4edd780039dfada5dbe872841fa64d268a92",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "CONFLICT_DECISIONS.md": {
+      "size_bytes": 3806,
+      "sha256": "ae0bce07da80e48f7b13f6e5e42c71c19a3391dc9853d03fe3a71376414301a9",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "FINAL_PATH_DEPENDENCY_AUDIT.json": {
+      "size_bytes": 228564,
+      "sha256": "f803cd250efd9b6b872af97958dc63e39b12cffc37bc27165fd42e8fe49afbe1",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "VALIDATION_RESULTS.json": {
+      "size_bytes": 4438,
+      "sha256": "a2dbdbefbbc25a449a4787474703929427ffa4e9f5cc78d739607175fc76f675",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "METRIC_PROVENANCE_AUDIT.json": {
+      "size_bytes": 2568,
+      "sha256": "6042c78ca7df5f4fae23838ef15f269915f5dda1d941e4b7c5a10ffa504e81f9",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "COMMAND_LOG.jsonl": {
+      "size_bytes": 3021,
+      "sha256": "4f59048cb9cd2a8d4e9211d25e135fcf6772f26316aae51265f94738072b1db9",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "REMAINING_BLOCKERS.md": {
+      "size_bytes": 2322,
+      "sha256": "51e5b10ca618ade8871559cafffb304038d134f258a8fdc986b5503a303dd473",
+      "status": "PRESENT_AND_VERIFIED"
+    },
+    "CANONICAL_PROMOTION_PLAN.md": {
+      "size_bytes": 3322,
+      "sha256": "15646d4ad4aa7ce90dfe3ea4821592a072449273b7125244de3cbb2bed386e70",
+      "status": "PRESENT_AND_VERIFIED"
+    }
+  },
+  "gate_results": {
+    "GATE_U2_A_ISOLATED_BASELINE": {
+      "status": "PASS",
+      "evidence": "reports/consolidation/U2/GATE_U2_A_BASELINE.json"
+    },
+    "GATE_U2_B_ENVIRONMENT_RECONSTRUCTION": {
+      "status": "PASS",
+      "evidence": "reports/consolidation/U2/ENVIRONMENT_REPRODUCIBILITY.json"
+    },
+    "GATE_U2_C_CONTROLLED_SOURCE_INTEGRATION": {
+      "status": "PASS",
+      "evidence": "reports/consolidation/U2/SOURCE_INTEGRATION_LEDGER.csv"
+    },
+    "GATE_U2_D_SCIENTIFIC_ASSET_CONSOLIDATION": {
+      "status": "PASS",
+      "evidence": "reports/consolidation/U2/ASSET_RESTORATION_LEDGER.csv"
+    },
+    "GATE_U2_E_UNIFIED_KNOWLEDGE_SYSTEM": {
+      "status": "PASS",
+      "evidence": "AGENTS.md, docs/PROJECT_MAP.md"
+    },
+    "GATE_U2_F_INTEGRATED_SYSTEM_RUNTIME": {
+      "status": "PASS",
+      "evidence": "reports/consolidation/U2/VALIDATION_RESULTS.json"
+    }
+  },
+  "task_deliverables_summary": {
+    "TASK_1_TEST_EXECUTION": "597 passed, 10 skipped, 0 regressions, 7 blocked external PostgreSQL dependencies",
+    "TASK_2_PATH_DEPENDENCY_AUDIT": "FINAL_PATH_DEPENDENCY_AUDIT.json (502 findings, 0 active unresolved, multi-CWD verified)",
+    "TASK_3_SCIENTIFIC_ASSET_RECONCILIATION": "ASSET_RECONCILIATION.json (A-F complete: 205 INSAT, 42 models, 2504 NASA, 47 demo, 3 zero-byte, 7 dirty)",
+    "TASK_4_SOURCE_HISTORY_POLICY": "SOURCE_HISTORY_POLICY.md & SOURCE_INTEGRATION_LEDGER.csv (content-level integration of 4 tips)",
+    "TASK_5_FREEZE_ENVIRONMENT": "ENVIRONMENT_REPRODUCIBILITY.json (CPython 3.12.10, PyTorch 2.6.0+cu124, CUDA 12.4, RTX 4050)",
+    "TASK_6_SCIENTIFIC_RUNTIME_VERIFICATION": "METRIC_PROVENANCE_AUDIT.json & verify_scientific_runtime.py (Module A 95.50 kt ESCS, Module B 4 models x 3 horizons)",
+    "TASK_7_FINAL_EVIDENCE_SEAL": "reports/consolidation/U2/ sealed with SHA-256 manifest"
+  },
+  "remaining_blockers": "None within isolated root. Canonical promotion to C:\\Users\\astra\\Desktop\\Project\\Vayumarg held pending review sign-off."
+}

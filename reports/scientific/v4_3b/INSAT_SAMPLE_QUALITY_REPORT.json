@@ -1,0 +1,48 @@
+{
+  "report_name": "INSAT_SAMPLE_QUALITY_REPORT",
+  "generated_utc": "2026-11-22T20:30:46.210078+00:00",
+  "total_files_audited": 219,
+  "quality_classification_counts": {
+    "SUPERVISED_READY": 213,
+    "UNLABELLED_DOMAIN_DATA": 3,
+    "UNUSABLE": 3,
+    "UNVERIFIED": 0
+  },
+  "classification_criteria": {
+    "SUPERVISED_READY": "Valid HDF5 structure, intact TIR-1/WV channels, matched to active IBTrACS fix within +/- 90 minutes.",
+    "UNLABELLED_DOMAIN_DATA": "Valid satellite imagery without temporal coincidence with an active IBTrACS fix (useful for self-supervised pre-training).",
+    "UNUSABLE": "Incomplete transfer (.part file) or corrupt HDF5 header.",
+    "UNVERIFIED": "Unresolved acquisition time or missing coordinate mapping."
+  },
+  "platforms_audited": {
+    "INSAT-3DR": 217,
+    "INSAT-3DS": 2
+  },
+  "levels_audited": {
+    "L1C": 205,
+    "L1B": 14
+  },
+  "supervised_matched_storms": {
+    "KYAAR:KYARR": 28,
+    "OCKHI": 20,
+    "LUBAN": 20,
+    "GATI": 20,
+    "MEKUNU": 16,
+    "DANA": 15,
+    "FENGAL": 14,
+    "MANDOUS": 14,
+    "TAUKTAE": 14,
+    "MIDHILI": 13,
+    "TEJ": 11,
+    "NIVAR": 8,
+    "BIPARJOY": 4,
+    "MAHA": 4,
+    "AMPHAN": 4,
+    "HAMOON": 3,
+    "MOCHA": 1,
+    "VAYU": 1,
+    "HIKAA:HIKKA": 1,
+    "FANI": 1,
+    "REMAL": 1
+  }
+}

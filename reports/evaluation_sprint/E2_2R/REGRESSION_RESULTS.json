@@ -1,0 +1,25 @@
+{
+  "generated_utc": "2026-11-29",
+  "final_status": "E2_2R_RUNTIME_ACCEPTED_FOR_REVIEW",
+  "pytest_suite": {
+    "test_files": 14,
+    "passed": 85,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 72.91,
+    "exit_code": 0
+  },
+  "frontend_build": {
+    "command": "tsc -b && vite build",
+    "status": "PASSED",
+    "duration_seconds": 8.74
+  },
+  "launcher_verification": {
+    "command": "start_vayumarg.ps1 -NoBrowser -Detach -Port 8123",
+    "health_status": "OPERATIONAL",
+    "stopped_pid": 15896,
+    "status": "PASSED"
+  },
+  "cold_replay_latency_ms": 3428.13,
+  "checkpoint_integrity": "UNCHANGED"
+}

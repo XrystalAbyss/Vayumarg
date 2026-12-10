@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-12-06T17:18:00Z",
+  "status": "F1_HF_DATASET_CARD_PUBLISHED",
+  "repository_id": "XrystalAbyss/Vayumarg-Research-Archive",
+  "repository_url": "https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive",
+  "repository_type": "dataset",
+  "authenticated_user": "XrystalAbyss",
+  "private": true,
+  "upload_method": "HfApi.upload_file (single-file README.md only)",
+  "new_hf_commit_sha": "a857cf0d5265fe77abb6dc50661322e8a2a3a752",
+  "commit_url": "https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive/commit/a857cf0d5265fe77abb6dc50661322e8a2a3a752",
+  "preserved_data_revision": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+  "remote_card_title": "VAYUMARG 4.0 — Private Research Archive",
+  "frozen_application_tag": "v4.0.0-research-demo-rc1",
+  "frozen_application_commit": "b843ed0c934433ab7e1f7d92715dec6d06d5c967"
+}

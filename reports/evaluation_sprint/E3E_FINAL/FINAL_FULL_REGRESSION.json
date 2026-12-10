@@ -1,0 +1,33 @@
+{
+  "generated_utc": "2026-12-06T16:32:00Z",
+  "status": "PASSED",
+  "command": ".venv\\Scripts\\pytest.exe tests/ -q",
+  "database": {
+    "service": "vayumarg-db",
+    "container_name": "vayumarg-postgis",
+    "endpoint": "127.0.0.1:5433",
+    "postgis_version": "3.4 USE_GEOS=1 USE_PROJ=1 USE_STATS=1",
+    "storms_count": 1860
+  },
+  "collected": 752,
+  "passed": 731,
+  "failed": 0,
+  "skipped": 21,
+  "xfailed": 0,
+  "duration_seconds": 293.38,
+  "skipped_breakdown": {
+    "tests/integration/test_real_hdf5_multichannel.py": 4,
+    "tests/unit/test_f2_4_gate_c_readiness.py": 1,
+    "tests/unit/test_p12a_insat_pilot.py": 3,
+    "tests/unit/test_p12b_biparjoy_temporal.py": 4,
+    "tests/unit/test_p13b_amphan_acquisition.py": 5,
+    "tests/unit/test_tcir_adapter.py": 4
+  },
+  "historical_e3d_r_baseline": {
+    "commit": "0c6ad4540ba9fc75ea465ea7cef8bc42b5b96ed8",
+    "collected": 739,
+    "passed": 739,
+    "failed": 0,
+    "note": "Preserved as historical baseline prior to S1/E3E storage changes."
+  }
+}

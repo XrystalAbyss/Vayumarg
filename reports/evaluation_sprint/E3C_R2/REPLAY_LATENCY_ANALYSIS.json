@@ -1,0 +1,31 @@
+{
+  "generated_utc": "2026-11-30T07:37:13.150138+00:00",
+  "biparjoy_replay_timings": [
+    {
+      "call": 1,
+      "label": "cold",
+      "latency_ms": 39413.64
+    },
+    {
+      "call": 2,
+      "label": "warm_1",
+      "latency_ms": 2474.38
+    },
+    {
+      "call": 3,
+      "label": "warm_2",
+      "latency_ms": 1892.3
+    },
+    {
+      "call": "imd_lgbm",
+      "label": "warm",
+      "latency_ms": 1288.18
+    },
+    {
+      "call": "imd_compact_gru",
+      "label": "warm",
+      "latency_ms": 679.28
+    }
+  ],
+  "explanation": "The first cold /api/replay/step request initializes PyTorch CUDA context, loads all Module B track and wind checkpoints (B2 GRU, B3 Hybrid Residual, LightGBM, CompactGRU) and PostgreSQL storm history. Subsequent warm requests drop to ~3-4s."
+}

@@ -1,0 +1,98 @@
+{
+  "BIPARJOY": {
+    "timeline_fixes": 0,
+    "wind_runs": {
+      "w0_persistence": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "w0_persistence",
+        "wind_predictions_kt": [
+          85.0,
+          85.0,
+          85.0
+        ]
+      },
+      "imd_lgbm": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "imd_lgbm",
+        "wind_predictions_kt": [
+          83.5,
+          78.5,
+          77.4
+        ]
+      },
+      "imd_compact_gru": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "imd_compact_gru",
+        "wind_predictions_kt": [
+          82.8,
+          79.0,
+          67.3
+        ]
+      }
+    }
+  },
+  "REMAL": {
+    "timeline_fixes": 0,
+    "wind_runs": {
+      "w0_persistence": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "w0_persistence",
+        "wind_predictions_kt": [
+          60.0,
+          60.0,
+          60.0
+        ]
+      },
+      "imd_lgbm": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "imd_lgbm",
+        "wind_predictions_kt": [
+          53.7,
+          45.3,
+          38.5
+        ]
+      },
+      "imd_compact_gru": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "imd_compact_gru",
+        "wind_predictions_kt": [
+          59.0,
+          57.3,
+          55.9
+        ]
+      }
+    }
+  },
+  "TAUKTAE": {
+    "timeline_fixes": 0,
+    "wind_runs": {
+      "w0_persistence": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "w0_persistence",
+        "wind_predictions_kt": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "imd_lgbm": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "imd_lgbm",
+        "wind_predictions_kt": [
+          94.6,
+          81.5,
+          47.5
+        ]
+      },
+      "imd_compact_gru": {
+        "executed_track_model": "hybrid_residual",
+        "executed_wind_model": "imd_compact_gru",
+        "wind_predictions_kt": [
+          100.1,
+          97.6,
+          88.6
+        ]
+      }
+    }
+  }
+}

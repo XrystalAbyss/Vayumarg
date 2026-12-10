@@ -1,0 +1,1203 @@
+{
+  "generated_utc": "2026-11-28T19:28:48Z",
+  "v1_health": {
+    "status": "OPERATIONAL",
+    "version": "3.0.0-rc1",
+    "system_time_utc": "2026-11-28T19:27:20.981672+00:00",
+    "database_backend": "PostgreSQL 16.4 / PostGIS 3.4.3",
+    "database_connected": true,
+    "modules": {
+      "module_a": {
+        "status": "DEGRADED",
+        "model_id": "satellite_cnn",
+        "checkpoint_verified": false,
+        "supported_sensor": "INSAT-3DR / INSAT-3DS Imager TIR-1"
+      },
+      "module_b": {
+        "status": "READY",
+        "primary_baseline": "constant_velocity_geodesic",
+        "ml_models_available": [],
+        "supported_horizons": [
+          6,
+          12,
+          24
+        ]
+      }
+    },
+    "available_satellite_crops": 17,
+    "license": "WMO / Open Science / Non-commercial Research"
+  },
+  "replays": {
+    "REMAL_SCAN_INCOMPLETE_AT_1802": {
+      "storm_name": "REMAL",
+      "issue_time_utc": "2024-05-26T18:02:00Z",
+      "historical_obs_count": 0,
+      "retrospective_obs_count": 0,
+      "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+      "module_a_causal_status": "FUTURE_FRAME_REJECTED",
+      "module_a_production_pred_kt": null,
+      "module_a_experimental_candidates": null,
+      "module_b_status": "SUCCESS",
+      "module_b_model_id": "constant_velocity_geodesic",
+      "module_b_forecast_points": [
+        {
+          "lead_time_hours": 6,
+          "issue_time_utc": "2024-05-26T18:02:00+00:00",
+          "valid_time_utc": "2024-05-27T00:02:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 22.7999,
+          "predicted_longitude": 88.6989,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 60.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Severe Cyclonic Storm (SCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 48.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 12,
+          "issue_time_utc": "2024-05-26T18:02:00+00:00",
+          "valid_time_utc": "2024-05-27T06:02:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 23.5996,
+          "predicted_longitude": 88.4953,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 60.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Severe Cyclonic Storm (SCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 98.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 24,
+          "issue_time_utc": "2024-05-26T18:02:00+00:00",
+          "valid_time_utc": "2024-05-27T18:02:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 25.1982,
+          "predicted_longitude": 88.0807,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 60.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Severe Cyclonic Storm (SCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 178.0,
+          "epistemic_status": "BASELINE"
+        }
+      ],
+      "module_b_experimental_wind_comparisons": {
+        "imd_lgbm": {
+          "status": "SUCCESS",
+          "model_id": "imd_lgbm",
+          "model_identity": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "24 causal fixes",
+          "missing_data_status": "COMPLETE_LAGS",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2024-05-26T18:02:00+00:00",
+              "valid_time_utc": "2024-05-27T00:02:00+00:00",
+              "predicted_wind_knots": 54.3,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2024-05-26T18:02:00+00:00",
+              "valid_time_utc": "2024-05-27T06:02:00+00:00",
+              "predicted_wind_knots": 46.5,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2024-05-26T18:02:00+00:00",
+              "valid_time_utc": "2024-05-27T18:02:00+00:00",
+              "predicted_wind_knots": 38.1,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        },
+        "imd_compact_gru": {
+          "status": "SUCCESS",
+          "model_id": "imd_compact_gru",
+          "model_identity": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "24 causal fixes",
+          "missing_data_status": "HISTORY_STEPS_6_OF_6",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2024-05-26T18:02:00+00:00",
+              "valid_time_utc": "2024-05-27T00:02:00+00:00",
+              "predicted_wind_knots": 60.1,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2024-05-26T18:02:00+00:00",
+              "valid_time_utc": "2024-05-27T06:02:00+00:00",
+              "predicted_wind_knots": 59.7,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2024-05-26T18:02:00+00:00",
+              "valid_time_utc": "2024-05-27T18:02:00+00:00",
+              "predicted_wind_knots": 59.5,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        }
+      },
+      "verification_horizons": [
+        {
+          "lead_time_hours": 6,
+          "valid_time_utc": "2024-05-27T00:02:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 22.6,
+          "observed_longitude": 89.0,
+          "observed_wind_knots": 45.0,
+          "observed_category": "Cyclonic Storm (CS)",
+          "track_error_km": 38.05,
+          "wind_error_knots": 15.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 38.05,
+              "wind_error_knots": 15.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 22.83,
+              "wind_error_knots": 20.5
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 22.61,
+              "wind_error_knots": 15.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 67.51,
+              "wind_error_knots": 15.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 12,
+          "valid_time_utc": "2024-05-27T06:02:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 23.1,
+          "observed_longitude": 89.1,
+          "observed_wind_knots": 35.0,
+          "observed_category": "Cyclonic Storm (CS)",
+          "track_error_km": 83.05,
+          "wind_error_knots": 25.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 83.05,
+              "wind_error_knots": 25.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 43.75,
+              "wind_error_knots": 30.5
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 38.1,
+              "wind_error_knots": 25.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 124.03,
+              "wind_error_knots": 25.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 24,
+          "valid_time_utc": "2024-05-27T18:02:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 24.0,
+          "observed_longitude": 90.5,
+          "observed_wind_knots": 30.0,
+          "observed_category": "DD",
+          "track_error_km": 278.52,
+          "wind_error_knots": 30.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 278.52,
+              "wind_error_knots": 30.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 204.7,
+              "wind_error_knots": 33.1
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 178.14,
+              "wind_error_knots": 30.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 276.18,
+              "wind_error_knots": 30.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        }
+      ]
+    },
+    "REMAL_POST_SCAN_1830": {
+      "storm_name": "REMAL",
+      "issue_time_utc": "2024-05-26T18:30:00Z",
+      "historical_obs_count": 0,
+      "retrospective_obs_count": 0,
+      "module_a_status": "SUCCESS",
+      "module_a_causal_status": "AVAILABLE_HISTORICAL_FRAME",
+      "module_a_production_pred_kt": 46.9,
+      "module_a_experimental_candidates": {
+        "a1_resnet18_ir1": {
+          "model_id": "a1_resnet18_ir1",
+          "model_identity": "ResNet-18 IR1 (TCIR M1/M2 Seed 42)",
+          "checkpoint_sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+          "target_wind_convention": "1-min",
+          "predicted_wind_knots": 41.8,
+          "ground_truth_wind_jtwc_1min_kt": 60.0,
+          "absolute_error_kt": 18.2,
+          "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+          "missing_pixel_fraction": 0.0,
+          "device": "cuda"
+        },
+        "a3_resnet18_ir1_wv": {
+          "model_id": "a3_resnet18_ir1_wv",
+          "model_identity": "ResNet-18 IR1+WV (TCIR M1/M2 Seed 42)",
+          "checkpoint_sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+          "target_wind_convention": "1-min",
+          "predicted_wind_knots": 34.5,
+          "ground_truth_wind_jtwc_1min_kt": 60.0,
+          "absolute_error_kt": 25.5,
+          "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+          "missing_pixel_fraction": 0.0,
+          "device": "cuda"
+        }
+      },
+      "module_b_status": "SUCCESS",
+      "module_b_model_id": "constant_velocity_geodesic",
+      "module_b_forecast_points": [
+        {
+          "lead_time_hours": 6,
+          "issue_time_utc": "2024-05-26T18:30:00+00:00",
+          "valid_time_utc": "2024-05-27T00:30:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 22.7999,
+          "predicted_longitude": 88.6989,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 60.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Severe Cyclonic Storm (SCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 48.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 12,
+          "issue_time_utc": "2024-05-26T18:30:00+00:00",
+          "valid_time_utc": "2024-05-27T06:30:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 23.5996,
+          "predicted_longitude": 88.4953,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 60.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Severe Cyclonic Storm (SCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 98.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 24,
+          "issue_time_utc": "2024-05-26T18:30:00+00:00",
+          "valid_time_utc": "2024-05-27T18:30:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 25.1982,
+          "predicted_longitude": 88.0807,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 60.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Severe Cyclonic Storm (SCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 178.0,
+          "epistemic_status": "BASELINE"
+        }
+      ],
+      "module_b_experimental_wind_comparisons": {
+        "imd_lgbm": {
+          "status": "SUCCESS",
+          "model_id": "imd_lgbm",
+          "model_identity": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "24 causal fixes",
+          "missing_data_status": "COMPLETE_LAGS",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2024-05-26T18:30:00+00:00",
+              "valid_time_utc": "2024-05-27T00:30:00+00:00",
+              "predicted_wind_knots": 54.3,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2024-05-26T18:30:00+00:00",
+              "valid_time_utc": "2024-05-27T06:30:00+00:00",
+              "predicted_wind_knots": 46.5,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2024-05-26T18:30:00+00:00",
+              "valid_time_utc": "2024-05-27T18:30:00+00:00",
+              "predicted_wind_knots": 38.1,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        },
+        "imd_compact_gru": {
+          "status": "SUCCESS",
+          "model_id": "imd_compact_gru",
+          "model_identity": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "24 causal fixes",
+          "missing_data_status": "HISTORY_STEPS_6_OF_6",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2024-05-26T18:30:00+00:00",
+              "valid_time_utc": "2024-05-27T00:30:00+00:00",
+              "predicted_wind_knots": 60.1,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2024-05-26T18:30:00+00:00",
+              "valid_time_utc": "2024-05-27T06:30:00+00:00",
+              "predicted_wind_knots": 59.7,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2024-05-26T18:30:00+00:00",
+              "valid_time_utc": "2024-05-27T18:30:00+00:00",
+              "predicted_wind_knots": 59.5,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        }
+      },
+      "verification_horizons": [
+        {
+          "lead_time_hours": 6,
+          "valid_time_utc": "2024-05-27T00:30:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 22.6,
+          "observed_longitude": 89.0,
+          "observed_wind_knots": 45.0,
+          "observed_category": "Cyclonic Storm (CS)",
+          "track_error_km": 38.05,
+          "wind_error_knots": 15.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 38.05,
+              "wind_error_knots": 15.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 22.83,
+              "wind_error_knots": 20.5
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 22.61,
+              "wind_error_knots": 15.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 67.51,
+              "wind_error_knots": 15.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 12,
+          "valid_time_utc": "2024-05-27T06:30:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 23.1,
+          "observed_longitude": 89.1,
+          "observed_wind_knots": 35.0,
+          "observed_category": "Cyclonic Storm (CS)",
+          "track_error_km": 83.05,
+          "wind_error_knots": 25.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 83.05,
+              "wind_error_knots": 25.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 43.75,
+              "wind_error_knots": 30.5
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 38.1,
+              "wind_error_knots": 25.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 124.03,
+              "wind_error_knots": 25.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 24,
+          "valid_time_utc": "2024-05-27T18:30:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 24.0,
+          "observed_longitude": 90.5,
+          "observed_wind_knots": 30.0,
+          "observed_category": "DD",
+          "track_error_km": 278.52,
+          "wind_error_knots": 30.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 278.52,
+              "wind_error_knots": 30.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 204.7,
+              "wind_error_knots": 33.1
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 178.14,
+              "wind_error_knots": 30.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 276.18,
+              "wind_error_knots": 30.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        }
+      ]
+    },
+    "BIPARJOY_G1_BENCHMARK_0000": {
+      "storm_name": "BIPARJOY",
+      "issue_time_utc": "2023-06-13T00:00:00Z",
+      "historical_obs_count": 0,
+      "retrospective_obs_count": 0,
+      "module_a_status": "SUCCESS",
+      "module_a_causal_status": "AVAILABLE_HISTORICAL_FRAME",
+      "module_a_production_pred_kt": 70.1,
+      "module_a_experimental_candidates": {
+        "a1_resnet18_ir1": {
+          "model_id": "a1_resnet18_ir1",
+          "model_identity": "ResNet-18 IR1 (TCIR M1/M2 Seed 42)",
+          "checkpoint_sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+          "target_wind_convention": "1-min",
+          "predicted_wind_knots": 52.7,
+          "ground_truth_wind_jtwc_1min_kt": 85.0,
+          "absolute_error_kt": 32.3,
+          "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+          "missing_pixel_fraction": 0.0,
+          "device": "cuda"
+        },
+        "a3_resnet18_ir1_wv": {
+          "model_id": "a3_resnet18_ir1_wv",
+          "model_identity": "ResNet-18 IR1+WV (TCIR M1/M2 Seed 42)",
+          "checkpoint_sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+          "target_wind_convention": "1-min",
+          "predicted_wind_knots": 49.2,
+          "ground_truth_wind_jtwc_1min_kt": 85.0,
+          "absolute_error_kt": 35.8,
+          "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+          "missing_pixel_fraction": 0.0,
+          "device": "cuda"
+        }
+      },
+      "module_b_status": "SUCCESS",
+      "module_b_model_id": "constant_velocity_geodesic",
+      "module_b_forecast_points": [
+        {
+          "lead_time_hours": 6,
+          "issue_time_utc": "2023-06-13T00:00:00+00:00",
+          "valid_time_utc": "2023-06-13T06:00:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 21.0999,
+          "predicted_longitude": 66.7995,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 85.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 48.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 12,
+          "issue_time_utc": "2023-06-13T00:00:00+00:00",
+          "valid_time_utc": "2023-06-13T12:00:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 21.4996,
+          "predicted_longitude": 66.5979,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 85.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 98.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 24,
+          "issue_time_utc": "2023-06-13T00:00:00+00:00",
+          "valid_time_utc": "2023-06-14T00:00:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 22.2983,
+          "predicted_longitude": 66.1913,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 85.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 178.0,
+          "epistemic_status": "BASELINE"
+        }
+      ],
+      "module_b_experimental_wind_comparisons": {
+        "imd_lgbm": {
+          "status": "SUCCESS",
+          "model_id": "imd_lgbm",
+          "model_identity": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "61 causal fixes",
+          "missing_data_status": "COMPLETE_LAGS",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2023-06-13T00:00:00+00:00",
+              "valid_time_utc": "2023-06-13T06:00:00+00:00",
+              "predicted_wind_knots": 83.5,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2023-06-13T00:00:00+00:00",
+              "valid_time_utc": "2023-06-13T12:00:00+00:00",
+              "predicted_wind_knots": 78.5,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2023-06-13T00:00:00+00:00",
+              "valid_time_utc": "2023-06-14T00:00:00+00:00",
+              "predicted_wind_knots": 77.4,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        },
+        "imd_compact_gru": {
+          "status": "SUCCESS",
+          "model_id": "imd_compact_gru",
+          "model_identity": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "61 causal fixes",
+          "missing_data_status": "HISTORY_STEPS_6_OF_6",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2023-06-13T00:00:00+00:00",
+              "valid_time_utc": "2023-06-13T06:00:00+00:00",
+              "predicted_wind_knots": 82.8,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2023-06-13T00:00:00+00:00",
+              "valid_time_utc": "2023-06-13T12:00:00+00:00",
+              "predicted_wind_knots": 79.0,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2023-06-13T00:00:00+00:00",
+              "valid_time_utc": "2023-06-14T00:00:00+00:00",
+              "predicted_wind_knots": 67.2,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        }
+      },
+      "verification_horizons": [
+        {
+          "lead_time_hours": 6,
+          "valid_time_utc": "2023-06-13T06:00:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 21.0,
+          "observed_longitude": 66.8,
+          "observed_wind_knots": 85.0,
+          "observed_category": "Very Severe Cyclonic Storm (VSCS)",
+          "track_error_km": 11.11,
+          "wind_error_knots": 0.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 11.11,
+              "wind_error_knots": 0.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 22.26,
+              "wind_error_knots": -2.9
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 12.27,
+              "wind_error_knots": 0.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 39.3,
+              "wind_error_knots": 0.0
+            }
+          },
+          "best_model": "constant_velocity_geodesic",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 12,
+          "valid_time_utc": "2023-06-13T12:00:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 21.1,
+          "observed_longitude": 66.4,
+          "observed_wind_knots": 95.0,
+          "observed_category": "Extremely Severe Cyclonic Storm (ESCS)",
+          "track_error_km": 48.94,
+          "wind_error_knots": -10.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 48.94,
+              "wind_error_knots": -10.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 62.13,
+              "wind_error_knots": -13.1
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 49.81,
+              "wind_error_knots": -10.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 76.57,
+              "wind_error_knots": -10.0
+            }
+          },
+          "best_model": "constant_velocity_geodesic",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 24,
+          "valid_time_utc": "2023-06-14T00:00:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 21.6,
+          "observed_longitude": 66.3,
+          "observed_wind_knots": 80.0,
+          "observed_category": "Very Severe Cyclonic Storm (VSCS)",
+          "track_error_km": 78.45,
+          "wind_error_knots": 5.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 78.45,
+              "wind_error_knots": 5.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 54.73,
+              "wind_error_knots": -1.5
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 62.56,
+              "wind_error_knots": 5.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 123.63,
+              "wind_error_knots": 5.0
+            }
+          },
+          "best_model": "learned_track_gru",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        }
+      ]
+    },
+    "TAUKTAE_MISSING_SATELLITE": {
+      "storm_name": "TAUKTAE",
+      "issue_time_utc": "2021-05-17T06:00:00Z",
+      "historical_obs_count": 0,
+      "retrospective_obs_count": 0,
+      "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+      "module_a_causal_status": "NO_SATELLITE_AVAILABLE",
+      "module_a_production_pred_kt": null,
+      "module_a_experimental_candidates": null,
+      "module_b_status": "SUCCESS",
+      "module_b_model_id": "constant_velocity_geodesic",
+      "module_b_forecast_points": [
+        {
+          "lead_time_hours": 6,
+          "issue_time_utc": "2021-05-17T06:00:00+00:00",
+          "valid_time_utc": "2021-05-17T12:00:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 20.2999,
+          "predicted_longitude": 71.3987,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 120.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Super Cyclonic Storm (SuCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 48.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 12,
+          "issue_time_utc": "2021-05-17T06:00:00+00:00",
+          "valid_time_utc": "2021-05-17T18:00:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 21.2997,
+          "predicted_longitude": 71.1949,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 120.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Super Cyclonic Storm (SuCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 98.0,
+          "epistemic_status": "BASELINE"
+        },
+        {
+          "lead_time_hours": 24,
+          "issue_time_utc": "2021-05-17T06:00:00+00:00",
+          "valid_time_utc": "2021-05-18T06:00:00+00:00",
+          "target_variable_track": "cyclone_center_coordinates",
+          "predicted_latitude": 23.2983,
+          "predicted_longitude": 70.7786,
+          "target_variable_wind": "max_sustained_surface_wind",
+          "predicted_wind_knots": 120.0,
+          "wind_averaging_period": "3-min",
+          "wind_model_source": "PERSISTENCE",
+          "wind_model_id": "b0_persistence",
+          "predicted_imd_category": "Super Cyclonic Storm (SuCS)",
+          "category_status": "VALID_IMD_CLASSIFICATION",
+          "uncertainty_radius_km": 178.0,
+          "epistemic_status": "BASELINE"
+        }
+      ],
+      "module_b_experimental_wind_comparisons": {
+        "imd_lgbm": {
+          "status": "SUCCESS",
+          "model_id": "imd_lgbm",
+          "model_identity": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "27 causal fixes",
+          "missing_data_status": "COMPLETE_LAGS",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2021-05-17T06:00:00+00:00",
+              "valid_time_utc": "2021-05-17T12:00:00+00:00",
+              "predicted_wind_knots": 107.3,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2021-05-17T06:00:00+00:00",
+              "valid_time_utc": "2021-05-17T18:00:00+00:00",
+              "predicted_wind_knots": 95.6,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2021-05-17T06:00:00+00:00",
+              "valid_time_utc": "2021-05-18T06:00:00+00:00",
+              "predicted_wind_knots": 49.9,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_lgbm",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        },
+        "imd_compact_gru": {
+          "status": "SUCCESS",
+          "model_id": "imd_compact_gru",
+          "model_identity": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)",
+          "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+          "wind_averaging_convention": "3-min",
+          "required_history_coverage": "27 causal fixes",
+          "missing_data_status": "HISTORY_STEPS_6_OF_6",
+          "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2021-05-17T06:00:00+00:00",
+              "valid_time_utc": "2021-05-17T12:00:00+00:00",
+              "predicted_wind_knots": 118.7,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2021-05-17T06:00:00+00:00",
+              "valid_time_utc": "2021-05-17T18:00:00+00:00",
+              "predicted_wind_knots": 114.9,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2021-05-17T06:00:00+00:00",
+              "valid_time_utc": "2021-05-18T06:00:00+00:00",
+              "predicted_wind_knots": 105.9,
+              "wind_averaging_convention": "3-min",
+              "model_id": "imd_compact_gru",
+              "model_version": "1.0.0-m1_m2",
+              "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+              "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+            }
+          ]
+        }
+      },
+      "verification_horizons": [
+        {
+          "lead_time_hours": 6,
+          "valid_time_utc": "2021-05-17T12:00:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 20.1,
+          "observed_longitude": 71.3,
+          "observed_wind_knots": 95.0,
+          "observed_category": "ESCS",
+          "track_error_km": 24.5,
+          "wind_error_knots": 25.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 24.5,
+              "wind_error_knots": 25.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 25.12,
+              "wind_error_knots": 3.7
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 25.61,
+              "wind_error_knots": 25.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 94.34,
+              "wind_error_knots": 25.0
+            }
+          },
+          "best_model": "constant_velocity_geodesic",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 12,
+          "valid_time_utc": "2021-05-17T18:00:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 20.9,
+          "observed_longitude": 71.3,
+          "observed_wind_knots": 110.0,
+          "observed_category": "Extremely Severe Cyclonic Storm (ESCS)",
+          "track_error_km": 45.76,
+          "wind_error_knots": 10.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 45.76,
+              "wind_error_knots": 10.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 42.25,
+              "wind_error_knots": -11.7
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 31.4,
+              "wind_error_knots": 10.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 180.65,
+              "wind_error_knots": 10.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        },
+        {
+          "lead_time_hours": 24,
+          "valid_time_utc": "2021-05-18T06:00:00+00:00",
+          "observed_status": "OBSERVED",
+          "observed_latitude": 22.0,
+          "observed_longitude": 71.5,
+          "observed_wind_knots": 45.0,
+          "observed_category": "CS",
+          "track_error_km": 162.24,
+          "wind_error_knots": 75.0,
+          "model_comparison": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "track_error_km": 162.24,
+              "wind_error_knots": 75.0
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "track_error_km": 117.42,
+              "wind_error_knots": 48.7
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "track_error_km": 66.81,
+              "wind_error_knots": 75.0
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "track_error_km": 300.41,
+              "wind_error_knots": 75.0
+            }
+          },
+          "best_model": "hybrid_residual",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+        }
+      ]
+    }
+  },
+  "v1_analysis_a1": {
+    "storm_identifier": "BIPARJOY",
+    "observation_time_utc": "2026-11-28T19:28:21.953806+00:00",
+    "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+    "model": {
+      "model_id": "a1_resnet18_ir1",
+      "checkpoint_sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+      "architecture": "ResNet-18 IR1 (TCIR M1/M2 Seed 42)"
+    },
+    "intensity": {
+      "predicted_wind_knots": 59.3,
+      "native_averaging_period": "1-min",
+      "wind_unit": "kt"
+    },
+    "ground_truth_reference": {
+      "available": true,
+      "jtwc_1min_wind_knots": 85.0,
+      "absolute_error_knots": 25.7,
+      "comparability_flag": "DIRECTLY_COMPARABLE_JTWC_ONLY"
+    },
+    "quality_flags": {
+      "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+      "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+      "missing_pixel_fraction": 0.0,
+      "device": "cuda"
+    },
+    "status": "SUCCESS"
+  },
+  "v1_analysis_a3": {
+    "storm_identifier": "BIPARJOY",
+    "observation_time_utc": "2026-11-28T19:28:31.257413+00:00",
+    "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+    "model": {
+      "model_id": "a3_resnet18_ir1_wv",
+      "checkpoint_sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+      "architecture": "ResNet-18 IR1+WV (TCIR M1/M2 Seed 42)"
+    },
+    "intensity": {
+      "predicted_wind_knots": 56.4,
+      "native_averaging_period": "1-min",
+      "wind_unit": "kt"
+    },
+    "ground_truth_reference": {
+      "available": true,
+      "jtwc_1min_wind_knots": 85.0,
+      "absolute_error_knots": 28.6,
+      "comparability_flag": "DIRECTLY_COMPARABLE_JTWC_ONLY"
+    },
+    "quality_flags": {
+      "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+      "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+      "missing_pixel_fraction": 0.0,
+      "device": "cuda"
+    },
+    "status": "SUCCESS"
+  },
+  "v1_forecast_b3_imd_lgbm_status": "SUCCESS"
+}

@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "title": "Module B Track & Wind Model Composition Contract",
+    "phase": "V4.2C",
+    "gate": "GATE_5",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23"
+  },
+  "architectural_principles": {
+    "module_decoupling": "Module B (Track & Intensity Forecasting) operates completely decoupled from Module A (Satellite Nowcasting). Furthermore, within Module B, horizontal cyclone displacement (track) and maximum sustained wind evolution (intensity) are modeled as distinct, modular physical processes.",
+    "attribution_honesty": "When a track model (e.g., B3 Hybrid Residual) does not predict future wind, intensity defaults to W0 persistence of origin wind. This persistence fallback is never attributed to the neural track model.",
+    "zero_production_promotion": "Production track champion remains B3 Hybrid Residual. Default production wind remains W0 Persistence. Clean research intensity models (W1 Bounded Tendency, W2 CLIPER-Ridge, EXP-W1 Neural GRU) are exposed as experimental opt-in alternatives without checkpoint overwriting."
+  },
+  "model_roster": {
+    "track_models": [
+      {
+        "model_id": "constant_velocity_geodesic",
+        "display_name": "Constant-Velocity Geodesic (B1)",
+        "tier": "BASELINE",
+        "checkpoint": null,
+        "input": "Past 2 historical track fixes",
+        "output": "Predicted coordinates (lat, lon) at +6h, +12h, +24h"
+      },
+      {
+        "model_id": "learned_track_gru",
+        "display_name": "Track GRU (B2 Candidate)",
+        "tier": "LEGACY_CANDIDATE",
+        "checkpoint": "models/vayumarg/learned_track_gru.pt",
+        "checkpoint_sha256": "4b6842df3fa8d7a1262d9894e6bfdd0a9693cf6289b4344d57a91a921d266e74",
+        "wind_handling": "LEGACY_MIXED_AGENCY_UNVERIFIED (labeled NOT_COMPARABLE)"
+      },
+      {
+        "model_id": "hybrid_residual_transient",
+        "display_name": "Hybrid Residual Geodesic (B3 Champion)",
+        "tier": "PRODUCTION_CHAMPION",
+        "checkpoint": "models/vayumarg/hybrid_residual.pt",
+        "checkpoint_sha256": "81f9b313fa48cb5e5812d76d49ca7e0bce75c58b4f0b24040da45550a22cf8b7",
+        "performance": "Mean test MAE: 30.01 km (+6h), 67.28 km (+12h), 163.24 km (+24h)",
+        "wind_handling": "Decoupled W0 Persistence"
+      }
+    ],
+    "wind_models": [
+      {
+        "model_id": "w0_persistence",
+        "display_name": "W0 Persistence (Default Baseline)",
+        "tier": "PRODUCTION_DEFAULT",
+        "input": "Origin fix sustained wind W(T0)",
+        "output": "W(T0 + tau) = W(T0)",
+        "performance_on_matched_test": "3.32 kt (+6h), 6.50 kt (+12h), 11.89 kt (+24h)",
+        "averaging_period": "Preserves origin fix convention"
+      },
+      {
+        "model_id": "w1_bounded_tendency",
+        "display_name": "W1 Bounded Linear Tendency",
+        "tier": "RESEARCH_BASELINE",
+        "input": "Origin fix W(T0) and past 6h tendency dW/dt",
+        "output": "W(T0) + clip(tau * dW/dt, -limit, limit)",
+        "performance_on_matched_test": "2.45 kt (+6h), 5.70 kt (+12h), 13.21 kt (+24h)",
+        "averaging_period": "1-minute sustained wind (JTWC)"
+      },
+      {
+        "model_id": "w2_cliper_ridge",
+        "display_name": "W2 CLIPER Ridge Regression",
+        "tier": "RESEARCH_STATISTICAL",
+        "input": "Origin wind, 6h intensification rate, origin lat, origin lon",
+        "output": "Linear combination with Ridge regularization (alpha=1.0)",
+        "performance_on_matched_test": "2.67 kt (+6h), 5.42 kt (+12h), 10.43 kt (+24h)",
+        "averaging_period": "1-minute sustained wind (JTWC)"
+      },
+      {
+        "model_id": "exp_w1_candidate",
+        "display_name": "EXP-W1 Causal Wind GRU",
+        "tier": "STAGED_NEURAL_CANDIDATE",
+        "checkpoint": "models/vayumarg/candidates/v4/exp_w1_seed100.pt",
+        "checkpoint_sha256": "81c21dbf662c364c391c425a0dd7fb96d8a7c650cfdefb2b1fcb1710d5cb8794",
+        "performance_on_matched_test": "2.39 kt (+6h), 5.06 kt (+12h), 9.89 kt (+24h)",
+        "averaging_period": "1-minute sustained wind (JTWC)"
+      }
+    ]
+  },
+  "composition_contract_rules": [
+    {
+      "rule_id": "COMP_1",
+      "statement": "When generating forecast packets, track_forecast points and wind_forecast points are emitted as distinct structured arrays."
+    },
+    {
+      "rule_id": "COMP_2",
+      "statement": "Every wind point specifies wind_model_id, wind_model_source, wind_averaging_period, and attribution_statement."
+    },
+    {
+      "rule_id": "COMP_3",
+      "statement": "If the selected wind model uses 1-minute sustained wind, category_status must be NOT_COMPARABLE for IMD thresholds."
+    }
+  ]
+}

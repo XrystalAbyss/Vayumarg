@@ -21,9 +21,8 @@ from vayumarg.ml.vision.models import CycloneCNNRegressor, CycloneConvLSTM
 current = Path(__file__).resolve().parent
 while current.parent != current:
     if (
-        (current / "data").exists()
-        or (current / "models").exists()
-        or (current / "pyproject.toml").exists()
+        (current / "pyproject.toml").exists()
+        or ((current / "data").exists() and (current / "models").exists())
     ):
         break
     current = current.parent
@@ -123,13 +122,17 @@ class SatelliteInferenceEngine:
             ]
         )
 
+    @staticmethod
+    def _safe_torch_load(path: Path, map_location: torch.device) -> Any:
+        return torch.load(path, map_location=map_location, weights_only=True)
+
     def load_cnn(self) -> CycloneCNNRegressor:
         """Lazy load CNN model."""
         if self._cnn_model is None:
             if not self.cnn_path.is_file():
                 raise FileNotFoundError(f"CNN checkpoint not found at {self.cnn_path}")
             model = CycloneCNNRegressor(pretrained_backbone=False)
-            checkpoint = torch.load(self.cnn_path, map_location=self.device)
+            checkpoint = self._safe_torch_load(self.cnn_path, self.device)
             model.load_state_dict(checkpoint["model_state_dict"])
             model.to(self.device)
             model.eval()
@@ -142,7 +145,7 @@ class SatelliteInferenceEngine:
             if not self.convlstm_path.is_file():
                 raise FileNotFoundError(f"ConvLSTM checkpoint not found at {self.convlstm_path}")
             model = CycloneConvLSTM(in_channels=1, hidden_dims=(32, 64))
-            checkpoint = torch.load(self.convlstm_path, map_location=self.device)
+            checkpoint = self._safe_torch_load(self.convlstm_path, self.device)
             model.load_state_dict(checkpoint["model_state_dict"])
             model.to(self.device)
             model.eval()
@@ -236,17 +239,35 @@ class SatelliteInferenceEngine:
 
     predict_sequence = forecast_sequence
 
-    def evaluate_insat_crop(self, storm_name: str, channel: str = "TIR-1") -> dict[str, Any]:
+    def evaluate_insat_crop(
+        self,
+        storm_name: str,
+        channel: str = "TIR-1",
+        crop_filename: str | Path | None = None,
+    ) -> dict[str, Any]:
         """Run zero-shot cross-sensor domain transfer evaluation on authentic INSAT-3DR/3DS HDF5 crop."""
-        name_upper = storm_name.upper()
+        crop_file: Path | None = None
+        if crop_filename:
+            candidate = Path(crop_filename)
+            if candidate.is_file():
+                crop_file = candidate
+            elif (CROPS_DIR / candidate.name).is_file():
+                crop_file = CROPS_DIR / candidate.name
 
-        crop_files = list(CROPS_DIR.glob(f"{name_upper}*MULTICHANNEL.h5"))
-        if not crop_files:
-            raise FileNotFoundError(
-                f"No authentic INSAT crop found for {storm_name} in {CROPS_DIR}"
-            )
+        name_upper = storm_name.upper().strip()
+        if not crop_file:
+            if (CROPS_DIR / name_upper).is_file():
+                crop_file = CROPS_DIR / name_upper
+            elif (CROPS_DIR / f"{name_upper}.h5").is_file():
+                crop_file = CROPS_DIR / f"{name_upper}.h5"
+            else:
+                crop_files = sorted(list(CROPS_DIR.glob(f"{name_upper}*MULTICHANNEL.h5")))
+                if not crop_files:
+                    raise FileNotFoundError(
+                        f"No authentic INSAT crop found for {storm_name} in {CROPS_DIR}"
+                    )
+                crop_file = crop_files[0]
 
-        crop_file = crop_files[0]
         ch_key = channel.upper().replace("_", "-")
 
         with h5py.File(crop_file, "r") as h5:
@@ -260,6 +281,7 @@ class SatelliteInferenceEngine:
         img = Image.fromarray(norm_ir)
 
         res = self.predict_image(img)
+        res["crop_filename"] = crop_file.name
         res["source_domain"] = f"ISRO_MOSDAC_{name_upper}_{channel}_HDF5"
         res["domain_transfer_disclaimer"] = (
             "Cross-Sensor Domain Evaluation: Model was trained on NASA Clean IR Band 13 (10.3 µm). "

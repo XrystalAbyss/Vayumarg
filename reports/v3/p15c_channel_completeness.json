@@ -1,0 +1,6482 @@
+[
+  {
+    "identifier": "3RIMG_29NOV2017_0014_L1C_SGP_V01R00.h5",
+    "gId": "5613062",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.99,
+          "max": 293.64,
+          "mean": 245.34,
+          "p01": 195.59,
+          "p99": 290.97
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.74,
+          "max": 288.95,
+          "mean": 242.46,
+          "p01": 194.66,
+          "p99": 286.55
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.03,
+          "max": 248.48,
+          "mean": 228.45,
+          "p01": 196.88,
+          "p99": 247.06
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000397,
+        "bt_k": {
+          "min": 179.69,
+          "max": 300.19,
+          "mean": 266.15,
+          "p01": 234.03,
+          "p99": 297.22
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_29NOV2017_1615_L1C_SGP_V01R00.h5",
+    "gId": "5614708",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 186.52,
+          "max": 292.4,
+          "mean": 245.44,
+          "p01": 192.57,
+          "p99": 291.2
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 186.45,
+          "max": 288.9,
+          "mean": 242.52,
+          "p01": 192.77,
+          "p99": 287.12
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000905,
+        "bt_k": {
+          "min": 179.69,
+          "max": 250.03,
+          "mean": 223.93,
+          "p01": 183.11,
+          "p99": 247.52
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.009667,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.02,
+          "mean": 263.85,
+          "p01": 192.38,
+          "p99": 296.72
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_29NOV2017_2015_L1C_SGP_V01R00.h5",
+    "gId": "5615072",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.06,
+          "max": 293.49,
+          "mean": 241.16,
+          "p01": 195.75,
+          "p99": 290.49
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.44,
+          "max": 289.72,
+          "mean": 237.61,
+          "p01": 194.15,
+          "p99": 286.04
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.29,
+          "max": 249.76,
+          "mean": 224.46,
+          "p01": 194.4,
+          "p99": 247.37
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.002413,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.3,
+          "mean": 262.34,
+          "p01": 224.36,
+          "p99": 296.47
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_0015_L1C_SGP_V01R00.h5",
+    "gId": "5615623",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.99,
+          "max": 292.71,
+          "mean": 236.98,
+          "p01": 194.41,
+          "p99": 290.56
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.56,
+          "max": 289.09,
+          "mean": 233.97,
+          "p01": 193.61,
+          "p99": 286.24
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.51,
+          "max": 251.82,
+          "mean": 224.46,
+          "p01": 196.88,
+          "p99": 248.25
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001111,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.49,
+          "mean": 261.32,
+          "p01": 228.73,
+          "p99": 296.42
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_0345_L1C_SGP_V01R00.h5",
+    "gId": "5616057",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.77,
+          "max": 292.86,
+          "mean": 234.61,
+          "p01": 197.3,
+          "p99": 290.2
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.72,
+          "max": 289.27,
+          "mean": 231.83,
+          "p01": 195.58,
+          "p99": 286.17
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 194.77,
+          "max": 250.05,
+          "mean": 223.37,
+          "p01": 198.68,
+          "p99": 247.34
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 226.59,
+          "max": 301.4,
+          "mean": 268.78,
+          "p01": 249.99,
+          "p99": 298.33
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_0745_L1C_SGP_V01R00.h5",
+    "gId": "5616417",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.9,
+          "max": 292.21,
+          "mean": 234.08,
+          "p01": 200.35,
+          "p99": 288.19
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.61,
+          "max": 288.66,
+          "mean": 231.48,
+          "p01": 198.75,
+          "p99": 284.04
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.99,
+          "max": 249.51,
+          "mean": 224.24,
+          "p01": 201.8,
+          "p99": 245.55
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 253.4,
+          "max": 305.77,
+          "mean": 269.84,
+          "p01": 258.35,
+          "p99": 300.13
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_1215_L1C_SGP_V01R00.h5",
+    "gId": "5616916",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.41,
+          "max": 291.8,
+          "mean": 233.88,
+          "p01": 198.39,
+          "p99": 280.22
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.14,
+          "max": 287.51,
+          "mean": 231.37,
+          "p01": 197.06,
+          "p99": 276.85
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 193.3,
+          "max": 247.8,
+          "mean": 225.23,
+          "p01": 198.68,
+          "p99": 243.9
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 4.8e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 297.95,
+          "mean": 259.9,
+          "p01": 241.85,
+          "p99": 290.3
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 1.3e-05,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_1615_L1C_SGP_V01R00.h5",
+    "gId": "5617458",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.58,
+          "max": 289.94,
+          "mean": 236.43,
+          "p01": 193.73,
+          "p99": 282.51
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.76,
+          "max": 285.54,
+          "mean": 234.21,
+          "p01": 194.26,
+          "p99": 278.7
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000159,
+        "bt_k": {
+          "min": 179.69,
+          "max": 243.23,
+          "mean": 222.28,
+          "p01": 187.42,
+          "p99": 241.06
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.009143,
+        "bt_k": {
+          "min": 179.69,
+          "max": 296.98,
+          "mean": 253.9,
+          "p01": 190.65,
+          "p99": 291.5
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_0245_L1C_SGP_V01R00.h5",
+    "gId": "5618157",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.53,
+          "max": 292.97,
+          "mean": 233.36,
+          "p01": 197.43,
+          "p99": 284.38
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 186.4,
+          "max": 289.73,
+          "mean": 230.88,
+          "p01": 196.29,
+          "p99": 280.52
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.35,
+          "max": 246.97,
+          "mean": 224.02,
+          "p01": 198.92,
+          "p99": 242.7
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 209.02,
+          "max": 298.71,
+          "mean": 264.12,
+          "p01": 247.0,
+          "p99": 294.61
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_0715_L1C_SGP_V01R00.h5",
+    "gId": "5618614",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.28,
+          "max": 292.9,
+          "mean": 238.19,
+          "p01": 195.53,
+          "p99": 286.57
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 185.96,
+          "max": 289.29,
+          "mean": 235.86,
+          "p01": 195.42,
+          "p99": 282.25
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.48,
+          "max": 245.33,
+          "mean": 227.19,
+          "p01": 197.25,
+          "p99": 243.82
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 247.94,
+          "max": 305.88,
+          "mean": 271.77,
+          "p01": 257.07,
+          "p99": 302.06
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_1045_L1C_SGP_V01R00.h5",
+    "gId": "5618987",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.59,
+          "max": 293.58,
+          "mean": 237.89,
+          "p01": 196.13,
+          "p99": 286.74
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.82,
+          "max": 290.34,
+          "mean": 235.48,
+          "p01": 195.47,
+          "p99": 282.91
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 194.62,
+          "max": 245.6,
+          "mean": 227.1,
+          "p01": 198.55,
+          "p99": 243.85
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 229.7,
+          "max": 301.62,
+          "mean": 267.96,
+          "p01": 250.88,
+          "p99": 297.56
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 2e-06,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_1445_L1C_SGP_V01R00.h5",
+    "gId": "5619307",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.64,
+          "max": 294.24,
+          "mean": 240.2,
+          "p01": 195.85,
+          "p99": 287.14
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.18,
+          "max": 291.3,
+          "mean": 237.64,
+          "p01": 196.44,
+          "p99": 282.82
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.78,
+          "max": 244.34,
+          "mean": 226.66,
+          "p01": 196.6,
+          "p99": 242.78
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000302,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.48,
+          "mean": 261.46,
+          "p01": 232.81,
+          "p99": 294.77
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 1e-06,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_1845_L1C_SGP_V01R00.h5",
+    "gId": "5619767",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.28,
+          "max": 293.26,
+          "mean": 244.94,
+          "p01": 195.71,
+          "p99": 288.9
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.49,
+          "max": 290.14,
+          "mean": 242.18,
+          "p01": 195.89,
+          "p99": 285.13
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.04,
+          "max": 242.73,
+          "mean": 226.45,
+          "p01": 193.67,
+          "p99": 240.75
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001635,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.64,
+          "mean": 263.76,
+          "p01": 229.98,
+          "p99": 295.76
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_2245_L1C_SGP_V01R00.h5",
+    "gId": "5620200",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.46,
+          "max": 294.38,
+          "mean": 244.34,
+          "p01": 198.04,
+          "p99": 287.13
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.54,
+          "max": 290.66,
+          "mean": 241.01,
+          "p01": 197.45,
+          "p99": 282.54
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.41,
+          "max": 244.12,
+          "mean": 228.41,
+          "p01": 199.21,
+          "p99": 242.77
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001444,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.15,
+          "mean": 262.62,
+          "p01": 230.08,
+          "p99": 294.65
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_0245_L1C_SGP_V01R00.h5",
+    "gId": "5620574",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 194.0,
+          "max": 296.96,
+          "mean": 245.22,
+          "p01": 198.51,
+          "p99": 290.86
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.62,
+          "max": 293.45,
+          "mean": 242.26,
+          "p01": 196.78,
+          "p99": 286.93
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 196.41,
+          "max": 245.76,
+          "mean": 229.13,
+          "p01": 200.08,
+          "p99": 244.26
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 217.56,
+          "max": 299.44,
+          "mean": 270.59,
+          "p01": 247.0,
+          "p99": 297.58
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_0645_L1C_SGP_V01R00.h5",
+    "gId": "5620877",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 194.98,
+          "max": 295.64,
+          "mean": 252.51,
+          "p01": 200.92,
+          "p99": 291.74
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.82,
+          "max": 291.63,
+          "mean": 249.33,
+          "p01": 198.86,
+          "p99": 287.57
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 196.01,
+          "max": 246.57,
+          "mean": 232.83,
+          "p01": 201.91,
+          "p99": 245.36
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 247.96,
+          "max": 309.27,
+          "mean": 278.73,
+          "p01": 257.74,
+          "p99": 303.36
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_1145_L1C_SGP_V01R00.h5",
+    "gId": "5621425",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.04,
+          "max": 296.84,
+          "mean": 250.01,
+          "p01": 199.96,
+          "p99": 291.41
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.28,
+          "max": 293.56,
+          "mean": 246.99,
+          "p01": 198.02,
+          "p99": 287.36
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.72,
+          "max": 248.03,
+          "mean": 232.17,
+          "p01": 198.68,
+          "p99": 245.9
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 229.8,
+          "max": 300.26,
+          "mean": 272.66,
+          "p01": 251.8,
+          "p99": 297.95
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 1e-06,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_1415_L1C_SGP_V01R00.h5",
+    "gId": "5621648",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.29,
+          "max": 296.23,
+          "mean": 249.53,
+          "p01": 200.11,
+          "p99": 290.35
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.67,
+          "max": 293.64,
+          "mean": 246.37,
+          "p01": 198.28,
+          "p99": 286.08
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.1,
+          "max": 247.94,
+          "mean": 231.38,
+          "p01": 198.97,
+          "p99": 245.3
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 9.5e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.33,
+          "mean": 267.64,
+          "p01": 238.83,
+          "p99": 296.54
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 1e-06,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_1815_L1C_SGP_V01R00.h5",
+    "gId": "5622012",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.68,
+          "max": 295.74,
+          "mean": 249.67,
+          "p01": 196.57,
+          "p99": 290.55
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.22,
+          "max": 292.71,
+          "mean": 246.65,
+          "p01": 196.64,
+          "p99": 286.76
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 183.42,
+          "max": 246.66,
+          "mean": 229.46,
+          "p01": 191.6,
+          "p99": 243.85
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000619,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.19,
+          "mean": 268.02,
+          "p01": 234.59,
+          "p99": 296.1
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.000247,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_2345_L1C_SGP_V01R00.h5",
+    "gId": "5622221",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 190.24,
+          "max": 295.83,
+          "mean": 247.67,
+          "p01": 198.62,
+          "p99": 288.59
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.85,
+          "max": 292.19,
+          "mean": 244.08,
+          "p01": 196.96,
+          "p99": 283.93
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 192.94,
+          "max": 248.67,
+          "mean": 230.22,
+          "p01": 198.52,
+          "p99": 246.76
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001048,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.78,
+          "mean": 266.01,
+          "p01": 231.96,
+          "p99": 295.52
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0015_L1C_SGP_V01R00.h5",
+    "gId": "6588841",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.845489,
+        "crop_valid_fraction": 0.598117,
+        "crop_clamped_fraction": 0.028236,
+        "bt_k": {
+          "min": 179.86,
+          "max": 295.05,
+          "mean": 228.07,
+          "p01": 179.86,
+          "p99": 290.51
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.845483,
+        "crop_valid_fraction": 0.598117,
+        "crop_clamped_fraction": 0.009235,
+        "bt_k": {
+          "min": 179.93,
+          "max": 291.86,
+          "mean": 227.59,
+          "p01": 180.28,
+          "p99": 287.45
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.844964,
+        "crop_valid_fraction": 0.615593,
+        "crop_clamped_fraction": 0.014568,
+        "bt_k": {
+          "min": 179.69,
+          "max": 248.58,
+          "mean": 220.62,
+          "p01": 179.69,
+          "p99": 242.58
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.845399,
+        "crop_valid_fraction": 0.59807,
+        "crop_clamped_fraction": 0.027257,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.94,
+          "mean": 253.08,
+          "p01": 179.69,
+          "p99": 296.61
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.845643,
+        "crop_valid_fraction": 0.599229,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.845652,
+        "crop_valid_fraction": 0.599229,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0319_L1C_SGP_V01R00.h5",
+    "gId": "6590050",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.84346,
+        "crop_valid_fraction": 0.629307,
+        "crop_clamped_fraction": 0.008197,
+        "bt_k": {
+          "min": 179.86,
+          "max": 296.52,
+          "mean": 222.53,
+          "p01": 180.86,
+          "p99": 287.57
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.843454,
+        "crop_valid_fraction": 0.629307,
+        "crop_clamped_fraction": 0.004187,
+        "bt_k": {
+          "min": 179.93,
+          "max": 293.91,
+          "mean": 222.45,
+          "p01": 184.65,
+          "p99": 284.38
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.843547,
+        "crop_valid_fraction": 0.642625,
+        "crop_clamped_fraction": 0.00578,
+        "bt_k": {
+          "min": 179.69,
+          "max": 247.67,
+          "mean": 219.76,
+          "p01": 196.46,
+          "p99": 242.76
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.843387,
+        "crop_valid_fraction": 0.629276,
+        "crop_clamped_fraction": 0.005726,
+        "bt_k": {
+          "min": 179.69,
+          "max": 300.94,
+          "mean": 260.45,
+          "p01": 238.35,
+          "p99": 297.16
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.843754,
+        "crop_valid_fraction": 0.626212,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.843763,
+        "crop_valid_fraction": 0.626212,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0619_L1C_SGP_V01R00.h5",
+    "gId": "6590938",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832918,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.002508,
+        "bt_k": {
+          "min": 179.86,
+          "max": 302.54,
+          "mean": 234.2,
+          "p01": 184.88,
+          "p99": 300.29
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832909,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000286,
+        "bt_k": {
+          "min": 179.93,
+          "max": 302.28,
+          "mean": 233.76,
+          "p01": 186.97,
+          "p99": 299.11
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832657,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 179.89,
+          "max": 255.02,
+          "mean": 225.24,
+          "p01": 199.01,
+          "p99": 254.02
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832779,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 231.07,
+          "max": 307.18,
+          "mean": 268.72,
+          "p01": 248.54,
+          "p99": 302.65
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833252,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833253,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0923_L1C_SGP_V01R00.h5",
+    "gId": "6591988",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833341,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001746,
+        "bt_k": {
+          "min": 179.86,
+          "max": 304.87,
+          "mean": 237.2,
+          "p01": 188.47,
+          "p99": 302.11
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833324,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000698,
+        "bt_k": {
+          "min": 179.93,
+          "max": 303.95,
+          "mean": 236.53,
+          "p01": 189.91,
+          "p99": 301.52
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832938,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.44,
+          "max": 255.16,
+          "mean": 226.68,
+          "p01": 201.3,
+          "p99": 254.17
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833194,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 1.6e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 308.19,
+          "mean": 265.6,
+          "p01": 243.32,
+          "p99": 301.92
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833548,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833561,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_1223_L1C_SGP_V01R00.h5",
+    "gId": "6592803",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.83304,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.007206,
+        "bt_k": {
+          "min": 179.86,
+          "max": 302.82,
+          "mean": 241.87,
+          "p01": 182.08,
+          "p99": 298.24
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.83304,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.002444,
+        "bt_k": {
+          "min": 179.93,
+          "max": 302.65,
+          "mean": 241.0,
+          "p01": 184.85,
+          "p99": 297.01
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832345,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.89,
+          "max": 254.74,
+          "mean": 228.44,
+          "p01": 196.61,
+          "p99": 252.05
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832852,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.003651,
+        "bt_k": {
+          "min": 179.69,
+          "max": 301.32,
+          "mean": 259.48,
+          "p01": 218.45,
+          "p99": 298.98
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833376,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833382,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_1528_L1C_SGP_V01R00.h5",
+    "gId": "6593708",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832972,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.014365,
+        "bt_k": {
+          "min": 179.86,
+          "max": 300.91,
+          "mean": 246.64,
+          "p01": 179.86,
+          "p99": 295.11
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832952,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.007587,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.15,
+          "mean": 245.42,
+          "p01": 181.5,
+          "p99": 294.4
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832517,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 182.03,
+          "max": 254.05,
+          "mean": 227.86,
+          "p01": 191.09,
+          "p99": 250.62
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832806,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.083015,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.44,
+          "mean": 254.9,
+          "p01": 179.69,
+          "p99": 296.5
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833262,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833272,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_2158_L1C_SGP_V01R00.h5",
+    "gId": "6594580",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832524,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.057507,
+        "bt_k": {
+          "min": 179.86,
+          "max": 299.35,
+          "mean": 238.73,
+          "p01": 179.86,
+          "p99": 295.79
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832502,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.032761,
+        "bt_k": {
+          "min": 179.93,
+          "max": 298.35,
+          "mean": 237.67,
+          "p01": 179.93,
+          "p99": 294.16
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832158,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 183.96,
+          "max": 250.39,
+          "mean": 223.56,
+          "p01": 190.74,
+          "p99": 246.43
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832407,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.04419,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.78,
+          "mean": 255.6,
+          "p01": 179.69,
+          "p99": 297.43
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.832885,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.832891,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_0102_L1C_SGP_V01R00.h5",
+    "gId": "6595414",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832795,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.066634,
+        "bt_k": {
+          "min": 179.86,
+          "max": 300.49,
+          "mean": 232.71,
+          "p01": 179.86,
+          "p99": 296.85
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832782,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.038222,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.02,
+          "mean": 231.96,
+          "p01": 179.93,
+          "p99": 295.68
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832453,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 1.6e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 251.42,
+          "mean": 222.66,
+          "p01": 194.82,
+          "p99": 247.22
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832657,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.002905,
+        "bt_k": {
+          "min": 179.69,
+          "max": 300.38,
+          "mean": 263.87,
+          "p01": 220.44,
+          "p99": 298.65
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833149,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833156,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_0402_L1C_SGP_V01R00.h5",
+    "gId": "6596274",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832721,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.024317,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.88,
+          "mean": 228.78,
+          "p01": 179.86,
+          "p99": 299.47
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832712,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.01273,
+        "bt_k": {
+          "min": 179.93,
+          "max": 301.47,
+          "mean": 228.24,
+          "p01": 179.93,
+          "p99": 298.66
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832304,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 185.84,
+          "max": 250.96,
+          "mean": 221.63,
+          "p01": 196.61,
+          "p99": 248.21
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832617,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 3.2e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 303.72,
+          "mean": 266.11,
+          "p01": 244.91,
+          "p99": 300.82
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833068,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833077,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_0706_L1C_SGP_V01R00.h5",
+    "gId": "6597216",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832916,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.010603,
+        "bt_k": {
+          "min": 179.86,
+          "max": 307.5,
+          "mean": 227.51,
+          "p01": 179.86,
+          "p99": 299.19
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832917,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.005143,
+        "bt_k": {
+          "min": 179.93,
+          "max": 306.07,
+          "mean": 226.86,
+          "p01": 183.58,
+          "p99": 297.61
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832481,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.69,
+          "max": 251.72,
+          "mean": 221.56,
+          "p01": 197.7,
+          "p99": 248.57
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832764,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 236.19,
+          "max": 315.21,
+          "mean": 267.76,
+          "p01": 250.68,
+          "p99": 306.24
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833227,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833236,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_1006_L1C_SGP_V01R00.h5",
+    "gId": "6598129",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832942,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.002317,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.88,
+          "mean": 229.05,
+          "p01": 186.84,
+          "p99": 293.62
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832932,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000794,
+        "bt_k": {
+          "min": 179.93,
+          "max": 302.08,
+          "mean": 228.34,
+          "p01": 188.66,
+          "p99": 291.95
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.83243,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.75,
+          "max": 252.6,
+          "mean": 222.84,
+          "p01": 200.32,
+          "p99": 247.88
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832823,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 9.5e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 304.39,
+          "mean": 262.66,
+          "p01": 241.86,
+          "p99": 299.11
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833354,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.83337,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_1315_L1C_SGP_V01R00.h5",
+    "gId": "6598981",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832776,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.004254,
+        "bt_k": {
+          "min": 179.86,
+          "max": 297.13,
+          "mean": 233.85,
+          "p01": 184.38,
+          "p99": 284.69
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832764,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001984,
+        "bt_k": {
+          "min": 179.93,
+          "max": 295.69,
+          "mean": 233.06,
+          "p01": 188.51,
+          "p99": 282.71
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832405,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.45,
+          "max": 248.79,
+          "mean": 225.18,
+          "p01": 198.25,
+          "p99": 241.81
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832643,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.013206,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.32,
+          "mean": 250.94,
+          "p01": 179.69,
+          "p99": 291.64
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833064,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833072,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_1615_L1C_SGP_V01R00.h5",
+    "gId": "6599849",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832465,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.069348,
+        "bt_k": {
+          "min": 179.86,
+          "max": 298.98,
+          "mean": 239.98,
+          "p01": 179.86,
+          "p99": 293.69
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832456,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.041491,
+        "bt_k": {
+          "min": 179.93,
+          "max": 298.98,
+          "mean": 239.34,
+          "p01": 179.93,
+          "p99": 292.68
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832169,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.067428,
+        "bt_k": {
+          "min": 179.69,
+          "max": 246.61,
+          "mean": 221.01,
+          "p01": 179.69,
+          "p99": 242.07
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832291,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.247615,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.04,
+          "mean": 240.73,
+          "p01": 179.69,
+          "p99": 295.3
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.832725,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.832731,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_2249_L1C_SGP_V01R00.h5",
+    "gId": "6600844",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832838,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.046571,
+        "bt_k": {
+          "min": 179.86,
+          "max": 300.02,
+          "mean": 231.68,
+          "p01": 179.86,
+          "p99": 292.96
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832819,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.011809,
+        "bt_k": {
+          "min": 179.93,
+          "max": 299.65,
+          "mean": 231.26,
+          "p01": 179.93,
+          "p99": 292.8
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832357,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 183.61,
+          "max": 251.63,
+          "mean": 221.37,
+          "p01": 194.05,
+          "p99": 249.54
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832697,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.05011,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.33,
+          "mean": 250.26,
+          "p01": 179.69,
+          "p99": 295.29
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833152,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833159,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_0149_L1C_SGP_V01R00.h5",
+    "gId": "6601867",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.83295,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.01965,
+        "bt_k": {
+          "min": 179.86,
+          "max": 299.04,
+          "mean": 229.93,
+          "p01": 179.86,
+          "p99": 294.56
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832942,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.010159,
+        "bt_k": {
+          "min": 179.93,
+          "max": 298.98,
+          "mean": 229.35,
+          "p01": 179.93,
+          "p99": 294.18
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832346,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.27,
+          "max": 252.48,
+          "mean": 221.66,
+          "p01": 195.72,
+          "p99": 250.28
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832827,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000603,
+        "bt_k": {
+          "min": 179.69,
+          "max": 300.34,
+          "mean": 263.51,
+          "p01": 234.4,
+          "p99": 297.21
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833241,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833251,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_0453_L1C_SGP_V01R00.h5",
+    "gId": "6603072",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833021,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000984,
+        "bt_k": {
+          "min": 179.86,
+          "max": 305.41,
+          "mean": 230.0,
+          "p01": 183.89,
+          "p99": 296.19
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833011,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000206,
+        "bt_k": {
+          "min": 179.93,
+          "max": 304.45,
+          "mean": 229.1,
+          "p01": 186.15,
+          "p99": 294.81
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832003,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.54,
+          "max": 253.61,
+          "mean": 221.85,
+          "p01": 199.01,
+          "p99": 247.37
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832854,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 233.82,
+          "max": 309.84,
+          "mean": 268.07,
+          "p01": 249.64,
+          "p99": 301.43
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.832981,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.832986,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_0753_L1C_SGP_V01R00.h5",
+    "gId": "6604287",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833604,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.007349,
+        "bt_k": {
+          "min": 179.86,
+          "max": 304.83,
+          "mean": 233.61,
+          "p01": 181.62,
+          "p99": 298.09
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833594,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001984,
+        "bt_k": {
+          "min": 179.93,
+          "max": 304.52,
+          "mean": 232.39,
+          "p01": 185.85,
+          "p99": 296.47
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.833249,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 191.27,
+          "max": 253.12,
+          "mean": 223.48,
+          "p01": 197.49,
+          "p99": 248.01
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833435,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 227.57,
+          "max": 311.13,
+          "mean": 268.88,
+          "p01": 247.3,
+          "p99": 304.26
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833928,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833946,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_1058_L1C_SGP_V01R00.h5",
+    "gId": "6605628",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832766,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.006619,
+        "bt_k": {
+          "min": 179.86,
+          "max": 298.82,
+          "mean": 236.46,
+          "p01": 180.96,
+          "p99": 291.3
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832767,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.004524,
+        "bt_k": {
+          "min": 179.93,
+          "max": 297.52,
+          "mean": 233.61,
+          "p01": 181.85,
+          "p99": 288.94
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832452,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 6.3e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 252.22,
+          "mean": 223.43,
+          "p01": 188.0,
+          "p99": 244.81
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832633,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 220.97,
+          "max": 302.52,
+          "mean": 269.36,
+          "p01": 244.3,
+          "p99": 298.48
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833045,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833081,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_1358_L1C_SGP_V01R00.h5",
+    "gId": "6606472",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833106,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.027746,
+        "bt_k": {
+          "min": 179.86,
+          "max": 299.13,
+          "mean": 238.24,
+          "p01": 179.86,
+          "p99": 294.28
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.833099,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.022841,
+        "bt_k": {
+          "min": 179.93,
+          "max": 297.84,
+          "mean": 235.32,
+          "p01": 179.93,
+          "p99": 291.93
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832734,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.007794,
+        "bt_k": {
+          "min": 179.69,
+          "max": 248.44,
+          "mean": 222.91,
+          "p01": 181.19,
+          "p99": 245.32
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832909,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.00973,
+        "bt_k": {
+          "min": 179.69,
+          "max": 301.18,
+          "mean": 260.94,
+          "p01": 201.4,
+          "p99": 298.79
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833288,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833295,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_1706_L1C_SGP_V01R00.h5",
+    "gId": "6607338",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832991,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.054793,
+        "bt_k": {
+          "min": 179.86,
+          "max": 297.63,
+          "mean": 237.33,
+          "p01": 179.86,
+          "p99": 294.0
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832971,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.03973,
+        "bt_k": {
+          "min": 179.93,
+          "max": 296.52,
+          "mean": 235.39,
+          "p01": 179.93,
+          "p99": 291.93
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.832695,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.092729,
+        "bt_k": {
+          "min": 179.69,
+          "max": 246.07,
+          "mean": 217.21,
+          "p01": 179.69,
+          "p99": 242.37
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.832813,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.121284,
+        "bt_k": {
+          "min": 179.69,
+          "max": 300.01,
+          "mean": 249.59,
+          "p01": 179.69,
+          "p99": 297.65
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.833212,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.836795,
+        "crop_valid_fraction": 0.979667,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_24OCT2019_0015_L1C_SGP_V01R00.h5",
+    "gId": "7745354",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.065459,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.34,
+          "mean": 239.57,
+          "p01": 179.86,
+          "p99": 297.26
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.041841,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.95,
+          "mean": 238.72,
+          "p01": 179.93,
+          "p99": 295.72
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 182.33,
+          "max": 260.01,
+          "mean": 228.35,
+          "p01": 196.46,
+          "p99": 255.59
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.034984,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.69,
+          "mean": 257.38,
+          "p01": 179.69,
+          "p99": 296.86
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_24OCT2019_1245_L1C_SGP_V01R00.h5",
+    "gId": "7746867",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.034063,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.97,
+          "mean": 243.97,
+          "p01": 179.86,
+          "p99": 298.07
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.025206,
+        "bt_k": {
+          "min": 179.93,
+          "max": 302.03,
+          "mean": 242.81,
+          "p01": 179.93,
+          "p99": 296.56
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.8,
+          "max": 258.86,
+          "mean": 230.61,
+          "p01": 196.44,
+          "p99": 255.46
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.015222,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.48,
+          "mean": 260.74,
+          "p01": 179.69,
+          "p99": 297.85
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 1.3e-05,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_25OCT2019_0445_L1C_SGP_V01R00.h5",
+    "gId": "7748197",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.006746,
+        "bt_k": {
+          "min": 179.86,
+          "max": 300.2,
+          "mean": 247.17,
+          "p01": 181.04,
+          "p99": 296.74
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.005079,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.16,
+          "mean": 246.26,
+          "p01": 182.63,
+          "p99": 295.3
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 194.66,
+          "max": 260.69,
+          "mean": 232.72,
+          "p01": 201.33,
+          "p99": 256.13
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 216.02,
+          "max": 304.55,
+          "mean": 275.26,
+          "p01": 249.27,
+          "p99": 301.5
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_25OCT2019_1645_L1C_SGP_V01R00.h5",
+    "gId": "7749536",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.085364,
+        "bt_k": {
+          "min": 179.86,
+          "max": 299.79,
+          "mean": 244.6,
+          "p01": 179.86,
+          "p99": 297.06
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.067967,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.0,
+          "mean": 243.3,
+          "p01": 179.93,
+          "p99": 296.09
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.063062,
+        "bt_k": {
+          "min": 179.69,
+          "max": 252.0,
+          "mean": 224.09,
+          "p01": 179.69,
+          "p99": 247.35
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.189172,
+        "bt_k": {
+          "min": 179.69,
+          "max": 297.65,
+          "mean": 248.17,
+          "p01": 179.69,
+          "p99": 295.3
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.125667,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_26OCT2019_0945_L1C_SGP_V01R00.h5",
+    "gId": "7750814",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.014555,
+        "bt_k": {
+          "min": 179.86,
+          "max": 302.29,
+          "mean": 250.29,
+          "p01": 179.86,
+          "p99": 299.33
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.007254,
+        "bt_k": {
+          "min": 179.93,
+          "max": 302.03,
+          "mean": 248.43,
+          "p01": 181.35,
+          "p99": 298.3
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 195.93,
+          "max": 258.67,
+          "mean": 231.91,
+          "p01": 198.68,
+          "p99": 256.63
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 215.57,
+          "max": 302.82,
+          "mean": 275.41,
+          "p01": 249.21,
+          "p99": 300.1
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 1.3e-05,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_26OCT2019_2345_L1C_SGP_V01R00.h5",
+    "gId": "7751911",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.008905,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.76,
+          "mean": 253.38,
+          "p01": 180.94,
+          "p99": 299.42
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.002079,
+        "bt_k": {
+          "min": 179.93,
+          "max": 301.65,
+          "mean": 251.33,
+          "p01": 183.83,
+          "p99": 298.24
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 193.76,
+          "max": 260.82,
+          "mean": 233.53,
+          "p01": 200.91,
+          "p99": 259.55
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.007301,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.71,
+          "mean": 268.7,
+          "p01": 208.06,
+          "p99": 297.94
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.0,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_0815_L1C_SGP_V01R00.h5",
+    "gId": "7752832",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825636,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 183.99,
+          "max": 302.62,
+          "mean": 252.56,
+          "p01": 190.53,
+          "p99": 301.16
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825634,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 185.78,
+          "max": 302.64,
+          "mean": 250.79,
+          "p01": 191.39,
+          "p99": 300.2
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825265,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 201.08,
+          "max": 262.59,
+          "mean": 233.99,
+          "p01": 204.35,
+          "p99": 260.4
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825567,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 242.79,
+          "max": 310.85,
+          "mean": 280.34,
+          "p01": 254.83,
+          "p99": 302.93
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825997,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826005,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1015_L1C_SGP_V01R00.h5",
+    "gId": "7753429",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825609,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.99,
+          "max": 302.58,
+          "mean": 251.39,
+          "p01": 193.12,
+          "p99": 300.74
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825598,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 188.48,
+          "max": 302.62,
+          "mean": 249.49,
+          "p01": 193.77,
+          "p99": 299.9
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825178,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 202.34,
+          "max": 263.61,
+          "mean": 233.12,
+          "p01": 204.47,
+          "p99": 260.63
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825556,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 241.27,
+          "max": 301.74,
+          "mean": 276.96,
+          "p01": 252.24,
+          "p99": 300.24
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825988,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826001,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1219_L1C_SGP_V01R00.h5",
+    "gId": "7753966",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825435,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.32,
+          "max": 302.82,
+          "mean": 252.29,
+          "p01": 191.66,
+          "p99": 300.99
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825429,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.56,
+          "max": 302.8,
+          "mean": 250.04,
+          "p01": 191.86,
+          "p99": 300.21
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825006,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 200.2,
+          "max": 261.9,
+          "mean": 233.39,
+          "p01": 204.63,
+          "p99": 260.88
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825389,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 1.6e-05,
+        "bt_k": {
+          "min": 179.69,
+          "max": 300.5,
+          "mean": 273.63,
+          "p01": 244.39,
+          "p99": 299.33
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826092,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826106,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1432_L1C_SGP_V01R00.h5",
+    "gId": "7754504",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825955,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 183.94,
+          "max": 302.49,
+          "mean": 255.18,
+          "p01": 191.38,
+          "p99": 299.37
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825945,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.65,
+          "max": 302.71,
+          "mean": 253.12,
+          "p01": 192.71,
+          "p99": 298.4
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825568,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 198.28,
+          "max": 262.17,
+          "mean": 233.3,
+          "p01": 203.08,
+          "p99": 260.46
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825916,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.008238,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.24,
+          "mean": 268.96,
+          "p01": 207.76,
+          "p99": 297.74
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826224,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826235,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1649_L1C_SGP_V01R00.h5",
+    "gId": "7755095",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825967,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 180.29,
+          "max": 302.06,
+          "mean": 255.63,
+          "p01": 188.49,
+          "p99": 299.79
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825955,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.73,
+          "max": 302.51,
+          "mean": 253.9,
+          "p01": 192.08,
+          "p99": 299.29
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.82591,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.86,
+          "max": 259.51,
+          "mean": 230.16,
+          "p01": 193.02,
+          "p99": 258.24
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825794,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.098713,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.07,
+          "mean": 260.56,
+          "p01": 179.69,
+          "p99": 296.79
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826271,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826276,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_2236_L1C_SGP_V01R00.h5",
+    "gId": "7755714",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825322,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.009873,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.38,
+          "mean": 260.01,
+          "p01": 180.11,
+          "p99": 299.66
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825305,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.005333,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.6,
+          "mean": 257.21,
+          "p01": 182.46,
+          "p99": 298.47
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825111,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 196.07,
+          "max": 259.75,
+          "mean": 236.04,
+          "p01": 198.96,
+          "p99": 258.02
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825138,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.004698,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.85,
+          "mean": 272.38,
+          "p01": 213.14,
+          "p99": 297.44
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825832,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.82584,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0045_L1C_SGP_V01R00.h5",
+    "gId": "7756225",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.82525,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.004238,
+        "bt_k": {
+          "min": 179.86,
+          "max": 300.8,
+          "mean": 259.43,
+          "p01": 185.01,
+          "p99": 299.51
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825239,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.001444,
+        "bt_k": {
+          "min": 179.93,
+          "max": 300.23,
+          "mean": 257.12,
+          "p01": 187.22,
+          "p99": 298.48
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.824866,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 197.41,
+          "max": 259.19,
+          "mean": 236.16,
+          "p01": 202.46,
+          "p99": 257.31
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825093,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.00046,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.62,
+          "mean": 273.21,
+          "p01": 229.74,
+          "p99": 297.36
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.82567,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.82568,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0523_L1C_SGP_V01R00.h5",
+    "gId": "7756850",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825214,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 182.21,
+          "max": 302.33,
+          "mean": 256.54,
+          "p01": 189.08,
+          "p99": 299.49
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825201,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 182.74,
+          "max": 301.99,
+          "mean": 254.06,
+          "p01": 189.56,
+          "p99": 298.82
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825116,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 202.52,
+          "max": 258.96,
+          "mean": 236.16,
+          "p01": 204.63,
+          "p99": 257.86
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825137,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 241.36,
+          "max": 306.07,
+          "mean": 282.02,
+          "p01": 254.08,
+          "p99": 300.63
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825727,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825726,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0745_L1C_SGP_V01R00.h5",
+    "gId": "7757480",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825579,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.99,
+          "max": 302.7,
+          "mean": 254.69,
+          "p01": 194.69,
+          "p99": 299.62
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.82557,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 186.84,
+          "max": 302.49,
+          "mean": 252.04,
+          "p01": 195.17,
+          "p99": 298.64
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825192,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 202.34,
+          "max": 258.87,
+          "mean": 235.09,
+          "p01": 205.46,
+          "p99": 257.96
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825504,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 250.29,
+          "max": 308.31,
+          "mean": 282.75,
+          "p01": 257.91,
+          "p99": 302.82
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826102,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826111,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0949_L1C_SGP_V01R00.h5",
+    "gId": "7758140",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825742,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 187.06,
+          "max": 301.97,
+          "mean": 253.94,
+          "p01": 196.19,
+          "p99": 300.37
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825747,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 186.84,
+          "max": 301.27,
+          "mean": 251.16,
+          "p01": 195.17,
+          "p99": 299.76
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825288,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 203.43,
+          "max": 259.05,
+          "mean": 234.45,
+          "p01": 206.42,
+          "p99": 257.78
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825651,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 245.66,
+          "max": 305.63,
+          "mean": 279.99,
+          "p01": 254.86,
+          "p99": 300.62
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826193,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826198,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_1206_L1C_SGP_V01R00.h5",
+    "gId": "7758692",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825517,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.08,
+          "max": 302.21,
+          "mean": 254.49,
+          "p01": 194.08,
+          "p99": 300.49
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.82551,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 189.56,
+          "max": 301.86,
+          "mean": 251.64,
+          "p01": 195.43,
+          "p99": 299.8
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825018,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 202.52,
+          "max": 259.67,
+          "mean": 234.4,
+          "p01": 205.63,
+          "p99": 258.96
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.82554,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 239.64,
+          "max": 303.88,
+          "mean": 277.63,
+          "p01": 249.29,
+          "p99": 299.47
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826263,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826268,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_1428_L1C_SGP_V01R00.h5",
+    "gId": "7759280",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825479,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.96,
+          "max": 302.24,
+          "mean": 253.84,
+          "p01": 193.82,
+          "p99": 300.13
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825459,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 186.4,
+          "max": 302.03,
+          "mean": 251.36,
+          "p01": 194.86,
+          "p99": 299.53
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825444,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 199.58,
+          "max": 259.4,
+          "mean": 233.49,
+          "p01": 204.14,
+          "p99": 258.32
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825353,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.000603,
+        "bt_k": {
+          "min": 179.69,
+          "max": 299.38,
+          "mean": 270.75,
+          "p01": 230.87,
+          "p99": 298.02
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825983,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825989,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_1628_L1C_SGP_V01R00.h5",
+    "gId": "7759789",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825844,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 3.2e-05,
+        "bt_k": {
+          "min": 179.86,
+          "max": 301.45,
+          "mean": 253.49,
+          "p01": 189.94,
+          "p99": 299.18
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825835,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 182.36,
+          "max": 301.49,
+          "mean": 251.13,
+          "p01": 191.62,
+          "p99": 298.53
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825782,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 184.27,
+          "max": 257.89,
+          "mean": 229.82,
+          "p01": 194.25,
+          "p99": 255.78
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825657,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.094665,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.18,
+          "mean": 260.48,
+          "p01": 179.69,
+          "p99": 296.32
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.826082,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.82609,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_2219_L1C_SGP_V01R00.h5",
+    "gId": "7762220",
+    "channels": {
+      "TIR1": {
+        "dataset": "IMG_TIR1",
+        "wavelength_um": 10.785,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825714,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 180.3,
+          "max": 300.17,
+          "mean": 257.44,
+          "p01": 192.3,
+          "p99": 297.87
+        }
+      },
+      "TIR2": {
+        "dataset": "IMG_TIR2",
+        "wavelength_um": 11.966,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.825683,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 182.47,
+          "max": 298.91,
+          "mean": 254.66,
+          "p01": 192.85,
+          "p99": 295.94
+        }
+      },
+      "WV": {
+        "dataset": "IMG_WV",
+        "wavelength_um": 6.866,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": 8.0,
+        "full_array_fill_ratio": 0.825178,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": 199.02,
+          "max": 258.87,
+          "mean": 235.56,
+          "p01": 203.91,
+          "p99": 256.28
+        }
+      },
+      "MIR": {
+        "dataset": "IMG_MIR",
+        "wavelength_um": 3.907,
+        "fill_value": 1023,
+        "product_res_km": 4.0,
+        "native_res_km": null,
+        "full_array_fill_ratio": 0.82556,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.008143,
+        "bt_k": {
+          "min": 179.69,
+          "max": 298.18,
+          "mean": 270.26,
+          "p01": 197.39,
+          "p99": 296.6
+        }
+      },
+      "VIS": {
+        "dataset": "IMG_VIS",
+        "wavelength_um": 0.65,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825872,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      },
+      "SWIR": {
+        "dataset": "IMG_SWIR",
+        "wavelength_um": 1.625,
+        "fill_value": 0,
+        "product_res_km": 4.0,
+        "native_res_km": 1.0,
+        "full_array_fill_ratio": 0.825873,
+        "crop_valid_fraction": 1.0,
+        "crop_clamped_fraction": 0.0,
+        "bt_k": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "p01": null,
+          "p99": null
+        }
+      }
+    }
+  }
+]

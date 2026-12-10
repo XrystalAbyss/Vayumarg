@@ -1,0 +1,43 @@
+{
+  "title": "Vayumarg 4.0 Phase V4.2A Validation Results",
+  "timestamp_utc": "2026-11-22T18:01:35.157795+00:00",
+  "git_branch": "research/v4-scientific-baselines",
+  "preceding_commit": "238851396c07c1fe9e9a96df4c75b94f8c19e9de",
+  "test_suites": {
+    "test_v4_2_replay_contract": {
+      "test_file": "tests/unit/test_v4_2_replay_contract.py",
+      "tests_passed": 7,
+      "tests_failed": 0,
+      "status": "PASSED",
+      "coverage": [
+        "Scientific provenance field exposure",
+        "Decoupled track and wind contracts",
+        "Scenario 1: Cyclone REMAL (Bay of Bengal)",
+        "Scenario 2: Cyclone BIPARJOY (Arabian Sea)",
+        "Scenario 3: Missing-data & post-dissipation zero synthesis",
+        "Strict temporal leakage shield (T <= T0)",
+        "Cryptographic production checkpoint immutability"
+      ]
+    },
+    "test_p13h_replay_and_v1_api": {
+      "test_file": "tests/unit/test_p13h_replay_and_v1_api.py",
+      "tests_passed": 12,
+      "tests_failed": 0,
+      "status": "PASSED"
+    },
+    "test_module_b_forecast": {
+      "test_file": "tests/unit/test_module_b_forecast.py",
+      "tests_passed": 11,
+      "tests_failed": 0,
+      "status": "PASSED"
+    },
+    "frontend_production_build": {
+      "command": "npm --prefix frontend run build",
+      "bundler": "vite v8.3.5 / tsc -b",
+      "exit_code": 0,
+      "status": "PASSED",
+      "bundle_integrity": "Built client SPA without TypeScript or packaging errors"
+    }
+  },
+  "verdict": "V4_2A_FUNCTIONAL_INTEGRATION_READY"
+}

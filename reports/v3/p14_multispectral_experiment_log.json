@@ -1,0 +1,220 @@
+{
+  "A0": {
+    "ablation_id": "A0",
+    "in_channels": 1,
+    "channels_used": [
+      "TIR-1"
+    ],
+    "stem_type": "modular",
+    "dropout_rate": 0.2,
+    "parameter_count": 11311575,
+    "trainable_parameter_count": 11311575,
+    "epochs_trained": 5,
+    "learning_rate": 0.0001,
+    "train_samples_count": 8,
+    "val_samples_count": 1,
+    "test_samples_count": 1,
+    "loss_history": [
+      {
+        "epoch": 1,
+        "total_loss": 92.295,
+        "regression_loss": 91.4178,
+        "classification_loss": 1.7545
+      },
+      {
+        "epoch": 2,
+        "total_loss": 92.3611,
+        "regression_loss": 91.5115,
+        "classification_loss": 1.6992
+      },
+      {
+        "epoch": 3,
+        "total_loss": 92.3868,
+        "regression_loss": 91.6186,
+        "classification_loss": 1.5365
+      },
+      {
+        "epoch": 4,
+        "total_loss": 92.1605,
+        "regression_loss": 91.3759,
+        "classification_loss": 1.5693
+      },
+      {
+        "epoch": 5,
+        "total_loss": 91.9868,
+        "regression_loss": 91.3932,
+        "classification_loss": 1.1871
+      }
+    ],
+    "init_test_error_kt": 105.19,
+    "post_test_error_kt": 105.07,
+    "status": "EXPERIMENTAL_CANDIDATE_UNVALIDATED",
+    "scientific_verdict": "DATA_INSUFFICIENT_FOR_VALIDATED_FINETUNING",
+    "sha256": "53aedc4fc9c296713814f52304802fd37929a94892c1853f6a06830a373a0b78"
+  },
+  "A1": {
+    "ablation_id": "A1",
+    "in_channels": 2,
+    "channels_used": [
+      "TIR-1",
+      "WV"
+    ],
+    "stem_type": "modular",
+    "dropout_rate": 0.2,
+    "parameter_count": 11323303,
+    "trainable_parameter_count": 11323303,
+    "epochs_trained": 5,
+    "learning_rate": 0.0001,
+    "train_samples_count": 8,
+    "val_samples_count": 1,
+    "test_samples_count": 1,
+    "loss_history": [
+      {
+        "epoch": 1,
+        "total_loss": 91.8112,
+        "regression_loss": 90.815,
+        "classification_loss": 1.9924
+      },
+      {
+        "epoch": 2,
+        "total_loss": 91.6401,
+        "regression_loss": 90.8035,
+        "classification_loss": 1.6732
+      },
+      {
+        "epoch": 3,
+        "total_loss": 91.7882,
+        "regression_loss": 90.802,
+        "classification_loss": 1.9724
+      },
+      {
+        "epoch": 4,
+        "total_loss": 91.5353,
+        "regression_loss": 90.7522,
+        "classification_loss": 1.5661
+      },
+      {
+        "epoch": 5,
+        "total_loss": 91.4691,
+        "regression_loss": 90.7732,
+        "classification_loss": 1.392
+      }
+    ],
+    "init_test_error_kt": 104.94,
+    "post_test_error_kt": 104.94,
+    "status": "EXPERIMENTAL_CANDIDATE_UNVALIDATED",
+    "scientific_verdict": "DATA_INSUFFICIENT_FOR_VALIDATED_FINETUNING",
+    "sha256": "bce099563a7c566cfa829a2df124f92977f8b97b1012d2cdd5a587d92c9a05ea"
+  },
+  "A2": {
+    "ablation_id": "A2",
+    "in_channels": 3,
+    "channels_used": [
+      "TIR-1",
+      "TIR-2",
+      "WV"
+    ],
+    "stem_type": "modular",
+    "dropout_rate": 0.2,
+    "parameter_count": 11335031,
+    "trainable_parameter_count": 11335031,
+    "epochs_trained": 5,
+    "learning_rate": 0.0001,
+    "train_samples_count": 8,
+    "val_samples_count": 1,
+    "test_samples_count": 1,
+    "loss_history": [
+      {
+        "epoch": 1,
+        "total_loss": 92.1177,
+        "regression_loss": 91.2338,
+        "classification_loss": 1.7679
+      },
+      {
+        "epoch": 2,
+        "total_loss": 92.0072,
+        "regression_loss": 91.3236,
+        "classification_loss": 1.3672
+      },
+      {
+        "epoch": 3,
+        "total_loss": 92.1867,
+        "regression_loss": 91.372,
+        "classification_loss": 1.6293
+      },
+      {
+        "epoch": 4,
+        "total_loss": 92.1462,
+        "regression_loss": 91.3773,
+        "classification_loss": 1.5377
+      },
+      {
+        "epoch": 5,
+        "total_loss": 92.0027,
+        "regression_loss": 91.3228,
+        "classification_loss": 1.3598
+      }
+    ],
+    "init_test_error_kt": 105.08,
+    "post_test_error_kt": 105.13,
+    "status": "EXPERIMENTAL_CANDIDATE_UNVALIDATED",
+    "scientific_verdict": "DATA_INSUFFICIENT_FOR_VALIDATED_FINETUNING",
+    "sha256": "121314e8938a0e11bfdb215399e3c9856b39fa19a2dacbe9b0dc20a4ec6d8c9b"
+  },
+  "A3": {
+    "ablation_id": "A3",
+    "in_channels": 4,
+    "channels_used": [
+      "TIR-1",
+      "TIR-2",
+      "WV",
+      "MIR"
+    ],
+    "stem_type": "modular",
+    "dropout_rate": 0.2,
+    "parameter_count": 11346759,
+    "trainable_parameter_count": 11346759,
+    "epochs_trained": 5,
+    "learning_rate": 0.0001,
+    "train_samples_count": 8,
+    "val_samples_count": 1,
+    "test_samples_count": 1,
+    "loss_history": [
+      {
+        "epoch": 1,
+        "total_loss": 91.86,
+        "regression_loss": 90.9808,
+        "classification_loss": 1.7583
+      },
+      {
+        "epoch": 2,
+        "total_loss": 91.7133,
+        "regression_loss": 90.9144,
+        "classification_loss": 1.5978
+      },
+      {
+        "epoch": 3,
+        "total_loss": 91.7308,
+        "regression_loss": 90.9685,
+        "classification_loss": 1.5245
+      },
+      {
+        "epoch": 4,
+        "total_loss": 91.6953,
+        "regression_loss": 90.9464,
+        "classification_loss": 1.4977
+      },
+      {
+        "epoch": 5,
+        "total_loss": 91.7617,
+        "regression_loss": 90.9866,
+        "classification_loss": 1.5503
+      }
+    ],
+    "init_test_error_kt": 105.03,
+    "post_test_error_kt": 105.17,
+    "status": "EXPERIMENTAL_CANDIDATE_UNVALIDATED",
+    "scientific_verdict": "DATA_INSUFFICIENT_FOR_VALIDATED_FINETUNING",
+    "sha256": "50592305dfead36b85e8391b8a5bd120dcf56acff61ef0415a07fa7faa4a3449"
+  }
+}

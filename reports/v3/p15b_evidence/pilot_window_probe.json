@@ -1,0 +1,17 @@
+[
+ {"name":"OCKHI","start":"2017-11-29","end":"2017-12-02","role":"pilot_severe_arabian_sea","products":{"3RIMG_L1C_SGP":{"total_files":172,"total_size_mb":13439},"3DIMG_L1C_SGP":{"total_files":168,"total_size_mb":12661}}},
+ {"name":"TITLI","start":"2018-10-08","end":"2018-10-11","role":"pilot_severe_bob","products":{"3RIMG_L1C_SGP":{"total_files":976,"total_size_mb":32316},"3DIMG_L1C_SGP":{"total_files":165,"total_size_mb":12643}}},
+ {"name":"TAUKTAE","start":"2021-05-14","end":"2021-05-19","role":"pilot_severe_arabian_sea","products":{"3RIMG_L1C_SGP":{"total_files":1018,"total_size_mb":51082},"3DIMG_L1C_SGP":{"total_files":274,"total_size_mb":23509}}},
+ {"name":"KYARR","start":"2019-10-24","end":"2019-10-28","role":"pilot_very_severe_arabian_sea","products":{"3RIMG_L1C_SGP":{"total_files":451,"total_size_mb":22397},"3DIMG_L1C_SGP":{"total_files":215,"total_size_mb":16452}}},
+ {"name":"GATI","start":"2020-11-21","end":"2020-11-24","role":"pilot_severe_arabian_sea","products":{"3RIMG_L1C_SGP":{"total_files":581,"total_size_mb":25299},"3DIMG_L1C_SGP":{"total_files":190,"total_size_mb":14226}}},
+ {"name":"NIVAR","start":"2020-11-23","end":"2020-11-27","role":"pilot_moderate_bob","products":{"3RIMG_L1C_SGP":{"total_files":898,"total_size_mb":36746},"3DIMG_L1C_SGP":{"total_files":237,"total_size_mb":17831}}},
+ {"name":"MANDOUS","start":"2022-12-07","end":"2022-12-10","role":"pilot_moderate_bob","products":{"3RIMG_L1C_SGP":{"total_files":877,"total_size_mb":41495},"3DIMG_L1C_SGP":{"total_files":190,"total_size_mb":15850}}},
+ {"name":"HAMOON","start":"2023-10-22","end":"2023-10-25","role":"pilot_severe_bob","products":{"3RIMG_L1C_SGP":{"total_files":733,"total_size_mb":35837},"3DIMG_L1C_SGP":{"total_files":167,"total_size_mb":14230}}},
+ {"name":"MIDHILI","start":"2023-11-16","end":"2023-11-18","role":"pilot_moderate_bob","products":{"3RIMG_L1C_SGP":{"total_files":142,"total_size_mb":12300},"3DIMG_L1C_SGP":{"total_files":144,"total_size_mb":12115}}},
+ {"name":"DANA","start":"2024-10-23","end":"2024-10-26","role":"pilot_severe_bob","products":{"3RIMG_L1C_SGP":{"total_files":153,"total_size_mb":13401},"3DIMG_L1C_SGP":{"total_files":null,"total_size_mb":null,"error":"HTTP 500 on 3DIMG_L1C_SGP for 2024 windows"}}},
+ {"name":"FENGAL","start":"2024-11-28","end":"2024-12-01","role":"pilot_moderate_bob","products":{"3RIMG_L1C_SGP":{"total_files":186,"total_size_mb":16014},"3DIMG_L1C_SGP":{"total_files":null,"total_size_mb":null,"error":"HTTP 500 on 3DIMG_L1C_SGP for 2024 windows"}}},
+ {"name":"FANI","start":"2019-04-29","end":"2019-05-04","role":"existing_diagnostic","products":{"3RIMG_L1C_SGP":{"total_files":1157,"total_size_mb":44835},"3DIMG_L1C_SGP":{"total_files":242,"total_size_mb":18912}}},
+ {"name":"AMPHAN","start":"2020-05-16","end":"2020-05-21","role":"existing_diagnostic","products":{"3RIMG_L1C_SGP":{"total_files":942,"total_size_mb":36960},"3DIMG_L1C_SGP":{"total_files":281,"total_size_mb":21684}}},
+ {"name":"BIPARJOY","start":"2023-06-11","end":"2023-06-16","role":"existing_diagnostic","products":{"3RIMG_L1C_SGP":{"total_files":1447,"total_size_mb":69537},"3DIMG_L1C_SGP":{"total_files":274,"total_size_mb":23287}}},
+ {"name":"REMAL","start":"2024-05-24","end":"2024-05-29","role":"existing_diagnostic","products":{"3RIMG_L1C_SGP":{"total_files":766,"total_size_mb":43422},"3DIMG_L1C_SGP":{"total_files":222,"total_size_mb":18699}}}
+]

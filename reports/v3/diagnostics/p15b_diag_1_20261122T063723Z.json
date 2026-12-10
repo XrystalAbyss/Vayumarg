@@ -1,0 +1,17 @@
+{
+  "provider_error_categories": [
+    "Download Complete!"
+  ],
+  "http_status": null,
+  "files_announced_downloading": 0,
+  "skipped_reported": null,
+  "downloaded_reported": null,
+  "granule_id": "1",
+  "expected_filename": "3RIMG_24OCT2023_1215_L1C_SGP_V01R00.h5",
+  "exit_code": 0,
+  "execution_directory": "C:\\Users\\astra\\AppData\\Local\\Temp\\vayumarg_mosdac_if084hyd",
+  "resolved_download_directory": "C:\\Users\\astra\\AppData\\Local\\Temp\\pytest-of-astra\\pytest-178\\test_range_resume_guard_is_sti0\\dl",
+  "new_file_count": 0,
+  "new_files": [],
+  "redacted_output_excerpt": "Download Com[REDACTED]lete!\n"
+}

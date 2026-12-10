@@ -1,0 +1,64 @@
+{
+  "generated_utc": "2026-11-29",
+  "reported_pilot_counts": {
+    "train": 144,
+    "val": 36
+  },
+  "d0_breakdown": {
+    "total_crops": 203,
+    "train_total": 124,
+    "train_finite_usa_wind": 122,
+    "val_total": 30,
+    "val_finite_usa_wind": 30,
+    "test_total_excluded": 49,
+    "train_storms": [
+      "2017333N06082",
+      "2019160N11073",
+      "2019264N19071",
+      "2019301N05081",
+      "2020326N11063",
+      "2020327N08086",
+      "2021133N10071",
+      "2023292N11063",
+      "2023293N12089",
+      "2023317N10094",
+      "2024295N15092",
+      "2024329N04089"
+    ],
+    "val_storms": [
+      "2018141N08059",
+      "2022338N05100"
+    ],
+    "test_storms_excluded": [
+      "2018279N11069",
+      "2019296N15066",
+      "2023129N08091"
+    ]
+  },
+  "m4a_breakdown": {
+    "total_crops": 55,
+    "train_total": 27,
+    "train_finite_usa_wind": 22,
+    "val_total": 7,
+    "val_finite_usa_wind": 6,
+    "test_total_excluded": 21,
+    "train_storms": [
+      "2021143N15090",
+      "2021267N18094",
+      "2022126N07095",
+      "2024238N25077"
+    ],
+    "val_storms": [
+      "2025331N06083"
+    ],
+    "test_storms_excluded": [
+      "2023334N08088",
+      "2025275N22068",
+      "2025298N11089"
+    ]
+  },
+  "reconciliation_math": {
+    "pilot_train_144": "D0 train finite (122) + M4A train finite (22)",
+    "pilot_val_36": "D0 val finite (30) + M4A val finite (6)"
+  }
+}

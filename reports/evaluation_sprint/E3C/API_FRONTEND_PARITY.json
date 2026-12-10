@@ -1,0 +1,54 @@
+{
+  "generated_utc": "2026-11-30T05:32:36.157429+00:00",
+  "explanation": "E3B direct API tested BIPARJOY_20230612_2058_MULTICHANNEL.h5 (70.1 / 44.5 kt), whereas the Satellite Laboratory browser UI loaded BIPARJOY_20230612_2358_MULTICHANNEL.h5 (80.3 / 41.1 kt), two distinct satellite overpasses 3 hours apart. On identical BIPARJOY_2358 input, API and browser match exactly.",
+  "granule_results": {
+    "BIPARJOY_2058": {
+      "crop": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+      "source_granule": "3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5",
+      "scan_start_time_utc": "2023-06-12T20:58:00+00:00",
+      "scan_end_time_utc": "2023-06-12T21:25:00+00:00",
+      "satellite_cnn_kt": 70.1,
+      "expc_kt": 44.5,
+      "expc_seed_predictions_kt": {
+        "seed_42": 44.33,
+        "seed_123": 44.14,
+        "seed_777": 44.98
+      },
+      "satellite_cnn_ms": 7310.2,
+      "expc_first_or_warm_ms": 4116.46,
+      "expc_repeat_ms": 73.79
+    },
+    "BIPARJOY_2358": {
+      "crop": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "source_granule": "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+      "scan_start_time_utc": "2023-06-12T23:58:30+00:00",
+      "scan_end_time_utc": "2023-06-13T00:02:47+00:00",
+      "satellite_cnn_kt": 80.3,
+      "expc_kt": 41.1,
+      "expc_seed_predictions_kt": {
+        "seed_42": 41.41,
+        "seed_123": 40.96,
+        "seed_777": 40.93
+      },
+      "satellite_cnn_ms": 4415.01,
+      "expc_first_or_warm_ms": 918.96,
+      "expc_repeat_ms": 1293.75
+    },
+    "REMAL_1802": {
+      "crop": "REMAL_20240526_1802_MULTICHANNEL.h5",
+      "source_granule": "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+      "scan_start_time_utc": "2024-05-26T18:02:58+00:00",
+      "scan_end_time_utc": "2024-05-26T18:07:16+00:00",
+      "satellite_cnn_kt": 46.9,
+      "expc_kt": 28.3,
+      "expc_seed_predictions_kt": {
+        "seed_42": 28.53,
+        "seed_123": 27.39,
+        "seed_777": 29.06
+      },
+      "satellite_cnn_ms": 7338.24,
+      "expc_first_or_warm_ms": 493.46,
+      "expc_repeat_ms": 402.65
+    }
+  }
+}

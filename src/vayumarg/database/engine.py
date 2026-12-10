@@ -4,6 +4,8 @@ Manages PostgreSQL/PostGIS connectivity, connection pooling, transactional conte
 health checks, PostGIS extension verification, and fallback detection.
 """
 
+import os
+import time
 from collections.abc import Generator
 from contextlib import contextmanager
 from typing import Any
@@ -132,20 +134,57 @@ def get_test_db_session() -> Generator[Session, None, None]:
         yield session
 
 
+class DBUnavailableError(RuntimeError):
+    """Raised when the database circuit breaker is open.
+
+    Offline demo mode must not pay a full connection timeout on every request;
+    after repeated failures the breaker opens briefly and calls fail instantly.
+    """
+
+
+_DB_DOWN_UNTIL: float = 0.0
+_DB_FAILURES: int = 0
+_DB_FAILURE_THRESHOLD: int = 1
+_DB_COOLDOWN_SEC: float = 60.0
+
+
+def _db_circuit_open() -> bool:
+    if os.getenv("VAYUMARG_OFFLINE_CACHE_ONLY", "").strip() == "1":
+        return True
+    return time.monotonic() < _DB_DOWN_UNTIL
+
+
+def _note_db_success() -> None:
+    global _DB_FAILURES, _DB_DOWN_UNTIL
+    _DB_FAILURES = 0
+    _DB_DOWN_UNTIL = 0.0
+
+
+def _note_db_failure() -> None:
+    global _DB_FAILURES, _DB_DOWN_UNTIL
+    _DB_FAILURES += 1
+    if _DB_FAILURES >= _DB_FAILURE_THRESHOLD:
+        _DB_DOWN_UNTIL = time.monotonic() + _DB_COOLDOWN_SEC
+
+
 @contextmanager
 def get_db_session(engine: Engine | None = None) -> Generator[Session, None, None]:
     """Context manager for transactional database sessions.
 
     Automatically commits on normal exit and rolls back on exception.
     """
+    if _db_circuit_open():
+        raise DBUnavailableError("database circuit open (offline demo mode)")
     factory = get_session_factory(engine)
     session = factory()
     try:
         yield session
         session.commit()
+        _note_db_success()
     except Exception as exc:
         session.rollback()
         logger.error("Database session transaction rolled back due to error: %s", exc)
+        _note_db_failure()
         raise
     finally:
         session.close()

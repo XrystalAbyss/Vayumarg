@@ -1,0 +1,43 @@
+{
+  "generated_utc": "2026-11-29",
+  "holdout_evaluated": false,
+  "protected_holdout_storms": [
+    "2023334N08088",
+    "2025275N22068",
+    "2025298N11089"
+  ],
+  "scope": "UNSEEN_SATELLITE_MODULE_A_HOLDOUT (these storms appeared in Model B IBTrACS sequences)",
+  "selected_model_ids": [
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+    "ExpC_ResNet18_IR_WV_BoundedFullFT"
+  ],
+  "locked_checkpoints": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": [
+      "2bc643f99b537339e8835a57e22995a4ca1f1c66aee6cf6e8ad0e7486dbe9bf5",
+      "06c7adacb3b8e42463332c2f25554492033b379efabe9a56895b265e47060c53",
+      "e0a848d1e0938aca784f6e34c8268c0103515d4ef7f3b8047990adfb6eaa4bd8"
+    ],
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": [
+      "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+      "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+      "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968"
+    ]
+  },
+  "preprocessing_contract": {
+    "grid_size": [
+      224,
+      224
+    ],
+    "ir1_norm": "(clip(TIR1, 170, 320) - 245) / 35",
+    "wv_norm": "(clip(WV, 180, 270) - 235) / 18",
+    "label_convention": "USA_WIND (JTWC 1-min sustained wind, kt)"
+  },
+  "primary_metric": "storm_equal_mae_kt",
+  "secondary_metrics": [
+    "sample_mae_kt",
+    "rmse_kt",
+    "bias_kt",
+    "high_intensity_ge_64kt_mae_kt"
+  ],
+  "known_limitations": "Only 1 high-intensity (>=64 kt) sample in new M4A cohort; n=3 holdout storms limits cluster bootstrap power."
+}

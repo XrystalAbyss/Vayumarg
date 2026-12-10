@@ -5,6 +5,9 @@ import type {
   StormDetail,
   StormProfile,
   SystemHealth,
+  ReplayScenario,
+  ReplayTimeline,
+  ReplayStepResponse,
 } from './types';
 
 const API_BASE = '/api';
@@ -18,7 +21,7 @@ export async function fetchHealth(): Promise<SystemHealth> {
 }
 
 export async function fetchStorms(): Promise<StormProfile[]> {
-  const res = await fetch(`${API_BASE}/storms`);
+  const res = await fetch(`${API_BASE}/storms?kind=all&limit=2000`);
   if (!res.ok) {
     throw new Error(`Failed to fetch storms: ${res.statusText}`);
   }
@@ -191,6 +194,34 @@ export async function runSatelliteCNNInference(
   return res.json();
 }
 
+export async function runV1SatelliteAnalysis(
+  stormIdentifier: string,
+  modelId: string = 'satellite_cnn',
+  satelliteAssetRef?: string
+): Promise<any> {
+  const res = await fetch('/v1/analysis', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      storm_identifier: stormIdentifier,
+      satellite_asset_ref: satelliteAssetRef || null,
+      channel: 'TIR-1',
+      model_id: modelId,
+      analysis_mode: 'RETROSPECTIVE_IMAGE_ANALYSIS',
+    }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const detail = data?.detail;
+    const msg =
+      typeof detail === 'object' && detail !== null
+        ? `${detail.status || 'ERROR'}: ${detail.message || res.statusText}`
+        : detail || `Analysis failed (${res.status})`;
+    throw new Error(msg);
+  }
+  return data;
+}
+
 export async function runConvLSTMInference(
   sequenceId?: string,
   leadTimeHours: number = 3.0
@@ -230,6 +261,51 @@ export async function fetchINSATEvaluations(): Promise<any> {
   const res = await fetch(`${API_BASE}/ml/insat_evaluations`);
   if (!res.ok) {
     throw new Error(`Failed to fetch INSAT evaluations ledger: ${res.statusText}`);
+  }
+  return res.json();
+}
+
+// ==============================================================================
+// Historical Replay & Unified Integration API Calls
+// ==============================================================================
+
+export async function fetchReplayScenarios(): Promise<ReplayScenario[]> {
+  const res = await fetch(`${API_BASE}/replay/scenarios`);
+  if (!res.ok) {
+    throw new Error(`Failed to fetch replay scenarios: ${res.statusText}`);
+  }
+  return res.json();
+}
+
+export async function fetchReplayTimeline(stormName: string): Promise<ReplayTimeline> {
+  const res = await fetch(`${API_BASE}/replay/timeline?storm_name=${encodeURIComponent(stormName)}`);
+  if (!res.ok) {
+    throw new Error(`Failed to fetch replay timeline: ${res.statusText}`);
+  }
+  return res.json();
+}
+
+export async function postReplayStep(
+  stormName: string,
+  issueTimeUtc: string,
+  modelId: string = 'constant_velocity_geodesic',
+  includeVerification: boolean = true,
+  agency: string = 'IMD'
+): Promise<ReplayStepResponse> {
+  const res = await fetch(`${API_BASE}/replay/step`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      storm_name: stormName,
+      issue_time_utc: issueTimeUtc,
+      model_id: modelId,
+      include_verification: includeVerification,
+      agency,
+    }),
+  });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err.detail || `Failed to fetch replay step: ${res.statusText}`);
   }
   return res.json();
 }

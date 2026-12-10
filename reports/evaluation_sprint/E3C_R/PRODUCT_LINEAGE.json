@@ -1,0 +1,81 @@
+{
+  "BIPARJOY_20230612_2058_MULTICHANNEL.h5": {
+    "crop_sha256": "b81e2a6266fc65916f78e479bd8cdb651349d163313ec179d6ddce1dc427782b",
+    "classification": "B_REPROJECTED_L1B_DERIVED",
+    "attrs": {
+      "center_target_lat": 20.3,
+      "center_target_lon": 67.2,
+      "channels": [
+        "TIR-1",
+        "TIR-2",
+        "WV",
+        "MIR"
+      ],
+      "extent_km": 800.0,
+      "granule_filename": "3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5",
+      "is_fully_on_disk": true,
+      "target_resolution_km": 4.0
+    }
+  },
+  "BIPARJOY_20230612_2358_MULTICHANNEL.h5": {
+    "crop_sha256": "a4ce1ee39cb21cc016fb7d2cd929d775f31773ef4813d8cfc351f60cac1a835c",
+    "classification": "B_REPROJECTED_L1B_DERIVED",
+    "attrs": {
+      "center_target_lat": 20.6,
+      "center_target_lon": 67.0,
+      "channels": [
+        "TIR-1",
+        "WV",
+        "TIR-2",
+        "MIR"
+      ],
+      "extent_km": 800.0,
+      "granule_filename": "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+      "is_fully_on_disk": true,
+      "target_resolution_km": 4.0
+    }
+  },
+  "REMAL_20240526_1802_MULTICHANNEL.h5": {
+    "crop_sha256": "7649f8f0711dd88a146b33ec96b000bdf9819e65a5fe3552294f96b27faebd90",
+    "classification": "B_REPROJECTED_L1B_DERIVED",
+    "attrs": {
+      "center_target_lat": 21.7,
+      "center_target_lon": 89.2,
+      "channels": [
+        "TIR-1",
+        "WV",
+        "TIR-2",
+        "MIR"
+      ],
+      "extent_km": 800.0,
+      "granule_filename": "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+      "is_fully_on_disk": false,
+      "target_resolution_km": 4.0
+    }
+  },
+  "ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5": {
+    "crop_sha256": "0ea305651757b74a8cdfaf2ca497c4c65cd2e7bf8b551fcebade34ce1fb630f4",
+    "classification": "C_GENUINE_L1C_SGP",
+    "attrs": {
+      "Acquisition_End_Time": "08-MAY-2022T06:07:10",
+      "Acquisition_Start_Time": "08-MAY-2022T06:02:53",
+      "center_target_lat": 11.9,
+      "center_target_lon": 88.6,
+      "channels": [
+        "TIR-1",
+        "TIR-2",
+        "WV",
+        "MIR"
+      ],
+      "extent_km": 804.0,
+      "granule_filename": "3RIMG_08MAY2022_0602_L1C_SGP_V01R00.h5",
+      "product_level": "L1C_SGP",
+      "projection": "Mercator",
+      "source_granule_sha256": "6ff71769a927d6d62463f1fc93420d38a445050c50a43cb5813954d742dfa2f1",
+      "split": "train",
+      "storm_id": "2022126N07095",
+      "storm_name": "ASANI",
+      "target_resolution_km": 4.0
+    }
+  }
+}

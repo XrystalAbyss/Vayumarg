@@ -1,0 +1,9 @@
+{
+  "generated_utc": "2026-11-29T07:08:08Z",
+  "csv_loader_fixed": "load_storm_from_ibtracs_csv now reads NEWDELHI_WIND (col 78), SUBBASIN (col 4), TRACK_TYPE (col 13), IFLAG (col 16) before WMO_WIND/USA_WIND.",
+  "replay_service_fixed": "ReplayService.get_replay_step preserves true observation source_agency/source_column/wind_averaging_period instead of overwriting with caller agency.",
+  "wind_runner_enforcement": {
+    "usa_wind_as_imd_status": "INCOMPATIBLE_WIND_SOURCE",
+    "unknown_source_as_imd_status": "INCOMPATIBLE_WIND_SOURCE"
+  }
+}

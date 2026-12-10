@@ -53,6 +53,8 @@ data/interim/*
 !data/interim/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+data/derived/*
+!data/derived/.gitkeep
 data/backups/*
 !data/backups/.gitkeep
 data/demo_cache/*
@@ -93,6 +95,8 @@ models/vayumarg/vision/*
 # Database volumes & SQLite files
 *.sqlite
 *.sqlite3
+*.sqlite-shm
+*.sqlite-wal
 *.db
 pgdata/
 
@@ -131,6 +135,33 @@ docs/screenshots/ai_model_lab_cnn.png
 docs/screenshots/ai_model_lab_convlstm.png
 docs/screenshots/ml_convlstm_*.png
 docs/screenshots/ml_lab_*.png
+reports/v3/p15c_derived/p15c_channel_gallery.png
+reports/scientific/v4_3b/insat_multichannel_contact_sheet.png
+docs/demo/assets/screenshots/g24a_08_satellite_lab_fani.png
+docs/demo/assets/screenshots/g24a_09_satellite_lab_remal.png
+docs/demo/assets/screenshots/g24a_10_satellite_lab_biparjoy_regression.png
+docs/demo/layout_evidence/laboratory-*.png
+reports/demo/final_presentation_shots/*-image-laboratory.png
+reports/demo/final_presentation_shots/*-main-satlab.png
+reports/demo/final_presentation_shots/*-main-traj.png
+reports/demo/rc1_shots/02-satellite-lab.png
+reports/demo/rc1_shots/03-trajectory.png
+reports/demo/rc1v_shots/04-gallery.png
+reports/demo/rc2_stitch_shots/04*.png
+reports/demo/shots/03-satellite-lab.png
+reports/demo/shots/05-trajectory-studio.png
+reports/demo/shots/data-04-gallery.png
+reports/demo/shots/v2-02-library-insat.png
+reports/evaluation_sprint/E2/screenshots/03_satellite_lab.png
+reports/evaluation_sprint/E2/screenshots/04_historical_replay.png
+reports/evaluation_sprint/E2_1/screenshots/biparjoy_interactive_replay.png
+reports/evaluation_sprint/E3A/screenshots/
+reports/evaluation_sprint/E3B/screenshots/
+01_atlas_landing_screen.png
+g24a_*.png
+p14_prompt_extracted.txt
+tcir_ntu_page.html
+tmp_m4c_*
 
 # Hackathon Submissions & Archives
 submission/
@@ -146,3 +177,6 @@ vayumarg_noor2k26_submission.zip
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Historical consolidation audits archive
+reports/consolidation/history/

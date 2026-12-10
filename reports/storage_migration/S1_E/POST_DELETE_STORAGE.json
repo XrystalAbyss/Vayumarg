@@ -1,0 +1,15 @@
+{
+  "generated_utc": "2026-12-06T15:19:04.205935+00:00",
+  "manifest_a_deleted_files": 2563,
+  "manifest_a_deleted_bytes": 21369358031,
+  "manifest_b_deleted_files": 350,
+  "manifest_b_deleted_bytes": 26909034061,
+  "total_deleted_files": 2913,
+  "total_deleted_bytes": 48278392092,
+  "c_free_bytes_before": 121449512960,
+  "c_free_bytes_after": 169740955648,
+  "c_free_space_gained_bytes": 48291442688,
+  "c_project_logical_bytes_before": 56762674896,
+  "c_project_logical_bytes_after": 8485084659,
+  "c_project_logical_gb_after": 8.485
+}

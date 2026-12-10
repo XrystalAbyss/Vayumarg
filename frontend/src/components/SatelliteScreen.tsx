@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import type { PhysicalCropMetrics, SatelliteCropMeta, StormProfile } from '../types';
-import { fetchCropMetrics, getCropImageUrl } from '../api';
+import { fetchCropMetrics, getCropImageUrl, runV1SatelliteAnalysis } from '../api';
 import {
   Thermometer,
   CloudSnow,
@@ -50,6 +50,11 @@ const STORM_METAS: Record<string, StormSpecificMeta> = {
     categoryAtScan: 'Severe Cyclonic Storm (SCS)',
     note: 'Monsoonal asymmetric convective rainbands impacting Bangladesh and Sagar Island coastline.',
   },
+  FANI: {
+    scanTimeUtc: '2019-05-02 23:58 UTC',
+    categoryAtScan: 'Extremely Severe Cyclonic Storm (ESCS)',
+    note: 'Tight symmetric CDO eye with intense convective eyewall offshore Puri, Odisha coast.',
+  },
   DANA: {
     scanTimeUtc: '2024-10-25 23:30 UTC',
     categoryAtScan: 'Severe Cyclonic Storm (SCS)',
@@ -72,6 +77,14 @@ export const SatelliteScreen: React.FC<SatelliteScreenProps> = ({
   const [showClampingMask, setShowClampingMask] = useState<boolean>(false);
   const [imageError, setImageError] = useState<boolean>(false);
 
+  // Module A Intensity Analysis (Production Default + Opt-In ExpC Candidate)
+  const [selectedModelId, setSelectedModelId] = useState<
+    'satellite_cnn' | 'ExpC_ResNet18_IR_WV_BoundedFullFT'
+  >('satellite_cnn');
+  const [analysisResult, setAnalysisResult] = useState<any | null>(null);
+  const [analysisLoading, setAnalysisLoading] = useState<boolean>(false);
+  const [analysisError, setAnalysisError] = useState<string | null>(null);
+
   // Comparison State
   const [leftStorm, setLeftStorm] = useState<string>('AMPHAN');
   const [leftChannel, setLeftChannel] = useState<string>('TIR-1');
@@ -88,10 +101,19 @@ export const SatelliteScreen: React.FC<SatelliteScreenProps> = ({
     () => new Set(satelliteCrops.map((c) => c.storm_name.toUpperCase())),
     [satelliteCrops]
   );
-  const availableCropStorms = useMemo(
-    () => storms.filter((s) => cropStormNames.has(s.canonical_name.toUpperCase())),
-    [storms, cropStormNames]
-  );
+  const availableCropStorms = useMemo(() => {
+    // Derive the selector from the authentic crop inventory itself. Filtering
+    // the 100-storm archive page dropped every storm with imagery whenever it
+    // fell outside that page, leaving the granule selector permanently empty.
+    const byName = new Map(storms.map((s) => [s.canonical_name.toUpperCase(), s]));
+    const out: { canonical_name: string; season_year: number }[] = [];
+    for (const c of satelliteCrops) {
+      const key = c.storm_name.toUpperCase();
+      const known = byName.get(key);
+      out.push(known || { canonical_name: c.storm_name, season_year: c.year });
+    }
+    return out;
+  }, [storms, satelliteCrops]);
   const currentStorm = storms.find((s) => s.canonical_name === selectedStormName);
   const currentCrop = satelliteCrops.find((c) => c.storm_name.toUpperCase() === selectedStormName.toUpperCase());
 
@@ -118,6 +140,31 @@ export const SatelliteScreen: React.FC<SatelliteScreenProps> = ({
         setLoading(false);
       });
   }, [selectedStormName, selectedChannel, cropStormNames]);
+
+  // Run Module A /v1/analysis when storm, crop, or selected model changes
+  useEffect(() => {
+    if (!selectedStormName || !cropStormNames.has(selectedStormName.toUpperCase())) return;
+    let cancelled = false;
+    setAnalysisLoading(true);
+    setAnalysisError(null);
+    setAnalysisResult(null);
+    runV1SatelliteAnalysis(selectedStormName, selectedModelId, currentCrop?.crop_filename)
+      .then((res) => {
+        if (!cancelled) {
+          setAnalysisResult(res);
+          setAnalysisLoading(false);
+        }
+      })
+      .catch((err: Error) => {
+        if (!cancelled) {
+          setAnalysisError(err.message || 'Module A inference failed.');
+          setAnalysisLoading(false);
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedStormName, selectedModelId, currentCrop?.crop_filename, cropStormNames]);
 
   // Load left comparison metrics
   useEffect(() => {
@@ -769,6 +816,28 @@ export const SatelliteScreen: React.FC<SatelliteScreenProps> = ({
               </span>
             </div>
 
+            {/* Authentic Frame Inventory & Temporal Nowcast Status */}
+            <div className="bg-[#172333] border border-[#1E2E42] p-2.5 rounded text-xs space-y-1">
+              <div className="flex items-center justify-between">
+                <span className="text-[10px] font-mono uppercase font-bold text-[#61BACB] flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
+                  {selectedStormName.toUpperCase() === 'BIPARJOY' || selectedStormName.toUpperCase() === 'AMPHAN'
+                    ? '4 authentic satellite observations available'
+                    : '1 authentic satellite observation available'}
+                </span>
+                <span className="text-[10px] font-mono text-[#96A8BB]">
+                  {selectedStormName.toUpperCase() === 'BIPARJOY' || selectedStormName.toUpperCase() === 'AMPHAN'
+                    ? 'MULTI_FRAME_EPISODE'
+                    : 'SINGLE_FRAME_AUTHENTIC'}
+                </span>
+              </div>
+              {selectedStormName.toUpperCase() !== 'BIPARJOY' && selectedStormName.toUpperCase() !== 'AMPHAN' && (
+                <div className="text-[10px] text-[#E7AD65] bg-[#E7AD65]/10 border border-[#E7AD65]/30 p-1.5 rounded font-mono">
+                  Multi-frame temporal nowcasting unavailable — insufficient distinct acquisitions (1 authentic observation available; requires &ge; 3 distinct acquisitions). Module A single-frame CNN intensity estimation remains fully eligible.
+                </div>
+              )}
+            </div>
+
             {/* Satellite Image Display Canvas Container */}
             <div className="relative flex-1 min-h-[380px] bg-[#0B111B] border border-[#1E2E42] rounded flex items-center justify-center overflow-hidden p-2">
               {loading && (
@@ -980,6 +1049,148 @@ export const SatelliteScreen: React.FC<SatelliteScreenProps> = ({
                   </div>
                 </div>
               ) : null}
+            </div>
+
+            {/* Module A Intensity Analysis (Production Default + Opt-In ExpC) */}
+            <div className="bg-[#111B28] border border-[#1E2E42] rounded-md p-3.5 space-y-2.5 text-xs">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#EDF3F9]">
+                  Module A Intensity (JTWC 1-min)
+                </span>
+                <span
+                  className={`px-1.5 py-0.5 rounded text-[9px] font-mono font-bold ${
+                    selectedModelId === 'ExpC_ResNet18_IR_WV_BoundedFullFT'
+                      ? 'bg-[#E7AD65]/15 text-[#E7AD65] border border-[#E7AD65]/40'
+                      : 'bg-[#61BACB]/15 text-[#61BACB] border border-[#61BACB]/40'
+                  }`}
+                >
+                  {selectedModelId === 'ExpC_ResNet18_IR_WV_BoundedFullFT'
+                    ? 'EXPERIMENTAL_CANDIDATE'
+                    : 'PRODUCTION_BASELINE'}
+                </span>
+              </div>
+
+              <div className="space-y-1">
+                <label
+                  htmlFor="module-a-model-select"
+                  className="text-[10px] text-[#96A8BB] uppercase tracking-wider block"
+                >
+                  Intensity Model Selection
+                </label>
+                <select
+                  id="module-a-model-select"
+                  value={selectedModelId}
+                  onChange={(e) =>
+                    setSelectedModelId(
+                      e.target.value as 'satellite_cnn' | 'ExpC_ResNet18_IR_WV_BoundedFullFT'
+                    )
+                  }
+                  className="w-full bg-[#172333] border border-[#1E2E42] rounded px-2 py-1.5 text-[11px] text-[#EDF3F9] font-mono focus:outline-none focus:border-[#61BACB]"
+                >
+                  <option value="satellite_cnn">
+                    satellite_cnn (Production Default · TIR-1)
+                  </option>
+                  <option value="ExpC_ResNet18_IR_WV_BoundedFullFT">
+                    ExpC_ResNet18_IR_WV_BoundedFullFT (Experimental Opt-In · IR+WV 3-Seed)
+                  </option>
+                </select>
+              </div>
+
+              {analysisLoading && (
+                <div className="text-[11px] text-[#96A8BB] font-mono py-2">
+                  Running {selectedModelId}...
+                </div>
+              )}
+
+              {analysisError && (
+                <div className="bg-[#D86F6F]/15 border border-[#D86F6F]/40 text-[#D86F6F] p-2 rounded text-[11px] font-mono space-y-2">
+                  <div>{analysisError}</div>
+                  {analysisError.includes('INCOMPATIBLE_INPUT') && cropStormNames.has('ASANI') && (
+                    <button
+                      type="button"
+                      onClick={() => onSelectStorm('ASANI')}
+                      className="px-2 py-1 rounded bg-[#1D2B3D] text-[#61BACB] border border-[#61BACB]/40 hover:bg-[#24364C] text-[10px] font-semibold cursor-pointer"
+                    >
+                      Switch to Compatible L1C_SGP Sample (ASANI)
+                    </button>
+                  )}
+                </div>
+              )}
+
+              {!analysisLoading && !analysisError && analysisResult && (
+                <div className="space-y-1.5 bg-[#172333] border border-[#1E2E42] p-2.5 rounded">
+                  <div className="flex items-baseline justify-between">
+                    <span className="text-[#96A8BB] text-[11px]">Estimated Wind:</span>
+                    <span className="text-base font-bold font-mono text-[#61BACB]">
+                      {analysisResult.prediction_knots} kt{' '}
+                      <span className="text-[10px] font-normal text-[#96A8BB]">
+                        ({analysisResult.wind_convention || 'JTWC_1min'})
+                      </span>
+                    </span>
+                  </div>
+                  <div className="flex justify-between text-[10px] font-mono text-[#96A8BB]">
+                    <span>Executed Model:</span>
+                    <span className="text-[#EDF3F9]">{analysisResult.executed_model_id}</span>
+                  </div>
+                  <div className="flex justify-between text-[10px] font-mono text-[#96A8BB]">
+                    <span>Product / Ensemble:</span>
+                    <span className="text-[#EDF3F9]">
+                      {analysisResult.product_level || 'L1B_STD'} · {analysisResult.ensemble_method}
+                    </span>
+                  </div>
+                  <div className="flex justify-between text-[10px] font-mono text-[#96A8BB]">
+                    <span>Confidence Interval:</span>
+                    <span className="text-[#E7AD65]">{analysisResult.confidence_interval_status}</span>
+                  </div>
+                </div>
+              )}
+
+              {selectedModelId === 'ExpC_ResNet18_IR_WV_BoundedFullFT' && (
+                <div className="bg-[#E7AD65]/10 border border-[#E7AD65]/30 p-2 rounded text-[10px] text-[#EDF3F9] space-y-1 leading-relaxed">
+                  <div className="font-semibold text-[#E7AD65]">
+                    ExpC: INSAT IR+WV ResNet-18 · 3-seed bounded full fine-tuning
+                  </div>
+                  <div>
+                    Historical 5-storm test: <strong>16.18 kt MAE</strong> overall;{' '}
+                    <strong>23.28 kt MAE</strong> at &ge;64 kt (5 independent satellite storms, 50
+                    labelled observations; ARNAB source labels provisional; all results retrospective).
+                  </div>
+                  <div className="text-[#96A8BB]">
+                    Historical MAE is not a calibrated confidence interval or error bound for a new
+                    image. Output is JTWC 1-min only (not IMD 3-min).
+                  </div>
+                </div>
+              )}
+
+              <details className="bg-[#172333]/60 border border-[#1E2E42] rounded p-2 text-[10px] text-[#96A8BB] leading-relaxed">
+                <summary className="cursor-pointer font-semibold text-[#EDF3F9] select-none">
+                  Scientific Guide &amp; Conventions
+                </summary>
+                <ul className="mt-1.5 space-y-1 list-disc pl-3.5">
+                  <li>
+                    <strong>Satellite intensity (Module A):</strong> Instantaneous JTWC 1-min wind
+                    estimate from a single INSAT scan; distinct from +6h/+12h/+24h track (B3) and
+                    IMD 3-min wind forecasts.
+                  </li>
+                  <li>
+                    <strong>B3 &amp; Future Wind (Module B):</strong> B3 predicts +6h/+12h/+24h
+                    cyclone center track; LightGBM/CompactGRU/W0 predict IMD 3-min future wind.
+                  </li>
+                  <li>
+                    <strong>JTWC 1-min vs IMD 3-min:</strong> Different physical averaging periods;
+                    never mix or apply a universal 0.88 scalar conversion.
+                  </li>
+                  <li>
+                    <strong>Retrospective vs Operational:</strong> Replay uses archival data; not
+                    operational real-time issuance and not deployed by IMD or JTWC.
+                  </li>
+                  <li>
+                    <strong>Uncertainty &amp; High Intensity:</strong> Track radii are illustrative
+                    only. High-intensity (&ge;64 kt) errors remain ~23 kt MAE, so experimental
+                    models stay opt-in.
+                  </li>
+                </ul>
+              </details>
             </div>
 
             {/* Sensor & Provenance Ledger */}

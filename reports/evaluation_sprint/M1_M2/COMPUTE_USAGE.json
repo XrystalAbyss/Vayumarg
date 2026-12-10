@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-11-28T18:58:08Z",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "temp_c": 63.77,
+    "mem_used_mb": 5196.0,
+    "mem_total_mb": 6141.0
+  },
+  "model_a_elapsed_sec": 7772.28,
+  "model_b_elapsed_sec": 1715.42,
+  "total_optuna_trials": 32,
+  "total_candidate_checkpoints": 17,
+  "total_checkpoint_storage_mb": 347.97
+}

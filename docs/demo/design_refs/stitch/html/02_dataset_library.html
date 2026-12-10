@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed":"#031c36","on-tertiary-container":"#6594ce","surface-variant":"#d3e4fe","surface-tint":"#4a607c","surface-container-lowest":"#ffffff","on-primary":"#ffffff","on-surface":"#0b1c30","on-secondary-fixed":"#001f24","on-error-container":"#93000a","on-surface-variant":"#43474d","surface-container-high":"#dce9ff","inverse-primary":"#b2c8e9","on-tertiary":"#ffffff","outline-variant":"#c4c6ce","tertiary-fixed-dim":"#a1c9ff","outline":"#74777e","on-secondary-fixed-variant":"#004f57","error":"#ba1a1a","surface":"#f8f9ff","error-container":"#ffdad6","background":"#f8f9ff","on-secondary-container":"#006f7b","secondary":"#006874","on-error":"#ffffff","on-secondary":"#ffffff","tertiary-container":"#002b50","surface-container-low":"#eff4ff","surface-dim":"#cbdbf5","on-background":"#0b1c30","on-tertiary-fixed-variant":"#0a487e","secondary-fixed-dim":"#79d4e2","tertiary":"#00162e","primary-fixed":"#d3e4ff","inverse-surface":"#213145","secondary-container":"#95f1ff","primary-fixed-dim":"#b2c8e9","primary":"#00162e","surface-container-highest":"#d3e4fe","primary-container":"#142b45","surface-bright":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed":"#95f1ff","inverse-on-surface":"#eaf1ff","on-primary-fixed-variant":"#334863","on-primary-container":"#7d93b2","tertiary-fixed":"#d3e4ff","on-tertiary-fixed":"#001c38"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-mobile":"1rem","space-lg":"1.5rem","gutter-compact":"0.5rem","space-sm":"0.5rem","gutter":"1rem","space-xs":"0.25rem","space-md":"1rem","margin":"1.5rem","space-xl":"2rem"},"fontFamily":{"data-code":["JetBrains Mono"],"data-metric":["JetBrains Mono"],"headline-md":["Inter"],"body-sm":["Inter"],"headline-lg-mobile":["Inter"],"headline-lg":["Inter"],"data-display":["JetBrains Mono"],"body-lg":["Inter"],"label-sm":["JetBrains Mono"],"body-md":["Inter"],"label-md":["Inter"],"headline-sm":["Inter"]},"fontSize":{"data-code":["12px",{"lineHeight":"16px","fontWeight":"400"}],"data-metric":["14px",{"lineHeight":"18px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"data-display":["22px",{"lineHeight":"28px","letterSpacing":"-0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"16px","fontWeight":"500"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-14 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex items-center justify-between px-space-md"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-6 h-6 rounded bg-primary flex items-center justify-center text-on-primary font-data-code text-data-code font-semibold">V</div><span class="font-headline-sm text-headline-sm text-primary uppercase tracking-tight">VAYUMARG v3.0 ATMOSPHERIC ANALYTICS</span></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-medium rounded"><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="atlas" href="#">Atlas</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="ocean-atlas-3d" href="#">Ocean Atlas 3D</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="trajectory-studio" href="#">Trajectory Studio</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="satellite-laboratory" href="#">Satellite Laboratory</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="model-observatory" href="#">Model Observatory</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="cyclone-explorer" href="#">Cyclone Explorer</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="scientific-evidence" href="#">Scientific Evidence</a><a aria-current="page" class="px-space-sm py-space-xs transition-colors bg-primary-container text-on-primary font-medium rounded" data-path="dataset-library" href="#">Data Module</a></nav></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container font-label-sm text-label-sm text-secondary"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>CLUSTER-04 ONLINE</div><div class="px-space-sm py-space-xs rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-data-code">LATENCY 14ms</div><button aria-label="Documentation &amp; Help" class="w-8 h-8 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[18px]">help_outline</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><aside class="fixed left-0 top-14 bottom-0 w-[220px] bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex flex-col justify-between py-space-md"><div class="flex flex-col gap-space-xs px-space-sm"><div class="px-space-sm py-space-xs font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase font-semibold">Data Workbench</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-medium rounded"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="overview" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span>Overview</a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-space-xs transition-colors bg-primary-container text-on-primary font-medium rounded" data-path="dataset-library" href="#"><span class="material-symbols-outlined text-[18px]">dataset</span>Dataset Library</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="models-and-training" href="#"><span class="material-symbols-outlined text-[18px]">model_training</span>Models &amp; Training</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="data-explorer" href="#"><span class="material-symbols-outlined text-[18px]">travel_explore</span>Data Explorer</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="image-gallery" href="#"><span class="material-symbols-outlined text-[18px]">photo_library</span>Image Gallery</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="eda" href="#"><span class="material-symbols-outlined text-[18px]">query_stats</span>EDA</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="processing-pipeline" href="#"><span class="material-symbols-outlined text-[18px]">account_tree</span>Processing Pipeline</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="splits-and-readiness" href="#"><span class="material-symbols-outlined text-[18px]">rule</span>Splits &amp; Readiness</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="evaluator-q-and-a" href="#"><span class="material-symbols-outlined text-[18px]">forum</span>Evaluator Q&amp;A</a></nav></div><div class="px-space-md py-space-xs flex flex-col gap-space-xs"><div class="font-label-sm text-label-sm text-on-surface-variant font-data-code">NODE: ap-south-1a</div><div class="font-label-sm text-label-sm text-on-surface-variant font-data-code">NCAR-ERA5-SYNCED</div></div></aside><div class="pl-[220px]"><main class="w-full pt-14 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="p-space-lg flex flex-col gap-space-lg max-w-[1720px] mx-auto w-full">
+<!-- Top Breadcrumb & Metadata Action Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-data-code uppercase tracking-wider">
+            DATA WORKBENCH // CATALOG v3.2-PROD
+          </span>
+<span class="text-on-surface-variant font-data-code text-body-sm">/</span>
+<span class="font-data-code text-label-sm text-secondary font-medium">INDEX: L1/L2 REPOSITORIES</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Dataset Library</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+          Curated meteorological corpora, multispectral satellite imagery archives, and kinematic best-track benchmarks supporting tropical cyclone machine-learning pipelines across the North Indian Ocean basin.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm self-start lg:self-center">
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-lowest shadow-sm font-label-sm text-label-sm text-on-surface font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          6 CANONICAL REPOSITORIES
+        </div>
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-lowest shadow-sm font-label-sm text-label-sm text-secondary font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          OFFLINE CACHE: 100% READY
+        </div>
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-lowest shadow-sm font-label-sm text-label-sm text-on-surface-variant font-data-code">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+          SHA-256 VERIFIED
+        </div>
+<button class="h-8 px-space-sm rounded bg-surface-container-lowest shadow-sm hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+          Sync All Datasets
+        </button>
+<button class="h-8 px-space-sm rounded bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:bg-primary-container transition-colors flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">download</span>
+          Export Catalog Index (JSON)
+        </button>
+</div>
+</div>
+<!-- KPI Summary Ribbon -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Total Volume</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-data-display text-data-display text-primary font-semibold">142.8</span>
+<span class="font-data-code text-body-sm text-on-surface-variant">GB</span>
+</div>
+<span class="font-data-code text-label-sm text-secondary">Zarr + NetCDF4 + Parquet</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Calibrated Frames</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-data-display text-data-display text-primary font-semibold">25,618</span>
+<span class="font-data-code text-body-sm text-on-surface-variant">Tensors</span>
+</div>
+<span class="font-data-code text-label-sm text-on-surface-variant">IR / WV / VIS / PMW</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Synoptic Fixes</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-data-display text-data-display text-primary font-semibold">62,886</span>
+<span class="font-data-code text-body-sm text-on-surface-variant">Nodes</span>
+</div>
+<span class="font-data-code text-label-sm text-secondary">3-hr Temporal Resolution</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Benchmark Storms</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-data-display text-data-display text-primary font-semibold">1,861</span>
+<span class="font-data-code text-body-sm text-on-surface-variant">TCs</span>
+</div>
+<span class="font-data-code text-label-sm text-on-surface-variant">1982–2024 Basin Record</span>
+</div>
+<div class="flex flex-col gap-0.5 col-span-2 md:col-span-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Split Integrity</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-data-display text-data-display text-secondary font-semibold">100%</span>
+<span class="font-data-code text-body-sm text-on-surface-variant">Disjoint</span>
+</div>
+<span class="font-data-code text-label-sm text-secondary">Zero Temporal Leakage</span>
+</div>
+</div>
+<!-- Control Toolbar (Search, Filter Tabs, Sort) -->
+<div class="flex flex-col gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex flex-col lg:flex-row gap-space-sm items-stretch lg:items-center justify-between">
+<!-- Search -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full h-9 pl-9 pr-space-md rounded bg-surface font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-secondary/30 transition-all" placeholder="Search by dataset name, parameter, instrument (e.g. INSAT TIR-1, IBTrACS, ResNet-50)..." type="text"/>
+</div>
+<!-- Role Select & Sort -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center gap-space-xs bg-surface px-space-sm py-1 rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-code">ROLE:</span>
+<select class="bg-transparent font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer">
+<option>All Pipeline Roles</option>
+<option>Training Base</option>
+<option>Validation / Ground Truth</option>
+<option>Feature Extraction</option>
+<option>Inference Target</option>
+</select>
+</div>
+<div class="flex items-center gap-space-xs bg-surface px-space-sm py-1 rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-code">SORT:</span>
+<select class="bg-transparent font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer">
+<option>Canonical Priority (Default)</option>
+<option>Total Records (High to Low)</option>
+<option>Temporal Extent</option>
+<option>Update Recency</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Modality Filter Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pt-space-xs">
+<button class="px-space-sm py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-data-code whitespace-nowrap shadow-sm">
+          ALL MODALITIES (6)
+        </button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-data-code whitespace-nowrap transition-colors">
+          SATELLITE IMAGERY (2)
+        </button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-data-code whitespace-nowrap transition-colors">
+          MULTISPECTRAL RADIANCE (1)
+        </button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-data-code whitespace-nowrap transition-colors">
+          SYNOPTIC BEST-TRACKS (2)
+        </button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-data-code whitespace-nowrap transition-colors">
+          KINEMATIC SEQUENCES (1)
+        </button>
+</div>
+</div>
+<!-- 3-Column Dataset Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- CARD 1: NASA Satellite Training Dataset -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="p-space-md flex flex-col gap-space-sm">
+<!-- Tags Header -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">
+              Imagery (Infrared)
+            </span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Available (Cached)
+            </div>
+</div>
+<!-- Title & Provider -->
+<div>
+<div class="font-data-code text-label-sm text-on-surface-variant">NASA JPL / Earth Science Division</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-0.5">NASA Satellite Training Benchmark</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Gridded tropical cyclone IR brightness temperature arrays calibrated for CNN deep learning wind estimation models.
+          </p>
+<!-- 2x2 Metric Quad -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg mt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Records</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">2,500 Calibrated</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Storm Corpus</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">25 Benchmarks</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Spatial Grid</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">4 km Lambert Az.</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Target Labels</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">1-min MSW (Knots)</span>
+</div>
+</div>
+<!-- Metadata Rows -->
+<div class="flex flex-col gap-1 pt-space-xs font-data-code text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>TEMPORAL SPAN:</span>
+<span class="text-on-surface font-medium">2000–2019 NIO &amp; Global</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>LINKED MODEL:</span>
+<span class="text-secondary font-medium">ResNet-50 Intensity Estimator</span>
+</div>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="p-space-md pt-0 flex items-center justify-between gap-space-sm">
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code">
+            Explore Files
+          </button>
+<button class="h-8 px-space-md rounded bg-secondary text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-1 shadow-sm">
+<span>View Dataset Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 2: TCIR Tropical Cyclone Imagery -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="p-space-md flex flex-col gap-space-sm">
+<!-- Tags Header -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">
+              Multispectral Tensor
+            </span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Available (Cached)
+            </div>
+</div>
+<!-- Title & Provider -->
+<div>
+<div class="font-data-code text-label-sm text-on-surface-variant">Chen et al. / NTU &amp; NOAA NCEI</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-0.5">TCIR Cyclone Imagery Dataset</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Large-scale global multi-channel tropical cyclone benchmark containing co-registered IR, Water Vapor, and Visible imagery.
+          </p>
+<!-- 2x2 Metric Quad -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg mt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Global Frames</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">23,118 (3,205 NIO)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Tensor Shape</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">201 × 201 × 4</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Channels</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">IR1, WV, VIS, PMW</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Ground Truth</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">IBTrACS Vmax / Pmin</span>
+</div>
+</div>
+<!-- Metadata Rows -->
+<div class="flex flex-col gap-1 pt-space-xs font-data-code text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>TEMPORAL SPAN:</span>
+<span class="text-on-surface font-medium">1978–2017 Basins (NIO Iso)</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>LINKED MODEL:</span>
+<span class="text-secondary font-medium">Multi-Sensor Joint Alignment</span>
+</div>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="p-space-md pt-0 flex items-center justify-between gap-space-sm">
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code">
+            Explore Files
+          </button>
+<button class="h-8 px-space-md rounded bg-secondary text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-1 shadow-sm">
+<span>View Dataset Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 3: NOAA IBTrACS v04r01 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="p-space-md flex flex-col gap-space-sm">
+<!-- Tags Header -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">
+              Synoptic Best-Track Table
+            </span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Available (Cached)
+            </div>
+</div>
+<!-- Title & Provider -->
+<div>
+<div class="font-data-code text-label-sm text-on-surface-variant">NOAA NCEI / WMO World Data System</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-0.5">NOAA IBTrACS v04r01 (NIO Subset)</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Authoritative international historical tropical cyclone best-track collection compiling 3-hourly synoptic storm center coordinates and pressures.
+          </p>
+<!-- 2x2 Metric Quad -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg mt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Synoptic Fixes</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">62,886 Points</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Storm Corpus</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">1,861 Cyclones</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Synoptic Step</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">3-Hour Intervals</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Kinematics</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">Lat, Lon, Pmin, u/v</span>
+</div>
+</div>
+<!-- Metadata Rows -->
+<div class="flex flex-col gap-1 pt-space-xs font-data-code text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>TEMPORAL SPAN:</span>
+<span class="text-on-surface font-medium">1982–2024 NIO Basin (AS &amp; BoB)</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>LINKED MODEL:</span>
+<span class="text-secondary font-medium">Kinematic B0, B1, B2, B3</span>
+</div>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="p-space-md pt-0 flex items-center justify-between gap-space-sm">
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code">
+            Explore Files
+          </button>
+<button class="h-8 px-space-md rounded bg-secondary text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-1 shadow-sm">
+<span>View Dataset Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 4: INSAT-3DR Level-1C / 1B -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="p-space-md flex flex-col gap-space-sm">
+<!-- Tags Header -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">
+              Multispectral Satellite
+            </span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Partially Acquired (69.0%)
+            </div>
+</div>
+<!-- Title & Provider -->
+<div>
+<div class="font-data-code text-label-sm text-on-surface-variant">ISRO SAC / MOSDAC Open Data</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-0.5">INSAT-3DR Geostationary Imager</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            High-cadence Indian Ocean geostationary multispectral radiance archives centered on active NIO cyclogenesis events.
+          </p>
+<!-- 2x2 Metric Quad -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg mt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Acquired Slots</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">204 / 196 Qualified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Geostationary</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">74.0°E Imager</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Channels</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">TIR-1 (10.8µm), WV</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Covered Storms</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">18 Named Cyclones</span>
+</div>
+</div>
+<!-- Metadata Rows -->
+<div class="flex flex-col gap-1 pt-space-xs font-data-code text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>TEMPORAL SPAN:</span>
+<span class="text-on-surface font-medium">2017–2023 Arabian Sea &amp; BoB</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>LINKED MODEL:</span>
+<span class="text-secondary font-medium">Module A ConvLSTM Nowcaster</span>
+</div>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="p-space-md pt-0 flex items-center justify-between gap-space-sm">
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code">
+            Explore Files
+          </button>
+<button class="h-8 px-space-md rounded bg-secondary text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-1 shadow-sm">
+<span>View Dataset Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 5: IMD / RSMC Best Track Records -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="p-space-md flex flex-col gap-space-sm">
+<!-- Tags Header -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">
+              National Advisory Bulletins
+            </span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Available (Verified)
+            </div>
+</div>
+<!-- Title & Provider -->
+<div>
+<div class="font-data-code text-label-sm text-on-surface-variant">India Meteorological Department (RSMC)</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-0.5">IMD Official Cyclone Best Track Archive</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Primary operational ground truth for North Indian Ocean cyclones using official IMD 3-minute sustained wind speed averaging standards.
+          </p>
+<!-- 2x2 Metric Quad -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg mt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Coverage</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">100% RSMC Validation</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Wind Metric</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">3-min MSW (IMD Std)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Classification</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">7-Tier Scale (D to SuCS)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Landfall Fixes</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">Sub-0.1° Coastal Fix</span>
+</div>
+</div>
+<!-- Metadata Rows -->
+<div class="flex flex-col gap-1 pt-space-xs font-data-code text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>TEMPORAL SPAN:</span>
+<span class="text-on-surface font-medium">1982–2024 WMO RSMC Area</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>LINKED MODEL:</span>
+<span class="text-secondary font-medium">Operational Ground-Truth Comparator</span>
+</div>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="p-space-md pt-0 flex items-center justify-between gap-space-sm">
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code">
+            Explore Files
+          </button>
+<button class="h-8 px-space-md rounded bg-secondary text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-1 shadow-sm">
+<span>View Dataset Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 6: Module B Trajectory Windows -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="p-space-md flex flex-col gap-space-sm">
+<!-- Tags Header -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">
+              Temporal Sequences
+            </span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-data-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Generated &amp; Verified
+            </div>
+</div>
+<!-- Title & Provider -->
+<div>
+<div class="font-data-code text-label-sm text-on-surface-variant">VAYUMARG Scientific Intelligence Core</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-0.5">Causal Fixed-Origin Trajectory Windows</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Canonical fixed-lead forecasting dataset enforcing zero temporal lookahead (T ≤ T0) with standardized Great-Circle displacement vectors.
+          </p>
+<!-- 2x2 Metric Quad -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg mt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Forecast Windows</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">1,216 Windows</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Corpus Subset</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">51 Qualifying Storms</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Lead Horizons</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">+6h, +12h, +24h Steps</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Kinematic Form</span>
+<span class="font-data-metric text-data-metric text-primary font-semibold">Polar Δx, Δy (Geodesic)</span>
+</div>
+</div>
+<!-- Metadata Rows -->
+<div class="flex flex-col gap-1 pt-space-xs font-data-code text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>TEMPORAL SPAN:</span>
+<span class="text-on-surface font-medium">2000–2024 NIO Complete Lifecycles</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span>LINKED MODEL:</span>
+<span class="text-secondary font-medium">B1 Geodesic, B2 GRU, B3 Hybrid</span>
+</div>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="p-space-md pt-0 flex items-center justify-between gap-space-sm">
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code">
+            Explore Files
+          </button>
+<button class="h-8 px-space-md rounded bg-secondary text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-1 shadow-sm">
+<span>View Dataset Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Re-analysis & Integrity Footer Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary">Catalog Cryptographic Hash Verification</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary font-data-code">PASSED</span>
+</div>
+<span class="font-data-code text-body-sm text-on-surface-variant">
+            SHA256: 8f4b23ce71ab9345d028fe09b2e7a4990d1ec46b9a89c203924f7b184e930cd2 (All partitions match WMO Doc No. 1555 standards)
+          </span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-code hidden xl:inline">SYNC CYCLE: AUTO (30 MIN)</span>
+<button class="h-8 px-space-sm rounded bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors font-data-code flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+          CLI Access
+        </button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

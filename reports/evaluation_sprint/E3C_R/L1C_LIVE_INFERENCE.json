@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-11-30T07:05:03.487840+00:00",
+  "crop": "ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5",
+  "split": "train (development)",
+  "direct_frozen_expc": {
+    "seed_predictions_kt": {
+      "seed_42": 37.78,
+      "seed_123": 37.24,
+      "seed_777": 38.73
+    },
+    "ensemble_mean_kt": 37.9
+  },
+  "live_api_expc": {
+    "requested_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+    "executed_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+    "product_level": "L1C_SGP",
+    "prediction_knots": 37.9,
+    "seed_predictions_knots": {
+      "seed_42": 37.78,
+      "seed_123": 37.25,
+      "seed_777": 38.73
+    },
+    "checkpoint_sha256s": [
+      "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+      "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+      "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968"
+    ],
+    "scan_start_time_utc": "2022-05-08T06:02:53+00:00",
+    "scan_end_time_utc": "2022-05-08T06:07:10+00:00"
+  },
+  "numeric_parity_diff_kt": 0.0
+}

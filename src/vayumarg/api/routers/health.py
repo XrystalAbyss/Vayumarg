@@ -1,6 +1,7 @@
 """Operational health check, platform summary, scientific governance, and methodology routes."""
 
 from datetime import UTC, datetime
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -12,7 +13,37 @@ from vayumarg.database.schema import Storm, TrackObservation
 
 router = APIRouter(tags=["System & Governance"])
 
-BASE_DIR = Path(__file__).resolve().parent.parent.parent.parent
+
+@lru_cache(maxsize=1)
+def _offline_ibtracs_counts() -> tuple[int, int, str]:
+    """Return offline storm/fix counts from demo_cache/summary.json (fast) or CSV."""
+    summary_path = DEMO_CACHE_DIR / "summary.json"
+    if summary_path.is_file():
+        try:
+            import json as _json
+            d = _json.loads(summary_path.read_text(encoding="utf-8"))
+            s = int(d.get("total_canonical_storms") or 0)
+            f = int(d.get("total_track_observations") or 0)
+            if s > 0 and f > 0:
+                return s, f, "demo_cache/summary.json"
+        except Exception:
+            pass
+    csv_path = DATA_DIR / "raw" / "ibtracs_ni_v04r01.csv"
+    if not csv_path.is_file():
+        return 0, 0, "unavailable"
+    import csv as _csv
+
+    sids: set[str] = set()
+    rows = 0
+    with csv_path.open("r", encoding="utf-8", errors="replace", newline="") as fh:
+        for row in _csv.DictReader(fh):
+            rows += 1
+            sid = (row.get("SID") or "").strip()
+            if sid:
+                sids.add(sid)
+    return len(sids), rows, csv_path.name
+
+BASE_DIR = Path(__file__).resolve().parent.parent.parent.parent.parent
 DATA_DIR = BASE_DIR / "data"
 CROPS_DIR = DATA_DIR / "processed" / "satellite" / "crops"
 DEMO_CACHE_DIR = DATA_DIR / "demo_cache"
@@ -36,6 +67,8 @@ def get_health() -> dict[str, Any]:
     except Exception:
         db_connected = False
 
+    fallback_storms, fallback_fixes, fallback_source = (0, 0, "PostgreSQL/PostGIS") if db_connected else _offline_ibtracs_counts()
+
     return {
         "status": "OPERATIONAL",
         "service": "Vayumarg Meteorological Data & Forecast Engine (Module B)",
@@ -44,8 +77,9 @@ def get_health() -> dict[str, Any]:
         if db_connected
         else "Offline Demo Cache",
         "database_connected": db_connected,
-        "total_canonical_storms": total_storms_db or 1860,
-        "total_track_observations": total_obs_db or 104374,
+        "total_canonical_storms": total_storms_db or fallback_storms,
+        "total_track_observations": total_obs_db or fallback_fixes,
+        "track_source": fallback_source if not db_connected else "PostgreSQL/PostGIS",
         "satellite_provider": "ISRO MOSDAC (INSAT-3DR / INSAT-3DS L1B Standard)",
         "available_satellite_crops": len(available_crops),
         "license": "WMO / Open Science / Non-commercial Research",

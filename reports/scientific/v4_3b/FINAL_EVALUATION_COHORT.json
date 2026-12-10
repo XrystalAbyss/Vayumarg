@@ -1,0 +1,361 @@
+{
+  "generated_utc": "2026-11-22T20:32:32.923547+00:00",
+  "evaluation_protocol": {
+    "provisional_records_policy": "Strictly excluded from primary verification; only finalized post-season agency releases and signed RSMC bulletins admitted.",
+    "wind_averaging_invariant": "All IMD targets evaluated natively on 3-minute sustained wind scale (knots). No cross-agency conversion factor applied.",
+    "spatial_domain": "North Indian Ocean (Bay of Bengal and Arabian Sea, 0-35\u00b0N, 45-105\u00b0E)"
+  },
+  "cohorts": {
+    "chronological_held_out": {
+      "cohort_name": "CHRONOLOGICAL_HELD_OUT_BENCHMARK_2021_2024",
+      "description": "Exclusively post-2020 North Indian Ocean cyclone seasons (zero temporal leakage into historical baselines).",
+      "season_range": [
+        2021,
+        2024
+      ],
+      "unique_storms_count": 46,
+      "storm_list": [
+        {
+          "sid": "2021092N11096",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2021133N10071",
+          "name": "TAUKTAE"
+        },
+        {
+          "sid": "2021143N15090",
+          "name": "YAAS"
+        },
+        {
+          "sid": "2021256N20087",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2021267N18094",
+          "name": "GULAB:SHAHEEN-GU"
+        },
+        {
+          "sid": "2021280N14068",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2021312N07090",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2021322N11082",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2021335N08096",
+          "name": "JAWAD"
+        },
+        {
+          "sid": "2022062N06085",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022079N10093",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022126N07095",
+          "name": "ASANI"
+        },
+        {
+          "sid": "2022140N16097",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022197N22069",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022221N21086",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022224N22067",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022226N22088",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022230N18095",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022254N20085",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022295N13093",
+          "name": "SITRANG"
+        },
+        {
+          "sid": "2022324N10086",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022338N05100",
+          "name": "MANDOUS"
+        },
+        {
+          "sid": "2022347N12074",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2022356N09085",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2023030N08087",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2023129N08091",
+          "name": "MOCHA"
+        },
+        {
+          "sid": "2023156N10067",
+          "name": "BIPARJOY"
+        },
+        {
+          "sid": "2023212N19090",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2023273N16073",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2023292N11063",
+          "name": "TEJ"
+        },
+        {
+          "sid": "2023293N12089",
+          "name": "HAMOON"
+        },
+        {
+          "sid": "2023317N10094",
+          "name": "MIDHILI"
+        },
+        {
+          "sid": "2023334N08088",
+          "name": "MICHAUNG"
+        },
+        {
+          "sid": "2024145N14087",
+          "name": "REMAL"
+        },
+        {
+          "sid": "2024201N19086",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024216N24085",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024238N25077",
+          "name": "ASNA"
+        },
+        {
+          "sid": "2024244N18085",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024252N18087",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024255N24080",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024258N22091",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024288N16065",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024290N11084",
+          "name": "UNNAMED"
+        },
+        {
+          "sid": "2024295N15092",
+          "name": "DANA"
+        },
+        {
+          "sid": "2024329N04089",
+          "name": "FENGAL"
+        },
+        {
+          "sid": "2024356N14084",
+          "name": "UNNAMED"
+        }
+      ],
+      "total_issuance_fixes": 1224,
+      "target_counts": {
+        "+6h": 1129,
+        "+12h": 1035,
+        "+24h": 852,
+        "all_three_horizons": 852
+      },
+      "intensity_distribution_v0": {
+        "mean_kt": 36.73529411764706,
+        "std_kt": 18.793673264652387,
+        "min_kt": 20.0,
+        "max_kt": 115.0
+      }
+    },
+    "joint_multimodal": {
+      "cohort_name": "JOINT_MULTIMODAL_SATELLITE_TRACK_BENCHMARK",
+      "description": "Storms possessing verified MOSDAC INSAT-3D/3DR Level-1B/1C multi-channel imagery and verified IMD 3-min wind tracks.",
+      "unique_storms_count": 21,
+      "storm_list": [
+        {
+          "sid": "2017333N06082",
+          "name": "OCKHI"
+        },
+        {
+          "sid": "2018141N08059",
+          "name": "MEKUNU"
+        },
+        {
+          "sid": "2018279N11069",
+          "name": "LUBAN"
+        },
+        {
+          "sid": "2019116N02090",
+          "name": "FANI"
+        },
+        {
+          "sid": "2019160N11073",
+          "name": "VAYU"
+        },
+        {
+          "sid": "2019264N19071",
+          "name": "HIKAA:HIKKA"
+        },
+        {
+          "sid": "2019296N15066",
+          "name": "KYAAR:KYARR"
+        },
+        {
+          "sid": "2019301N05081",
+          "name": "MAHA"
+        },
+        {
+          "sid": "2020136N10088",
+          "name": "AMPHAN"
+        },
+        {
+          "sid": "2020326N11063",
+          "name": "GATI"
+        },
+        {
+          "sid": "2020327N08086",
+          "name": "NIVAR"
+        },
+        {
+          "sid": "2021133N10071",
+          "name": "TAUKTAE"
+        },
+        {
+          "sid": "2022338N05100",
+          "name": "MANDOUS"
+        },
+        {
+          "sid": "2023129N08091",
+          "name": "MOCHA"
+        },
+        {
+          "sid": "2023156N10067",
+          "name": "BIPARJOY"
+        },
+        {
+          "sid": "2023292N11063",
+          "name": "TEJ"
+        },
+        {
+          "sid": "2023293N12089",
+          "name": "HAMOON"
+        },
+        {
+          "sid": "2023317N10094",
+          "name": "MIDHILI"
+        },
+        {
+          "sid": "2024145N14087",
+          "name": "REMAL"
+        },
+        {
+          "sid": "2024295N15092",
+          "name": "DANA"
+        },
+        {
+          "sid": "2024329N04089",
+          "name": "FENGAL"
+        }
+      ],
+      "total_issuance_fixes": 996,
+      "total_matched_insat_acquisitions": 213,
+      "target_counts": {
+        "+6h": 953,
+        "+12h": 911,
+        "+24h": 827,
+        "all_three_horizons": 827
+      }
+    },
+    "rapid_intensification": {
+      "cohort_name": "RAPID_INTENSIFICATION_SPECIALIZED_BENCHMARK",
+      "description": "Cases where intensity increases by >= 15 kt in 12h or >= 30 kt in 24h, isolating life-threatening rapid deepening events.",
+      "ri_12h_events_count": 564,
+      "ri_24h_events_count": 348,
+      "storms_experiencing_24h_ri": [
+        "UNNAMED",
+        "HERBERT",
+        "GAY",
+        "FORREST",
+        "MALA",
+        "GONU",
+        "SIDR",
+        "NARGIS",
+        "AILA",
+        "PHET",
+        "GIRI",
+        "THANE",
+        "PHAILIN",
+        "MADI",
+        "HUDHUD",
+        "NILOFAR",
+        "CHAPALA",
+        "MEGH",
+        "OCKHI",
+        "MEKUNU",
+        "LUBAN",
+        "TITLI",
+        "FANI",
+        "VAYU",
+        "HIKAA:HIKKA",
+        "KYAAR:KYARR",
+        "MAHA",
+        "BULBUL:MATMO",
+        "AMPHAN",
+        "GATI",
+        "TAUKTAE",
+        "GULAB:SHAHEEN-GU",
+        "MOCHA",
+        "BIPARJOY",
+        "TEJ",
+        "HAMOON"
+      ]
+    }
+  }
+}

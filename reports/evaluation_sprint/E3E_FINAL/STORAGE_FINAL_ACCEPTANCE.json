@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-12-06T16:03:45.815403+00:00",
+  "c_project_logical_bytes_excl_git": 8485206882,
+  "c_project_logical_gb_excl_git": 8.485,
+  "external_archive": "D:\\VAYUMARG_ARCHIVE",
+  "hf_repo": "XrystalAbyss/Vayumarg-Research-Archive",
+  "hf_pinned_revision": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+  "direct_d_mosdac_resolved": "D:\\VAYUMARG_ARCHIVE\\mosdac_raw\\data\\raw\\satellite\\insat\\m4a_new_storms\\3RIMG_03OCT2025_0615_L1C_SGP_V01R00.h5",
+  "offline_c_demo_resolved": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg\\data\\processed\\satellite\\crops\\ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5",
+  "restricted_mosdac_blocked_from_hf": true
+}

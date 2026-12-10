@@ -1,0 +1,178 @@
+{
+  "all_5_storms_50_crops": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": {
+      "n_crops": 50,
+      "n_storms": 5,
+      "storm_equal_mae_kt": 18.1254,
+      "storm_mae_std_kt": 4.8494,
+      "sample_mae_kt": 18.1254,
+      "rmse_kt": 22.3728,
+      "bias_kt": -10.0117,
+      "pearson_r": 0.5937,
+      "ge_64kt_n": 21,
+      "ge_64kt_mae_kt": 24.8612,
+      "failure_count": 0,
+      "prediction_failure_rate": 0.0
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": {
+      "n_crops": 50,
+      "n_storms": 5,
+      "storm_equal_mae_kt": 16.1828,
+      "storm_mae_std_kt": 5.6127,
+      "sample_mae_kt": 16.1828,
+      "rmse_kt": 21.2052,
+      "bias_kt": -12.7984,
+      "pearson_r": 0.6639,
+      "ge_64kt_n": 21,
+      "ge_64kt_mae_kt": 23.2822,
+      "failure_count": 0,
+      "prediction_failure_rate": 0.0
+    },
+    "M3_A3_resnet18_ir1_wv_seed42": {
+      "n_crops": 50,
+      "n_storms": 5,
+      "storm_equal_mae_kt": 20.728,
+      "storm_mae_std_kt": 6.8558,
+      "sample_mae_kt": 20.728,
+      "rmse_kt": 25.6898,
+      "bias_kt": -18.5957,
+      "pearson_r": 0.5686,
+      "ge_64kt_n": 21,
+      "ge_64kt_mae_kt": 31.8569,
+      "failure_count": 0,
+      "prediction_failure_rate": 0.0
+    }
+  },
+  "final_4_storms_40_crops": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": {
+      "n_crops": 40,
+      "n_storms": 4,
+      "storm_equal_mae_kt": 18.8607,
+      "storm_mae_std_kt": 5.268,
+      "sample_mae_kt": 18.8607,
+      "rmse_kt": 23.0638,
+      "bias_kt": -10.7676,
+      "pearson_r": 0.415,
+      "ge_64kt_n": 16,
+      "ge_64kt_mae_kt": 28.2755,
+      "failure_count": 0,
+      "prediction_failure_rate": 0.0
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": {
+      "n_crops": 40,
+      "n_storms": 4,
+      "storm_equal_mae_kt": 16.0983,
+      "storm_mae_std_kt": 6.4773,
+      "sample_mae_kt": 16.0983,
+      "rmse_kt": 20.5977,
+      "bias_kt": -12.0664,
+      "pearson_r": 0.5522,
+      "ge_64kt_n": 16,
+      "ge_64kt_mae_kt": 25.2026,
+      "failure_count": 0,
+      "prediction_failure_rate": 0.0
+    },
+    "M3_A3_resnet18_ir1_wv_seed42": {
+      "n_crops": 40,
+      "n_storms": 4,
+      "storm_equal_mae_kt": 18.9961,
+      "storm_mae_std_kt": 6.5324,
+      "sample_mae_kt": 18.9961,
+      "rmse_kt": 23.5206,
+      "bias_kt": -16.5573,
+      "pearson_r": 0.4707,
+      "ge_64kt_n": 16,
+      "ge_64kt_mae_kt": 30.5004,
+      "failure_count": 0,
+      "prediction_failure_rate": 0.0
+    }
+  },
+  "individual_seeds_all_50": [
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 42,
+      "storm_equal_mae_kt": 18.7899,
+      "sample_mae_kt": 18.7899,
+      "cpu_elapsed_ms_per_crop": 77.309
+    },
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 123,
+      "storm_equal_mae_kt": 18.0104,
+      "sample_mae_kt": 18.0105,
+      "cpu_elapsed_ms_per_crop": 83.819
+    },
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 777,
+      "storm_equal_mae_kt": 17.8949,
+      "sample_mae_kt": 17.8949,
+      "cpu_elapsed_ms_per_crop": 64.027
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 42,
+      "storm_equal_mae_kt": 16.3435,
+      "sample_mae_kt": 16.3435,
+      "cpu_elapsed_ms_per_crop": 66.364
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 123,
+      "storm_equal_mae_kt": 16.8057,
+      "sample_mae_kt": 16.8057,
+      "cpu_elapsed_ms_per_crop": 67.459
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 777,
+      "storm_equal_mae_kt": 16.1188,
+      "sample_mae_kt": 16.1188,
+      "cpu_elapsed_ms_per_crop": 67.687
+    },
+    {
+      "model_id": "M3_A3_resnet18_ir1_wv_seed42",
+      "seed": 42,
+      "storm_equal_mae_kt": 20.728,
+      "sample_mae_kt": 20.728,
+      "cpu_elapsed_ms_per_crop": 68.514
+    }
+  ],
+  "latencies_cpu_ms_per_crop": [
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 42,
+      "elapsed_ms": 77.309
+    },
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 123,
+      "elapsed_ms": 83.819
+    },
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "seed": 777,
+      "elapsed_ms": 64.027
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 42,
+      "elapsed_ms": 66.364
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 123,
+      "elapsed_ms": 67.459
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "seed": 777,
+      "elapsed_ms": 67.687
+    },
+    {
+      "model_id": "M3_A3_resnet18_ir1_wv_seed42",
+      "seed": 42,
+      "elapsed_ms": 68.514
+    }
+  ]
+}

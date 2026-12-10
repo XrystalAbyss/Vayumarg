@@ -1,23 +1,67 @@
 @import "tailwindcss";
 @import "leaflet/dist/leaflet.css";
+@import "cesium/Build/Cesium/Widgets/widgets.css";
+
+@theme {
+  --font-display: 'Syne', sans-serif;
+  --font-headline: 'Syne', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Space Mono', monospace;
+  --font-body: 'Inter', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-surface: #FAF9F4;
+  --color-surface-dim: #DBDAD5;
+  --color-surface-bright: #FAF9F4;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F5F4EF;
+  --color-surface-container: #EFEEE9;
+  --color-surface-container-high: #E9E8E3;
+  --color-surface-container-highest: #E3E3DE;
+  --color-surface-variant: #E3E3DE;
+  --color-on-surface: #1B1C19;
+  --color-on-surface-variant: #434749;
+
+  --color-primary: #0B1316;
+  --color-primary-container: #20282B;
+  --color-on-primary: #FFFFFF;
+  --color-on-primary-container: #878F93;
+  --color-primary-fixed: #DCE4E8;
+  --color-primary-fixed-dim: #BFC8CC;
+
+  --color-secondary: #087F8C;
+  --color-secondary-container: #BAECEC;
+  --color-on-secondary: #FFFFFF;
+  --color-on-secondary-container: #3D6C6D;
+  --color-secondary-fixed: #BAECEC;
+  --color-secondary-fixed-dim: #9FCFD0;
+
+  --color-tertiary: #240C00;
+  --color-tertiary-container: #431C00;
+  --color-on-tertiary-container: #C77C4B;
+  --color-tertiary-fixed: #FFDBC8;
+
+  --color-outline: #74787A;
+  --color-outline-variant: #C3C7C9;
+  --color-error: #BA1A1A;
+  --color-error-container: #FFDAD6;
+
+  --color-stitch-navy: #0B1C30;
+  --color-stitch-canvas: #F8F9FF;
+  --color-stitch-accent: #D3E4FF;
+
+  --color-b0: #7C888E;
+  --color-b1: #C57A49;
+  --color-b2: #9584AF;
+  --color-b3: #3D7D7A;
+  --color-b3-bright: #4FB5B0;
+  --color-truth: #34D399;
+  --color-crossing: #E05A47;
+}
 
 :root {
-  --color-base: #0B111B;
-  --color-surface-1: #111B28;
-  --color-surface-2: #172333;
-  --color-surface-elevated: #1D2B3D;
-  --color-text-primary: #EDF3F9;
-  --color-text-secondary: #96A8BB;
-  --color-cyan: #61BACB;
-  --color-amber: #E7AD65;
-  --color-danger: #D86F6F;
-  --color-border: #1E2E42;
-  --color-border-subtle: rgba(255, 255, 255, 0.08);
-
-  color-scheme: dark;
-  background-color: var(--color-base);
-  color: var(--color-text-primary);
-  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  color-scheme: light dark;
+  background-color: #FAF9F4;
+  color: #1B1C19;
+  font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -25,11 +69,159 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #0B111B;
-  color: #EDF3F9;
+  background-color: #FAF9F4;
+  color: #1B1C19;
   overflow-x: hidden;
-  user-select: none;
 }
+
+/* Material Symbols icon helper */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+}
+
+/* Typography tokens matching Google Stitch Atlas design */
+.font-display-xl {
+  font-family: 'Syne', sans-serif;
+  font-size: 72px;
+  line-height: 76px;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .font-display-xl {
+    font-size: 40px;
+    line-height: 44px;
+    letter-spacing: -0.03em;
+  }
+}
+
+.font-headline-lg {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.font-headline-md {
+  font-family: 'Syne', sans-serif;
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+
+.font-body-lg {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+}
+
+.font-body-sm {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+}
+
+.font-mono-lg {
+  font-family: 'Space Mono', 'JetBrains Mono', monospace;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 700;
+}
+
+.font-mono-md {
+  font-family: 'Space Mono', 'JetBrains Mono', monospace;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+.font-mono-sm {
+  font-family: 'Space Mono', 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  font-weight: 400;
+}
+
+.font-label-caps {
+  font-family: 'Space Mono', 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Spacing tokens */
+.px-margin {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+.py-margin {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+@media (max-width: 768px) {
+  .px-margin {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+.p-space-xs { padding: 0.25rem; }
+.p-space-sm { padding: 0.5rem; }
+.p-space-md { padding: 1rem; }
+.p-space-lg { padding: 1.5rem; }
+.p-space-xl { padding: 2.5rem; }
+.p-space-2xl { padding: 4rem; }
+
+.px-space-xs { padding-left: 0.25rem; padding-right: 0.25rem; }
+.px-space-sm { padding-left: 0.5rem; padding-right: 0.5rem; }
+.px-space-md { padding-left: 1rem; padding-right: 1rem; }
+.px-space-lg { padding-left: 1.5rem; padding-right: 1.5rem; }
+.px-space-xl { padding-left: 2.5rem; padding-right: 2.5rem; }
+
+.py-space-xs { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+.py-space-sm { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.py-space-md { padding-top: 1rem; padding-bottom: 1rem; }
+.py-space-lg { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.py-space-xl { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+
+.gap-space-xs { gap: 0.25rem; }
+.gap-space-sm { gap: 0.5rem; }
+.gap-space-md { gap: 1rem; }
+.gap-space-lg { gap: 1.5rem; }
+.gap-space-xl { gap: 2.5rem; }
+
+.space-y-space-xs > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+.space-y-space-sm > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+.space-y-space-md > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+.space-y-space-lg > :not([hidden]) ~ :not([hidden]) { margin-top: 1.5rem; }
+.space-y-space-xl > :not([hidden]) ~ :not([hidden]) { margin-top: 2.5rem; }
 
 /* Tabular figures for telemetry & physical units */
 .tabular-nums {
@@ -42,14 +234,14 @@ body {
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0B111B;
+  background: #EFEEE9;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1D2B3D;
+  background: #CBD3D6;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2B3D55;
+  background: #74787A;
 }
 
 /* Fast 150-250ms transitions */
@@ -66,25 +258,25 @@ body {
   }
 }
 
-/* Leaflet dark theme override */
+/* Leaflet dark cartographic theme override */
 .leaflet-container {
   background: #0B1624 !important;
-  font-family: inherit !important;
+  font-family: 'Space Mono', monospace !important;
 }
 .leaflet-bar a {
-  background-color: #172333 !important;
-  color: #EDF3F9 !important;
-  border-bottom: 1px solid #1E2E42 !important;
+  background-color: #18242A !important;
+  color: #FAF9F4 !important;
+  border-bottom: 1px solid #20282B !important;
 }
 .leaflet-bar a:hover {
-  background-color: #1D2B3D !important;
+  background-color: #20282B !important;
 }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip {
-  background: #172333 !important;
-  color: #EDF3F9 !important;
-  border: 1px solid #1E2E42 !important;
+  background: #18242A !important;
+  color: #FAF9F4 !important;
+  border: 1px solid #376667 !important;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
-  border-radius: 6px !important;
+  border-radius: 4px !important;
 }
 .leaflet-tooltip {
   background: transparent !important;
@@ -93,14 +285,126 @@ body {
   padding: 0 !important;
 }
 .leaflet-tooltip-top:before {
-  border-top-color: #1E2E42 !important;
+  border-top-color: #18242A !important;
 }
 .leaflet-control-scale-line {
-  background: rgba(11, 22, 36, 0.85) !important;
-  border: 1px solid #526A7D !important;
+  background: rgba(11, 19, 22, 0.85) !important;
+  border: 1px solid #376667 !important;
   border-top: none !important;
-  color: #96A8BB !important;
-  font-family: monospace !important;
+  color: #9FCFD0 !important;
+  font-family: 'Space Mono', monospace !important;
   font-size: 10px !important;
   padding: 2px 6px !important;
+}
+
+/* ==========================================================================
+   DATA MODULE visual system (RC1-V)
+   A scoped typographic and layout scale so the data workbench reads as a
+   premium scientific analytics surface instead of an engineering dump.
+   Only elements inside .dm-root are affected; the rest of the app is unchanged.
+   ========================================================================== */
+
+/* Responsive content gutter.
+   Measured before this rule: .dm-root and the scroll owner had ZERO padding, so
+   the first panel began at x=0 and the right gutter was only the 6px scrollbar
+   gutter. These values keep content off the workspace edge at every width. */
+.dm-root {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+@media (min-width: 768px) {
+  .dm-root { padding-left: 20px; padding-right: 20px; }
+}
+@media (min-width: 1200px) {
+  .dm-root { padding-left: 24px; padding-right: 24px; }
+}
+@media (min-width: 1600px) {
+  .dm-root { padding-left: 32px; padding-right: 32px; }
+}
+
+/* One centered column, shared by the module header, the tab strip and the
+   content, so headings, tabs, cards, tables and charts share the same left and
+   right edges. Prevents wide screens stretching tables without bound. */
+.dm-col {
+  max-width: 1560px;
+  margin-left: auto;
+  margin-right: auto;
+  min-width: 0;
+  width: 100%;
+}
+.dm-content { display: flex; flex-direction: column; gap: 16px; }
+/* The scroller is no longer the centering context: it fills the shared
+   .dm-col column, so the pinned header, tab strip and content share exactly
+   the same left and right edges at every width. */
+
+/* Consistent card internal rhythm: 20px padding, matching the gutter scale. */
+.dm-root section > div { padding: 20px; }
+.dm-root section > header { padding: 12px 20px; }
+
+.dm-root {
+  --dm-bg: #F7F9FC;
+  --dm-surface: #FFFFFF;
+  --dm-ink: #172B43;
+  --dm-ink-2: #64748B;
+  --dm-navy: #142B45;
+  --dm-teal: #087F8C;
+  --dm-amber: #D89432;
+  --dm-border: #DFE6EE;
+  color: var(--dm-ink);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Typography scale: page 28 / section 19 / body 14 / label 12.5 / metric 30 */
+.dm-root h2 { font-size: 28px; line-height: 1.2; font-weight: 700; color: var(--dm-navy); letter-spacing: -0.01em; }
+.dm-root h3 { font-size: 19px; line-height: 1.3; font-weight: 650; color: var(--dm-navy); }
+.dm-root .dm-section-title { font-size: 19px; font-weight: 650; color: var(--dm-navy); }
+.dm-root .dm-metric { font-size: 30px; line-height: 1.1; font-weight: 700; color: var(--dm-teal); letter-spacing: -0.02em; }
+.dm-root .dm-label { font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em; color: var(--dm-ink-2); }
+.dm-root .dm-body { font-size: 14px; color: var(--dm-ink); }
+.dm-root .dm-mono { font-family: 'Space Mono', 'JetBrains Mono', monospace; font-size: 12.5px; }
+
+/* Remap the tiniest utility sizes used inside the module to a readable floor. */
+.dm-root .text-\[10px\] { font-size: 12px; line-height: 1.45; }
+.dm-root .text-\[11px\] { font-size: 13px; line-height: 1.45; }
+.dm-root .text-xs { font-size: 13px; line-height: 1.45; }
+
+/* Surfaces: white cards on a cool off-white canvas with a soft border. */
+.dm-root .bg-surface-container {
+  background: var(--dm-surface);
+  border: 1px solid var(--dm-border);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(20, 43, 69, 0.04);
+}
+.dm-root .bg-surface-container-high {
+  background: var(--dm-bg);
+  border: 1px solid var(--dm-border);
+  border-radius: 10px;
+}
+.dm-root .border-outline-variant { border-color: var(--dm-border); }
+.dm-root .text-on-surface { color: var(--dm-ink); }
+.dm-root .text-on-surface-variant { color: var(--dm-ink-2); }
+.dm-root .text-primary { color: var(--dm-teal); }
+.dm-root .text-secondary { color: var(--dm-navy); }
+.dm-root .bg-primary { background: var(--dm-navy); }
+.dm-root .text-on-primary { color: #FFFFFF; }
+.dm-root .bg-primary\/10 { background: rgba(8, 127, 140, 0.12); }
+.dm-root .bg-primary\/80 { background: var(--dm-teal); }
+
+/* Tables read as analytic tables, not dense debug output. */
+.dm-root table { border-collapse: separate; border-spacing: 0; }
+.dm-root thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--dm-ink-2); padding: 10px 12px; }
+.dm-root tbody td { padding: 11px 12px; font-size: 13.5px; vertical-align: top; }
+.dm-root tbody tr { border-top: 1px solid var(--dm-border); }
+
+/* Gallery: contained viewport, authentic aspect ratio, never full-bleed. */
+.dm-viewport { max-width: 880px; margin: 0 auto; }
+.dm-viewport img { width: 100%; height: auto; display: block; border-radius: 10px; }
+
+/* Three-panel image laboratory: selector | viewport | inspector.
+   Written as plain CSS because Tailwind did not emit the arbitrary grid utility. */
+@media (min-width: 1200px) {
+  [data-three-panel] {
+    grid-template-columns: 220px minmax(0, 1fr) 300px !important;
+  }
 }

@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-11-30T06:37:10.213748+00:00",
+  "fabricated_defaults_removed": true,
+  "valid_satellite_cnn_biparjoy_2358_kt": 80.3,
+  "valid_expc_biparjoy_2358_kt": 41.1,
+  "valid_expc_remal_1802_kt": 28.3,
+  "module_b_biparjoy": {
+    "w0_persistence": {
+      "executed_track": "hybrid_residual",
+      "executed_wind": "w0_persistence",
+      "wind_kt": [
+        85.0,
+        85.0,
+        85.0
+      ]
+    },
+    "imd_lgbm": {
+      "executed_track": "hybrid_residual",
+      "executed_wind": "imd_lgbm",
+      "wind_kt": [
+        83.5,
+        78.5,
+        77.4
+      ]
+    },
+    "imd_compact_gru": {
+      "executed_track": "hybrid_residual",
+      "executed_wind": "imd_compact_gru",
+      "wind_kt": [
+        82.8,
+        79.0,
+        67.3
+      ]
+    }
+  }
+}

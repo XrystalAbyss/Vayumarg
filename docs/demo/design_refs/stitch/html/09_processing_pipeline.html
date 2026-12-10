@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-secondary-container":"#006f7b","on-error":"#ffffff","on-error-container":"#93000a","on-secondary-fixed":"#001f24","primary-fixed":"#d3e4ff","surface-dim":"#cbdbf5","error-container":"#ffdad6","surface-container-highest":"#d3e4fe","tertiary":"#00162e","surface":"#f8f9ff","error":"#ba1a1a","on-tertiary-fixed-variant":"#0a487e","on-background":"#0b1c30","background":"#f8f9ff","inverse-primary":"#b2c8e9","surface-bright":"#f8f9ff","surface-container-high":"#dce9ff","surface-container":"#e5eeff","on-tertiary":"#ffffff","on-tertiary-container":"#6594ce","primary-container":"#142b45","on-primary-fixed-variant":"#334863","on-surface-variant":"#43474d","secondary-fixed":"#95f1ff","inverse-surface":"#213145","on-primary-container":"#7d93b2","tertiary-container":"#002b50","on-secondary-fixed-variant":"#004f57","on-primary":"#ffffff","secondary-container":"#95f1ff","inverse-on-surface":"#eaf1ff","surface-variant":"#d3e4fe","primary":"#00162e","on-primary-fixed":"#031c36","on-secondary":"#ffffff","secondary-fixed-dim":"#79d4e2","surface-container-low":"#eff4ff","surface-tint":"#4a607c","outline-variant":"#c4c6ce","on-surface":"#0b1c30","tertiary-fixed":"#d3e4ff","primary-fixed-dim":"#b2c8e9","surface-container-lowest":"#ffffff","secondary":"#006874","tertiary-fixed-dim":"#a1c9ff","on-tertiary-fixed":"#001c38","outline":"#74777e"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","gutter":"1rem","space-xl":"2rem","gutter-compact":"0.5rem","margin-mobile":"1rem","space-sm":"0.5rem","space-xs":"0.25rem","margin":"1.5rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"label-sm":["JetBrains Mono"],"data-display":["JetBrains Mono"],"headline-lg":["Inter"],"data-metric":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"data-code":["JetBrains Mono"]},"fontSize":{"label-md":["13px",{"lineHeight":"16px","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"data-display":["22px",{"lineHeight":"28px","letterSpacing":"-0.02em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"data-metric":["14px",{"lineHeight":"18px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-code":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">VAYUMARG <span class="text-secondary font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high">V3.0</span></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider hidden xl:inline">Atmospheric &amp; Marine Intelligence Laboratory</span></div></div><nav class="hidden lg:flex items-center gap-1 xl:gap-2 px-space-xs" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="atlas" href="#">Atlas</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="ocean-atlas-3d" href="#">Ocean Atlas 3D</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="trajectory-studio" href="#">Trajectory Studio</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="satellite-laboratory" href="#">Satellite Laboratory</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="model-observatory" href="#">Model Observatory</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="cyclone-explorer" href="#">Cyclone Explorer</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="scientific-evidence" href="#">Scientific Evidence</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="overview" href="#">Data Module</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="flex items-center gap-2 px-2.5 py-1 rounded bg-surface-container-low"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">CLUSTER-04 ONLINE</span></div><div class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-low"><span class="material-symbols-outlined text-[15px] text-secondary">speed</span><span class="font-label-sm text-label-sm text-on-surface-variant">RTT</span><span class="font-label-sm text-label-sm text-primary font-medium">14ms</span></div><button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[18px]">help</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-[220px] bg-surface-container-lowest z-40 flex flex-col justify-between p-space-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-sm"><div class="px-space-xs py-space-xs flex items-center justify-between"><span class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">DATA WORKBENCH</span><span class="font-label-sm text-label-sm text-on-surface-variant px-1.5 py-0.5 rounded bg-surface-container-high">v3.2</span></div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span><span>Overview</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dataset-library" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span>Dataset Library</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="models-and-training" href="#"><span class="material-symbols-outlined text-[18px]">model_training</span><span>Models &amp; Training</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="data-explorer" href="#"><span class="material-symbols-outlined text-[18px]">explore</span><span>Data Explorer</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="image-gallery-lab" href="#"><span class="material-symbols-outlined text-[18px]">photo_library</span><span>Image Gallery / Lab</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="eda" href="#"><span class="material-symbols-outlined text-[18px]">insights</span><span>EDA</span></a><a aria-current="page" class="flex items-center gap-2.5 px-space-xs py-1.5 transition-colors bg-primary-container text-on-primary font-medium rounded-lg" data-path="processing-pipeline" href="#"><span class="material-symbols-outlined text-[18px]">account_tree</span><span>Processing Pipeline</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="splits-and-readiness" href="#"><span class="material-symbols-outlined text-[18px]">flaky</span><span>Splits &amp; Readiness</span></a><a class="flex items-center gap-2.5 px-space-xs py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="evaluator-qa" href="#"><span class="material-symbols-outlined text-[18px]">fact_check</span><span>Evaluator Q&amp;A</span></a></nav></div><div class="rounded-lg bg-surface-container-low p-space-xs flex flex-col gap-1.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant">NODE</span><span class="font-label-sm text-label-sm text-secondary font-medium">SYNCED</span></div><div class="font-data-code text-data-code text-on-surface truncate">ap-south-1a NCAR-ERA5</div><div class="flex justify-between items-center"><span class="font-label-sm text-label-sm text-on-surface-variant">Sync Tier-1</span><span class="font-data-code text-data-code text-primary font-medium">99.4%</span></div><div class="flex justify-between items-center"><span class="font-label-sm text-label-sm text-on-surface-variant">Ingest</span><span class="font-data-code text-data-code text-primary font-medium">4.2 Gbps</span></div></div></aside><div class="pl-[220px] flex-1 flex flex-col"><main class="w-full pt-16 flex-1 bg-surface px-space-lg py-space-md"><div class="flex flex-col w-full gap-space-lg">
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col gap-1.5 max-w-4xl">
+<div class="flex flex-wrap items-center gap-2 font-label-sm text-label-sm tracking-wider uppercase">
+<span class="text-on-surface-variant">DATA WORKBENCH</span>
+<span class="text-outline">/</span>
+<span class="text-on-surface-variant">SCIENTIFIC PIPELINE ARCHITECTURE</span>
+<span class="text-outline">/</span>
+<span class="text-secondary font-medium px-1.5 py-0.5 rounded bg-surface-container-high">ETL v3.2-PROD</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight font-bold">Processing Pipeline</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        End-to-end scientific ingestion, radiometric calibration, geodetic windowing, and feature transformation pipelines for tropical cyclone intensity estimation and trajectory forecasting.
+      </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">AUTOMATED RUNNER: ACTIVE (WMO 1555)</span>
+</div>
+<button class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container-high transition-colors shadow-sm font-label-md text-label-md" id="btn-diag">
+<span class="material-symbols-outlined text-[16px] text-secondary">monitor_heart</span>
+<span>Pipeline Diagnostics</span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-colors shadow-sm font-label-md text-label-md" id="btn-yaml-export">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Export Pipeline Spec (YAML)</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-space-sm">
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Frame Latency</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-data-display text-data-display text-primary">11.4</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ms/tile</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">bolt</span> Sub-pixel CUDA
+      </span>
+</div>
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Ingest Throughput</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-data-display text-data-display text-primary">4.2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Gbps</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">MOSDAC + L1B raw</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Tensor Footprint</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-data-display text-data-display text-primary">161</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">KB</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">201x201 fp32 float</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Temporal Leakage</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-data-display text-data-display text-secondary">0.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary mt-1">T ≤ T0 Causal Shield</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Synoptic Fixes</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-data-display text-data-display text-primary">62,886</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">1,861 NIO Cyclones</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Radiometric Delta</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-data-display text-data-display text-primary">-0.42</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">K</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">INSAT-3DR TIR-1 Cal</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+<div class="flex items-center gap-2.5">
+<span class="flex items-center justify-center w-7 h-7 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-bold">A</span>
+<div>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">Pipeline A: Satellite Intensity Pipeline</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-2">(Vision &amp; Radiometry Architecture)</span>
+</div>
+</div>
+<div class="flex items-center gap-2 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">7 Synchronized Stages</span>
+<span class="text-outline">•</span>
+<span class="text-secondary font-medium">Deterministic Ingestion</span>
+</div>
+</div>
+<div class="relative overflow-x-auto pb-4">
+<div class="flex items-stretch gap-3 min-w-[1360px]">
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">01 // INGEST</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">cloud_download</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Ingestion &amp; Staging</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              MOSDAC ISRO, NASA JPL, &amp; TCIR Chen et al. archive feeds. Continuous HDF5 &amp; L1B Granules ingestion.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Integrity</span>
+<span class="font-data-code text-data-code text-secondary font-medium">SHA-256 Valid</span>
+</div>
+<span class="font-data-code text-data-code text-outline truncate">sha:8ef4a...19e0</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">02 // VERIFY</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Quality Shield</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Corrupted frame isolation, scanline striping pruning, and missing pixel thresholding.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Tolerance</span>
+<span class="font-data-code text-data-code text-primary font-medium">&lt; 0.4% Missing</span>
+</div>
+<span class="font-data-code text-data-code text-secondary">10-bit Depth Guard</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">03 // CALIB</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">tune</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Radiometric Cal</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              10-bit Raw DN to Planck Radiance inversion using sensor Look-Up Tables (LUTs).
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Range</span>
+<span class="font-data-code text-data-code text-primary font-medium">180K – 315K</span>
+</div>
+<span class="font-data-code text-data-code text-secondary">INSAT Bias: -0.42 K</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">04 // GEODESY</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">filter_center_focus</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Coordinate Centering</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nadir-to-vortex Lambert Azimuthal Equal-Area re-projection on WGS 84.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Window</span>
+<span class="font-data-code text-data-code text-primary font-medium">201 × 201 px</span>
+</div>
+<span class="font-data-code text-data-code text-on-surface-variant">804 × 804 km (4 km/px)</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">05 // COLLOC</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">link</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">IMD Collocation</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nearest RSMC New Delhi synoptic bulletin sync. 3-min to 1-min MSW protocol compliance.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Max Offset</span>
+<span class="font-data-code text-data-code text-secondary font-medium">Δt ≤ 15 min</span>
+</div>
+<span class="font-data-code text-data-code text-secondary">Causal anchor T ≤ T0</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">06 // TENSOR</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">view_in_ar</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Tensor Normalize</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Multi-channel tensor packing with brightness normalization and rotational invariance.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Bounds</span>
+<span class="font-data-code text-data-code text-primary font-medium">[-1.0, 1.0]</span>
+</div>
+<span class="font-data-code text-data-code text-on-surface-variant">Zero-lookahead guarantee</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-primary-container text-on-primary rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary text-primary font-medium">07 // SERVE</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">psychology</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-on-primary font-semibold">Model Serving</span>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+              Direct ingestion into ResNet-50 v2.4 continuous MSW regressor and 6-class ordinal classifier.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-primary -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-primary-container">Target</span>
+<span class="font-data-code text-data-code text-secondary-fixed font-medium">Module A / ResNet</span>
+</div>
+<span class="font-data-code text-data-code text-on-primary-container">ConvLSTM Nowcast ready</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+<div class="flex items-center gap-2.5">
+<span class="flex items-center justify-center w-7 h-7 rounded-lg bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">B</span>
+<div>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">Pipeline B: Track Prediction Pipeline</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-2">(Kinematics &amp; Spatiotemporal Trajectory)</span>
+</div>
+</div>
+<div class="flex items-center gap-2 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">6 Synchronized Stages</span>
+<span class="text-outline">•</span>
+<span class="text-secondary font-medium">Orthodromic Spatial Physics</span>
+</div>
+</div>
+<div class="relative overflow-x-auto pb-4">
+<div class="flex items-stretch gap-3 min-w-[1180px]">
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">B1 // CATALOG</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">dataset</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Catalog Ingestion</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              NOAA IBTrACS v04r01 North Indian Ocean subset + RSMC IMD official best-track bulletins.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Volume</span>
+<span class="font-data-code text-data-code text-primary font-medium">62,886 fixes</span>
+</div>
+<span class="font-data-code text-data-code text-on-surface-variant">1,861 tracked systems</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">B2 // FILTER</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">alt_route</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Track Splitting</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              3-hourly synoptic interval interpolation with geodesic velocity bounding &amp; inland cutoff.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Sampling</span>
+<span class="font-data-code text-data-code text-primary font-medium">Δt = 3 hrs</span>
+</div>
+<span class="font-data-code text-data-code text-secondary">Zero-leakage boundary</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">B3 // KINEMATICS</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">architecture</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Feature Engineering</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Great-circle orthodromic displacements (Δx, Δy), translation azimuth, and ΔP.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Ref System</span>
+<span class="font-data-code text-data-code text-primary font-medium">WGS 84 (km)</span>
+</div>
+<span class="font-data-code text-data-code text-on-surface-variant">Steering flow integration</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">B4 // WINDOWS</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">date_range</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Causal Windows</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Sliding temporal origins with strictly future-masked horizons at +6h, +12h, and +24h.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Lead Times</span>
+<span class="font-data-code text-data-code text-primary font-medium">+6h, +12h, +24h</span>
+</div>
+<span class="font-data-code text-data-code text-secondary">Causal anchor locked</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">B5 // MODELS</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">hub</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Track Inference</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Parallel execution of B1 Geodesic, B2 Recurrent GRU, and B3 Hybrid Physics-Residual.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Advection</span>
+<span class="font-data-code text-data-code text-primary font-medium">Beta-drift hybrid</span>
+</div>
+<span class="font-data-code text-data-code text-secondary">3-way model stack</span>
+</div>
+</div>
+<div class="flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+<div class="flex-1 flex flex-col justify-between p-space-sm bg-surface-container-lowest rounded-xl shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">B6 // GEODETIC QA</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">radar</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary font-semibold">Geodetic Verification</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Great-circle error computation against verified IMD ground-truth coordinates &amp; landfall crosslines.
+            </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low -mx-space-sm -mb-space-sm p-space-xs rounded-b-xl flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Output</span>
+<span class="font-data-code text-data-code text-primary font-medium">Track Dispersion</span>
+</div>
+<span class="font-data-code text-data-code text-on-surface-variant">Cone boundaries (km)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between p-space-sm rounded-xl bg-surface-container-low gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">science</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Multispectral Sensor Configurations</span>
+</div>
+<div class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium tracking-wide">
+        PROPOSED RESEARCH INPUT CONFIGURATIONS (EXPERIMENTAL RFC — NOT PREVIOUSLY TRAINED)
+      </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-code text-data-code text-primary font-bold px-2 py-0.5 rounded bg-surface-container-high">A0</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary bg-surface-container-low px-2 py-0.5 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active Online
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mt-1">Baseline Thermal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            TIR-1 (10.8 μm Clean Window). Single-channel 201×201 calibrated Planck brightness temperature array.
+          </p>
+<div class="rounded-lg bg-surface-container-low p-space-xs mt-2 flex flex-col gap-1 font-label-sm text-label-sm">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Channels:</span>
+<span class="font-data-code text-data-code text-primary">1 × [TIR-1]</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Resolution:</span>
+<span class="font-data-code text-data-code text-primary">4 km / nadir</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Model Binding:</span>
+<span class="font-data-code text-data-code text-secondary font-medium">ResNet-50 v2.4</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Production Weight</span>
+<span class="font-data-code text-data-code text-primary font-bold">100% In-Use</span>
+</div>
+</div>
+<div class="flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-code text-data-code text-primary font-bold px-2 py-0.5 rounded bg-surface-container-high">A1</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary bg-surface-container-high px-2 py-0.5 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Ingest Verified
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mt-1">Dual-Window Split</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            TIR-1 (10.8 μm) + TIR-2 (12.0 μm Split Window). Differential optical depth and moisture attenuation corrections.
+          </p>
+<div class="rounded-lg bg-surface-container-low p-space-xs mt-2 flex flex-col gap-1 font-label-sm text-label-sm">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Channels:</span>
+<span class="font-data-code text-data-code text-primary">2 × [TIR-1, TIR-2]</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Physics Delta:</span>
+<span class="font-data-code text-data-code text-primary">ΔT(10.8 - 12.0)</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Model Binding:</span>
+<span class="font-data-code text-data-code text-outline">Pending Retrain</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pre-calc Ready</span>
+<span class="font-data-code text-data-code text-secondary font-bold">L1B Collocated</span>
+</div>
+</div>
+<div class="flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-code text-data-code text-primary font-bold px-2 py-0.5 rounded bg-surface-container-high">A2</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2 py-0.5 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Experimental
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mt-1">Tri-Band Convective</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            TIR-1 + TIR-2 + WV (6.8 μm Upper-Tropospheric Water Vapor). Cirrus shear detection and deep convection envelope masking.
+          </p>
+<div class="rounded-lg bg-surface-container-low p-space-xs mt-2 flex flex-col gap-1 font-label-sm text-label-sm">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Channels:</span>
+<span class="font-data-code text-data-code text-primary">3 × [TIR1, TIR2, WV]</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Shear Signal:</span>
+<span class="font-data-code text-data-code text-primary">Upper 200-500 hPa</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Model Binding:</span>
+<span class="font-data-code text-data-code text-outline">RFC Stage</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Specification</span>
+<span class="font-data-code text-data-code text-primary font-bold">RFC-410 Approved</span>
+</div>
+</div>
+<div class="flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-code text-data-code text-primary font-bold px-2 py-0.5 rounded bg-surface-container-high">A3</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2 py-0.5 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Architectural RFC
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mt-1">Quad-Spectral Suite</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            TIR-1 + TIR-2 + WV + MIR (3.9 μm Mid-Infrared shortwave). Day/night solar albedo normalization and fine eye wall resolution.
+          </p>
+<div class="rounded-lg bg-surface-container-low p-space-xs mt-2 flex flex-col gap-1 font-label-sm text-label-sm">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Channels:</span>
+<span class="font-data-code text-data-code text-primary">4 × [T1, T2, WV, MIR]</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Eye Core Resol:</span>
+<span class="font-data-code text-data-code text-primary">Sub-2km Equivalent</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Model Binding:</span>
+<span class="font-data-code text-data-code text-outline">Future Module</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pipeline Readiness</span>
+<span class="font-data-code text-data-code text-outline font-bold">Planned Q3 2025</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col lg:flex-row gap-space-md">
+<div class="flex-1 flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-sm gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">terminal</span> Live Runner Execution Stream
+        </span>
+<span class="font-data-code text-data-code text-secondary bg-surface-container-low px-2 py-0.5 rounded">BUFFER: 2,400 TENSORS</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low font-data-code text-data-code text-on-surface flex flex-col gap-1 overflow-x-auto max-h-48">
+<div class="flex items-center gap-2">
+<span class="text-outline">14:02:18.012</span>
+<span class="text-secondary font-medium">[INGEST]</span>
+<span>Granule INSAT3DR_TIR1_20241024_0600.h5 (SHA-256 verified)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-outline">14:02:18.019</span>
+<span class="text-primary font-medium">[CALIB]</span>
+<span>Planck lookup inverse completed. Applied -0.42 K sensor delta.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-outline">14:02:18.024</span>
+<span class="text-primary font-medium">[GEODETIC]</span>
+<span>Lambert Azimuthal centered at (16.24N, 89.12E). Extracted 201x201 bounding grid.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-outline">14:02:18.028</span>
+<span class="text-secondary font-medium">[IMD-SYNC]</span>
+<span>Collocated RSMC New Delhi Bulletin #14 (Offset Δt = 4.2 min, causal valid).</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-outline">14:02:18.031</span>
+<span class="text-primary font-medium">[SERVE]</span>
+<span>Dispatching tensor batch [16, 1, 201, 201] to ResNet-50 inference runtime (Node-4).</span>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-96 flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-sm justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified</span> Governance &amp; Standards
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atmospheric &amp; Marine Operations</span>
+</div>
+<div class="flex flex-col gap-2 font-label-sm text-label-sm">
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Standard</span>
+<span class="font-data-code text-data-code text-primary font-medium">WMO Doc 1555 Compliant</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Geodetic Anchor</span>
+<span class="font-data-code text-data-code text-primary font-medium">EPSG:4326 / WGS 84</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Audit Verification</span>
+<span class="font-data-code text-data-code text-secondary font-medium">Deterministic Digest Pass</span>
+</div>
+</div>
+<button class="w-full py-2 px-3 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md flex items-center justify-center gap-1.5" id="btn-revalidate">
+<span class="material-symbols-outlined text-[16px]">sync</span> Run Pipeline Re-validation
+      </button>
+</div>
+</div>
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/40 backdrop-blur-sm" id="diagnostics-modal">
+<div class="w-full max-w-xl bg-surface-container-lowest rounded-xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">monitor_heart</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">Pipeline Diagnostics Engine</h2>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" id="btn-close-modal">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<p>All automated unit and physical sanity tests are operating within nominal thresholds for real-time operation:</p>
+<div class="flex flex-col gap-2 font-label-sm text-label-sm">
+<div class="flex justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Planck Look-Up Inversion Error:</span>
+<span class="font-data-code text-data-code text-secondary">±0.003 K max</span>
+</div>
+<div class="flex justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Lambert Azimuthal Distortion (804 km radius):</span>
+<span class="font-data-code text-data-code text-secondary">&lt; 0.08% metric drift</span>
+</div>
+<div class="flex justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Synoptic Collocation Time Jitter:</span>
+<span class="font-data-code text-data-code text-secondary">σ = 1.4 min</span>
+</div>
+<div class="flex justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">Future Leakage Guard Bitmask:</span>
+<span class="font-data-code text-data-code text-secondary">PASSED (100% Causal)</span>
+</div>
+</div>
+</div>
+<div class="flex justify-end gap-2 pt-2">
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md" id="btn-ack-modal">
+          Acknowledge Status
+        </button>
+</div>
+</div>
+</div>
+<script>
+    (function() {
+      const diagBtn = document.getElementById('btn-diag');
+      const modal = document.getElementById('diagnostics-modal');
+      const closeBtn = document.getElementById('btn-close-modal');
+      const ackBtn = document.getElementById('btn-ack-modal');
+      const exportBtn = document.getElementById('btn-yaml-export');
+      const revalBtn = document.getElementById('btn-revalidate');
+
+      function openModal() {
+        modal.classList.remove('hidden');
+      }
+      function closeModal() {
+        modal.classList.add('hidden');
+      }
+
+      if (diagBtn) diagBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (ackBtn) ackBtn.addEventListener('click', closeModal);
+
+      if (exportBtn) {
+        exportBtn.addEventListener('click', function() {
+          const yamlContent = `name: vayumarg-scientific-pipeline
+version: "3.2.0-PROD"
+standard: WMO-1555
+pipelines:
+  satellite_intensity:
+    input: [HDF5, L1B]
+    stages:
+      - ingestion: MOSDAC_ISRO
+      - verification: missing_threshold_0.4_pct
+      - calibration: planck_inversion_bias_minus_0.42K
+      - window: 201x201_laea_wgs84_4km
+      - ground_truth: RSMC_New_Delhi_synoptic
+      - tensor: min_max_rotational_invariant
+      - inference: ResNet50_v2.4
+  track_prediction:
+    input: NOAA_IBTrACS_v04r01_NIO
+    stages:
+      - track_filter: 3h_synoptic
+      - kinematics: great_circle_wgs84
+      - causal_windows: [+6h, +12h, +24h]
+      - inference_models: [B1_Geodesic, B2_GRU, B3_Hybrid_Advection]
+`;
+          const blob = new Blob([yamlContent], { type: 'text/yaml' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'vayumarg_pipeline_spec_v3.2.yaml';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        });
+      }
+
+      if (revalBtn) {
+        revalBtn.addEventListener('click', function() {
+          const originalText = revalBtn.innerHTML;
+          revalBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin">refresh</span> Re-verifying nodes...';
+          setTimeout(function() {
+            revalBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> Verified All Nodes';
+            setTimeout(function() {
+              revalBtn.innerHTML = originalText;
+            }, 2000);
+          }, 1200);
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest py-space-sm px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full flex flex-col md:flex-row items-center justify-between gap-2 font-label-sm text-label-sm text-on-surface-variant"><div class="flex flex-wrap items-center gap-2"><span>Governance SHA: <span class="font-data-code text-data-code text-primary">9f8a3c2e17b8</span></span><span>•</span><span>WMO Spatial-Temporal Compliant</span><span>•</span><span>Geospatial Ref: <span class="font-data-code text-data-code text-primary">WGS 84 / EPSG:4326</span></span></div><div>© 2025 Atmospheric &amp; Marine Intelligence Laboratory</div></div></footer></div></body></html>

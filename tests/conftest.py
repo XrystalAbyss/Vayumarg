@@ -5,8 +5,15 @@ and provides synthetic test fixtures strictly labeled as synthetic.
 """
 
 import os
+from pathlib import Path
+import sys
 import uuid
 from datetime import UTC, datetime
+
+# Ensure current worktree's src has highest priority in sys.path
+_worktree_src = str(Path(__file__).resolve().parent.parent / "src")
+if sys.path[0] != _worktree_src:
+    sys.path.insert(0, _worktree_src)
 
 import pytest
 from sqlalchemy.orm import Session

@@ -1,0 +1,9 @@
+{
+  "generated_utc": "2026-11-30",
+  "health": {
+    "status_code": 200,
+    "status": "OPERATIONAL",
+    "db": "PostgreSQL 16.4 / PostGIS 3.4.3"
+  },
+  "scenarios_count": 6
+}

@@ -1,0 +1,37 @@
+{
+  "milestone": "P1.3B",
+  "cyclone": "AMPHAN",
+  "execution_timestamp_utc": "2026-11-14T19:40:25.087149+00:00",
+  "cumulative_bytes_transferred": 893920033,
+  "combined_cap_bytes": 1300000000,
+  "per_file_cap_bytes": 450000000,
+  "records": [
+    {
+      "gid": "8352670",
+      "filename": "3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+      "path": "data/staging/satellite/mosdac_p13b/3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+      "bytes_transferred": 290904381,
+      "file_size": 290904381,
+      "sha256": "f4d3b197d6d2eedf4c8b4f4a56aae940bade7e1142ae177dba3a792578222b02",
+      "status": "VERIFIED_ACQUIRED"
+    },
+    {
+      "gid": "8353049",
+      "filename": "3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+      "path": "data/staging/satellite/mosdac_p13b/3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+      "bytes_transferred": 295396209,
+      "file_size": 295396209,
+      "sha256": "d2b9166642b9a0d12fea3b859632a57f187ab3419fe2fe2832aa59f6de44883e",
+      "status": "VERIFIED_ACQUIRED"
+    },
+    {
+      "gid": "8354282",
+      "filename": "3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+      "path": "data/staging/satellite/mosdac_p13b/3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+      "bytes_transferred": 307619443,
+      "file_size": 307619443,
+      "sha256": "c415d2958fdf63f56bbffcc9f6ee50643fc84f629e9b5c95936b56005efe2283",
+      "status": "VERIFIED_ACQUIRED"
+    }
+  ]
+}

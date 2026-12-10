@@ -1,0 +1,30 @@
+{
+  "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed42": {
+    "cpu": 71.475,
+    "cuda": 95.99
+  },
+  "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed123": {
+    "cpu": 69.124,
+    "cuda": 1.898
+  },
+  "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed777": {
+    "cpu": 71.152,
+    "cuda": 9.384
+  },
+  "ExpC_ResNet18_IR_WV_BoundedFullFT_seed42": {
+    "cpu": 72.446,
+    "cuda": 10.78
+  },
+  "ExpC_ResNet18_IR_WV_BoundedFullFT_seed123": {
+    "cpu": 77.688,
+    "cuda": 10.433
+  },
+  "ExpC_ResNet18_IR_WV_BoundedFullFT_seed777": {
+    "cpu": 74.961,
+    "cuda": 5.251
+  },
+  "M3_A3_resnet18_ir1_wv_seed42": {
+    "cpu": 72.043,
+    "cuda": 11.056
+  }
+}

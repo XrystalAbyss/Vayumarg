@@ -1,0 +1,19 @@
+{
+  "provider_error_categories": [
+    "Download Complete!"
+  ],
+  "http_status": null,
+  "files_announced_downloading": 0,
+  "skipped_reported": null,
+  "downloaded_reported": null,
+  "granule_id": "13623453",
+  "expected_filename": "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+  "exit_code": 0,
+  "execution_directory": "C:\\Users\\astra\\AppData\\Local\\Temp\\vayumarg_mosdac_y6_58dvg",
+  "resolved_download_directory": "C:\\Users\\astra\\AppData\\Local\\Temp\\pytest-of-astra\\pytest-178\\test_downloader_filename_misma0\\downloads",
+  "new_file_count": 1,
+  "new_files": [
+    "C:\\Users\\astra\\AppData\\Local\\Temp\\pytest-of-astra\\pytest-178\\test_downloader_filename_misma0\\downloads\\UNEXPECTED_GRANULE.h5"
+  ],
+  "redacted_output_excerpt": "Download Complete!\n"
+}

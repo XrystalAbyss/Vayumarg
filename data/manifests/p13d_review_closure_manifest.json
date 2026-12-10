@@ -1,0 +1,174 @@
+{
+  "milestone": "P1.3D.1",
+  "title": "Independent Review Closure & Handoff Manifest",
+  "generated_at": "2026-11-15T03:33:00Z",
+  "branch": "feat/v3-p13d-scientific-correction-validation",
+  "base_commit": "45406f8",
+  "status": "CONDITIONALLY_ACCEPTED_AND_CLOSED",
+  "governance": {
+    "zero_satellite_acquisitions": true,
+    "zero_database_mutations": true,
+    "zero_model_retraining": true,
+    "zero_remote_git_pushes": true,
+    "module_a_code_mutated": false,
+    "module_b_code_mutated": false,
+    "dashboard_code_mutated": false
+  },
+  "model_identifiers": {
+    "satellite_convlstm": {
+      "path": "models/vayumarg/vision/satellite_convlstm_best.pt",
+      "architecture": "CycloneConvLSTM-32-64",
+      "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d"
+    },
+    "satellite_cnn": {
+      "path": "models/vayumarg/vision/satellite_cnn_best.pt",
+      "architecture": "ResNet-18 (IR)",
+      "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865"
+    },
+    "track_gru": {
+      "path": "models/vayumarg/track_gru_best.pt",
+      "architecture": "TrackGRU-64-128",
+      "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986"
+    },
+    "track_hybrid_residual": {
+      "path": "models/vayumarg/track_hybrid_residual_best.pt",
+      "architecture": "PhysicsResidualGRU",
+      "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0"
+    }
+  },
+  "dataset_identifiers": {
+    "training_corpus": {
+      "name": "NASA Tropical Cyclone Wind Sequence Benchmark",
+      "source": "NASA IMPACT / DrivenData (NOAA GOES-16/17 Clean IR 11 µm)",
+      "regions": "North Atlantic and Eastern Pacific (2017-2019)",
+      "label_convention": "1-minute maximum sustained surface wind (knots)",
+      "crop_dimensions": "366x366 raw resized to 64x64, storm-centered"
+    },
+    "evaluation_observations": {
+      "agency": "ISRO MOSDAC",
+      "platform": "INSAT-3DR",
+      "product": "3RIMG_L1B_STD",
+      "cyclones": [
+        "BIPARJOY (2023, Arabian Sea)",
+        "AMPHAN (2020, Bay of Bengal)"
+      ]
+    }
+  },
+  "validated_quantitative_results": {
+    "suite_b_earth_fixed": {
+      "amphan_2020": {
+        "advective_persistence": {
+          "rmse_kelvin": 18.0757,
+          "mae_kelvin": 12.8439,
+          "psnr_db": 17.14,
+          "ssim": 0.5455,
+          "skill_score": 0.2890,
+          "fss_210k_win3": 0.8918,
+          "fss_210k_win5": 0.9180
+        },
+        "convlstm": {
+          "rmse_kelvin": 20.2688,
+          "mae_kelvin": 16.4250,
+          "psnr_db": 16.14,
+          "ssim": 0.5035,
+          "skill_score": 0.1060,
+          "fss_210k_win3": 0.8409,
+          "fss_210k_win5": 0.8733
+        },
+        "persistence_0": {
+          "rmse_kelvin": 21.4362,
+          "mae_kelvin": 15.3586,
+          "psnr_db": 15.66,
+          "ssim": 0.4702,
+          "skill_score": 0.0
+        },
+        "linear_trend": {
+          "rmse_kelvin": 33.4234,
+          "mae_kelvin": 23.5351,
+          "psnr_db": 11.80,
+          "ssim": 0.3863,
+          "skill_score": -1.4311
+        }
+      },
+      "biparjoy_2023": {
+        "advective_persistence": {
+          "rmse_kelvin": 15.7690,
+          "mae_kelvin": 11.8290,
+          "psnr_db": 18.32,
+          "ssim": 0.4810,
+          "skill_score": 0.3553,
+          "fss_210k_win3": 0.8907,
+          "fss_210k_win5": 0.9149
+        },
+        "persistence_0": {
+          "rmse_kelvin": 19.6392,
+          "mae_kelvin": 15.0037,
+          "psnr_db": 16.42,
+          "ssim": 0.4548,
+          "skill_score": 0.0
+        },
+        "convlstm": {
+          "rmse_kelvin": 19.9836,
+          "mae_kelvin": 16.5976,
+          "psnr_db": 16.27,
+          "ssim": 0.5286,
+          "skill_score": -0.0354,
+          "fss_210k_win3": 0.8444,
+          "fss_210k_win5": 0.8747
+        },
+        "linear_trend": {
+          "rmse_kelvin": 26.0856,
+          "mae_kelvin": 19.2833,
+          "psnr_db": 13.95,
+          "ssim": 0.2861,
+          "skill_score": -0.7642
+        }
+      }
+    },
+    "native_1min_intensity_errors": {
+      "biparjoy_2023": {
+        "model_knots": 77.6898,
+        "jtwc_knots": 88.0,
+        "delta_knots": -10.3102,
+        "provenance": "IBTrACS v04 interpolated 3-hourly record (iflag=P)"
+      },
+      "amphan_2020": {
+        "model_knots": 74.5532,
+        "jtwc_knots": 98.0,
+        "delta_knots": -23.4468,
+        "provenance": "IBTrACS v04 interpolated 3-hourly record (iflag=P, linearly interpolated from 00Z 100kt and 06Z 95kt)"
+      },
+      "cohort_mae_knots": 16.8785
+    }
+  },
+  "native_wind_conventions": {
+    "model_native_space": "1-minute maximum sustained surface wind (knots)",
+    "primary_reference": "JTWC (IBTrACS USA_WIND series)",
+    "imd_3min_classification": "NOT_DIRECTLY_COMPARABLE",
+    "conversion_factor_policy": "No universal scalar conversion factor exists between 1-min and 3-min averaging standards in WMO literature. The factor 0.88 is purged as it applies strictly to 1-min vs 10-min conversions.",
+    "hypothetical_illustrations": "Exploratory sensitivity tests (e.g. R in [0.90, 0.95]) are non-standard and carry no physical authority."
+  },
+  "retrospective_only_labels": {
+    "evaluation_classification": "RETROSPECTIVE_BENCHMARK",
+    "input_coordinate_source": "Post-season Best Track archives (IBTrACS / IMD), not real-time operational advisory bulletins",
+    "lead_time_status": "Nominal 3-hour observation interval (23:58 to 02:58 UTC). Pseudo-exact operational lead times (e.g. 163.12 min) are retracted due to absence of verified dissemination timestamps in archive metadata."
+  },
+  "supported_claims": [
+    "Advective persistence outperforms ConvLSTM on tested steady-motion cases in Suite B (N=2)",
+    "Linear trend extrapolation diverges severely across both tested cyclones (skill < -0.76)",
+    "ConvLSTM generates numerically stable predictions and smooth cloud boundaries (SSIM 0.50-0.53)",
+    "Deep convective area (Tb < 210 K) is underestimated by ConvLSTM by 8.3% to 12.7%",
+    "Total absence of T4 target data leakage in model inference and baselines"
+  ],
+  "prohibited_or_unsupported_claims": [
+    "DO NOT claim universal cross-basin superiority of Advective Persistence across all dynamical regimes without larger cohort testing",
+    "DO NOT claim L2 MSE loss or Global Average Pooling has been causally proven as failure mechanisms without controlled ablation experiments",
+    "DO NOT claim operational reproducibility or real-time deployment skill from retrospective best-track centered frames",
+    "DO NOT apply 0.88 or other scalar factors as standard 1-minute to 3-minute conversions"
+  ],
+  "scientific_warnings": [
+    "Climatological mean compression: ConvLSTM underestimates extreme cyclonic intensity (>85 kt)",
+    "Convective core saturation: INSAT-3DR detectors saturate near 179.86 K; ConvLSTM predictions do not reach below 194.35 K",
+    "Small sample constraint (N=2): results constitute proof-of-concept case studies, not generalized statistical validation"
+  ]
+}
