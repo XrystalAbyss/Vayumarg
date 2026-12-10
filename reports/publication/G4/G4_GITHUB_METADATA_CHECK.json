@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/XrystalAbyss/Vayumarg",
+  "base_main_sha": "b1c1425d63ac61af941ed612647be533aa3bff2a",
+  "about_description": "AI/ML research platform for North Indian Ocean tropical cyclone analysis, satellite intensity estimation and short-range track forecasting.",
+  "homepage": "",
+  "topics": [
+    "computer-vision",
+    "deep-learning",
+    "fastapi",
+    "forecasting",
+    "machine-learning",
+    "meteorology",
+    "pytorch",
+    "remote-sensing",
+    "satellite-imagery",
+    "tropical-cyclones"
+  ],
+  "pre_merge_detected_license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "note_license_detection": "Will re-verify MIT spdx_id after canonical LICENSE PR merges into main",
+  "huggingface": {
+    "evaluation_dataset": {
+      "id": "XrystalAbyss/Vayumarg-Evaluation-Dataset",
+      "private": false,
+      "sha": "65f911bcbbb9935585671c00bc167a6eaadf1fd5"
+    },
+    "research_archive": {
+      "id": "XrystalAbyss/Vayumarg-Research-Archive",
+      "private": false,
+      "sha": "a857cf0d5265fe77abb6dc50661322e8a2a3a752"
+    }
+  }
+}

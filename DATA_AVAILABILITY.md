@@ -1,17 +1,17 @@
-# VAYUMARG 4.0 — Data Availability, Provenance & Private Archive Access
+# VAYUMARG 4.0 — Data Availability, Provenance & Hugging Face Access
 
 VAYUMARG 4.0 separates source code and lightweight cryptographic/split manifests (tracked in this Git repository) from multi-gigabyte research corpora and restricted satellite granules.
 
 ---
 
-## 1. Private Hugging Face Archive (`XrystalAbyss/Vayumarg-Research-Archive`)
+## 1. Hugging Face Repositories (`Vayumarg-Evaluation-Dataset` & `Vayumarg-Research-Archive`)
 
-- **Repository URL:** `https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive`
-- **Repository Type & Visibility:** `dataset`, strictly **`private=True`**
-- **Pinned Verified Data Revision:** `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`
-- **Archived Contents:** **`2,563` research files** (`21,369,358,031` logical bytes; `2,554` LFS entries SHA-256 verified)
-- **Dataset Card (`README.md`):** Published at commit `a857cf0d5265fe77abb6dc50661322e8a2a3a752` without modifying any archived scientific files or `.gitattributes`.
-- **Evaluator Note:** Because this dataset repository is strictly private, **anonymous evaluators will receive HTTP `404` or access-denied errors** when browsing the URL unauthenticated. Do not interpret private access control as broken archiving.
+- **Public Evaluation Dataset (`https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Evaluation-Dataset`):**
+  - **Visibility:** Public (`repo_type="dataset"`, `private=False`) — canonical open evaluation package (`metadata/`, `splits/`, `evaluation/`, `examples/`, and NOAA NCEI IBTrACS v04r01 NIO records).
+- **Full Research Archive (`https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive`):**
+  - **Pinned Verified Data Revision:** `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24` (`README.md` card at `a857cf0d5265fe77abb6dc50661322e8a2a3a752`).
+  - **Archived Contents:** **`2,563` research files** (`21,369,358,031` logical bytes; `2,554` LFS entries SHA-256 verified).
+  - **Visibility & Rights Notice:** Temporarily set to public by the maintainer for academic review. **Public visibility does NOT grant third-party redistribution or commercial licenses** over NTU TCIR HDF5 archives (`20.23 GB`), calibrated INSAT-3DR L1C crops (`insat_l1c_crops_*.h5`), INSAT-3DR L1B ConvLSTM `.npy` arrays, or mixed-source candidate checkpoints (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
 ---
 
@@ -23,8 +23,8 @@ The Data Module classifies every dataset family using live lightweight checks:
 |---|---|---|
 | `LOCAL_CORE` | Available locally in the canonical workspace | Tracked manifests (`data/manifests/`), IBTrACS/IMD CSVs, `49` local checkpoints + `18` demo INSAT crops on authorized research workstations |
 | `EXTERNAL_ARCHIVED` | Present on verified external archive `D:\VAYUMARG_ARCHIVE\` | `2,563` `hf_research` files (`21.369 GB`) + `350` restricted raw MOSDAC granules (`26.909 GB`) |
-| `HF_PRIVATE_ARCHIVED` | Available to authenticated owner from private Hugging Face at `d53be691...` | Permitted TCIR, NASA JPGs, processed INSAT crops, candidate checkpoints, and Module B split CSVs when `D:` is disconnected |
-| `UNAVAILABLE` | Neither locally present nor retrievable remotely | Restricted raw ISRO/MOSDAC granules when `D:` is disconnected, or private HF assets without authentication |
+| `HF_PRIVATE_ARCHIVED` | Status badge identifier returned by `DataResolver` for assets hosted in `XrystalAbyss/Vayumarg-Research-Archive` (`d53be691...`, currently public for academic review) | Permitted TCIR, NASA JPGs, processed INSAT crops, candidate checkpoints, and Module B split CSVs when `D:` is disconnected |
+| `UNAVAILABLE` | Neither locally present nor retrievable remotely | Restricted raw ISRO/MOSDAC granules when `D:` is disconnected, or unpermitted/missing paths |
 
 ---
 
@@ -51,16 +51,18 @@ Full table: [final_submission/F1/DATASET_AND_SPLITS_TABLE.md](final_submission/F
 Implemented in [src/vayumarg/data/resolver.py](src/vayumarg/data/resolver.py), assets resolve strictly in priority order:
 
 ```text
-1. C: Local Core  -->  2. D:\VAYUMARG_ARCHIVE\  -->  3. Private HF (permitted only)  -->  4. OfflineAssetUnavailableError
+1. C: Local Core  -->  2. D:\VAYUMARG_ARCHIVE\  -->  3. HF Research Archive (permitted prefixes only)  -->  4. OfflineAssetUnavailableError
 ```
+
+*(Runtime `DataResolver` status tokens (`HF_PRIVATE_ARCHIVED`, etc.) and file-compatibility checks in `src/vayumarg/data/resolver.py` are preserved unchanged.)*
 
 ### Restricted Asset Rules & Model Checkpoints
 - **Raw MOSDAC Boundary (`RESTRICTED_MOSDAC_PREFIXES`):** `350` raw ISRO/MOSDAC files (`26,909,034,061` bytes) reside **exclusively** on `D:\VAYUMARG_ARCHIVE\mosdac_raw\`. They are never uploaded to GitHub or Hugging Face, and `DataResolver` permanently blocks HF downloads for restricted MOSDAC prefixes.
-- **Model Checkpoints:** On authorized local research workstations, `49` verified checkpoints (`42` production/registry + `6` M4B finalists + `1` M3 reference) are retained locally or resolved from `D:\`, while `43` non-production candidate files (`.pt`/`.pkl`) are mirrored in the private HF archive. Public GitHub contains **zero** binary model weights.
+- **Model Checkpoints:** On authorized local research workstations, `49` verified checkpoints (`42` production/registry + `6` M4B finalists + `1` M3 reference) are retained locally or resolved from `D:\`, while `43` non-production candidate files (`.pt`/`.pkl`) reside in the Hugging Face Research Archive. Public GitHub contains **zero** binary model weights.
 
-### Authenticated Selective Retrieval Example (Permitted File + SHA-256 Check)
+### Selective Retrieval Example (`hf_hub_download` + SHA-256 Check)
 
-Authenticate first via `hf auth login` or `HF_TOKEN` environment variable (never embed tokens in scripts or commits):
+No authentication token is required while the Hugging Face repositories remain temporarily open for evaluation (or use `hf auth login` / `HF_TOKEN` when accessing private archives):
 
 ```python
 import hashlib
@@ -95,5 +97,5 @@ print(f"Verified asset ready: {local_path}")
 
 - **Level A (Public Source Inspection):** Read code, manifests, scientific contracts, and `final_submission/F1/`.
 - **Level B (Public Lightweight CI Tests):** Runs `153` isolated unit/contract tests + `23` synthetic PostGIS tests + frontend lint/build with zero private data.
-- **Level C (Full Private Research Environment):** Local `49` checkpoints + `D:\VAYUMARG_ARCHIVE\` + private HF + populated PostGIS (`1,860` storms).
-- **Licensing Boundary:** VAYUMARG's [MIT License](LICENSE) covers only source code and documentation; no blanket redistribution license is granted over third-party datasets, derived INSAT imagery, or trained model weights.
+- **Level C (Full Research Environment):** Local `49` checkpoints + `D:\VAYUMARG_ARCHIVE\` + Hugging Face Research Archive + populated PostGIS (`1,860` storms).
+- **Licensing Boundary:** VAYUMARG's [MIT License](LICENSE) covers only source code and project-authored documentation; third-party datasets, derived INSAT imagery, and trained model weights remain governed by upstream provider terms ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).

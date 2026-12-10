@@ -58,4 +58,4 @@ typing-inspection==0.4.5
 tzdata==2026.6
 urllib3==2.8.0
 uvicorn==0.54.0
--e file:///C:/Users/astra/Desktop/Project/Vayumarg_U2_Integration
+-e .
