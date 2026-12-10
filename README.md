@@ -14,9 +14,10 @@ AI/ML research and retrospective decision-support platform for North Indian Ocea
 [![Scope: Research Demo](https://img.shields.io/badge/Scope-Scientific_Research_Demo-334155.svg?style=flat-square)](REPRODUCIBILITY.md)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-475569.svg?style=flat-square)](LICENSE)
 
-[![HF Research Archive (Private)](https://img.shields.io/badge/HuggingFace-Private_Research_Archive-0284C7.svg?style=flat-square)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)
+[![HF Evaluation Dataset](https://img.shields.io/badge/HuggingFace-Public_Evaluation_Dataset-0EA5E9.svg?style=flat-square)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Evaluation-Dataset)
+[![HF Research Archive](https://img.shields.io/badge/HuggingFace-Full_Research_Archive-0284C7.svg?style=flat-square)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)
 
-[Documentation Index](docs/README.md) · [Setup Guide](SETUP.md) · [Reproducibility](REPRODUCIBILITY.md) · [Data & Hugging Face](DATA_AVAILABILITY.md) · [HF Research Archive (Private)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive) · [Limitations](SCIENTIFIC_LIMITATIONS.md) · [Evidence Package](final_submission/F1/PROJECT_TECHNICAL_FACTS.md)
+[Documentation Index](docs/README.md) · [Setup Guide](SETUP.md) · [Reproducibility](REPRODUCIBILITY.md) · [Data & Hugging Face](DATA_AVAILABILITY.md) · [Evaluation Dataset (HF)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Evaluation-Dataset) · [Research Archive (HF)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive) · [Limitations](SCIENTIFIC_LIMITATIONS.md) · [Evidence Package](final_submission/F1/PROJECT_TECHNICAL_FACTS.md)
 
 </div>
 
@@ -157,13 +158,18 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\stop_vayumarg.ps1 -P
 
 ---
 
-## Datasets, Provenance & Hugging Face Research Archive
+## Datasets, Provenance & Hugging Face Repositories
 
-Canonical research archive repository on Hugging Face:
-**[https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)** (`repo_type="dataset"`, **`private=True`**, pinned data revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`, README card commit `a857cf0d5265fe77abb6dc50661322e8a2a3a752`, **`2,563` files / `21,369,358,031` bytes**).
+VAYUMARG 4.0 research and evaluation data are organized across two complementary Hugging Face dataset repositories plus external-only raw satellite storage:
 
-- **Why the Archive Remains Strictly Private (Anonymous HTTP `401`):** Although **`0` raw MOSDAC granules** reside on Hugging Face, remote metadata clearance confirms that **`61` restricted or permission-unverified files (`21,323,759,904` bytes)** remain in the repository: `4` MOSDAC-derived INSAT-3DR L1B arrays (`amphan_*.npy`), `3` calibrated INSAT-3DR L1C crop HDF5 archives (`insat_l1c_crops_{d0,m4a_v2,m5a}.h5`), `1` protected M5B held-out split table (`dataset_a_insat_m5a_splits.csv`), `6` NTU TCIR HDF5/CSV files (`20.23 GB`), `4` INSAT HDF5-indexed CSVs, and `43` mixed-source candidate checkpoints. Unauthenticated requests receive HTTP **`401`** and the archive must not be flipped to public while those assets remain inside.
-- **On-Demand Resolution (`DataResolver`):** Resolves `C: Local Core -> D:\VAYUMARG_ARCHIVE -> Private HF (permitted only) -> OfflineAssetUnavailableError`. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the exact `hf_hub_download` + SHA-256 verification workflow, dataset availability matrix, and model checkpoint status.
+| Resource | Hugging Face / Storage Link | Role & Contents | Access & Governance Status |
+|---|---|---|---|
+| **1. Public Evaluation Dataset** *(Recommended for Evaluators)* | **[`XrystalAbyss/Vayumarg-Evaluation-Dataset`](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Evaluation-Dataset)** | Clean public evaluation resource containing metadata, IBTrACS v04r01 NIO tracks, storm-disjoint Module B splits, frozen aggregate evaluation manifests (`M5B`, `P1.3E`, `P1.3F`, `V4.2B`, `V4.2D`), and public examples | **Public** (`private=False`); primary open evaluation resource (`U.S. Public Domain` / `MIT` metadata & `CC-BY-4.0` assets) |
+| **2. Full Research Archive** | **[`XrystalAbyss/Vayumarg-Research-Archive`](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)** | Complete derived research collection (`2,563` files / `21,369,358,031` bytes at pinned revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`): NASA CC-BY-4.0 frames, TCIR HDF5 archives (`20.23 GB`), INSAT-3DR L1C crop HDF5s, ConvLSTM `.npy` tensors, and `43` candidate checkpoints | **Temporarily Public for Academic Evaluation** (subject to strict third-party source terms and non-commercial / MOSDAC restrictions; `0` raw MOSDAC granules hosted) |
+| **3. Raw MOSDAC Satellite Granules** | `D:\VAYUMARG_ARCHIVE\mosdac_raw\` *(External Physical Drive Only)* | `350` raw ISRO/MOSDAC `INSAT-3DR` / `INSAT-3DS` `3RIMG_L1B_STD` & `3RIMG_L1C_SGP` HDF5 granules (`26,909,034,061` bytes) | **Strictly External / Never Hosted** on Hugging Face or GitHub |
+
+- **Temporary Academic Visibility Notice:** The owner has temporarily made `XrystalAbyss/Vayumarg-Research-Archive` public alongside `XrystalAbyss/Vayumarg-Evaluation-Dataset` for academic evaluation. Third-party datasets, NTU TCIR HDF5 packages, calibrated INSAT-3DR crops, and mixed-source candidate weights remain governed by their upstream source restrictions and are excluded from the repository MIT code license.
+- **On-Demand Resolution (`DataResolver`):** Resolves `C: Local Core -> D:\VAYUMARG_ARCHIVE -> Hugging Face (permitted assets only) -> OfflineAssetUnavailableError`. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for dataset inventories, cohort separation rules, and checkpoint provenance.
 
 ### Original Data Providers, Provenance & Licenses
 
@@ -172,7 +178,7 @@ Canonical research archive repository on Hugging Face:
 | **NOAA / NCEI IBTrACS v04r01** | North Indian Ocean best-track coordinates, `USA_WIND` (`1-min`), `NEWDELHI_WIND` (`3-min`) | `ibtracs.NI.list.v04r01.csv` (`DOI: 10.25921/82ty-9e16`); Knapp et al. (2010), `DOI: 10.1175/2009BAMS2755.1` | **U.S. Government Public Domain** (academic citation required; track & wind split manifests tracked locally) |
 | **India Meteorological Department (IMD)** | RSMC New Delhi `3-min` sustained wind observations & basin classifications | Regional Specialised Meteorological Centre – Tropical Cyclones, New Delhi (`https://rsmcnewdelhi.imd.gov.in/`) | Preserved strictly as `IMD_3min` in Module B (`0.88` conversion banned); source citation required |
 | **NASA IMPACT / Radiant MLHub** | `2,500` GOES-IR tropical cyclone frames (`366x366` `.jpg`, Atlantic/East Pacific) | Tropical Cyclone Wind Estimation Competition Dataset v1.0 (`DOI: 10.34911/rdnt.xs53up`) | **CC-BY-4.0** (`PUBLIC_APPROVED`; archived in HF revision `d53be691...`) |
-| **NTU TCIR Benchmark** (`BoyoChen/TCIR`) | `3,204` Indian Ocean 4-channel frames (`IR1`, `WV`, `VIS`, `PMW`) extracted from `TCIR-CPAC_IO_SH.h5` | Chen et al. (2018) `DOI: 10.1145/3219819.3219926`; Chen et al. (2019) `DOI: 10.1175/WAF-D-18-0136.1` (NOAA GridSat & CMORPH) | GitHub MIT license covers software code only; HDF5 data redistribution unverified (**kept private**) |
+| **NTU TCIR Benchmark** (`BoyoChen/TCIR`) | `3,204` Indian Ocean 4-channel frames (`IR1`, `WV`, `VIS`, `PMW`) extracted from `TCIR-CPAC_IO_SH.h5` | Chen et al. (2018) `DOI: 10.1145/3219819.3219926`; Chen et al. (2019) `DOI: 10.1175/WAF-D-18-0136.1` (NOAA GridSat & CMORPH) | GitHub MIT license covers software code only; HDF5 data redistribution unverified (temporarily accessible in Research Archive for academic review only) |
 | **ISRO / MOSDAC** (`INSAT-3DR` / `3DS`) | `350` raw `L1B_STD` / `L1C_SGP` granules (`26.909 GB`) + calibrated INSAT crop HDF5s & previews | MOSDAC / Space Applications Centre (SAC) / ISRO (`https://mosdac.gov.in`) | **Strictly Restricted** (`PRIVATE_RESTRICTED`) — see MOSDAC rules below |
 
 ### MOSDAC Redistribution Restrictions (Guidelines Section 4)
