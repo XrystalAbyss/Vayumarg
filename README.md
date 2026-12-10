@@ -14,7 +14,9 @@ AI/ML research and retrospective decision-support platform for North Indian Ocea
 [![Scope: Research Demo](https://img.shields.io/badge/Scope-Scientific_Research_Demo-334155.svg?style=flat-square)](REPRODUCIBILITY.md)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-475569.svg?style=flat-square)](LICENSE)
 
-[Documentation Index](docs/README.md) · [Setup Guide](SETUP.md) · [Reproducibility](REPRODUCIBILITY.md) · [Data & Hugging Face](DATA_AVAILABILITY.md) · [Limitations](SCIENTIFIC_LIMITATIONS.md) · [Evidence Package](final_submission/F1/PROJECT_TECHNICAL_FACTS.md)
+[![HF Research Archive (Private)](https://img.shields.io/badge/HuggingFace-Private_Research_Archive-0284C7.svg?style=flat-square)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)
+
+[Documentation Index](docs/README.md) · [Setup Guide](SETUP.md) · [Reproducibility](REPRODUCIBILITY.md) · [Data & Hugging Face](DATA_AVAILABILITY.md) · [HF Research Archive (Private)](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive) · [Limitations](SCIENTIFIC_LIMITATIONS.md) · [Evidence Package](final_submission/F1/PROJECT_TECHNICAL_FACTS.md)
 
 </div>
 
@@ -155,14 +157,29 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\stop_vayumarg.ps1 -P
 
 ---
 
-## Datasets & Private Hugging Face Archive
+## Datasets, Provenance & Hugging Face Research Archive
 
-Canonical cloud storage for permitted research assets is hosted on Hugging Face:
-**[https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)** (`repo_type="dataset"`, `private=True`, pinned data revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`, **`2,563` files / `21,369,358,031` bytes**).
+Canonical research archive repository on Hugging Face:
+**[https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)** (`repo_type="dataset"`, **`private=True`**, pinned data revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`, README card commit `a857cf0d5265fe77abb6dc50661322e8a2a3a752`, **`2,563` files / `21,369,358,031` bytes**).
 
-- **Anonymous Evaluator Note:** Unauthenticated browsers receive **`404` / access denied** because the dataset archive is intentionally strictly private.
-- **Raw MOSDAC Boundary:** `350` restricted raw ISRO/MOSDAC granules (`26,909,034,061` bytes) exist **only** on the external archive (`D:\VAYUMARG_ARCHIVE\mosdac_raw\`) and are permanently blocked from Hugging Face and GitHub.
-- **On-Demand Resolution (`DataResolver`):** Resolves `C: Local Core -> D:\VAYUMARG_ARCHIVE -> Private HF (permitted only) -> OfflineAssetUnavailableError`. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the exact `hf_hub_download` + SHA-256 verification example (`insat_l1c_crops_d0_metadata.csv`), dataset inventory table, and model checkpoint availability.
+- **Why the Archive Remains Strictly Private (Anonymous HTTP `401`):** Although **`0` raw MOSDAC granules** reside on Hugging Face, remote metadata clearance confirms that **`61` restricted or permission-unverified files (`21,323,759,904` bytes)** remain in the repository: `4` MOSDAC-derived INSAT-3DR L1B arrays (`amphan_*.npy`), `3` calibrated INSAT-3DR L1C crop HDF5 archives (`insat_l1c_crops_{d0,m4a_v2,m5a}.h5`), `1` protected M5B held-out split table (`dataset_a_insat_m5a_splits.csv`), `6` NTU TCIR HDF5/CSV files (`20.23 GB`), `4` INSAT HDF5-indexed CSVs, and `43` mixed-source candidate checkpoints. Unauthenticated requests receive HTTP **`401`** and the archive must not be flipped to public while those assets remain inside.
+- **On-Demand Resolution (`DataResolver`):** Resolves `C: Local Core -> D:\VAYUMARG_ARCHIVE -> Private HF (permitted only) -> OfflineAssetUnavailableError`. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the exact `hf_hub_download` + SHA-256 verification workflow, dataset availability matrix, and model checkpoint status.
+
+### Original Data Providers, Provenance & Licenses
+
+| Data Provider & Dataset | Scope in VAYUMARG | Provenance & Primary Reference | Distribution Terms & Status |
+|---|---|---|---|
+| **NOAA / NCEI IBTrACS v04r01** | North Indian Ocean best-track coordinates, `USA_WIND` (`1-min`), `NEWDELHI_WIND` (`3-min`) | `ibtracs.NI.list.v04r01.csv` (`DOI: 10.25921/82ty-9e16`); Knapp et al. (2010), `DOI: 10.1175/2009BAMS2755.1` | **U.S. Government Public Domain** (academic citation required; track & wind split manifests tracked locally) |
+| **India Meteorological Department (IMD)** | RSMC New Delhi `3-min` sustained wind observations & basin classifications | Regional Specialised Meteorological Centre – Tropical Cyclones, New Delhi (`https://rsmcnewdelhi.imd.gov.in/`) | Preserved strictly as `IMD_3min` in Module B (`0.88` conversion banned); source citation required |
+| **NASA IMPACT / Radiant MLHub** | `2,500` GOES-IR tropical cyclone frames (`366x366` `.jpg`, Atlantic/East Pacific) | Tropical Cyclone Wind Estimation Competition Dataset v1.0 (`DOI: 10.34911/rdnt.xs53up`) | **CC-BY-4.0** (`PUBLIC_APPROVED`; archived in HF revision `d53be691...`) |
+| **NTU TCIR Benchmark** (`BoyoChen/TCIR`) | `3,204` Indian Ocean 4-channel frames (`IR1`, `WV`, `VIS`, `PMW`) extracted from `TCIR-CPAC_IO_SH.h5` | Chen et al. (2018) `DOI: 10.1145/3219819.3219926`; Chen et al. (2019) `DOI: 10.1175/WAF-D-18-0136.1` (NOAA GridSat & CMORPH) | GitHub MIT license covers software code only; HDF5 data redistribution unverified (**kept private**) |
+| **ISRO / MOSDAC** (`INSAT-3DR` / `3DS`) | `350` raw `L1B_STD` / `L1C_SGP` granules (`26.909 GB`) + calibrated INSAT crop HDF5s & previews | MOSDAC / Space Applications Centre (SAC) / ISRO (`https://mosdac.gov.in`) | **Strictly Restricted** (`PRIVATE_RESTRICTED`) — see MOSDAC rules below |
+
+### MOSDAC Redistribution Restrictions (Guidelines Section 4)
+
+- **Raw Products External-Only:** Under **MOSDAC Data Dissemination Guidelines (Section 4)**, users are prohibited from reselling or redistributing raw satellite data products acquired from MOSDAC absent an explicit formal agreement with SAC/ISRO. All **`350` raw MOSDAC granules (`26,909,034,061` bytes)** reside **exclusively on physical external storage (`D:\VAYUMARG_ARCHIVE\mosdac_raw\`)** and are permanently excluded from Hugging Face and GitHub.
+- **Calibrated INSAT Crops & Previews Restricted:** Derived calibrated INSAT-3DR crop HDF5 archives (`insat_l1c_crops_{d0,m4a_v2,m5a}.h5`), L1B ConvLSTM `.npy` arrays, and `34` rendered INSAT thermal thumbnail previews remain withheld from public GitHub distribution.
+- **Mandatory Attribution:** Any academic reference to INSAT-3DR/3DS experimental evaluations carries the mandatory MOSDAC credit line: *"Data Source: MOSDAC/SAC/ISRO, https://mosdac.gov.in"*.
 
 ---
 
