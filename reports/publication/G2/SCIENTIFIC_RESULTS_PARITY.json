@@ -1,0 +1,37 @@
+{
+  "generated_utc": "2026-12-10T21:20:00Z",
+  "status": "VERIFIED_UNALTERED",
+  "frozen_baseline_commit": "b843ed0c934433ab7e1f7d92715dec6d06d5c967",
+  "m5b_rerun": false,
+  "models_retrained": false,
+  "module_a": {
+    "m5b_insat_l1c_5_storms_50_crops_1min_jtwc": {
+      "zero_shot_m3_a3_seed42_mae_kt": 20.728,
+      "expb_3seed_ens_mae_kt": 18.1254,
+      "expc_3seed_ens_mae_kt": 16.1828,
+      "expc_ge_64kt_n21_mae_kt": 23.2822,
+      "expc_4_final_track_storms_n40_mae_kt": 16.0983,
+      "promotion_status": "REJECTED_EXPERIMENTAL_ONLY"
+    },
+    "nasa_test_414_frames_satellite_cnn_mae_kt": 10.0,
+    "tcir_test_427_frames_m3_a2_mae_kt": 7.572,
+    "tcir_test_427_frames_m3_a3_mae_kt": 7.853
+  },
+  "module_b": {
+    "track_1216_windows_b3_hybrid_residual_mean_km": {
+      "+6h": 33.31,
+      "+12h": 70.62,
+      "+24h": 158.06
+    },
+    "wind_imd_3min_59_test_storms_lgbm_mae_kt": {
+      "+6h": 3.05,
+      "+12h": 5.584,
+      "+24h": 9.26
+    },
+    "wind_jtwc_1min_v4_2b_39_storms_mae_kt": {
+      "w0_persistence_24h": 12.16,
+      "w2_cliper_ridge_24h": 9.72,
+      "exp_w1_seed100_24h": 9.91
+    }
+  }
+}
