@@ -1,0 +1,75 @@
+{
+  "totals": {
+    "proposed_records": 112,
+    "existing_records": 172,
+    "unique_files": 282,
+    "unique_instants": 282
+  },
+  "duplicate_identifiers": {
+    "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5": [
+      {
+        "identifier": "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_training",
+        "storm": "MAHA",
+        "utc": "2019-11-05 23:58:00+00:00"
+      },
+      {
+        "identifier": "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_unassigned",
+        "storm": "BULBUL",
+        "utc": "2019-11-05 23:58:00+00:00"
+      }
+    ],
+    "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5": [
+      {
+        "identifier": "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_training",
+        "storm": "MAHA",
+        "utc": "2019-11-06 23:58:00+00:00"
+      },
+      {
+        "identifier": "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_unassigned",
+        "storm": "BULBUL",
+        "utc": "2019-11-06 23:58:00+00:00"
+      }
+    ]
+  },
+  "cross_partition_duplicate_files": {
+    "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5": [
+      {
+        "identifier": "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_training",
+        "storm": "MAHA",
+        "utc": "2019-11-05 23:58:00+00:00"
+      },
+      {
+        "identifier": "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_unassigned",
+        "storm": "BULBUL",
+        "utc": "2019-11-05 23:58:00+00:00"
+      }
+    ],
+    "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5": [
+      {
+        "identifier": "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_training",
+        "storm": "MAHA",
+        "utc": "2019-11-06 23:58:00+00:00"
+      },
+      {
+        "identifier": "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5",
+        "role": "proposed_unassigned",
+        "storm": "BULBUL",
+        "utc": "2019-11-06 23:58:00+00:00"
+      }
+    ]
+  },
+  "cross_partition_shared_instants": {},
+  "tej_vs_hamoon": {
+    "TEJ_first_acquisition": "2023-10-20T02:45Z",
+    "shared_identifiers": [],
+    "shared_instants": []
+  },
+  "note": "A shared instant is not automatically leakage: the two storms are different cyclones imaged by the same full-sector scene. It becomes leakage only if a crop derived from one is reused across partitions, which the per-granule crop derivation prevents."
+}

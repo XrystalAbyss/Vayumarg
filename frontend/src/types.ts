@@ -1,6 +1,8 @@
 export interface StormProfile {
   storm_id: string;
   canonical_name: string;
+  canonical_sid?: string;
+  display_name?: string;
   season_year: number;
   primary_basin: string;
   official_category: string;
@@ -11,9 +13,22 @@ export interface StormProfile {
   start_time_utc: string | null;
   end_time_utc: string | null;
   has_satellite_crop: boolean;
+  // INSAT availability, joined from the acquisition ledgers (never fabricated).
+  insat_acquired?: number;
+  insat_qualified?: number;
+  insat_partial?: number;
+  insat_imd_labels?: number;
+  insat_products?: string[];
+  insat_timestamps?: string[];
+  insat_preview_available?: boolean;
+  is_unnamed?: boolean;
+  display_label?: string;
+  availability?: string[];
   crop_filename: string | null;
   satellite_sensor: string;
   provenance: string;
+  is_test_cohort?: boolean;
+  track_ready?: boolean;
 }
 
 export interface ObservationPoint {
@@ -29,7 +44,10 @@ export interface ObservationPoint {
   wmo_central_pressure_hpa?: number | null;
   wind_speed_knots?: number | null;
   central_pressure_hpa?: number | null;
+  averaging_period?: string | null;
   imd_category: string;
+  imd_cyclone_classification?: string | null;
+  synoptic_classification_code?: string | null;
   nature?: string;
 }
 
@@ -523,6 +541,309 @@ export interface TrackGRUInferenceResponse {
     persistence: string;
     notes: string;
   };
+}
+
+// ==============================================================================
+// Historical Replay & P1.3H Unified Integration Types
+// ==============================================================================
+
+export interface ReplayMilestone {
+  time_utc: string;
+  label: string;
+  description: string;
+}
+
+export interface ReplayScenario {
+  storm_name: string;
+  canonical_sid: string;
+  season_year: number;
+  ocean_basin: string;
+  default_issue_time: string;
+  milestones: ReplayMilestone[];
+  satellite_crops: string[];
+  completeness: string;
+}
+
+export interface ReplayTimelineStep {
+  step_index: number;
+  time_utc: string;
+  latitude: number;
+  longitude: number;
+  wind_knots: number | null;
+  central_pressure_hpa: number | null;
+  category: string;
+  has_satellite: boolean;
+  matched_crop: string | null;
+}
+
+export interface ReplayTimeline {
+  storm_name: string;
+  canonical_sid: string;
+  season_year: number;
+  ocean_basin: string;
+  total_steps: number;
+  available_crops_count: number;
+  scenario_metadata: ReplayScenario;
+  timeline: ReplayTimelineStep[];
+}
+
+export interface ReplayOriginFix {
+  time_utc: string;
+  latitude: number;
+  longitude: number;
+  wind_knots: number | null;
+  category: string | null;
+}
+
+export interface ReplayForecastPoint {
+  lead_time_hours: number;
+  issue_time_utc?: string;
+  valid_time_utc: string;
+  predicted_latitude: number;
+  predicted_longitude: number;
+  target_variable_track?: string;
+  predicted_wind_knots: number;
+  target_variable_wind?: string;
+  wind_averaging_period?: string;
+  wind_model_source?: string;
+  wind_model_id?: string;
+  predicted_imd_category: string;
+  uncertainty_radius_km: number;
+  model_id: string;
+  epistemic_status: string;
+}
+
+export interface ReplayModuleAResult {
+  status: string;
+  storm_id?: string;
+  observation_time_utc?: string;
+  model_id?: string;
+  architecture?: string;
+  checkpoint_file?: string;
+  source_dataset?: string;
+  source_agency?: string;
+  epistemic_status?: string;
+  cross_domain_experimental_flag?: boolean;
+  cross_domain_status?: string;
+  crop_filename?: string;
+  target_variable?: string;
+  wind_averaging_period?: string;
+  wind_unit?: string;
+  imd_category_status?: string;
+  limitations?: string;
+  intensity?: {
+    predicted_wind_knots: number;
+    native_averaging_period: string;
+    wind_unit: string;
+    target_variable?: string;
+    predicted_category_name: string;
+    imd_category_status?: string;
+    category_probabilities?: Record<string, number>;
+    confidence_interval_knots?: [number, number];
+    dual_head_discrepancy?: boolean;
+    dual_head_discrepancy_note?: string | null;
+  };
+  ground_truth_reference?: {
+    available: boolean;
+    jtwc_1min_wind_knots?: number | null;
+    imd_3min_wind_knots?: number | null;
+    native_error_knots?: number | null;
+    comparability_flag: string;
+    scientific_note: string;
+    attribution_correction?: string;
+  };
+  quality_flags?: {
+    cross_sensor_shift: string;
+    channel: string;
+  };
+  domain_shift_warning?: string;
+  error?: string;
+}
+
+export interface ContinuousTrajectoryPoint {
+  lead_time_hours: number;
+  valid_time_utc: string;
+  latitude: number;
+  longitude: number;
+  predicted_wind_knots?: number;
+  predicted_imd_category?: string;
+  uncertainty_radius_km?: number;
+  point_type: 'ORIGIN_FIX' | 'MODEL_FORECAST_ENDPOINT' | 'VISUALIZATION_INTERPOLATION';
+  model_id: string;
+}
+
+export interface LandfallCandidate {
+  has_crossing: boolean;
+  status: string;
+  epistemic_status: string;
+  crossing_latitude?: number;
+  crossing_longitude?: number;
+  estimated_crossing_time_utc?: string;
+  lead_time_hours?: number;
+  intercepted_territory?: string;
+  distance_to_coast_km?: {
+    '6h'?: number | null;
+    '12h'?: number | null;
+    '24h'?: number | null;
+  };
+  nearest_territory?: string;
+  disclaimer: string;
+}
+
+export interface ModelComposition {
+  track_model_id: string;
+  track_model_name: string;
+  wind_model_id: string;
+  wind_model_name: string;
+  wind_model_source: string;
+  wind_averaging_period: string;
+  is_decoupled: boolean;
+  attribution_statement: string;
+}
+
+export interface ModelTrajectoryData {
+  model_id: string;
+  model_name: string;
+  epistemic_status: string;
+  color: string;
+  stroke_style: string;
+  model_composition?: ModelComposition;
+  forecast_points: ReplayForecastPoint[];
+  track_forecast?: Array<{
+    lead_time_hours: number;
+    issue_time_utc?: string;
+    valid_time_utc: string;
+    predicted_latitude: number;
+    predicted_longitude: number;
+    track_model_id: string;
+    track_model_name: string;
+    target_variable: string;
+    epistemic_status: string;
+  }>;
+  wind_forecast?: Array<{
+    lead_time_hours: number;
+    issue_time_utc?: string;
+    valid_time_utc: string;
+    predicted_wind_knots: number;
+    wind_averaging_period: string;
+    wind_model_source: string;
+    wind_model_id: string;
+    wind_model_name: string;
+    target_variable: string;
+    predicted_imd_category?: string;
+    epistemic_status: string;
+  }>;
+  continuous_trajectory: ContinuousTrajectoryPoint[];
+  landfall: LandfallCandidate;
+}
+
+export interface ReplayModuleBResult {
+  status: string;
+  storm_id?: string;
+  issue_time_utc?: string;
+  model_id?: string;
+  model_name?: string;
+  model_type?: string;
+  model_composition?: ModelComposition;
+  epistemic_status?: string;
+  origin_fix?: ReplayOriginFix;
+  motion_vector?: {
+    speed_kmh: number;
+    bearing_deg: number;
+    delta_hours: number;
+  };
+  forecast_points?: ReplayForecastPoint[];
+  track_forecast?: Array<{
+    lead_time_hours: number;
+    issue_time_utc?: string;
+    valid_time_utc: string;
+    predicted_latitude: number;
+    predicted_longitude: number;
+    track_model_id: string;
+    track_model_name: string;
+    target_variable: string;
+    epistemic_status: string;
+  }>;
+  wind_forecast?: Array<{
+    lead_time_hours: number;
+    issue_time_utc?: string;
+    valid_time_utc: string;
+    predicted_wind_knots: number;
+    wind_averaging_period: string;
+    wind_model_source: string;
+    wind_model_id: string;
+    wind_model_name: string;
+    target_variable: string;
+    predicted_imd_category?: string;
+    epistemic_status: string;
+  }>;
+  continuous_trajectory?: ContinuousTrajectoryPoint[];
+  landfall_candidate?: LandfallCandidate;
+  all_models?: Record<string, ModelTrajectoryData>;
+  geojson_trajectories?: any;
+  provenance?: {
+    model_family?: string;
+    description?: string;
+    leakage_protected?: boolean;
+    averaging_period?: string;
+  };
+  error?: string;
+  message?: string;
+}
+
+export interface ReplayVerificationHorizon {
+  lead_time_hours: number;
+  valid_time_utc: string;
+  observed_status?: string;
+  observed_latitude?: number | null;
+  observed_longitude?: number | null;
+  observed_wind_knots?: number | null;
+  observed_category?: string | null;
+  track_error_km?: number | null;
+  wind_error_knots?: number | null;
+  model_comparison?: Record<string, {
+    model_name: string;
+    track_error_km: number | null;
+    wind_error_knots: number | null;
+  }>;
+  best_model?: string | null;
+  epistemic_status: string;
+  note?: string;
+}
+
+export interface ReplayVerification {
+  evaluation_mode: string;
+  verification_agency: string;
+  horizons: ReplayVerificationHorizon[];
+  model_summary?: Record<string, {
+    model_name: string;
+    mean_track_error_km: number;
+    eval_points: number;
+  }>;
+  best_overall_model?: string | null;
+}
+
+export interface ReplayStepResponse {
+  storm_name: string;
+  canonical_sid: string;
+  display_name?: string;
+  season_year?: number;
+  issue_time_utc: string;
+  origin_fix: ReplayOriginFix;
+  historical_observations_count: number;
+  historical_track: ObservationPoint[];
+  active_satellite_frame: {
+    crop_filename: string;
+    satellite_sensor: string;
+    timestamp_utc: string;
+    supported_channels: string[];
+    grid_resolution_km: number;
+    physical_extent_km: number;
+    provenance: string;
+  } | null;
+  module_a: ReplayModuleAResult | null;
+  module_b: ReplayModuleBResult | null;
+  verification: ReplayVerification | null;
 }
 
 

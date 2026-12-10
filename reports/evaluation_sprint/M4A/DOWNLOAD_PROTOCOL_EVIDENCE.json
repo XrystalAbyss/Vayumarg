@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-11-29",
+  "granule_id": "7807766",
+  "identifier": "3RIMG_06NOV2019_1458_L1C_SGP_V01R00.h5",
+  "range_supported": true,
+  "range_probe_status": 206,
+  "content_range": "bytes 0-1023/34755910",
+  "accept_ranges": "bytes",
+  "full_get_status": 200,
+  "content_length": 34755910,
+  "bytes_received": 34755910,
+  "elapsed_sec": 33.34,
+  "verified_hdf5": true,
+  "channels": ["IMG_TIR1", "IMG_TIR2", "IMG_WV", "IMG_MIR", "IMG_VIS", "IMG_SWIR"],
+  "sha256": "6e231f0aaceea9aeeaa2c6d8e1af081f66f662da91e8630487ea9e718b6df40e"
+}

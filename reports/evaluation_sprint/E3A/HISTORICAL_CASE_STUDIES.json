@@ -1,0 +1,193 @@
+{
+  "BIPARJOY": {
+    "timeline_status": 200,
+    "timeline_len": 113,
+    "replay_wind_runs": {
+      "w0_persistence": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "w0_persistence",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": null,
+        "wind_predictions_kt": [
+          85.0,
+          85.0,
+          85.0
+        ],
+        "active_satellite": "BIPARJOY_20230612_2058_MULTICHANNEL.h5"
+      },
+      "imd_lgbm": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "imd_lgbm",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+        "wind_predictions_kt": [
+          83.5,
+          78.5,
+          77.4
+        ],
+        "active_satellite": "BIPARJOY_20230612_2058_MULTICHANNEL.h5"
+      },
+      "imd_compact_gru": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "imd_compact_gru",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+        "wind_predictions_kt": [
+          82.8,
+          79.0,
+          67.3
+        ],
+        "active_satellite": "BIPARJOY_20230612_2058_MULTICHANNEL.h5"
+      }
+    },
+    "module_a_issuance_aware": {
+      "status_code": 200,
+      "availability_status": "RETROSPECTIVE_HINDCAST",
+      "model_id": "a3_resnet18_ir1_wv",
+      "predicted_wind_knots": 49.2,
+      "native_averaging_period": "1-min",
+      "scan_end_time_utc": "2023-06-12T21:25:00+00:00"
+    },
+    "v1_forecast_lgbm": {
+      "status_code": 200,
+      "executed_model_id": "hybrid_residual",
+      "executed_wind_model_id": "imd_lgbm",
+      "wind_predictions_kt": [
+        83.5,
+        78.5,
+        77.4
+      ]
+    }
+  },
+  "REMAL": {
+    "timeline_status": 200,
+    "timeline_len": 40,
+    "replay_wind_runs": {
+      "w0_persistence": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "w0_persistence",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": null,
+        "wind_predictions_kt": [
+          60.0,
+          60.0,
+          60.0
+        ],
+        "active_satellite": "REMAL_20240526_1802_MULTICHANNEL.h5"
+      },
+      "imd_lgbm": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "imd_lgbm",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+        "wind_predictions_kt": [
+          53.7,
+          45.3,
+          38.5
+        ],
+        "active_satellite": "REMAL_20240526_1802_MULTICHANNEL.h5"
+      },
+      "imd_compact_gru": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "imd_compact_gru",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+        "wind_predictions_kt": [
+          59.0,
+          57.3,
+          55.9
+        ],
+        "active_satellite": "REMAL_20240526_1802_MULTICHANNEL.h5"
+      }
+    },
+    "module_a_issuance_aware": {
+      "status_code": 200,
+      "availability_status": "RETROSPECTIVE_HINDCAST",
+      "model_id": "a3_resnet18_ir1_wv",
+      "predicted_wind_knots": 34.5,
+      "native_averaging_period": "1-min",
+      "scan_end_time_utc": "2024-05-26T18:07:16+00:00"
+    },
+    "v1_forecast_lgbm": {
+      "status_code": 200,
+      "executed_model_id": "hybrid_residual",
+      "executed_wind_model_id": "imd_lgbm",
+      "wind_predictions_kt": [
+        53.7,
+        45.3,
+        38.5
+      ]
+    }
+  },
+  "TAUKTAE": {
+    "timeline_status": 200,
+    "timeline_len": 49,
+    "replay_wind_runs": {
+      "w0_persistence": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "w0_persistence",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": null,
+        "wind_predictions_kt": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "active_satellite": null
+      },
+      "imd_lgbm": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "imd_lgbm",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+        "wind_predictions_kt": [
+          94.6,
+          81.5,
+          47.5
+        ],
+        "active_satellite": null
+      },
+      "imd_compact_gru": {
+        "status_code": 200,
+        "executed_model_id": "hybrid_residual",
+        "track_checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+        "executed_wind_model_id": "imd_compact_gru",
+        "wind_status": "SUCCESS",
+        "wind_checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+        "wind_predictions_kt": [
+          100.1,
+          97.6,
+          88.6
+        ],
+        "active_satellite": null
+      }
+    },
+    "module_a_issuance_aware": null,
+    "v1_forecast_lgbm": {
+      "status_code": 200,
+      "executed_model_id": "hybrid_residual",
+      "executed_wind_model_id": "imd_lgbm",
+      "wind_predictions_kt": [
+        94.6,
+        81.5,
+        47.5
+      ]
+    }
+  }
+}

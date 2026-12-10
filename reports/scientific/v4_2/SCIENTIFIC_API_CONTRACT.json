@@ -1,0 +1,3331 @@
+{
+  "title": "VAYUMARG Phase V4.2A Scientific API Contract Specification",
+  "version": "4.2.0-contract",
+  "conventions": {
+    "spatial_coordinates": "WGS 84 (EPSG:4326) [latitude, longitude] in degrees, GeoJSON in RFC 7946 [lon, lat]",
+    "temporal_coordinates": "ISO 8601 UTC with explicit 'Z' suffix (e.g. 2024-05-26T18:02:00Z)",
+    "wind_averaging_periods": {
+      "1-min": "NOAA / JTWC / NHC standard sustained surface wind (knots). Direct output of neural vision models.",
+      "3-min": "IMD operational standard sustained surface wind (knots). Preserved for Indian official advisories.",
+      "cross_comparison_policy": "NOT_DIRECTLY_COMPARABLE. Universal scalar factors (e.g. 0.88, 0.94) are strictly rejected."
+    },
+    "epistemic_statuses": [
+      "OBSERVED: Authentic empirical measurement from IBTrACS or ISRO MOSDAC Level-1B satellite.",
+      "MODEL_PREDICTION: Forward numerical or neural network inference conditioned strictly on t <= T0.",
+      "EXPERIMENTAL_CROSS_DOMAIN_ESTIMATE: Neural model evaluated across sensor/domain shift (e.g. GOES-trained CNN on INSAT Level-1B).",
+      "RETROSPECTIVE_VERIFICATION: Hindsight comparison against observed best-track fixes (diagnostic only, not predictive guarantee).",
+      "RETROSPECTIVE_VERIFICATION_UNAVAILABLE: Legitimate lack of retrospective observation (dissipated storm, no synthesis).",
+      "UNAVAILABLE: Sensor frame or minimum history missing (clean degraded state without fallback fabrication)."
+    ],
+    "decoupled_architecture": "Module B track displacement is decoupled from future intensity. Models like B3 and B1 produce track displacements and fall back to B0 persistence for future wind intensity. Persisted wind is never attributed to neural track models."
+  },
+  "endpoints": {
+    "POST /api/replay/step": {
+      "description": "Deterministic historical cyclone replay synchronization at issue timestamp T0",
+      "sample_request": {
+        "storm_name": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T23:58:00Z",
+        "model_id": "hybrid_residual",
+        "include_verification": true,
+        "agency": "IMD"
+      },
+      "sample_response_extract": {
+        "storm_id": "2023156N10067",
+        "storm_name": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T23:58:00Z",
+        "origin_fix": {
+          "storm_id": "2023156N10067",
+          "source_dataset": "IBTrACS_v04r01",
+          "source_agency": "IMD",
+          "observation_time_utc": "2023-06-12T21:00:00+00:00",
+          "latitude": 20.3,
+          "longitude": 67.2,
+          "target_variable": "max_sustained_surface_wind",
+          "wind_speed_knots": 85.0,
+          "wind_knots": 85.0,
+          "central_pressure_hpa": 962.0,
+          "category": "VSCS",
+          "imd_category": "VSCS",
+          "averaging_period": "3-min",
+          "wind_averaging_period": "3-min",
+          "epistemic_status": "OBSERVED"
+        },
+        "active_satellite_frame": {
+          "storm_id": "2023156N10067",
+          "crop_filename": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+          "acquisition_time_utc": "2023-06-12T23:58:00+00:00",
+          "timestamp_utc": "2023-06-12T23:58:00+00:00",
+          "time_offset_minutes": 0.0,
+          "satellite_sensor": "INSAT-3DR",
+          "source_dataset": "ISRO_MOSDAC_L1B",
+          "source_agency": "ISRO",
+          "target_variable": "calibrated_top_of_atmosphere_brightness_temperature",
+          "spatial_resolution_km": 4.0,
+          "grid_resolution_km": 4.0,
+          "physical_extent_km": 804.0,
+          "grid_shape": [
+            201,
+            201
+          ],
+          "available_channels": [
+            "TIR-1",
+            "TIR-2",
+            "WV",
+            "MIR"
+          ],
+          "supported_channels": [
+            "TIR-1",
+            "TIR-2",
+            "WV",
+            "MIR"
+          ],
+          "file_size_bytes": 697937,
+          "provenance": "ISRO MOSDAC Level-1B Imager (Authentic HDF5 Multichannel)",
+          "epistemic_status": "OBSERVED"
+        },
+        "module_a": {
+          "status": "SUCCESS",
+          "storm_id": "2023156N10067",
+          "model_id": "satellite_cnn",
+          "architecture": "ResNet-18 IR Single-Channel Dual-Head",
+          "checkpoint_file": "satellite_cnn_best.pt",
+          "source_dataset": "NASA_TC_IR_RETRAINED",
+          "source_agency": "VAYUMARG_AI",
+          "epistemic_status": "EXPERIMENTAL_CROSS_DOMAIN_ESTIMATE",
+          "cross_domain_experimental_flag": true,
+          "cross_domain_status": "EXPERIMENTAL_CROSS_SENSOR_ESTIMATE",
+          "observation_time_utc": "2023-06-12T23:58:00+00:00",
+          "crop_filename": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+          "target_variable": "max_sustained_surface_wind",
+          "wind_averaging_period": "1-min",
+          "wind_unit": "knots",
+          "imd_category_status": "NOT_COMPARABLE",
+          "limitations": "Model trained on NOAA GOES/Himawari 8-bit IR JPEGs; evaluating on uncalibrated INSAT-3DR HDF5 introduces sensor domain shift. Continuous estimate (e.g. 80.3 kt or 95.5 kt) is an experimental 1-minute sustained wind prediction and must never be interpreted as an official IMD 3-minute sustained wind advisory.",
+          "intensity": {
+            "predicted_wind_knots": 80.3,
+            "native_averaging_period": "1-min",
+            "wind_unit": "kt",
+            "target_variable": "max_sustained_surface_wind",
+            "predicted_category_name": "Extremely Severe / Super Cyclone (>=90 kt)",
+            "imd_category_status": "NOT_COMPARABLE",
+            "category_probabilities": {
+              "Tropical Depression (<28 kt)": 0.0004,
+              "Deep Depression (28-33 kt)": 0.0007,
+              "Cyclonic Storm (34-47 kt)": 0.0097,
+              "Severe Cyclonic Storm (48-63 kt)": 0.099,
+              "Very Severe Cyclonic Storm (64-89 kt)": 0.3309,
+              "Extremely Severe / Super Cyclone (>=90 kt)": 0.5592
+            },
+            "confidence_interval_knots": [
+              72.3,
+              88.3
+            ],
+            "dual_head_discrepancy": true,
+            "dual_head_discrepancy_note": "Dual-head discrepancy: Classification head predicted 'Extremely Severe / Super Cyclone (>=90 kt)', whereas continuous regression head predicted 80.3 kt."
+          },
+          "ground_truth_reference": {
+            "available": true,
+            "jtwc_1min_wind_knots": 85.0,
+            "imd_3min_wind_knots": 85.0,
+            "native_error_knots": -4.7,
+            "comparability_flag": "DIRECTLY_COMPARABLE_JTWC_ONLY",
+            "scientific_note": "Model trained on NOAA/JTWC 1-minute sustained wind. Direct comparison with IMD 3-minute sustained wind is scientifically unsupported; universal scalar conversion (such as 0.88 or 0.94) is invalid across turbulent boundary layers.",
+            "attribution_correction": "Verified Model Attribution: The -10.31 kt (Biparjoy) and -23.45 kt (Amphan) errors previously cited originated from ConvLSTM auxiliary intensity evaluation. P1.3E CNN T3 benchmark errors are -4.7 kt (Biparjoy: 80.3 vs 85.0 kt) and -21.9 kt (Amphan: 76.1 vs 98.0 kt)."
+          },
+          "quality_flags": {
+            "cross_sensor_shift": "NASA_GOES_TRAINED_TO_INSAT_EVALUATED",
+            "channel": "TIR-1 (10.8 um)"
+          }
+        },
+        "module_b": {
+          "status": "SUCCESS",
+          "storm_id": "2023156N10067",
+          "model_id": "hybrid_residual",
+          "model_name": "Geodesic + Hybrid Residual (B3)",
+          "model_type": "Geodesic + Hybrid Residual (B3)",
+          "model_composition": {
+            "track_model_id": "hybrid_residual",
+            "track_model_name": "Geodesic + Hybrid Residual (B3)",
+            "wind_model_id": "b0_persistence",
+            "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+            "wind_model_source": "PERSISTENCE",
+            "wind_averaging_period": "3-min",
+            "is_decoupled": true,
+            "attribution_statement": "Track displacement predicted by Geodesic + Hybrid Residual (B3); future wind intensity produced by B0_Persistence (Baseline, zero neural wind head) (PERSISTENCE). Track and intensity are decoupled; persistence fallback is never attributed to the neural track model."
+          },
+          "epistemic_status": "MODEL_PREDICTION",
+          "issue_time_utc": "2023-06-12T23:58:00Z",
+          "origin_fix": {
+            "storm_id": "2023156N10067",
+            "source_dataset": "IBTrACS_v04r01",
+            "source_agency": "IMD",
+            "observation_time_utc": "2023-06-12T21:00:00+00:00",
+            "latitude": 20.3,
+            "longitude": 67.2,
+            "target_variable": "max_sustained_surface_wind",
+            "wind_speed_knots": 85.0,
+            "wind_knots": 85.0,
+            "central_pressure_hpa": 962.0,
+            "category": "VSCS",
+            "imd_category": "VSCS",
+            "averaging_period": "3-min",
+            "wind_averaging_period": "3-min",
+            "epistemic_status": "OBSERVED"
+          },
+          "motion_vector": {
+            "speed_kmh": 7.4,
+            "bearing_deg": 0.0,
+            "delta_hours": 3.0
+          },
+          "forecast_points": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T05:58:00+00:00",
+              "target_variable_track": "cyclone_center_coordinates",
+              "predicted_latitude": 20.64,
+              "predicted_longitude": 67.22,
+              "target_variable_wind": "max_sustained_surface_wind",
+              "predicted_wind_knots": 85.0,
+              "wind_averaging_period": "3-min",
+              "wind_model_source": "PERSISTENCE",
+              "wind_model_id": "b0_persistence",
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "uncertainty_radius_km": 38.0,
+              "epistemic_status": "MODEL_PREDICTION"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T11:58:00+00:00",
+              "target_variable_track": "cyclone_center_coordinates",
+              "predicted_latitude": 20.97,
+              "predicted_longitude": 67.2,
+              "target_variable_wind": "max_sustained_surface_wind",
+              "predicted_wind_knots": 85.0,
+              "wind_averaging_period": "3-min",
+              "wind_model_source": "PERSISTENCE",
+              "wind_model_id": "b0_persistence",
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "uncertainty_radius_km": 88.0,
+              "epistemic_status": "MODEL_PREDICTION"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T23:58:00+00:00",
+              "target_variable_track": "cyclone_center_coordinates",
+              "predicted_latitude": 21.52,
+              "predicted_longitude": 67.26,
+              "target_variable_wind": "max_sustained_surface_wind",
+              "predicted_wind_knots": 85.0,
+              "wind_averaging_period": "3-min",
+              "wind_model_source": "PERSISTENCE",
+              "wind_model_id": "b0_persistence",
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "uncertainty_radius_km": 172.0,
+              "epistemic_status": "MODEL_PREDICTION"
+            }
+          ],
+          "track_forecast": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T05:58:00+00:00",
+              "predicted_latitude": 20.64,
+              "predicted_longitude": 67.22,
+              "track_model_id": "hybrid_residual",
+              "track_model_name": "Geodesic + Hybrid Residual (B3)",
+              "target_variable": "cyclone_center_coordinates",
+              "epistemic_status": "MODEL_PREDICTION"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T11:58:00+00:00",
+              "predicted_latitude": 20.97,
+              "predicted_longitude": 67.2,
+              "track_model_id": "hybrid_residual",
+              "track_model_name": "Geodesic + Hybrid Residual (B3)",
+              "target_variable": "cyclone_center_coordinates",
+              "epistemic_status": "MODEL_PREDICTION"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T23:58:00+00:00",
+              "predicted_latitude": 21.52,
+              "predicted_longitude": 67.26,
+              "track_model_id": "hybrid_residual",
+              "track_model_name": "Geodesic + Hybrid Residual (B3)",
+              "target_variable": "cyclone_center_coordinates",
+              "epistemic_status": "MODEL_PREDICTION"
+            }
+          ],
+          "wind_forecast": [
+            {
+              "lead_time_hours": 6,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T05:58:00+00:00",
+              "predicted_wind_knots": 85.0,
+              "wind_averaging_period": "3-min",
+              "wind_model_source": "PERSISTENCE",
+              "wind_model_id": "b0_persistence",
+              "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+              "target_variable": "max_sustained_surface_wind",
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "epistemic_status": "MODEL_PREDICTION"
+            },
+            {
+              "lead_time_hours": 12,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T11:58:00+00:00",
+              "predicted_wind_knots": 85.0,
+              "wind_averaging_period": "3-min",
+              "wind_model_source": "PERSISTENCE",
+              "wind_model_id": "b0_persistence",
+              "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+              "target_variable": "max_sustained_surface_wind",
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "epistemic_status": "MODEL_PREDICTION"
+            },
+            {
+              "lead_time_hours": 24,
+              "issue_time_utc": "2023-06-12T23:58:00+00:00",
+              "valid_time_utc": "2023-06-13T23:58:00+00:00",
+              "predicted_wind_knots": 85.0,
+              "wind_averaging_period": "3-min",
+              "wind_model_source": "PERSISTENCE",
+              "wind_model_id": "b0_persistence",
+              "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+              "target_variable": "max_sustained_surface_wind",
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "epistemic_status": "MODEL_PREDICTION"
+            }
+          ],
+          "continuous_trajectory": [
+            {
+              "lead_time_hours": 0.0,
+              "valid_time_utc": "2023-06-12T21:00:00+00:00",
+              "latitude": 20.3,
+              "longitude": 67.2,
+              "point_type": "ORIGIN_FIX",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 1.0,
+              "valid_time_utc": "2023-06-12T22:00:00+00:00",
+              "latitude": 20.3567,
+              "longitude": 67.2033,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 2.0,
+              "valid_time_utc": "2023-06-12T23:00:00+00:00",
+              "latitude": 20.4133,
+              "longitude": 67.2067,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 3.0,
+              "valid_time_utc": "2023-06-13T00:00:00+00:00",
+              "latitude": 20.47,
+              "longitude": 67.21,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 4.0,
+              "valid_time_utc": "2023-06-13T01:00:00+00:00",
+              "latitude": 20.5267,
+              "longitude": 67.2133,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 5.0,
+              "valid_time_utc": "2023-06-13T02:00:00+00:00",
+              "latitude": 20.5833,
+              "longitude": 67.2167,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 6.0,
+              "valid_time_utc": "2023-06-13T03:00:00+00:00",
+              "latitude": 20.64,
+              "longitude": 67.22,
+              "predicted_wind_knots": 85.0,
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "uncertainty_radius_km": 38.0,
+              "point_type": "MODEL_FORECAST_ENDPOINT",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 7.0,
+              "valid_time_utc": "2023-06-13T04:00:00+00:00",
+              "latitude": 20.695,
+              "longitude": 67.2167,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 8.0,
+              "valid_time_utc": "2023-06-13T05:00:00+00:00",
+              "latitude": 20.75,
+              "longitude": 67.2133,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 9.0,
+              "valid_time_utc": "2023-06-13T06:00:00+00:00",
+              "latitude": 20.805,
+              "longitude": 67.21,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 10.0,
+              "valid_time_utc": "2023-06-13T07:00:00+00:00",
+              "latitude": 20.86,
+              "longitude": 67.2067,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 11.0,
+              "valid_time_utc": "2023-06-13T08:00:00+00:00",
+              "latitude": 20.915,
+              "longitude": 67.2033,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 12.0,
+              "valid_time_utc": "2023-06-13T09:00:00+00:00",
+              "latitude": 20.97,
+              "longitude": 67.2,
+              "predicted_wind_knots": 85.0,
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "uncertainty_radius_km": 88.0,
+              "point_type": "MODEL_FORECAST_ENDPOINT",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 13.0,
+              "valid_time_utc": "2023-06-13T10:00:00+00:00",
+              "latitude": 21.0158,
+              "longitude": 67.205,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 14.0,
+              "valid_time_utc": "2023-06-13T11:00:00+00:00",
+              "latitude": 21.0617,
+              "longitude": 67.21,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 15.0,
+              "valid_time_utc": "2023-06-13T12:00:00+00:00",
+              "latitude": 21.1075,
+              "longitude": 67.215,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 16.0,
+              "valid_time_utc": "2023-06-13T13:00:00+00:00",
+              "latitude": 21.1533,
+              "longitude": 67.22,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 17.0,
+              "valid_time_utc": "2023-06-13T14:00:00+00:00",
+              "latitude": 21.1992,
+              "longitude": 67.2249,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 18.0,
+              "valid_time_utc": "2023-06-13T15:00:00+00:00",
+              "latitude": 21.245,
+              "longitude": 67.2299,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 19.0,
+              "valid_time_utc": "2023-06-13T16:00:00+00:00",
+              "latitude": 21.2908,
+              "longitude": 67.2349,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 20.0,
+              "valid_time_utc": "2023-06-13T17:00:00+00:00",
+              "latitude": 21.3367,
+              "longitude": 67.24,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 21.0,
+              "valid_time_utc": "2023-06-13T18:00:00+00:00",
+              "latitude": 21.3825,
+              "longitude": 67.245,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 22.0,
+              "valid_time_utc": "2023-06-13T19:00:00+00:00",
+              "latitude": 21.4283,
+              "longitude": 67.25,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 23.0,
+              "valid_time_utc": "2023-06-13T20:00:00+00:00",
+              "latitude": 21.4742,
+              "longitude": 67.255,
+              "point_type": "VISUALIZATION_INTERPOLATION",
+              "model_id": "hybrid_residual"
+            },
+            {
+              "lead_time_hours": 24.0,
+              "valid_time_utc": "2023-06-13T21:00:00+00:00",
+              "latitude": 21.52,
+              "longitude": 67.26,
+              "predicted_wind_knots": 85.0,
+              "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+              "uncertainty_radius_km": 172.0,
+              "point_type": "MODEL_FORECAST_ENDPOINT",
+              "model_id": "hybrid_residual"
+            }
+          ],
+          "landfall_candidate": {
+            "has_crossing": false,
+            "status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+            "epistemic_status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+            "distance_to_coast_km": {
+              "6h": 257.9,
+              "12h": 238.3,
+              "24h": 206.5
+            },
+            "nearest_territory": "India",
+            "disclaimer": "Experimental centreline projection only. Does not represent official IMD landfall warning, meteorological strike probability, or cone of uncertainty."
+          },
+          "all_models": {
+            "constant_velocity_geodesic": {
+              "model_id": "constant_velocity_geodesic",
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "epistemic_status": "BASELINE",
+              "color": "#E6AB65",
+              "stroke_style": "solid",
+              "model_composition": {
+                "track_model_id": "constant_velocity_geodesic",
+                "track_model_name": "Constant-Velocity Geodesic (B1)",
+                "wind_model_id": "b0_persistence",
+                "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                "wind_model_source": "PERSISTENCE",
+                "wind_averaging_period": "3-min",
+                "is_decoupled": true,
+                "attribution_statement": "Track displacement predicted by Constant-Velocity Geodesic (B1); future wind intensity produced by B0_Persistence (Baseline, zero neural wind head) (PERSISTENCE). Track and intensity are decoupled; persistence fallback is never attributed to the neural track model."
+              },
+              "forecast_points": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.7,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 48.0,
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 21.1,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 98.0,
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 21.9,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 178.0,
+                  "epistemic_status": "BASELINE"
+                }
+              ],
+              "track_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_latitude": 20.7,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "constant_velocity_geodesic",
+                  "track_model_name": "Constant-Velocity Geodesic (B1)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_latitude": 21.1,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "constant_velocity_geodesic",
+                  "track_model_name": "Constant-Velocity Geodesic (B1)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_latitude": 21.9,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "constant_velocity_geodesic",
+                  "track_model_name": "Constant-Velocity Geodesic (B1)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "BASELINE"
+                }
+              ],
+              "wind_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "BASELINE"
+                }
+              ],
+              "continuous_trajectory": [
+                {
+                  "lead_time_hours": 0.0,
+                  "valid_time_utc": "2023-06-12T21:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "point_type": "ORIGIN_FIX",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 1.0,
+                  "valid_time_utc": "2023-06-12T22:00:00+00:00",
+                  "latitude": 20.3667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 2.0,
+                  "valid_time_utc": "2023-06-12T23:00:00+00:00",
+                  "latitude": 20.4333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 3.0,
+                  "valid_time_utc": "2023-06-13T00:00:00+00:00",
+                  "latitude": 20.5,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 4.0,
+                  "valid_time_utc": "2023-06-13T01:00:00+00:00",
+                  "latitude": 20.5667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 5.0,
+                  "valid_time_utc": "2023-06-13T02:00:00+00:00",
+                  "latitude": 20.6333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 6.0,
+                  "valid_time_utc": "2023-06-13T03:00:00+00:00",
+                  "latitude": 20.7,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 48.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 7.0,
+                  "valid_time_utc": "2023-06-13T04:00:00+00:00",
+                  "latitude": 20.7667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 8.0,
+                  "valid_time_utc": "2023-06-13T05:00:00+00:00",
+                  "latitude": 20.8333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 9.0,
+                  "valid_time_utc": "2023-06-13T06:00:00+00:00",
+                  "latitude": 20.9,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 10.0,
+                  "valid_time_utc": "2023-06-13T07:00:00+00:00",
+                  "latitude": 20.9667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 11.0,
+                  "valid_time_utc": "2023-06-13T08:00:00+00:00",
+                  "latitude": 21.0333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 12.0,
+                  "valid_time_utc": "2023-06-13T09:00:00+00:00",
+                  "latitude": 21.1,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 98.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 13.0,
+                  "valid_time_utc": "2023-06-13T10:00:00+00:00",
+                  "latitude": 21.1667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 14.0,
+                  "valid_time_utc": "2023-06-13T11:00:00+00:00",
+                  "latitude": 21.2333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 15.0,
+                  "valid_time_utc": "2023-06-13T12:00:00+00:00",
+                  "latitude": 21.3,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 16.0,
+                  "valid_time_utc": "2023-06-13T13:00:00+00:00",
+                  "latitude": 21.3667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 17.0,
+                  "valid_time_utc": "2023-06-13T14:00:00+00:00",
+                  "latitude": 21.4333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 18.0,
+                  "valid_time_utc": "2023-06-13T15:00:00+00:00",
+                  "latitude": 21.5,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 19.0,
+                  "valid_time_utc": "2023-06-13T16:00:00+00:00",
+                  "latitude": 21.5667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 20.0,
+                  "valid_time_utc": "2023-06-13T17:00:00+00:00",
+                  "latitude": 21.6333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 21.0,
+                  "valid_time_utc": "2023-06-13T18:00:00+00:00",
+                  "latitude": 21.7,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 22.0,
+                  "valid_time_utc": "2023-06-13T19:00:00+00:00",
+                  "latitude": 21.7667,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 23.0,
+                  "valid_time_utc": "2023-06-13T20:00:00+00:00",
+                  "latitude": 21.8333,
+                  "longitude": 67.2,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "constant_velocity_geodesic"
+                },
+                {
+                  "lead_time_hours": 24.0,
+                  "valid_time_utc": "2023-06-13T21:00:00+00:00",
+                  "latitude": 21.9,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 178.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "constant_velocity_geodesic"
+                }
+              ],
+              "geojson_linestring": {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3667
+                    ],
+                    [
+                      67.2,
+                      20.4333
+                    ],
+                    [
+                      67.2,
+                      20.5
+                    ],
+                    [
+                      67.2,
+                      20.5667
+                    ],
+                    [
+                      67.2,
+                      20.6333
+                    ],
+                    [
+                      67.2,
+                      20.7
+                    ],
+                    [
+                      67.2,
+                      20.7667
+                    ],
+                    [
+                      67.2,
+                      20.8333
+                    ],
+                    [
+                      67.2,
+                      20.9
+                    ],
+                    [
+                      67.2,
+                      20.9667
+                    ],
+                    [
+                      67.2,
+                      21.0333
+                    ],
+                    [
+                      67.2,
+                      21.1
+                    ],
+                    [
+                      67.2,
+                      21.1667
+                    ],
+                    [
+                      67.2,
+                      21.2333
+                    ],
+                    [
+                      67.2,
+                      21.3
+                    ],
+                    [
+                      67.2,
+                      21.3667
+                    ],
+                    [
+                      67.2,
+                      21.4333
+                    ],
+                    [
+                      67.2,
+                      21.5
+                    ],
+                    [
+                      67.2,
+                      21.5667
+                    ],
+                    [
+                      67.2,
+                      21.6333
+                    ],
+                    [
+                      67.2,
+                      21.7
+                    ],
+                    [
+                      67.2,
+                      21.7667
+                    ],
+                    [
+                      67.2,
+                      21.8333
+                    ],
+                    [
+                      67.2,
+                      21.9
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "constant_velocity_geodesic",
+                  "model_name": "Constant-Velocity Geodesic (B1)",
+                  "epistemic_status": "BASELINE",
+                  "color": "#E6AB65",
+                  "stroke_style": "solid",
+                  "points_count": 25,
+                  "is_primary": false
+                }
+              },
+              "landfall": {
+                "has_crossing": false,
+                "status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "epistemic_status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "distance_to_coast_km": {
+                  "6h": 255.4,
+                  "12h": 230.9,
+                  "24h": 203.6
+                },
+                "nearest_territory": "India",
+                "disclaimer": "Experimental centreline projection only. Does not represent official IMD landfall warning, meteorological strike probability, or cone of uncertainty."
+              }
+            },
+            "learned_track_gru": {
+              "model_id": "learned_track_gru",
+              "model_name": "Track GRU (B2 Candidate)",
+              "epistemic_status": "MODEL_PREDICTION",
+              "color": "#A78BFA",
+              "stroke_style": "dashed",
+              "model_composition": {
+                "track_model_id": "learned_track_gru",
+                "track_model_name": "Track GRU (B2 Candidate)",
+                "wind_model_id": "b2_learned_gru",
+                "wind_model_name": "VayumargTrackGRU Multi-Horizon Wind Head (Experimental)",
+                "wind_model_source": "NEURAL_GRU",
+                "wind_averaging_period": "1-min",
+                "is_decoupled": true,
+                "attribution_statement": "Track displacement predicted by Track GRU (B2 Candidate); future wind intensity produced by VayumargTrackGRU Multi-Horizon Wind Head (Experimental) (NEURAL_GRU). Track and intensity are decoupled; persistence fallback is never attributed to the neural track model."
+              },
+              "forecast_points": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.43,
+                  "predicted_longitude": 67.09,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 79.9,
+                  "wind_averaging_period": "1-min",
+                  "wind_model_source": "NEURAL_GRU",
+                  "wind_model_id": "b2_learned_gru",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 42.0,
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.59,
+                  "predicted_longitude": 66.89,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 79.5,
+                  "wind_averaging_period": "1-min",
+                  "wind_model_source": "NEURAL_GRU",
+                  "wind_model_id": "b2_learned_gru",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 95.0,
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.94,
+                  "predicted_longitude": 66.66,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 75.7,
+                  "wind_averaging_period": "1-min",
+                  "wind_model_source": "NEURAL_GRU",
+                  "wind_model_id": "b2_learned_gru",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 185.0,
+                  "epistemic_status": "MODEL_PREDICTION"
+                }
+              ],
+              "track_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_latitude": 20.43,
+                  "predicted_longitude": 67.09,
+                  "track_model_id": "learned_track_gru",
+                  "track_model_name": "Track GRU (B2 Candidate)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_latitude": 20.59,
+                  "predicted_longitude": 66.89,
+                  "track_model_id": "learned_track_gru",
+                  "track_model_name": "Track GRU (B2 Candidate)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_latitude": 20.94,
+                  "predicted_longitude": 66.66,
+                  "track_model_id": "learned_track_gru",
+                  "track_model_name": "Track GRU (B2 Candidate)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "MODEL_PREDICTION"
+                }
+              ],
+              "wind_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 79.9,
+                  "wind_averaging_period": "1-min",
+                  "wind_model_source": "NEURAL_GRU",
+                  "wind_model_id": "b2_learned_gru",
+                  "wind_model_name": "VayumargTrackGRU Multi-Horizon Wind Head (Experimental)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 79.5,
+                  "wind_averaging_period": "1-min",
+                  "wind_model_source": "NEURAL_GRU",
+                  "wind_model_id": "b2_learned_gru",
+                  "wind_model_name": "VayumargTrackGRU Multi-Horizon Wind Head (Experimental)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 75.7,
+                  "wind_averaging_period": "1-min",
+                  "wind_model_source": "NEURAL_GRU",
+                  "wind_model_id": "b2_learned_gru",
+                  "wind_model_name": "VayumargTrackGRU Multi-Horizon Wind Head (Experimental)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "MODEL_PREDICTION"
+                }
+              ],
+              "continuous_trajectory": [
+                {
+                  "lead_time_hours": 0.0,
+                  "valid_time_utc": "2023-06-12T21:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "point_type": "ORIGIN_FIX",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 1.0,
+                  "valid_time_utc": "2023-06-12T22:00:00+00:00",
+                  "latitude": 20.3217,
+                  "longitude": 67.1817,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 2.0,
+                  "valid_time_utc": "2023-06-12T23:00:00+00:00",
+                  "latitude": 20.3433,
+                  "longitude": 67.1634,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 3.0,
+                  "valid_time_utc": "2023-06-13T00:00:00+00:00",
+                  "latitude": 20.365,
+                  "longitude": 67.145,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 4.0,
+                  "valid_time_utc": "2023-06-13T01:00:00+00:00",
+                  "latitude": 20.3867,
+                  "longitude": 67.1267,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 5.0,
+                  "valid_time_utc": "2023-06-13T02:00:00+00:00",
+                  "latitude": 20.4083,
+                  "longitude": 67.1083,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 6.0,
+                  "valid_time_utc": "2023-06-13T03:00:00+00:00",
+                  "latitude": 20.43,
+                  "longitude": 67.09,
+                  "predicted_wind_knots": 79.9,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 42.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 7.0,
+                  "valid_time_utc": "2023-06-13T04:00:00+00:00",
+                  "latitude": 20.4567,
+                  "longitude": 67.0567,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 8.0,
+                  "valid_time_utc": "2023-06-13T05:00:00+00:00",
+                  "latitude": 20.4834,
+                  "longitude": 67.0234,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 9.0,
+                  "valid_time_utc": "2023-06-13T06:00:00+00:00",
+                  "latitude": 20.51,
+                  "longitude": 66.9901,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 10.0,
+                  "valid_time_utc": "2023-06-13T07:00:00+00:00",
+                  "latitude": 20.5367,
+                  "longitude": 66.9567,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 11.0,
+                  "valid_time_utc": "2023-06-13T08:00:00+00:00",
+                  "latitude": 20.5633,
+                  "longitude": 66.9234,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 12.0,
+                  "valid_time_utc": "2023-06-13T09:00:00+00:00",
+                  "latitude": 20.59,
+                  "longitude": 66.89,
+                  "predicted_wind_knots": 79.5,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 95.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 13.0,
+                  "valid_time_utc": "2023-06-13T10:00:00+00:00",
+                  "latitude": 20.6192,
+                  "longitude": 66.8709,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 14.0,
+                  "valid_time_utc": "2023-06-13T11:00:00+00:00",
+                  "latitude": 20.6484,
+                  "longitude": 66.8517,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 15.0,
+                  "valid_time_utc": "2023-06-13T12:00:00+00:00",
+                  "latitude": 20.6775,
+                  "longitude": 66.8326,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 16.0,
+                  "valid_time_utc": "2023-06-13T13:00:00+00:00",
+                  "latitude": 20.7067,
+                  "longitude": 66.8135,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 17.0,
+                  "valid_time_utc": "2023-06-13T14:00:00+00:00",
+                  "latitude": 20.7359,
+                  "longitude": 66.7943,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 18.0,
+                  "valid_time_utc": "2023-06-13T15:00:00+00:00",
+                  "latitude": 20.765,
+                  "longitude": 66.7751,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 19.0,
+                  "valid_time_utc": "2023-06-13T16:00:00+00:00",
+                  "latitude": 20.7942,
+                  "longitude": 66.756,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 20.0,
+                  "valid_time_utc": "2023-06-13T17:00:00+00:00",
+                  "latitude": 20.8234,
+                  "longitude": 66.7368,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 21.0,
+                  "valid_time_utc": "2023-06-13T18:00:00+00:00",
+                  "latitude": 20.8525,
+                  "longitude": 66.7176,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 22.0,
+                  "valid_time_utc": "2023-06-13T19:00:00+00:00",
+                  "latitude": 20.8817,
+                  "longitude": 66.6984,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 23.0,
+                  "valid_time_utc": "2023-06-13T20:00:00+00:00",
+                  "latitude": 20.9108,
+                  "longitude": 66.6792,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "learned_track_gru"
+                },
+                {
+                  "lead_time_hours": 24.0,
+                  "valid_time_utc": "2023-06-13T21:00:00+00:00",
+                  "latitude": 20.94,
+                  "longitude": 66.66,
+                  "predicted_wind_knots": 75.7,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 185.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "learned_track_gru"
+                }
+              ],
+              "geojson_linestring": {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.1817,
+                      20.3217
+                    ],
+                    [
+                      67.1634,
+                      20.3433
+                    ],
+                    [
+                      67.145,
+                      20.365
+                    ],
+                    [
+                      67.1267,
+                      20.3867
+                    ],
+                    [
+                      67.1083,
+                      20.4083
+                    ],
+                    [
+                      67.09,
+                      20.43
+                    ],
+                    [
+                      67.0567,
+                      20.4567
+                    ],
+                    [
+                      67.0234,
+                      20.4834
+                    ],
+                    [
+                      66.9901,
+                      20.51
+                    ],
+                    [
+                      66.9567,
+                      20.5367
+                    ],
+                    [
+                      66.9234,
+                      20.5633
+                    ],
+                    [
+                      66.89,
+                      20.59
+                    ],
+                    [
+                      66.8709,
+                      20.6192
+                    ],
+                    [
+                      66.8517,
+                      20.6484
+                    ],
+                    [
+                      66.8326,
+                      20.6775
+                    ],
+                    [
+                      66.8135,
+                      20.7067
+                    ],
+                    [
+                      66.7943,
+                      20.7359
+                    ],
+                    [
+                      66.7751,
+                      20.765
+                    ],
+                    [
+                      66.756,
+                      20.7942
+                    ],
+                    [
+                      66.7368,
+                      20.8234
+                    ],
+                    [
+                      66.7176,
+                      20.8525
+                    ],
+                    [
+                      66.6984,
+                      20.8817
+                    ],
+                    [
+                      66.6792,
+                      20.9108
+                    ],
+                    [
+                      66.66,
+                      20.94
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "learned_track_gru",
+                  "model_name": "Track GRU (B2 Candidate)",
+                  "epistemic_status": "MODEL_PREDICTION",
+                  "color": "#A78BFA",
+                  "stroke_style": "dashed",
+                  "points_count": 25,
+                  "is_primary": false
+                }
+              },
+              "landfall": {
+                "has_crossing": false,
+                "status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "epistemic_status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "distance_to_coast_km": {
+                  "6h": 283.3,
+                  "12h": 288.6,
+                  "24h": 288.8
+                },
+                "nearest_territory": "India",
+                "disclaimer": "Experimental centreline projection only. Does not represent official IMD landfall warning, meteorological strike probability, or cone of uncertainty."
+              }
+            },
+            "hybrid_residual": {
+              "model_id": "hybrid_residual",
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "epistemic_status": "MODEL_PREDICTION",
+              "color": "#2DD4BF",
+              "stroke_style": "dashdot",
+              "model_composition": {
+                "track_model_id": "hybrid_residual",
+                "track_model_name": "Geodesic + Hybrid Residual (B3)",
+                "wind_model_id": "b0_persistence",
+                "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                "wind_model_source": "PERSISTENCE",
+                "wind_averaging_period": "3-min",
+                "is_decoupled": true,
+                "attribution_statement": "Track displacement predicted by Geodesic + Hybrid Residual (B3); future wind intensity produced by B0_Persistence (Baseline, zero neural wind head) (PERSISTENCE). Track and intensity are decoupled; persistence fallback is never attributed to the neural track model."
+              },
+              "forecast_points": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.64,
+                  "predicted_longitude": 67.22,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 38.0,
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.97,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 88.0,
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 21.52,
+                  "predicted_longitude": 67.26,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 172.0,
+                  "epistemic_status": "MODEL_PREDICTION"
+                }
+              ],
+              "track_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_latitude": 20.64,
+                  "predicted_longitude": 67.22,
+                  "track_model_id": "hybrid_residual",
+                  "track_model_name": "Geodesic + Hybrid Residual (B3)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_latitude": 20.97,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "hybrid_residual",
+                  "track_model_name": "Geodesic + Hybrid Residual (B3)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_latitude": 21.52,
+                  "predicted_longitude": 67.26,
+                  "track_model_id": "hybrid_residual",
+                  "track_model_name": "Geodesic + Hybrid Residual (B3)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "MODEL_PREDICTION"
+                }
+              ],
+              "wind_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "MODEL_PREDICTION"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "MODEL_PREDICTION"
+                }
+              ],
+              "continuous_trajectory": [
+                {
+                  "lead_time_hours": 0.0,
+                  "valid_time_utc": "2023-06-12T21:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "point_type": "ORIGIN_FIX",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 1.0,
+                  "valid_time_utc": "2023-06-12T22:00:00+00:00",
+                  "latitude": 20.3567,
+                  "longitude": 67.2033,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 2.0,
+                  "valid_time_utc": "2023-06-12T23:00:00+00:00",
+                  "latitude": 20.4133,
+                  "longitude": 67.2067,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 3.0,
+                  "valid_time_utc": "2023-06-13T00:00:00+00:00",
+                  "latitude": 20.47,
+                  "longitude": 67.21,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 4.0,
+                  "valid_time_utc": "2023-06-13T01:00:00+00:00",
+                  "latitude": 20.5267,
+                  "longitude": 67.2133,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 5.0,
+                  "valid_time_utc": "2023-06-13T02:00:00+00:00",
+                  "latitude": 20.5833,
+                  "longitude": 67.2167,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 6.0,
+                  "valid_time_utc": "2023-06-13T03:00:00+00:00",
+                  "latitude": 20.64,
+                  "longitude": 67.22,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 38.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 7.0,
+                  "valid_time_utc": "2023-06-13T04:00:00+00:00",
+                  "latitude": 20.695,
+                  "longitude": 67.2167,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 8.0,
+                  "valid_time_utc": "2023-06-13T05:00:00+00:00",
+                  "latitude": 20.75,
+                  "longitude": 67.2133,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 9.0,
+                  "valid_time_utc": "2023-06-13T06:00:00+00:00",
+                  "latitude": 20.805,
+                  "longitude": 67.21,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 10.0,
+                  "valid_time_utc": "2023-06-13T07:00:00+00:00",
+                  "latitude": 20.86,
+                  "longitude": 67.2067,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 11.0,
+                  "valid_time_utc": "2023-06-13T08:00:00+00:00",
+                  "latitude": 20.915,
+                  "longitude": 67.2033,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 12.0,
+                  "valid_time_utc": "2023-06-13T09:00:00+00:00",
+                  "latitude": 20.97,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 88.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 13.0,
+                  "valid_time_utc": "2023-06-13T10:00:00+00:00",
+                  "latitude": 21.0158,
+                  "longitude": 67.205,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 14.0,
+                  "valid_time_utc": "2023-06-13T11:00:00+00:00",
+                  "latitude": 21.0617,
+                  "longitude": 67.21,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 15.0,
+                  "valid_time_utc": "2023-06-13T12:00:00+00:00",
+                  "latitude": 21.1075,
+                  "longitude": 67.215,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 16.0,
+                  "valid_time_utc": "2023-06-13T13:00:00+00:00",
+                  "latitude": 21.1533,
+                  "longitude": 67.22,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 17.0,
+                  "valid_time_utc": "2023-06-13T14:00:00+00:00",
+                  "latitude": 21.1992,
+                  "longitude": 67.2249,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 18.0,
+                  "valid_time_utc": "2023-06-13T15:00:00+00:00",
+                  "latitude": 21.245,
+                  "longitude": 67.2299,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 19.0,
+                  "valid_time_utc": "2023-06-13T16:00:00+00:00",
+                  "latitude": 21.2908,
+                  "longitude": 67.2349,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 20.0,
+                  "valid_time_utc": "2023-06-13T17:00:00+00:00",
+                  "latitude": 21.3367,
+                  "longitude": 67.24,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 21.0,
+                  "valid_time_utc": "2023-06-13T18:00:00+00:00",
+                  "latitude": 21.3825,
+                  "longitude": 67.245,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 22.0,
+                  "valid_time_utc": "2023-06-13T19:00:00+00:00",
+                  "latitude": 21.4283,
+                  "longitude": 67.25,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 23.0,
+                  "valid_time_utc": "2023-06-13T20:00:00+00:00",
+                  "latitude": 21.4742,
+                  "longitude": 67.255,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "hybrid_residual"
+                },
+                {
+                  "lead_time_hours": 24.0,
+                  "valid_time_utc": "2023-06-13T21:00:00+00:00",
+                  "latitude": 21.52,
+                  "longitude": 67.26,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 172.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "hybrid_residual"
+                }
+              ],
+              "geojson_linestring": {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.2033,
+                      20.3567
+                    ],
+                    [
+                      67.2067,
+                      20.4133
+                    ],
+                    [
+                      67.21,
+                      20.47
+                    ],
+                    [
+                      67.2133,
+                      20.5267
+                    ],
+                    [
+                      67.2167,
+                      20.5833
+                    ],
+                    [
+                      67.22,
+                      20.64
+                    ],
+                    [
+                      67.2167,
+                      20.695
+                    ],
+                    [
+                      67.2133,
+                      20.75
+                    ],
+                    [
+                      67.21,
+                      20.805
+                    ],
+                    [
+                      67.2067,
+                      20.86
+                    ],
+                    [
+                      67.2033,
+                      20.915
+                    ],
+                    [
+                      67.2,
+                      20.97
+                    ],
+                    [
+                      67.205,
+                      21.0158
+                    ],
+                    [
+                      67.21,
+                      21.0617
+                    ],
+                    [
+                      67.215,
+                      21.1075
+                    ],
+                    [
+                      67.22,
+                      21.1533
+                    ],
+                    [
+                      67.2249,
+                      21.1992
+                    ],
+                    [
+                      67.2299,
+                      21.245
+                    ],
+                    [
+                      67.2349,
+                      21.2908
+                    ],
+                    [
+                      67.24,
+                      21.3367
+                    ],
+                    [
+                      67.245,
+                      21.3825
+                    ],
+                    [
+                      67.25,
+                      21.4283
+                    ],
+                    [
+                      67.255,
+                      21.4742
+                    ],
+                    [
+                      67.26,
+                      21.52
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "hybrid_residual",
+                  "model_name": "Geodesic + Hybrid Residual (B3)",
+                  "epistemic_status": "MODEL_PREDICTION",
+                  "color": "#2DD4BF",
+                  "stroke_style": "dashdot",
+                  "points_count": 25,
+                  "is_primary": true
+                }
+              },
+              "landfall": {
+                "has_crossing": false,
+                "status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "epistemic_status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "distance_to_coast_km": {
+                  "6h": 257.9,
+                  "12h": 238.3,
+                  "24h": 206.5
+                },
+                "nearest_territory": "India",
+                "disclaimer": "Experimental centreline projection only. Does not represent official IMD landfall warning, meteorological strike probability, or cone of uncertainty."
+              }
+            },
+            "persistence_stationary": {
+              "model_id": "persistence_stationary",
+              "model_name": "Stationary Persistence (B0)",
+              "epistemic_status": "BASELINE",
+              "color": "#94A3B8",
+              "stroke_style": "dotted",
+              "model_composition": {
+                "track_model_id": "persistence_stationary",
+                "track_model_name": "Stationary Persistence (B0)",
+                "wind_model_id": "b0_persistence",
+                "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                "wind_model_source": "PERSISTENCE",
+                "wind_averaging_period": "3-min",
+                "is_decoupled": true,
+                "attribution_statement": "Track displacement predicted by Stationary Persistence (B0); future wind intensity produced by B0_Persistence (Baseline, zero neural wind head) (PERSISTENCE). Track and intensity are decoupled; persistence fallback is never attributed to the neural track model."
+              },
+              "forecast_points": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.3,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 35.0,
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.3,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 75.0,
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "target_variable_track": "cyclone_center_coordinates",
+                  "predicted_latitude": 20.3,
+                  "predicted_longitude": 67.2,
+                  "target_variable_wind": "max_sustained_surface_wind",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 150.0,
+                  "epistemic_status": "BASELINE"
+                }
+              ],
+              "track_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_latitude": 20.3,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "persistence_stationary",
+                  "track_model_name": "Stationary Persistence (B0)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_latitude": 20.3,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "persistence_stationary",
+                  "track_model_name": "Stationary Persistence (B0)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_latitude": 20.3,
+                  "predicted_longitude": 67.2,
+                  "track_model_id": "persistence_stationary",
+                  "track_model_name": "Stationary Persistence (B0)",
+                  "target_variable": "cyclone_center_coordinates",
+                  "epistemic_status": "BASELINE"
+                }
+              ],
+              "wind_forecast": [
+                {
+                  "lead_time_hours": 6,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 12,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "BASELINE"
+                },
+                {
+                  "lead_time_hours": 24,
+                  "issue_time_utc": "2023-06-12T23:58:00+00:00",
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "wind_averaging_period": "3-min",
+                  "wind_model_source": "PERSISTENCE",
+                  "wind_model_id": "b0_persistence",
+                  "wind_model_name": "B0_Persistence (Baseline, zero neural wind head)",
+                  "target_variable": "max_sustained_surface_wind",
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "epistemic_status": "BASELINE"
+                }
+              ],
+              "continuous_trajectory": [
+                {
+                  "lead_time_hours": 0.0,
+                  "valid_time_utc": "2023-06-12T21:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "point_type": "ORIGIN_FIX",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 1.0,
+                  "valid_time_utc": "2023-06-12T22:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 2.0,
+                  "valid_time_utc": "2023-06-12T23:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 3.0,
+                  "valid_time_utc": "2023-06-13T00:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 4.0,
+                  "valid_time_utc": "2023-06-13T01:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 5.0,
+                  "valid_time_utc": "2023-06-13T02:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 6.0,
+                  "valid_time_utc": "2023-06-13T03:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 35.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 7.0,
+                  "valid_time_utc": "2023-06-13T04:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 8.0,
+                  "valid_time_utc": "2023-06-13T05:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 9.0,
+                  "valid_time_utc": "2023-06-13T06:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 10.0,
+                  "valid_time_utc": "2023-06-13T07:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 11.0,
+                  "valid_time_utc": "2023-06-13T08:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 12.0,
+                  "valid_time_utc": "2023-06-13T09:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 75.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 13.0,
+                  "valid_time_utc": "2023-06-13T10:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 14.0,
+                  "valid_time_utc": "2023-06-13T11:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 15.0,
+                  "valid_time_utc": "2023-06-13T12:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 16.0,
+                  "valid_time_utc": "2023-06-13T13:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 17.0,
+                  "valid_time_utc": "2023-06-13T14:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 18.0,
+                  "valid_time_utc": "2023-06-13T15:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 19.0,
+                  "valid_time_utc": "2023-06-13T16:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 20.0,
+                  "valid_time_utc": "2023-06-13T17:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 21.0,
+                  "valid_time_utc": "2023-06-13T18:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 22.0,
+                  "valid_time_utc": "2023-06-13T19:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 23.0,
+                  "valid_time_utc": "2023-06-13T20:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.20000000000005,
+                  "point_type": "VISUALIZATION_INTERPOLATION",
+                  "model_id": "persistence_stationary"
+                },
+                {
+                  "lead_time_hours": 24.0,
+                  "valid_time_utc": "2023-06-13T21:00:00+00:00",
+                  "latitude": 20.3,
+                  "longitude": 67.2,
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 150.0,
+                  "point_type": "MODEL_FORECAST_ENDPOINT",
+                  "model_id": "persistence_stationary"
+                }
+              ],
+              "geojson_linestring": {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "persistence_stationary",
+                  "model_name": "Stationary Persistence (B0)",
+                  "epistemic_status": "BASELINE",
+                  "color": "#94A3B8",
+                  "stroke_style": "dotted",
+                  "points_count": 25,
+                  "is_primary": false
+                }
+              },
+              "landfall": {
+                "has_crossing": false,
+                "status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "epistemic_status": "NO_PROJECTED_LANDFALL_WITHIN_SUPPORTED_HORIZON",
+                "distance_to_coast_km": {
+                  "6h": 284.7,
+                  "12h": 284.7,
+                  "24h": 284.7
+                },
+                "nearest_territory": "India",
+                "disclaimer": "Experimental centreline projection only. Does not represent official IMD landfall warning, meteorological strike probability, or cone of uncertainty."
+              }
+            }
+          },
+          "geojson_trajectories": {
+            "type": "FeatureCollection",
+            "primary_model_id": "hybrid_residual",
+            "features": [
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3667
+                    ],
+                    [
+                      67.2,
+                      20.4333
+                    ],
+                    [
+                      67.2,
+                      20.5
+                    ],
+                    [
+                      67.2,
+                      20.5667
+                    ],
+                    [
+                      67.2,
+                      20.6333
+                    ],
+                    [
+                      67.2,
+                      20.7
+                    ],
+                    [
+                      67.2,
+                      20.7667
+                    ],
+                    [
+                      67.2,
+                      20.8333
+                    ],
+                    [
+                      67.2,
+                      20.9
+                    ],
+                    [
+                      67.2,
+                      20.9667
+                    ],
+                    [
+                      67.2,
+                      21.0333
+                    ],
+                    [
+                      67.2,
+                      21.1
+                    ],
+                    [
+                      67.2,
+                      21.1667
+                    ],
+                    [
+                      67.2,
+                      21.2333
+                    ],
+                    [
+                      67.2,
+                      21.3
+                    ],
+                    [
+                      67.2,
+                      21.3667
+                    ],
+                    [
+                      67.2,
+                      21.4333
+                    ],
+                    [
+                      67.2,
+                      21.5
+                    ],
+                    [
+                      67.2,
+                      21.5667
+                    ],
+                    [
+                      67.2,
+                      21.6333
+                    ],
+                    [
+                      67.2,
+                      21.7
+                    ],
+                    [
+                      67.2,
+                      21.7667
+                    ],
+                    [
+                      67.2,
+                      21.8333
+                    ],
+                    [
+                      67.2,
+                      21.9
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "constant_velocity_geodesic",
+                  "model_name": "Constant-Velocity Geodesic (B1)",
+                  "epistemic_status": "BASELINE",
+                  "color": "#E6AB65",
+                  "stroke_style": "solid",
+                  "points_count": 25,
+                  "is_primary": false
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    20.7
+                  ]
+                },
+                "properties": {
+                  "model_id": "constant_velocity_geodesic",
+                  "lead_time_hours": 6,
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 48.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    21.1
+                  ]
+                },
+                "properties": {
+                  "model_id": "constant_velocity_geodesic",
+                  "lead_time_hours": 12,
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 98.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    21.9
+                  ]
+                },
+                "properties": {
+                  "model_id": "constant_velocity_geodesic",
+                  "lead_time_hours": 24,
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 178.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.1817,
+                      20.3217
+                    ],
+                    [
+                      67.1634,
+                      20.3433
+                    ],
+                    [
+                      67.145,
+                      20.365
+                    ],
+                    [
+                      67.1267,
+                      20.3867
+                    ],
+                    [
+                      67.1083,
+                      20.4083
+                    ],
+                    [
+                      67.09,
+                      20.43
+                    ],
+                    [
+                      67.0567,
+                      20.4567
+                    ],
+                    [
+                      67.0234,
+                      20.4834
+                    ],
+                    [
+                      66.9901,
+                      20.51
+                    ],
+                    [
+                      66.9567,
+                      20.5367
+                    ],
+                    [
+                      66.9234,
+                      20.5633
+                    ],
+                    [
+                      66.89,
+                      20.59
+                    ],
+                    [
+                      66.8709,
+                      20.6192
+                    ],
+                    [
+                      66.8517,
+                      20.6484
+                    ],
+                    [
+                      66.8326,
+                      20.6775
+                    ],
+                    [
+                      66.8135,
+                      20.7067
+                    ],
+                    [
+                      66.7943,
+                      20.7359
+                    ],
+                    [
+                      66.7751,
+                      20.765
+                    ],
+                    [
+                      66.756,
+                      20.7942
+                    ],
+                    [
+                      66.7368,
+                      20.8234
+                    ],
+                    [
+                      66.7176,
+                      20.8525
+                    ],
+                    [
+                      66.6984,
+                      20.8817
+                    ],
+                    [
+                      66.6792,
+                      20.9108
+                    ],
+                    [
+                      66.66,
+                      20.94
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "learned_track_gru",
+                  "model_name": "Track GRU (B2 Candidate)",
+                  "epistemic_status": "MODEL_PREDICTION",
+                  "color": "#A78BFA",
+                  "stroke_style": "dashed",
+                  "points_count": 25,
+                  "is_primary": false
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.09,
+                    20.43
+                  ]
+                },
+                "properties": {
+                  "model_id": "learned_track_gru",
+                  "lead_time_hours": 6,
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 79.9,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 42.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    66.89,
+                    20.59
+                  ]
+                },
+                "properties": {
+                  "model_id": "learned_track_gru",
+                  "lead_time_hours": 12,
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 79.5,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 95.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    66.66,
+                    20.94
+                  ]
+                },
+                "properties": {
+                  "model_id": "learned_track_gru",
+                  "lead_time_hours": 24,
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 75.7,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 185.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.2033,
+                      20.3567
+                    ],
+                    [
+                      67.2067,
+                      20.4133
+                    ],
+                    [
+                      67.21,
+                      20.47
+                    ],
+                    [
+                      67.2133,
+                      20.5267
+                    ],
+                    [
+                      67.2167,
+                      20.5833
+                    ],
+                    [
+                      67.22,
+                      20.64
+                    ],
+                    [
+                      67.2167,
+                      20.695
+                    ],
+                    [
+                      67.2133,
+                      20.75
+                    ],
+                    [
+                      67.21,
+                      20.805
+                    ],
+                    [
+                      67.2067,
+                      20.86
+                    ],
+                    [
+                      67.2033,
+                      20.915
+                    ],
+                    [
+                      67.2,
+                      20.97
+                    ],
+                    [
+                      67.205,
+                      21.0158
+                    ],
+                    [
+                      67.21,
+                      21.0617
+                    ],
+                    [
+                      67.215,
+                      21.1075
+                    ],
+                    [
+                      67.22,
+                      21.1533
+                    ],
+                    [
+                      67.2249,
+                      21.1992
+                    ],
+                    [
+                      67.2299,
+                      21.245
+                    ],
+                    [
+                      67.2349,
+                      21.2908
+                    ],
+                    [
+                      67.24,
+                      21.3367
+                    ],
+                    [
+                      67.245,
+                      21.3825
+                    ],
+                    [
+                      67.25,
+                      21.4283
+                    ],
+                    [
+                      67.255,
+                      21.4742
+                    ],
+                    [
+                      67.26,
+                      21.52
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "hybrid_residual",
+                  "model_name": "Geodesic + Hybrid Residual (B3)",
+                  "epistemic_status": "MODEL_PREDICTION",
+                  "color": "#2DD4BF",
+                  "stroke_style": "dashdot",
+                  "points_count": 25,
+                  "is_primary": true
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.22,
+                    20.64
+                  ]
+                },
+                "properties": {
+                  "model_id": "hybrid_residual",
+                  "lead_time_hours": 6,
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 38.0,
+                  "is_primary": true,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    20.97
+                  ]
+                },
+                "properties": {
+                  "model_id": "hybrid_residual",
+                  "lead_time_hours": 12,
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 88.0,
+                  "is_primary": true,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.26,
+                    21.52
+                  ]
+                },
+                "properties": {
+                  "model_id": "hybrid_residual",
+                  "lead_time_hours": 24,
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 172.0,
+                  "is_primary": true,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.20000000000005,
+                      20.3
+                    ],
+                    [
+                      67.2,
+                      20.3
+                    ]
+                  ]
+                },
+                "properties": {
+                  "model_id": "persistence_stationary",
+                  "model_name": "Stationary Persistence (B0)",
+                  "epistemic_status": "BASELINE",
+                  "color": "#94A3B8",
+                  "stroke_style": "dotted",
+                  "points_count": 25,
+                  "is_primary": false
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    20.3
+                  ]
+                },
+                "properties": {
+                  "model_id": "persistence_stationary",
+                  "lead_time_hours": 6,
+                  "valid_time_utc": "2023-06-13T05:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 35.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    20.3
+                  ]
+                },
+                "properties": {
+                  "model_id": "persistence_stationary",
+                  "lead_time_hours": 12,
+                  "valid_time_utc": "2023-06-13T11:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 75.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              },
+              {
+                "type": "Feature",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    67.2,
+                    20.3
+                  ]
+                },
+                "properties": {
+                  "model_id": "persistence_stationary",
+                  "lead_time_hours": 24,
+                  "valid_time_utc": "2023-06-13T23:58:00+00:00",
+                  "predicted_wind_knots": 85.0,
+                  "predicted_imd_category": "Very Severe Cyclonic Storm (VSCS)",
+                  "uncertainty_radius_km": 150.0,
+                  "is_primary": false,
+                  "point_type": "MODEL_FORECAST_ENDPOINT"
+                }
+              }
+            ]
+          }
+        },
+        "verification": {
+          "evaluation_mode": "RETROSPECTIVE_VERIFICATION",
+          "epistemic_status": "RETROSPECTIVE_VERIFICATION",
+          "verification_agency": "IMD",
+          "disclaimer": "Retrospective verification scores measure historical hindsight error against best-track records. They are diagnostic and do not represent a calibrated forward predictive guarantee.",
+          "horizons": [
+            {
+              "lead_time_hours": 6,
+              "valid_time_utc": "2023-06-13T05:58:00+00:00",
+              "observed_status": "OBSERVED",
+              "observed_latitude": 21.0,
+              "observed_longitude": 66.7,
+              "observed_wind_knots": 85.0,
+              "observed_category": "VSCS",
+              "track_error_km": 67.26,
+              "wind_error_knots": 0.0,
+              "model_comparison": {
+                "constant_velocity_geodesic": {
+                  "model_name": "Constant-Velocity Geodesic (B1)",
+                  "track_error_km": 61.74,
+                  "wind_error_knots": 0.0
+                },
+                "learned_track_gru": {
+                  "model_name": "Track GRU (B2 Candidate)",
+                  "track_error_km": 75.25,
+                  "wind_error_knots": -5.1
+                },
+                "hybrid_residual": {
+                  "model_name": "Geodesic + Hybrid Residual (B3)",
+                  "track_error_km": 67.26,
+                  "wind_error_knots": 0.0
+                },
+                "persistence_stationary": {
+                  "model_name": "Stationary Persistence (B0)",
+                  "track_error_km": 93.62,
+                  "wind_error_knots": 0.0
+                }
+              },
+              "best_model": "constant_velocity_geodesic",
+              "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+            },
+            {
+              "lead_time_hours": 12,
+              "valid_time_utc": "2023-06-13T11:58:00+00:00",
+              "observed_status": "OBSERVED",
+              "observed_latitude": 21.3,
+              "observed_longitude": 66.5,
+              "observed_wind_knots": 85.0,
+              "observed_category": "VSCS",
+              "track_error_km": 81.35,
+              "wind_error_knots": 0.0,
+              "model_comparison": {
+                "constant_velocity_geodesic": {
+                  "model_name": "Constant-Velocity Geodesic (B1)",
+                  "track_error_km": 75.9,
+                  "wind_error_knots": 0.0
+                },
+                "learned_track_gru": {
+                  "model_name": "Track GRU (B2 Candidate)",
+                  "track_error_km": 88.73,
+                  "wind_error_knots": -5.5
+                },
+                "hybrid_residual": {
+                  "model_name": "Geodesic + Hybrid Residual (B3)",
+                  "track_error_km": 81.35,
+                  "wind_error_knots": 0.0
+                },
+                "persistence_stationary": {
+                  "model_name": "Stationary Persistence (B0)",
+                  "track_error_km": 132.89,
+                  "wind_error_knots": 0.0
+                }
+              },
+              "best_model": "constant_velocity_geodesic",
+              "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+            },
+            {
+              "lead_time_hours": 24,
+              "valid_time_utc": "2023-06-13T23:58:00+00:00",
+              "observed_status": "OBSERVED",
+              "observed_latitude": 21.8,
+              "observed_longitude": 66.3,
+              "observed_wind_knots": 80.0,
+              "observed_category": "VSCS",
+              "track_error_km": 103.98,
+              "wind_error_knots": 5.0,
+              "model_comparison": {
+                "constant_velocity_geodesic": {
+                  "model_name": "Constant-Velocity Geodesic (B1)",
+                  "track_error_km": 93.55,
+                  "wind_error_knots": 5.0
+                },
+                "learned_track_gru": {
+                  "model_name": "Track GRU (B2 Candidate)",
+                  "track_error_km": 102.64,
+                  "wind_error_knots": -4.3
+                },
+                "hybrid_residual": {
+                  "model_name": "Geodesic + Hybrid Residual (B3)",
+                  "track_error_km": 103.98,
+                  "wind_error_knots": 5.0
+                },
+                "persistence_stationary": {
+                  "model_name": "Stationary Persistence (B0)",
+                  "track_error_km": 191.16,
+                  "wind_error_knots": 5.0
+                }
+              },
+              "best_model": "constant_velocity_geodesic",
+              "epistemic_status": "RETROSPECTIVE_VERIFICATION"
+            }
+          ],
+          "model_summary": {
+            "constant_velocity_geodesic": {
+              "model_name": "Constant-Velocity Geodesic (B1)",
+              "mean_track_error_km": 77.06,
+              "eval_points": 3
+            },
+            "learned_track_gru": {
+              "model_name": "Track GRU (B2 Candidate)",
+              "mean_track_error_km": 88.87,
+              "eval_points": 3
+            },
+            "hybrid_residual": {
+              "model_name": "Geodesic + Hybrid Residual (B3)",
+              "mean_track_error_km": 84.2,
+              "eval_points": 3
+            },
+            "persistence_stationary": {
+              "model_name": "Stationary Persistence (B0)",
+              "mean_track_error_km": 139.22,
+              "eval_points": 3
+            }
+          },
+          "best_overall_model": "constant_velocity_geodesic"
+        }
+      }
+    },
+    "POST /v1/forecast": {
+      "description": "V1 Module B Cyclone Trajectory & Intensity Forecast across horizons (+6h, +12h, +24h)",
+      "sample_request": {
+        "storm_identifier": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T23:58:00Z",
+        "agency": "IMD",
+        "requested_horizons_hours": [
+          6,
+          12,
+          24
+        ],
+        "model_id": "hybrid_residual"
+      }
+    }
+  }
+}

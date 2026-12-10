@@ -1,7 +1,31 @@
 import React from 'react';
-import { LayoutDashboard, Satellite, Target, BookOpen, ShieldCheck, Database, Cpu } from 'lucide-react';
+import {
+  Compass,
+  MapPin,
+  Satellite,
+  Activity,
+  Layers,
+  BookOpen,
+  Database,
+} from 'lucide-react';
 
-export type ActiveTab = 'overview' | 'satellite' | 'dataset' | 'forecast' | 'lab' | 'methodology';
+export type ActiveTab =
+  | 'atlas'
+  | 'ocean-atlas-3d'
+  | '3d-earth'
+  | 'trajectory-studio'
+  | 'satellite-laboratory'
+  | 'model-observatory'
+  | 'cyclone-explorer'
+  | 'scientific-evidence'
+  | 'data-module'
+  | 'replay'
+  | 'overview'
+  | 'satellite'
+  | 'dataset'
+  | 'forecast'
+  | 'lab'
+  | 'methodology';
 
 interface AppNavigationProps {
   activeTab: ActiveTab;
@@ -12,78 +36,98 @@ interface AppNavigationProps {
 export const AppNavigation: React.FC<AppNavigationProps> = ({
   activeTab,
   onSelectTab,
-  hasSatelliteCrop,
 }) => {
   const navItems: { id: ActiveTab; label: string; icon: React.FC<{ className?: string }>; badge?: string }[] = [
     {
-      id: 'overview',
-      label: 'Overview',
-      icon: LayoutDashboard,
+      id: 'atlas',
+      label: 'Atlas',
+      icon: Compass,
+      badge: 'MONOGRAPH',
     },
     {
-      id: 'satellite',
-      label: 'Satellite Ops',
+      id: 'trajectory-studio',
+      label: 'Trajectory Studio',
+      icon: MapPin,
+      badge: 'GATE G2.3',
+    },
+    {
+      id: 'satellite-laboratory',
+      label: 'Satellite Lab',
       icon: Satellite,
-      badge: hasSatelliteCrop ? 'MULTICHANNEL' : undefined,
+      badge: 'MOD A',
     },
     {
-      id: 'dataset',
-      label: 'Satellite Dataset',
-      icon: Database,
-      badge: '4 CROPS',
+      id: 'model-observatory',
+      label: 'Model Observatory',
+      icon: Activity,
+      badge: 'MOD B',
     },
     {
-      id: 'forecast',
-      label: 'Forecast Lab',
-      icon: Target,
-      badge: '+6/12/24h',
+      id: 'cyclone-explorer',
+      label: 'Cyclone Explorer',
+      icon: Layers,
+      badge: 'NIO CATALOG',
     },
     {
-      id: 'lab',
-      label: 'AI Model Lab',
-      icon: Cpu,
-      badge: 'VERIFIED',
-    },
-    {
-      id: 'methodology',
-      label: 'Methodology',
+      id: 'scientific-evidence',
+      label: 'Scientific Evidence',
       icon: BookOpen,
+      badge: 'T ≤ T₀',
+    },
+    {
+      id: 'data-module',
+      label: 'Data Module',
+      icon: Database,
+      badge: 'DATASET',
     },
   ];
 
+  const isTabActive = (tabId: ActiveTab) => {
+    if (activeTab === tabId) return true;
+    if (tabId === 'trajectory-studio' && activeTab === 'replay') return true;
+    if (tabId === 'satellite-laboratory' && activeTab === 'satellite') return true;
+    if (tabId === 'model-observatory' && (activeTab === 'lab' || activeTab === 'forecast')) return true;
+    if (tabId === 'cyclone-explorer' && (activeTab === 'dataset' || activeTab === 'overview')) return true;
+    if (tabId === 'scientific-evidence' && activeTab === 'methodology') return true;
+    return false;
+  };
+
   return (
-    <aside className="w-56 bg-[#111B28] border-r border-[#1E2E42] flex flex-col justify-between py-4 select-none shrink-0">
-      <div className="space-y-1 px-3">
-        <div className="px-3 pb-2 text-[10px] font-bold text-[#96A8BB] uppercase tracking-wider">
-          Studio Navigation
+    <aside className="w-14 hover:w-56 group bg-surface-container-low border-r border-outline-variant flex flex-col justify-between py-3 select-none shrink-0 transition-all duration-200 z-40 overflow-hidden shadow-xs">
+      <div className="space-y-1 px-1.5">
+        <div className="px-2.5 pb-2 text-[10px] font-mono font-bold text-on-surface-variant uppercase tracking-wider hidden group-hover:block whitespace-nowrap">
+          Atmospheric Atlas
         </div>
         {navItems.map((item) => {
           const Icon = item.icon;
-          const isActive = activeTab === item.id;
+          const isActive = isTabActive(item.id);
           return (
             <button
               key={item.id}
               onClick={() => onSelectTab(item.id)}
-              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
+              title={item.label}
+              className={`w-full flex items-center justify-between px-2.5 py-2 rounded text-xs font-mono transition-all cursor-pointer ${
                 isActive
-                  ? 'bg-[#1D2B3D] text-[#EDF3F9] border-l-2 border-[#61BACB] shadow-sm'
-                  : 'text-[#96A8BB] hover:text-[#EDF3F9] hover:bg-[#172333]'
+                  ? 'bg-primary text-on-primary font-bold shadow-xs'
+                  : 'text-on-surface-variant hover:text-primary hover:bg-surface-container'
               }`}
             >
-              <div className="flex items-center gap-2.5">
+              <div className="flex items-center gap-2.5 min-w-0">
                 <Icon
-                  className={`w-4 h-4 ${
-                    isActive ? 'text-[#61BACB]' : 'text-[#96A8BB]'
+                  className={`w-4 h-4 shrink-0 ${
+                    isActive ? 'text-secondary-fixed' : 'text-on-surface-variant'
                   }`}
                 />
-                <span>{item.label}</span>
+                <span className="hidden group-hover:inline truncate font-mono text-[11px]">
+                  {item.label}
+                </span>
               </div>
               {item.badge && (
                 <span
-                  className={`px-1.5 py-0.5 text-[9px] rounded font-semibold ${
+                  className={`hidden group-hover:inline px-1 py-0.2 text-[8px] font-mono shrink-0 ${
                     isActive
-                      ? 'bg-[#61BACB]/20 text-[#61BACB]'
-                      : 'bg-[#172333] text-[#96A8BB]'
+                      ? 'bg-secondary text-on-secondary'
+                      : 'bg-surface-container-high text-on-surface-variant'
                   }`}
                 >
                   {item.badge}
@@ -94,18 +138,10 @@ export const AppNavigation: React.FC<AppNavigationProps> = ({
         })}
       </div>
 
-      {/* Bottom Operational Metadata Info */}
-      <div className="px-4 pt-4 border-t border-[#1E2E42] text-[11px] text-[#96A8BB] space-y-2">
-        <div className="flex items-center gap-1.5 text-[#61BACB] font-semibold text-xs">
-          <ShieldCheck className="w-3.5 h-3.5" />
-          <span>WMO / IMD Standards</span>
-        </div>
-        <p className="text-[10px] leading-relaxed text-[#96A8BB]/80">
-          Strict separation between historical ground-truth fixes, physical IR analytics, and forward trajectory baselines.
-        </p>
-        <div className="text-[9px] text-[#96A8BB]/50 pt-1 font-mono">
-          VAYUMARG CORE v2.0-STABLE
-        </div>
+      {/* Footer info in drawer */}
+      <div className="px-2 pt-2 border-t border-outline-variant/60 hidden group-hover:block text-[9px] font-mono text-on-surface-variant">
+        <div>VAYUMARG 3.0</div>
+        <div className="text-[8px] text-secondary">NIO Basin 1982-2024</div>
       </div>
     </aside>
   );

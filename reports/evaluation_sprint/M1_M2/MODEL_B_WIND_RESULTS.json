@@ -1,0 +1,820 @@
+{
+  "generated_utc": "2026-11-28T18:57:59Z",
+  "wind_convention": "IMD_3min_ONLY (NEWDELHI_WIND)",
+  "baselines": {
+    "B0_persistence": {
+      "+6h": {
+        "n_samples": 1194,
+        "n_storms": 59,
+        "mae_kt": 3.32,
+        "rmse_kt": 6.336,
+        "bias_kt": -0.362,
+        "storm_macro_mae_kt": 2.451,
+        "mae_95ci_cluster_bootstrap": [
+          2.503,
+          4.14
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 6.112,
+          "bias_kt": -2.408
+        }
+      },
+      "+12h": {
+        "n_samples": 1044,
+        "n_storms": 49,
+        "mae_kt": 6.688,
+        "rmse_kt": 11.065,
+        "bias_kt": -1.054,
+        "storm_macro_mae_kt": 5.28,
+        "mae_95ci_cluster_bootstrap": [
+          5.12,
+          8.335
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 11.716,
+          "bias_kt": -5.941
+        }
+      },
+      "+24h": {
+        "n_samples": 918,
+        "n_storms": 53,
+        "mae_kt": 11.917,
+        "rmse_kt": 17.689,
+        "bias_kt": -3.318,
+        "storm_macro_mae_kt": 8.56,
+        "mae_95ci_cluster_bootstrap": [
+          8.721,
+          15.183
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 22.757,
+          "bias_kt": -15.16
+        }
+      },
+      "mean_3horizon_mae_kt": 7.308
+    },
+    "B1_bounded_tendency": {
+      "+6h": {
+        "n_samples": 1194,
+        "n_storms": 59,
+        "mae_kt": 3.069,
+        "rmse_kt": 5.659,
+        "bias_kt": -0.003,
+        "storm_macro_mae_kt": 2.403,
+        "mae_95ci_cluster_bootstrap": [
+          2.396,
+          3.737
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 5.293,
+          "bias_kt": -0.642
+        }
+      },
+      "+12h": {
+        "n_samples": 1044,
+        "n_storms": 49,
+        "mae_kt": 6.11,
+        "rmse_kt": 10.172,
+        "bias_kt": 0.137,
+        "storm_macro_mae_kt": 5.106,
+        "mae_95ci_cluster_bootstrap": [
+          4.81,
+          7.502
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 10.077,
+          "bias_kt": -1.568
+        }
+      },
+      "+24h": {
+        "n_samples": 918,
+        "n_storms": 53,
+        "mae_kt": 11.252,
+        "rmse_kt": 16.91,
+        "bias_kt": -0.276,
+        "storm_macro_mae_kt": 8.563,
+        "mae_95ci_cluster_bootstrap": [
+          8.457,
+          14.019
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 20.254,
+          "bias_kt": -5.071
+        }
+      },
+      "mean_3horizon_mae_kt": 6.81
+    },
+    "Ridge": {
+      "+6h": {
+        "n_samples": 1194,
+        "n_storms": 59,
+        "mae_kt": 3.311,
+        "rmse_kt": 5.439,
+        "bias_kt": -0.212,
+        "storm_macro_mae_kt": 2.736,
+        "mae_95ci_cluster_bootstrap": [
+          2.679,
+          3.933
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 5.942,
+          "bias_kt": -3.355
+        }
+      },
+      "+12h": {
+        "n_samples": 1044,
+        "n_storms": 49,
+        "mae_kt": 6.127,
+        "rmse_kt": 9.385,
+        "bias_kt": -0.701,
+        "storm_macro_mae_kt": 5.234,
+        "mae_95ci_cluster_bootstrap": [
+          5.013,
+          7.276
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 11.404,
+          "bias_kt": -8.706
+        }
+      },
+      "+24h": {
+        "n_samples": 918,
+        "n_storms": 53,
+        "mae_kt": 10.203,
+        "rmse_kt": 14.563,
+        "bias_kt": -1.56,
+        "storm_macro_mae_kt": 8.426,
+        "mae_95ci_cluster_bootstrap": [
+          8.036,
+          12.421
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 21.34,
+          "bias_kt": -18.0
+        }
+      },
+      "mean_3horizon_mae_kt": 6.547
+    },
+    "ElasticNet": {
+      "+6h": {
+        "n_samples": 1194,
+        "n_storms": 59,
+        "mae_kt": 3.375,
+        "rmse_kt": 5.481,
+        "bias_kt": -0.114,
+        "storm_macro_mae_kt": 2.752,
+        "mae_95ci_cluster_bootstrap": [
+          2.736,
+          4.015
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 6.25,
+          "bias_kt": -4.12
+        }
+      },
+      "+12h": {
+        "n_samples": 1044,
+        "n_storms": 49,
+        "mae_kt": 6.174,
+        "rmse_kt": 9.453,
+        "bias_kt": -0.517,
+        "storm_macro_mae_kt": 5.245,
+        "mae_95ci_cluster_bootstrap": [
+          5.065,
+          7.316
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 11.672,
+          "bias_kt": -9.297
+        }
+      },
+      "+24h": {
+        "n_samples": 918,
+        "n_storms": 53,
+        "mae_kt": 10.282,
+        "rmse_kt": 14.666,
+        "bias_kt": -1.273,
+        "storm_macro_mae_kt": 8.431,
+        "mae_95ci_cluster_bootstrap": [
+          8.112,
+          12.537
+        ],
+        "high_intensity_ge64kt": {
+          "count": 169,
+          "mae_kt": 21.555,
+          "bias_kt": -18.372
+        }
+      },
+      "mean_3horizon_mae_kt": 6.61
+    }
+  },
+  "optuna_best_val_mae_kt": {
+    "LightGBM": 5.402,
+    "CompactGRU": 5.335,
+    "CompactTCN": 5.398
+  },
+  "LightGBM_finalist": {
+    "best_params": {
+      "n_estimators": 343,
+      "learning_rate": 0.015869086642715014,
+      "num_leaves": 18,
+      "min_child_samples": 58,
+      "reg_alpha": 3.447275228705856,
+      "reg_lambda": 0.6289771819487029
+    },
+    "mean_test_3h_mae_kt": 5.857,
+    "seed_runs": [
+      {
+        "seed": 42,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed42.pkl",
+        "sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 3.144,
+            "rmse_kt": 5.21,
+            "bias_kt": -0.025,
+            "storm_macro_mae_kt": 2.525,
+            "mae_95ci_cluster_bootstrap": [
+              2.508,
+              3.777
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 6.148,
+              "bias_kt": -2.171
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.563,
+            "rmse_kt": 8.67,
+            "bias_kt": -0.194,
+            "storm_macro_mae_kt": 4.708,
+            "mae_95ci_cluster_bootstrap": [
+              4.476,
+              6.688
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.519,
+              "bias_kt": -5.445
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 8.863,
+            "rmse_kt": 12.906,
+            "bias_kt": -0.841,
+            "storm_macro_mae_kt": 7.316,
+            "mae_95ci_cluster_bootstrap": [
+              7.068,
+              10.482
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 16.53,
+              "bias_kt": -11.418
+            }
+          },
+          "mean_3horizon_mae_kt": 5.857
+        }
+      },
+      {
+        "seed": 123,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed123.pkl",
+        "sha256": "e051d775f0451faffd45751ba2dc093682214dc5364213254b1a5678cf9cb371",
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 3.144,
+            "rmse_kt": 5.21,
+            "bias_kt": -0.025,
+            "storm_macro_mae_kt": 2.525,
+            "mae_95ci_cluster_bootstrap": [
+              2.508,
+              3.777
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 6.148,
+              "bias_kt": -2.171
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.563,
+            "rmse_kt": 8.67,
+            "bias_kt": -0.194,
+            "storm_macro_mae_kt": 4.708,
+            "mae_95ci_cluster_bootstrap": [
+              4.476,
+              6.688
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.519,
+              "bias_kt": -5.445
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 8.863,
+            "rmse_kt": 12.906,
+            "bias_kt": -0.841,
+            "storm_macro_mae_kt": 7.316,
+            "mae_95ci_cluster_bootstrap": [
+              7.068,
+              10.482
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 16.53,
+              "bias_kt": -11.418
+            }
+          },
+          "mean_3horizon_mae_kt": 5.857
+        }
+      },
+      {
+        "seed": 777,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed777.pkl",
+        "sha256": "b0db910ae2647fa5a6adc16ac57e38000f58515e333d17dbed542af81697cda3",
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 3.144,
+            "rmse_kt": 5.21,
+            "bias_kt": -0.025,
+            "storm_macro_mae_kt": 2.525,
+            "mae_95ci_cluster_bootstrap": [
+              2.508,
+              3.777
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 6.148,
+              "bias_kt": -2.171
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.563,
+            "rmse_kt": 8.67,
+            "bias_kt": -0.194,
+            "storm_macro_mae_kt": 4.708,
+            "mae_95ci_cluster_bootstrap": [
+              4.476,
+              6.688
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.519,
+              "bias_kt": -5.445
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 8.863,
+            "rmse_kt": 12.906,
+            "bias_kt": -0.841,
+            "storm_macro_mae_kt": 7.316,
+            "mae_95ci_cluster_bootstrap": [
+              7.068,
+              10.482
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 16.53,
+              "bias_kt": -11.418
+            }
+          },
+          "mean_3horizon_mae_kt": 5.857
+        }
+      }
+    ]
+  },
+  "CompactGRU": {
+    "best_params": {
+      "history_len": 6,
+      "hidden_size": 96,
+      "num_layers": 1,
+      "dropout": 0.20563718652300983,
+      "lr": 0.002168223716920772,
+      "weight_decay": 0.00012327891605450807,
+      "loss_type": "mae",
+      "residual_bound": 60.0
+    },
+    "mean_test_3h_mae_kt": 6.243,
+    "seed_runs": [
+      {
+        "seed": 42,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed42.pt",
+        "sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+        "best_epoch": 37,
+        "val_mae_kt": 5.272,
+        "latency_ms_per_sample": 0.0526,
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 2.955,
+            "rmse_kt": 5.504,
+            "bias_kt": -0.479,
+            "storm_macro_mae_kt": 2.263,
+            "mae_95ci_cluster_bootstrap": [
+              2.262,
+              3.643
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 5.71,
+              "bias_kt": -2.577
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.861,
+            "rmse_kt": 9.561,
+            "bias_kt": -0.44,
+            "storm_macro_mae_kt": 4.907,
+            "mae_95ci_cluster_bootstrap": [
+              4.619,
+              7.211
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.289,
+              "bias_kt": -5.73
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 9.983,
+            "rmse_kt": 14.942,
+            "bias_kt": -1.424,
+            "storm_macro_mae_kt": 7.95,
+            "mae_95ci_cluster_bootstrap": [
+              7.726,
+              12.279
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 18.556,
+              "bias_kt": -13.007
+            }
+          },
+          "mean_3horizon_mae_kt": 6.266
+        }
+      },
+      {
+        "seed": 123,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed123.pt",
+        "sha256": "4a80a86ac98ed158aaeb800e96a67a6c239c194c21cca493fdf1d894ef769e95",
+        "best_epoch": 39,
+        "val_mae_kt": 5.26,
+        "latency_ms_per_sample": 0.0153,
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 2.956,
+            "rmse_kt": 5.511,
+            "bias_kt": -0.463,
+            "storm_macro_mae_kt": 2.264,
+            "mae_95ci_cluster_bootstrap": [
+              2.256,
+              3.63
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 5.69,
+              "bias_kt": -2.55
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.862,
+            "rmse_kt": 9.549,
+            "bias_kt": -0.364,
+            "storm_macro_mae_kt": 4.923,
+            "mae_95ci_cluster_bootstrap": [
+              4.632,
+              7.197
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.106,
+              "bias_kt": -5.517
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 9.837,
+            "rmse_kt": 14.671,
+            "bias_kt": -1.313,
+            "storm_macro_mae_kt": 7.897,
+            "mae_95ci_cluster_bootstrap": [
+              7.618,
+              12.028
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 18.075,
+              "bias_kt": -12.508
+            }
+          },
+          "mean_3horizon_mae_kt": 6.218
+        }
+      },
+      {
+        "seed": 777,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed777.pt",
+        "sha256": "8749fce5ba882651b8e81f8c97418f2174a7f52e3390fc2f0dc5ccc3e2f2e5f7",
+        "best_epoch": 32,
+        "val_mae_kt": 5.28,
+        "latency_ms_per_sample": 0.0201,
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 2.934,
+            "rmse_kt": 5.496,
+            "bias_kt": -0.425,
+            "storm_macro_mae_kt": 2.248,
+            "mae_95ci_cluster_bootstrap": [
+              2.247,
+              3.626
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 5.64,
+              "bias_kt": -2.337
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.851,
+            "rmse_kt": 9.555,
+            "bias_kt": -0.327,
+            "storm_macro_mae_kt": 4.911,
+            "mae_95ci_cluster_bootstrap": [
+              4.611,
+              7.203
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.131,
+              "bias_kt": -5.552
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 9.95,
+            "rmse_kt": 14.918,
+            "bias_kt": -1.28,
+            "storm_macro_mae_kt": 7.933,
+            "mae_95ci_cluster_bootstrap": [
+              7.676,
+              12.266
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 18.518,
+              "bias_kt": -12.752
+            }
+          },
+          "mean_3horizon_mae_kt": 6.245
+        }
+      }
+    ]
+  },
+  "CompactTCN": {
+    "best_params": {
+      "history_len": 6,
+      "channels": 32,
+      "kernel_size": 3,
+      "dropout": 0.23033450352296264,
+      "lr": 0.0021992715112745254,
+      "weight_decay": 1.1527987128232396e-05,
+      "loss_type": "mae",
+      "residual_bound": 45.0
+    },
+    "mean_test_3h_mae_kt": 6.249,
+    "seed_runs": [
+      {
+        "seed": 42,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed42.pt",
+        "sha256": "8ff09ea7d38889ab00fff378b062503ece132e009bd487b9cc77823eb5c0a602",
+        "best_epoch": 29,
+        "val_mae_kt": 5.328,
+        "latency_ms_per_sample": 0.009,
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 2.994,
+            "rmse_kt": 5.497,
+            "bias_kt": -0.489,
+            "storm_macro_mae_kt": 2.301,
+            "mae_95ci_cluster_bootstrap": [
+              2.296,
+              3.675
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 5.618,
+              "bias_kt": -2.427
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.846,
+            "rmse_kt": 9.509,
+            "bias_kt": -0.413,
+            "storm_macro_mae_kt": 4.922,
+            "mae_95ci_cluster_bootstrap": [
+              4.633,
+              7.119
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.047,
+              "bias_kt": -5.839
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 9.9,
+            "rmse_kt": 14.738,
+            "bias_kt": -1.443,
+            "storm_macro_mae_kt": 7.981,
+            "mae_95ci_cluster_bootstrap": [
+              7.698,
+              12.118
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 18.504,
+              "bias_kt": -13.396
+            }
+          },
+          "mean_3horizon_mae_kt": 6.247
+        }
+      },
+      {
+        "seed": 123,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed123.pt",
+        "sha256": "820898e8ad3f519c57f8ca23ba701a9e6e71b2081ce025acad5f43ff48ed1c11",
+        "best_epoch": 28,
+        "val_mae_kt": 5.346,
+        "latency_ms_per_sample": 0.0021,
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 2.949,
+            "rmse_kt": 5.468,
+            "bias_kt": -0.529,
+            "storm_macro_mae_kt": 2.258,
+            "mae_95ci_cluster_bootstrap": [
+              2.256,
+              3.623
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 5.695,
+              "bias_kt": -2.705
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.817,
+            "rmse_kt": 9.418,
+            "bias_kt": -0.456,
+            "storm_macro_mae_kt": 4.916,
+            "mae_95ci_cluster_bootstrap": [
+              4.622,
+              7.099
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.105,
+              "bias_kt": -6.099
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 9.952,
+            "rmse_kt": 14.823,
+            "bias_kt": -1.373,
+            "storm_macro_mae_kt": 8.102,
+            "mae_95ci_cluster_bootstrap": [
+              7.659,
+              12.282
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 18.952,
+              "bias_kt": -13.652
+            }
+          },
+          "mean_3horizon_mae_kt": 6.239
+        }
+      },
+      {
+        "seed": 777,
+        "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed777.pt",
+        "sha256": "eb6ee8442f30a89e72bdc3817d41d6fe36988e828403b424e96d1671cc732dab",
+        "best_epoch": 32,
+        "val_mae_kt": 5.354,
+        "latency_ms_per_sample": 0.0014,
+        "test_metrics": {
+          "+6h": {
+            "n_samples": 1194,
+            "n_storms": 59,
+            "mae_kt": 3.007,
+            "rmse_kt": 5.509,
+            "bias_kt": -0.619,
+            "storm_macro_mae_kt": 2.323,
+            "mae_95ci_cluster_bootstrap": [
+              2.304,
+              3.69
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 5.811,
+              "bias_kt": -3.012
+            }
+          },
+          "+12h": {
+            "n_samples": 1044,
+            "n_storms": 49,
+            "mae_kt": 5.843,
+            "rmse_kt": 9.496,
+            "bias_kt": -0.814,
+            "storm_macro_mae_kt": 4.915,
+            "mae_95ci_cluster_bootstrap": [
+              4.624,
+              7.109
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 10.239,
+              "bias_kt": -6.615
+            }
+          },
+          "+24h": {
+            "n_samples": 918,
+            "n_storms": 53,
+            "mae_kt": 9.933,
+            "rmse_kt": 14.792,
+            "bias_kt": -2.187,
+            "storm_macro_mae_kt": 7.902,
+            "mae_95ci_cluster_bootstrap": [
+              7.645,
+              12.261
+            ],
+            "high_intensity_ge64kt": {
+              "count": 169,
+              "mae_kt": 18.973,
+              "bias_kt": -14.341
+            }
+          },
+          "mean_3horizon_mae_kt": 6.261
+        }
+      }
+    ]
+  },
+  "elapsed_sec": 1715.42
+}

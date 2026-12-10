@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-11-30T07:37:13.179712+00:00",
+  "biparjoy_2058_retrospective_satellite_cnn": {
+    "status_code": 200,
+    "availability_status": "RETROSPECTIVE_ARCHIVAL_ANALYSIS",
+    "metadata_provenance_status": "INFERRED_NOMINAL",
+    "scan_end_time_utc": null,
+    "nominal_filename_time_utc": "2023-06-12T20:58:00+00:00",
+    "prediction_knots": 70.1
+  }
+}

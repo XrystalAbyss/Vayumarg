@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-11-30",
+  "production_checkpoints_verified": 42,
+  "production_mismatches": 0,
+  "m4b_finalist_checkpoints_verified": 6,
+  "m4b_mismatches": 0,
+  "m3_baseline_checkpoint_verified": 1,
+  "m3_mismatches": 0,
+  "expc_checkpoints": [
+    {
+      "seed": 42,
+      "path": "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed42.pt",
+      "sha256": "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba"
+    },
+    {
+      "seed": 123,
+      "path": "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed123.pt",
+      "sha256": "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0"
+    },
+    {
+      "seed": 777,
+      "path": "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed777.pt",
+      "sha256": "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968"
+    }
+  ],
+  "frozen_m5b_artifacts_unchanged": true
+}

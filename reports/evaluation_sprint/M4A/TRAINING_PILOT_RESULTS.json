@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-11-29",
+  "protected_holdout_evaluated": false,
+  "note": "Limited Gate 7 pilot evaluated strictly on train/val development storms; protected holdout untouched.",
+  "effnet_b0_ir1": {
+    "model": "M4A_Pilot_EffNetB0_IR1",
+    "base_checkpoint": "models\\vayumarg\\candidates\\m3\\m3_a2_efficientnet_b0_ir1_seed42.pt",
+    "base_checkpoint_sha256": "31596b950d14cf5416c5fcc49449c0c949c78fe2f9b45923e69f1c165a2f0d4e",
+    "train_samples": 144,
+    "val_samples": 36,
+    "val_mae_before_adapt_kt": 12.261,
+    "best_val_mae_after_adapt_kt": 11.556,
+    "best_epoch": 1,
+    "elapsed_sec": 41.41
+  },
+  "resnet18_ir1_wv_partial_ft": {
+    "model": "M4A_Pilot_ResNet18_IR_WV_PartialFT",
+    "base_checkpoint": "models\\vayumarg\\candidates\\m3\\m3_a3_resnet18_ir1_wv_seed42.pt",
+    "base_checkpoint_sha256": "0dcf9d76bdbdbc14f2761947a0ff5f35d9f95022281987938f7161275496497b",
+    "train_samples": 144,
+    "val_samples": 36,
+    "val_mae_before_adapt_kt": 16.919,
+    "best_val_mae_after_adapt_kt": 8.16,
+    "best_epoch": 17,
+    "elapsed_sec": 11.51
+  }
+}

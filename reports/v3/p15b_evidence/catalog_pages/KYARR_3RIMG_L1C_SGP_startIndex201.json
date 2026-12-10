@@ -1,0 +1,1748 @@
+{
+  "url": "https://mosdac.gov.in/apios/datasets.json?datasetId=3RIMG_L1C_SGP&startTime=2019-10-24&endTime=2019-10-28&boundingBox=60.0%2C-10.0%2C100.0%2C35.0&count=100&startIndex=201",
+  "params": {
+    "datasetId": "3RIMG_L1C_SGP",
+    "startTime": "2019-10-24",
+    "endTime": "2019-10-28",
+    "boundingBox": "60.0,-10.0,100.0,35.0",
+    "count": "100",
+    "startIndex": "201"
+  },
+  "status": 200,
+  "body": {
+    "title": "MOSDAC Opensearch Response",
+    "updated": "2026-11-17T07:21:39Z",
+    "author": {
+      "name": "MOSDAC,SAC-ISRO,India",
+      "email": "admin@mosdac.gov.in"
+    },
+    "links": [
+      {
+        "type": "application/opensearchdescription+xml",
+        "href": "https://mosdac.gov.in/apios/osdd.xml",
+        "rel": "search"
+      },
+      {
+        "type": "application/json",
+        "href": "https://mosdac.gov.in/apios/datasets.json?datasetId=3RIMG_L1C_SGP",
+        "rel": "self"
+      },
+      {
+        "type": "application/json",
+        "href": "https://mosdac.gov.in/apios/datasets.json?datasetId=3RIMG_L1C_SGP",
+        "rel": "up"
+      }
+    ],
+    "startIndex": 201,
+    "itemsPerPage": 100,
+    "totalResults": 451,
+    "totalSizeMB": 22397,
+    "message": "Your search yielded following matches",
+    "query": {
+      "role": "request",
+      "name": "3RIMG_L1C_SGP"
+    },
+    "entries": [
+      {
+        "identifier": "3RIMG_27OCT2019_2136_L1C_SGP_V01R00.h5",
+        "id": "7755510",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:36:00Z",
+        "dcDate": "2019-10-27T21:36:00Z/2019-10-27T22:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755510",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755510",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2132_L1C_SGP_V01R00.h5",
+        "id": "7755459",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:32:00Z",
+        "dcDate": "2019-10-27T21:32:00Z/2019-10-27T22:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755459",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755459",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2128_L1C_SGP_V01R00.h5",
+        "id": "7755481",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:28:00Z",
+        "dcDate": "2019-10-27T21:28:00Z/2019-10-27T21:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755481",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755481",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2123_L1C_SGP_V01R00.h5",
+        "id": "7755470",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:23:00Z",
+        "dcDate": "2019-10-27T21:23:00Z/2019-10-27T21:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755470",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755470",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2119_L1C_SGP_V01R00.h5",
+        "id": "7755431",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:19:00Z",
+        "dcDate": "2019-10-27T21:19:00Z/2019-10-27T21:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755431",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755431",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2115_L1C_SGP_V01R00.h5",
+        "id": "7755420",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:15:00Z",
+        "dcDate": "2019-10-27T21:15:00Z/2019-10-27T21:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755420",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755420",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2106_L1C_SGP_V01R00.h5",
+        "id": "7755417",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T21:06:00Z",
+        "dcDate": "2019-10-27T21:06:00Z/2019-10-27T21:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755417",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755417",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2058_L1C_SGP_V01R00.h5",
+        "id": "7755394",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T20:58:00Z",
+        "dcDate": "2019-10-27T20:58:00Z/2019-10-27T21:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755394",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755394",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2053_L1C_SGP_V01R00.h5",
+        "id": "7755372",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T20:53:00Z",
+        "dcDate": "2019-10-27T20:53:00Z/2019-10-27T21:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755372",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755372",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_2045_L1C_SGP_V01R00.h5",
+        "id": "7755347",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T20:45:00Z",
+        "dcDate": "2019-10-27T20:45:00Z/2019-10-27T21:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755347",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755347",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1706_L1C_SGP_V01R00.h5",
+        "id": "7755135",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T17:06:00Z",
+        "dcDate": "2019-10-27T17:06:00Z/2019-10-27T17:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755135",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755135",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1658_L1C_SGP_V01R00.h5",
+        "id": "7755128",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:58:00Z",
+        "dcDate": "2019-10-27T16:58:00Z/2019-10-27T17:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755128",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755128",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1653_L1C_SGP_V01R00.h5",
+        "id": "7755114",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:53:00Z",
+        "dcDate": "2019-10-27T16:53:00Z/2019-10-27T17:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755114",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755114",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1649_L1C_SGP_V01R00.h5",
+        "id": "7755095",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:49:00Z",
+        "dcDate": "2019-10-27T16:49:00Z/2019-10-27T17:19:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755095",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755095",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1645_L1C_SGP_V01R00.h5",
+        "id": "7755057",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:45:00Z",
+        "dcDate": "2019-10-27T16:45:00Z/2019-10-27T17:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755057",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755057",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1636_L1C_SGP_V01R00.h5",
+        "id": "7755040",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:36:00Z",
+        "dcDate": "2019-10-27T16:36:00Z/2019-10-27T17:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755040",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755040",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1632_L1C_SGP_V01R00.h5",
+        "id": "7754968",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:32:00Z",
+        "dcDate": "2019-10-27T16:32:00Z/2019-10-27T17:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754968",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754968",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1628_L1C_SGP_V01R00.h5",
+        "id": "7755012",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:28:00Z",
+        "dcDate": "2019-10-27T16:28:00Z/2019-10-27T16:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755012",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755012",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1623_L1C_SGP_V01R00.h5",
+        "id": "7754995",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:23:00Z",
+        "dcDate": "2019-10-27T16:23:00Z/2019-10-27T16:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754995",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754995",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1615_L1C_SGP_V01R00.h5",
+        "id": "7754932",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:15:00Z",
+        "dcDate": "2019-10-27T16:15:00Z/2019-10-27T16:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754932",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754932",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1602_L1C_SGP_V01R00.h5",
+        "id": "7754921",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T16:02:00Z",
+        "dcDate": "2019-10-27T16:02:00Z/2019-10-27T16:32:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754921",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754921",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1558_L1C_SGP_V01R00.h5",
+        "id": "7754882",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:58:00Z",
+        "dcDate": "2019-10-27T15:58:00Z/2019-10-27T16:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754882",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754882",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1553_L1C_SGP_V01R00.h5",
+        "id": "7754894",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:53:00Z",
+        "dcDate": "2019-10-27T15:53:00Z/2019-10-27T16:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754894",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754894",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1549_L1C_SGP_V01R00.h5",
+        "id": "7754857",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:49:00Z",
+        "dcDate": "2019-10-27T15:49:00Z/2019-10-27T16:19:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754857",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754857",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1545_L1C_SGP_V01R00.h5",
+        "id": "7754836",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:45:00Z",
+        "dcDate": "2019-10-27T15:45:00Z/2019-10-27T16:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754836",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754836",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1536_L1C_SGP_V01R00.h5",
+        "id": "7754775",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:36:00Z",
+        "dcDate": "2019-10-27T15:36:00Z/2019-10-27T16:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754775",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754775",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1532_L1C_SGP_V01R00.h5",
+        "id": "7754789",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:32:00Z",
+        "dcDate": "2019-10-27T15:32:00Z/2019-10-27T16:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754789",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754789",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1528_L1C_SGP_V01R00.h5",
+        "id": "7754790",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:28:00Z",
+        "dcDate": "2019-10-27T15:28:00Z/2019-10-27T15:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754790",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754790",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1523_L1C_SGP_V01R00.h5",
+        "id": "7754745",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:23:00Z",
+        "dcDate": "2019-10-27T15:23:00Z/2019-10-27T15:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754745",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754745",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1519_L1C_SGP_V01R00.h5",
+        "id": "7755271",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:19:00Z",
+        "dcDate": "2019-10-27T15:19:00Z/2019-10-27T15:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7755271",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7755271",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1515_L1C_SGP_V01R00.h5",
+        "id": "7754674",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:15:00Z",
+        "dcDate": "2019-10-27T15:15:00Z/2019-10-27T15:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754674",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754674",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1506_L1C_SGP_V01R00.h5",
+        "id": "7754701",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:06:00Z",
+        "dcDate": "2019-10-27T15:06:00Z/2019-10-27T15:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754701",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754701",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1502_L1C_SGP_V01R00.h5",
+        "id": "7754684",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T15:02:00Z",
+        "dcDate": "2019-10-27T15:02:00Z/2019-10-27T15:32:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754684",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754684",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1458_L1C_SGP_V01R00.h5",
+        "id": "7754650",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:58:00Z",
+        "dcDate": "2019-10-27T14:58:00Z/2019-10-27T15:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754650",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754650",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1453_L1C_SGP_V01R00.h5",
+        "id": "7754644",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:53:00Z",
+        "dcDate": "2019-10-27T14:53:00Z/2019-10-27T15:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754644",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754644",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1445_L1C_SGP_V01R00.h5",
+        "id": "7754584",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:45:00Z",
+        "dcDate": "2019-10-27T14:45:00Z/2019-10-27T15:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754584",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754584",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1436_L1C_SGP_V01R00.h5",
+        "id": "7754564",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:36:00Z",
+        "dcDate": "2019-10-27T14:36:00Z/2019-10-27T15:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754564",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754564",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1432_L1C_SGP_V01R00.h5",
+        "id": "7754504",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:32:00Z",
+        "dcDate": "2019-10-27T14:32:00Z/2019-10-27T15:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754504",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754504",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1428_L1C_SGP_V01R00.h5",
+        "id": "7754539",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:28:00Z",
+        "dcDate": "2019-10-27T14:28:00Z/2019-10-27T14:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754539",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754539",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1423_L1C_SGP_V01R00.h5",
+        "id": "7754522",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:23:00Z",
+        "dcDate": "2019-10-27T14:23:00Z/2019-10-27T14:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754522",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754522",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1419_L1C_SGP_V01R00.h5",
+        "id": "7754457",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:19:00Z",
+        "dcDate": "2019-10-27T14:19:00Z/2019-10-27T14:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754457",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754457",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1415_L1C_SGP_V01R00.h5",
+        "id": "7754443",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:15:00Z",
+        "dcDate": "2019-10-27T14:15:00Z/2019-10-27T14:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754443",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754443",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1406_L1C_SGP_V01R00.h5",
+        "id": "7754436",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:06:00Z",
+        "dcDate": "2019-10-27T14:06:00Z/2019-10-27T14:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754436",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754436",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1402_L1C_SGP_V01R00.h5",
+        "id": "7754410",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T14:02:00Z",
+        "dcDate": "2019-10-27T14:02:00Z/2019-10-27T14:32:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754410",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754410",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1358_L1C_SGP_V01R00.h5",
+        "id": "7754404",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:58:00Z",
+        "dcDate": "2019-10-27T13:58:00Z/2019-10-27T14:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754404",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754404",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1353_L1C_SGP_V01R00.h5",
+        "id": "7754382",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:53:00Z",
+        "dcDate": "2019-10-27T13:53:00Z/2019-10-27T14:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754382",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754382",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1345_L1C_SGP_V01R00.h5",
+        "id": "7754342",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:45:00Z",
+        "dcDate": "2019-10-27T13:45:00Z/2019-10-27T14:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754342",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754342",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1336_L1C_SGP_V01R00.h5",
+        "id": "7754297",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:36:00Z",
+        "dcDate": "2019-10-27T13:36:00Z/2019-10-27T14:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754297",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754297",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1332_L1C_SGP_V01R00.h5",
+        "id": "7754247",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:32:00Z",
+        "dcDate": "2019-10-27T13:32:00Z/2019-10-27T14:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754247",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754247",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1328_L1C_SGP_V01R00.h5",
+        "id": "7754274",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:28:00Z",
+        "dcDate": "2019-10-27T13:28:00Z/2019-10-27T13:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754274",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754274",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1323_L1C_SGP_V01R00.h5",
+        "id": "7754257",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:23:00Z",
+        "dcDate": "2019-10-27T13:23:00Z/2019-10-27T13:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754257",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754257",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1319_L1C_SGP_V01R00.h5",
+        "id": "7754200",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:19:00Z",
+        "dcDate": "2019-10-27T13:19:00Z/2019-10-27T13:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754200",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754200",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1315_L1C_SGP_V01R00.h5",
+        "id": "7754182",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:15:00Z",
+        "dcDate": "2019-10-27T13:15:00Z/2019-10-27T13:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754182",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754182",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1306_L1C_SGP_V01R00.h5",
+        "id": "7754178",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T13:06:00Z",
+        "dcDate": "2019-10-27T13:06:00Z/2019-10-27T13:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754178",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754178",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1258_L1C_SGP_V01R00.h5",
+        "id": "7754152",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:58:00Z",
+        "dcDate": "2019-10-27T12:58:00Z/2019-10-27T13:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754152",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754152",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1253_L1C_SGP_V01R00.h5",
+        "id": "7754132",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:53:00Z",
+        "dcDate": "2019-10-27T12:53:00Z/2019-10-27T13:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754132",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754132",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1245_L1C_SGP_V01R00.h5",
+        "id": "7754086",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:45:00Z",
+        "dcDate": "2019-10-27T12:45:00Z/2019-10-27T13:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754086",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754086",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1236_L1C_SGP_V01R00.h5",
+        "id": "7754067",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:36:00Z",
+        "dcDate": "2019-10-27T12:36:00Z/2019-10-27T13:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754067",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754067",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1232_L1C_SGP_V01R00.h5",
+        "id": "7754015",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:32:00Z",
+        "dcDate": "2019-10-27T12:32:00Z/2019-10-27T13:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754015",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754015",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1228_L1C_SGP_V01R00.h5",
+        "id": "7754031",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:28:00Z",
+        "dcDate": "2019-10-27T12:28:00Z/2019-10-27T12:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754031",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754031",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1223_L1C_SGP_V01R00.h5",
+        "id": "7754002",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:23:00Z",
+        "dcDate": "2019-10-27T12:23:00Z/2019-10-27T12:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7754002",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7754002",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1219_L1C_SGP_V01R00.h5",
+        "id": "7753966",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:19:00Z",
+        "dcDate": "2019-10-27T12:19:00Z/2019-10-27T12:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753966",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753966",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1215_L1C_SGP_V01R00.h5",
+        "id": "7753975",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:15:00Z",
+        "dcDate": "2019-10-27T12:15:00Z/2019-10-27T12:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753975",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753975",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1206_L1C_SGP_V01R00.h5",
+        "id": "7753930",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:06:00Z",
+        "dcDate": "2019-10-27T12:06:00Z/2019-10-27T12:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753930",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753930",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1202_L1C_SGP_V01R00.h5",
+        "id": "7753882",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T12:02:00Z",
+        "dcDate": "2019-10-27T12:02:00Z/2019-10-27T12:32:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753882",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753882",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1158_L1C_SGP_V01R00.h5",
+        "id": "7753897",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:58:00Z",
+        "dcDate": "2019-10-27T11:58:00Z/2019-10-27T12:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753897",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753897",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1153_L1C_SGP_V01R00.h5",
+        "id": "7753855",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:53:00Z",
+        "dcDate": "2019-10-27T11:53:00Z/2019-10-27T12:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753855",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753855",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1145_L1C_SGP_V01R00.h5",
+        "id": "7753833",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:45:00Z",
+        "dcDate": "2019-10-27T11:45:00Z/2019-10-27T12:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753833",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753833",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1136_L1C_SGP_V01R00.h5",
+        "id": "7753812",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:36:00Z",
+        "dcDate": "2019-10-27T11:36:00Z/2019-10-27T12:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753812",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753812",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1132_L1C_SGP_V01R00.h5",
+        "id": "7753754",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:32:00Z",
+        "dcDate": "2019-10-27T11:32:00Z/2019-10-27T12:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753754",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753754",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1128_L1C_SGP_V01R00.h5",
+        "id": "7753772",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:28:00Z",
+        "dcDate": "2019-10-27T11:28:00Z/2019-10-27T11:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753772",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753772",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1123_L1C_SGP_V01R00.h5",
+        "id": "7753761",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:23:00Z",
+        "dcDate": "2019-10-27T11:23:00Z/2019-10-27T11:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753761",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753761",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1119_L1C_SGP_V01R00.h5",
+        "id": "7753693",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:19:00Z",
+        "dcDate": "2019-10-27T11:19:00Z/2019-10-27T11:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753693",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753693",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1115_L1C_SGP_V01R00.h5",
+        "id": "7753707",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:15:00Z",
+        "dcDate": "2019-10-27T11:15:00Z/2019-10-27T11:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753707",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753707",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1106_L1C_SGP_V01R00.h5",
+        "id": "7753657",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T11:06:00Z",
+        "dcDate": "2019-10-27T11:06:00Z/2019-10-27T11:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753657",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753657",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1058_L1C_SGP_V01R00.h5",
+        "id": "7753622",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:58:00Z",
+        "dcDate": "2019-10-27T10:58:00Z/2019-10-27T11:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753622",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753622",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1053_L1C_SGP_V01R00.h5",
+        "id": "7753604",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:53:00Z",
+        "dcDate": "2019-10-27T10:53:00Z/2019-10-27T11:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753604",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753604",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1049_L1C_SGP_V01R00.h5",
+        "id": "7753579",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:49:00Z",
+        "dcDate": "2019-10-27T10:49:00Z/2019-10-27T11:19:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753579",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753579",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1045_L1C_SGP_V01R00.h5",
+        "id": "7753548",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:45:00Z",
+        "dcDate": "2019-10-27T10:45:00Z/2019-10-27T11:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753548",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753548",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1036_L1C_SGP_V01R00.h5",
+        "id": "7753519",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:36:00Z",
+        "dcDate": "2019-10-27T10:36:00Z/2019-10-27T11:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753519",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753519",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1032_L1C_SGP_V01R00.h5",
+        "id": "7753456",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:32:00Z",
+        "dcDate": "2019-10-27T10:32:00Z/2019-10-27T11:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753456",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753456",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1028_L1C_SGP_V01R00.h5",
+        "id": "7753455",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:28:00Z",
+        "dcDate": "2019-10-27T10:28:00Z/2019-10-27T10:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753455",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753455",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1023_L1C_SGP_V01R00.h5",
+        "id": "7753458",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:23:00Z",
+        "dcDate": "2019-10-27T10:23:00Z/2019-10-27T10:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753458",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753458",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1019_L1C_SGP_V01R00.h5",
+        "id": "7753421",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:19:00Z",
+        "dcDate": "2019-10-27T10:19:00Z/2019-10-27T10:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753421",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753421",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1015_L1C_SGP_V01R00.h5",
+        "id": "7753429",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:15:00Z",
+        "dcDate": "2019-10-27T10:15:00Z/2019-10-27T10:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753429",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753429",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1006_L1C_SGP_V01R00.h5",
+        "id": "7753383",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:06:00Z",
+        "dcDate": "2019-10-27T10:06:00Z/2019-10-27T10:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753383",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753383",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_1002_L1C_SGP_V01R00.h5",
+        "id": "7753364",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T10:02:00Z",
+        "dcDate": "2019-10-27T10:02:00Z/2019-10-27T10:32:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753364",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753364",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0958_L1C_SGP_V01R00.h5",
+        "id": "7753345",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:58:00Z",
+        "dcDate": "2019-10-27T09:58:00Z/2019-10-27T10:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753345",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753345",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0953_L1C_SGP_V01R00.h5",
+        "id": "7753339",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:53:00Z",
+        "dcDate": "2019-10-27T09:53:00Z/2019-10-27T10:23:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753339",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753339",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0949_L1C_SGP_V01R00.h5",
+        "id": "7753312",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:49:00Z",
+        "dcDate": "2019-10-27T09:49:00Z/2019-10-27T10:19:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753312",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753312",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0945_L1C_SGP_V01R00.h5",
+        "id": "7753267",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:45:00Z",
+        "dcDate": "2019-10-27T09:45:00Z/2019-10-27T10:15:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753267",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753267",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0936_L1C_SGP_V01R00.h5",
+        "id": "7753248",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:36:00Z",
+        "dcDate": "2019-10-27T09:36:00Z/2019-10-27T10:06:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753248",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753248",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0932_L1C_SGP_V01R00.h5",
+        "id": "7753202",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:32:00Z",
+        "dcDate": "2019-10-27T09:32:00Z/2019-10-27T10:02:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753202",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753202",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0928_L1C_SGP_V01R00.h5",
+        "id": "7753232",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:28:00Z",
+        "dcDate": "2019-10-27T09:28:00Z/2019-10-27T09:58:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753232",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753232",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0923_L1C_SGP_V01R00.h5",
+        "id": "7753180",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:23:00Z",
+        "dcDate": "2019-10-27T09:23:00Z/2019-10-27T09:53:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753180",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753180",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0919_L1C_SGP_V01R00.h5",
+        "id": "7753159",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:19:00Z",
+        "dcDate": "2019-10-27T09:19:00Z/2019-10-27T09:49:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753159",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753159",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0915_L1C_SGP_V01R00.h5",
+        "id": "7753113",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:15:00Z",
+        "dcDate": "2019-10-27T09:15:00Z/2019-10-27T09:45:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753113",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753113",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0906_L1C_SGP_V01R00.h5",
+        "id": "7753096",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:06:00Z",
+        "dcDate": "2019-10-27T09:06:00Z/2019-10-27T09:36:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753096",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753096",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0902_L1C_SGP_V01R00.h5",
+        "id": "7753081",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T09:02:00Z",
+        "dcDate": "2019-10-27T09:02:00Z/2019-10-27T09:32:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753081",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753081",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      },
+      {
+        "identifier": "3RIMG_27OCT2019_0858_L1C_SGP_V01R00.h5",
+        "id": "7753006",
+        "summary": "Level1 IMAGER 6 channel  data of TIR1, TIR2, WV, VIS, SWIR, MIR Bands in Mercator projection",
+        "updated": "2019-10-27T08:58:00Z",
+        "dcDate": "2019-10-27T08:58:00Z/2019-10-27T09:28:00Z",
+        "enclosureLink": "https://mosdac.gov.in/uops/?metaid=7753006",
+        "searchLink": "https://mosdac.gov.in/apios/datasets.json?gId=7753006",
+        "boundbox": [
+          {
+            "west": "20.0",
+            "south": "-50.0",
+            "east": "130.0",
+            "north": "50.0"
+          }
+        ]
+      }
+    ]
+  }
+}

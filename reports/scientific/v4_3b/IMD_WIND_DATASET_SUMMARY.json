@@ -1,0 +1,48 @@
+{
+  "dataset_name": "IMD_NATIVE_3MIN_WIND_DATASET",
+  "provenance": {
+    "source_file": "data/raw/ibtracs_ni_v04r01.csv",
+    "source_sha256": "6e0dd2dde1f22c4bf03995beb21944bf5976536c747b23ba85c6d300aeab69ff",
+    "agency": "India Meteorological Department (RSMC New Delhi)",
+    "wind_averaging_period": "3-minute sustained wind",
+    "wind_unit": "knots (kt)",
+    "pressure_unit": "hPa",
+    "invariants_enforced": [
+      "No mixing of 1-minute (JTWC) and 3-minute (IMD) winds",
+      "No 0.88 conversion factor applied",
+      "No synthetic 30 kt fallbacks injected",
+      "Zero future satellite/track input leakage",
+      "Strictly causal past lags (-6h, -12h)"
+    ]
+  },
+  "statistics": {
+    "total_raw_rows_in_file": 62886,
+    "unique_storms_total": 1861,
+    "unique_storms_with_valid_imd_wind": 405,
+    "total_valid_imd_observations": 9467,
+    "year_range": [
+      1982,
+      2025
+    ],
+    "total_issuance_records": 9467,
+    "records_with_target_6h": 8314,
+    "records_with_target_12h": 7316,
+    "records_with_target_24h": 6489,
+    "records_with_all_3_targets": 5969,
+    "cadence_breakdown": {
+      "3_hourly_fixes": 8798,
+      "6_hourly_fixes": 0,
+      "other_intervals": 264
+    },
+    "split_distribution_records": {
+      "train": 6871,
+      "test": 1428,
+      "val": 1168
+    },
+    "chronological_split_distribution_records": {
+      "train_chrono": 6753,
+      "held_out_eval": 1598,
+      "val_chrono": 1116
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "generated_utc": "2026-11-30",
+  "full_suite_command": ".venv\\Scripts\\pytest.exe tests/ -q",
+  "collected": 739,
+  "passed": 720,
+  "failed": 19,
+  "skipped": 0,
+  "xfailed": 0,
+  "duration_seconds": 557.07,
+  "targeted_e3d_release_suite": {
+    "command": ".venv\\Scripts\\pytest.exe tests/unit/test_e3c_r2_causality.py tests/unit/test_e3c_router_corrections.py tests/unit/test_e3b_expc_integration.py tests/unit/test_e2_2_integrity.py -v",
+    "collected": 26,
+    "passed": 26,
+    "failed": 0,
+    "duration_seconds": 98.11
+  },
+  "failure_classification_in_full_suite": {
+    "seconds_ahead_of_t0_fixed_after_run": 1,
+    "superseded_by_e3c_r2_scan_end_unverified_contract": 11,
+    "superseded_by_e3c_opt_in_forecast_verification_and_v1_contract": 5,
+    "superseded_by_m4a_m5a_raw_downloads": 1,
+    "superseded_by_built_frontend_dist_on_root_url": 1
+  }
+}

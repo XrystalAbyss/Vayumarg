@@ -1,0 +1,245 @@
+{
+  "manifest_version": "1.0",
+  "milestone": "P1.3A",
+  "title": "Multi-Cyclone Candidate Satellite Acquisition & Evaluation Manifest",
+  "purpose": "PLANNING_AND_FEASIBILITY_ONLY_NO_DOWNLOAD",
+  "tier_1_five_cyclone_pilot": {
+    "FANI_2019": {
+      "storm_sid": "2019116N02090",
+      "basin": "Bay of Bengal",
+      "intensity_category": "Super Cyclonic Storm (IMD ESCS / JTWC Cat 5)",
+      "landfall_utc": "2019-05-03T02:30:00Z",
+      "sensor": "INSAT-3DR Imager",
+      "candidate_window_utc": "2019-05-02T17:58 to 2019-05-03T02:58",
+      "granules": [
+        {
+          "slot": "T1_1758",
+          "filename": "3RIMG_02MAY2019_1758_L1B_STD_V01R00.h5",
+          "nominal_utc": "2019-05-02T18:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 304
+        },
+        {
+          "slot": "T2_2058",
+          "filename": "3RIMG_02MAY2019_2058_L1B_STD_V01R00.h5",
+          "nominal_utc": "2019-05-02T21:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 304
+        },
+        {
+          "slot": "T3_2358",
+          "filename": "3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+          "nominal_utc": "2019-05-03T00:00:00Z",
+          "local_status": "LOCAL_PRESENT",
+          "approx_size_mb": 304
+        },
+        {
+          "slot": "T4_0258_TARGET",
+          "filename": "3RIMG_03MAY2019_0258_L1B_STD_V01R00.h5",
+          "nominal_utc": "2019-05-03T03:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 304
+        }
+      ],
+      "reusable_local_count": 1,
+      "needed_download_count": 3,
+      "calibration_feasibility": "VERIFIED_CALIBRATION_INTACT",
+      "eligibility_status": "ELIGIBLE_FOR_PILOT"
+    },
+    "AMPHAN_2020": {
+      "storm_sid": "2020136N10088",
+      "basin": "Bay of Bengal",
+      "intensity_category": "Super Cyclonic Storm (IMD SuCS / JTWC Cat 5)",
+      "landfall_utc": "2020-05-20T12:00:00Z",
+      "sensor": "INSAT-3DR Imager",
+      "candidate_window_utc": "2020-05-19T17:58 to 2020-05-20T02:58",
+      "granules": [
+        {
+          "slot": "T1_1758",
+          "filename": "3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+          "nominal_utc": "2020-05-19T18:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 303
+        },
+        {
+          "slot": "T2_2058",
+          "filename": "3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+          "nominal_utc": "2020-05-19T21:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 303
+        },
+        {
+          "slot": "T3_2358",
+          "filename": "3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+          "nominal_utc": "2020-05-20T00:00:00Z",
+          "local_status": "LOCAL_PRESENT",
+          "approx_size_mb": 303
+        },
+        {
+          "slot": "T4_0258_TARGET",
+          "filename": "3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+          "nominal_utc": "2020-05-20T03:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 303
+        }
+      ],
+      "reusable_local_count": 1,
+      "needed_download_count": 3,
+      "calibration_feasibility": "VERIFIED_CALIBRATION_INTACT",
+      "eligibility_status": "ELIGIBLE_FOR_PILOT"
+    },
+    "TAUKTAE_2021": {
+      "storm_sid": "2021133N10071",
+      "basin": "Arabian Sea",
+      "intensity_category": "Extremely Severe Cyclonic Storm (IMD ESCS / JTWC Cat 4)",
+      "landfall_utc": "2021-05-17T15:00:00Z",
+      "sensor": "INSAT-3DR Imager",
+      "candidate_window_utc": "2021-05-16T17:58 to 2021-05-17T02:58",
+      "granules": [
+        {
+          "slot": "T1_1758",
+          "filename": "3RIMG_16MAY2021_1758_L1B_STD_V01R00.h5",
+          "nominal_utc": "2021-05-16T18:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 302
+        },
+        {
+          "slot": "T2_2058",
+          "filename": "3RIMG_16MAY2021_2058_L1B_STD_V01R00.h5",
+          "nominal_utc": "2021-05-16T21:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 302
+        },
+        {
+          "slot": "T3_2358",
+          "filename": "3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5",
+          "nominal_utc": "2021-05-17T00:00:00Z",
+          "local_status": "LOCAL_CORRUPT_LUT_REQUIRES_REACQUISITION",
+          "approx_size_mb": 302
+        },
+        {
+          "slot": "T4_0258_TARGET",
+          "filename": "3RIMG_17MAY2021_0258_L1B_STD_V01R00.h5",
+          "nominal_utc": "2021-05-17T03:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 302
+        }
+      ],
+      "reusable_local_count": 0,
+      "needed_download_count": 4,
+      "calibration_feasibility": "HIGH_CORRUPTION_RISK_BLOCKER",
+      "eligibility_status": "CONDITIONAL_ON_CLEAN_REACQUISITION"
+    },
+    "BIPARJOY_2023": {
+      "storm_sid": "2023156N10067",
+      "basin": "Arabian Sea",
+      "intensity_category": "Very Severe Cyclonic Storm (IMD VSCS / JTWC Cat 3)",
+      "landfall_utc": "2023-06-15T17:30:00Z",
+      "sensor": "INSAT-3DR Imager",
+      "candidate_window_utc": "2023-06-12T17:58 to 2023-06-13T02:58",
+      "granules": [
+        {
+          "slot": "T1_1758",
+          "filename": "3RIMG_12JUN2023_1758_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-06-12T18:00:00Z",
+          "local_status": "LOCAL_PRESENT",
+          "approx_size_mb": 295
+        },
+        {
+          "slot": "T2_2058",
+          "filename": "3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-06-12T21:00:00Z",
+          "local_status": "LOCAL_PRESENT",
+          "approx_size_mb": 297
+        },
+        {
+          "slot": "T3_2358",
+          "filename": "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-06-13T00:00:00Z",
+          "local_status": "LOCAL_PRESENT",
+          "approx_size_mb": 303
+        },
+        {
+          "slot": "T4_0258_TARGET",
+          "filename": "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-06-13T03:00:00Z",
+          "local_status": "LOCAL_PRESENT",
+          "approx_size_mb": 309
+        }
+      ],
+      "reusable_local_count": 4,
+      "needed_download_count": 0,
+      "calibration_feasibility": "VERIFIED_CALIBRATION_INTACT",
+      "eligibility_status": "COMPLETED_BENCHMARK_ANCHOR"
+    },
+    "MICHAUNG_2023": {
+      "storm_sid": "2023334N08088",
+      "basin": "Bay of Bengal",
+      "intensity_category": "Severe Cyclonic Storm (IMD SCS / JTWC Cat 1)",
+      "landfall_utc": "2023-12-05T07:30:00Z",
+      "sensor": "INSAT-3DR Imager",
+      "candidate_window_utc": "2023-12-04T00:00 to 2023-12-04T09:00",
+      "granules": [
+        {
+          "slot": "T1_0000",
+          "filename": "3RIMG_04DEC2023_0000_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-12-04T00:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 300
+        },
+        {
+          "slot": "T2_0258",
+          "filename": "3RIMG_04DEC2023_0258_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-12-04T03:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 300
+        },
+        {
+          "slot": "T3_0558",
+          "filename": "3RIMG_04DEC2023_0558_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-12-04T06:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 300
+        },
+        {
+          "slot": "T4_0858_TARGET",
+          "filename": "3RIMG_04DEC2023_0858_L1B_STD_V01R00.h5",
+          "nominal_utc": "2023-12-04T09:00:00Z",
+          "local_status": "MISSING_IN_CATALOG",
+          "approx_size_mb": 300
+        }
+      ],
+      "reusable_local_count": 0,
+      "needed_download_count": 4,
+      "calibration_feasibility": "CATALOG_ACCESSIBLE_UNVERIFIED_LOCAL",
+      "eligibility_status": "ELIGIBLE_FOR_PILOT"
+    }
+  },
+  "alternate_reserve_candidates": {
+    "REMAL_2024": {
+      "storm_sid": "2024145N14087",
+      "basin": "Bay of Bengal",
+      "sensor": "INSAT-3DR Imager",
+      "reusable_local_count": 1,
+      "needed_download_count": 3,
+      "role": "CONTINGENCY_REPLACEMENT_FOR_TAUKTAE_IF_CALIBRATION_FAILS"
+    },
+    "DANA_2024": {
+      "storm_sid": "2024295N15092",
+      "basin": "Bay of Bengal",
+      "sensor": "INSAT-3DS Imager (Cross-Sensor)",
+      "reusable_local_count": 1,
+      "needed_download_count": 3,
+      "role": "CROSS_PLATFORM_INSAT3DS_PILOT"
+    }
+  },
+  "summary_metrics": {
+    "total_pilot_cyclones": 5,
+    "total_pilot_granules_required": 20,
+    "existing_local_reusable_granules": 6,
+    "minimum_additional_downloads_needed": 14,
+    "estimated_transfer_size_gb": 4.2,
+    "estimated_raw_disk_storage_gb": 4.2,
+    "estimated_derived_crop_storage_mb": 15.0
+  }
+}

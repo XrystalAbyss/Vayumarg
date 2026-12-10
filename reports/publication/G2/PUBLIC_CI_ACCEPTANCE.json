@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-12-10T21:20:00Z",
+  "status": "PUBLIC_CI_SUITABILITY_VERIFIED",
+  "note": "Public CI (153 isolated + 23 synthetic PostGIS) and Full Local Level C (731 passed / 21 skipped) are separate verification suites and must not be conflated.",
+  "isolated_public_clone_tests_on_snapshot_80a0cdb": {
+    "public_unit_tests_16_suites": {"passed": 109, "failed": 0, "duration_s": 5.21},
+    "test_p13d_scientific_correction": {"selected": 11, "deselected": 2, "passed": 11, "failed": 0, "duration_s": 0.35},
+    "test_p13f_forecast_causality": {"selected": 6, "deselected": 3, "passed": 6, "failed": 0, "duration_s": 10.16},
+    "test_v4_scientific_leakage": {"passed": 2, "failed": 0, "duration_s": 0.39},
+    "test_wind_conversion_regression": {"selected": 1, "deselected": 3, "passed": 1, "failed": 0, "duration_s": 27.39},
+    "test_storage_resolver_and_migration": {"selected": 12, "deselected": 1, "passed": 12, "failed": 0, "duration_s": 0.92},
+    "test_docs_index": {"passed": 12, "failed": 0, "duration_s": 2.67},
+    "total_isolated_passed": 153,
+    "total_isolated_failed": 0,
+    "openapi_semantic_diff": "exit 0 (47 baseline -> 68 current paths, 0 missing)",
+    "verify_scientific_numerical_parity": "exit 0 (E1 PUBLIC_MATH_VERIFIED, E2 ARCHITECTURE_SMOKE_TEST, E3/E4 NOT_EXECUTED_PRIVATE_DATA)",
+    "docs_index_verify": "exit 0 (0 broken links in active docs)"
+  },
+  "synthetic_postgis_integration_127_0_0_1_5433": {
+    "collected": 23,
+    "passed": 23,
+    "failed": 0,
+    "duration_s": 12.24
+  },
+  "frontend_build_and_lint": {
+    "npm_ci": "81 packages, 0 errors",
+    "npx_oxlint_src": "0 errors, 27 warnings",
+    "npm_run_build": "3682 modules built in 4.14s"
+  },
+  "full_local_level_c_reference": {
+    "commit": "b843ed0c934433ab7e1f7d92715dec6d06d5c967",
+    "tag": "v4.0.0-research-demo-rc1",
+    "collected": 752,
+    "passed": 731,
+    "failed": 0,
+    "skipped": 21,
+    "duration_s": 293.38
+  }
+}

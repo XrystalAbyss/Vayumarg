@@ -1,0 +1,197 @@
+{
+  "partition_unit": "storm (never granule)",
+  "pre_registered_source": "reports/v3/P1_5B_INSAT_DATA_EXPANSION_REPORT.md",
+  "pre_registered_roles_preserved": true,
+  "proposed_candidate_val": [
+    "MANDOUS",
+    "NIVAR"
+  ],
+  "proposal_requires_owner_approval": true,
+  "storms": [
+    {
+      "storm": "TAUKTAE",
+      "basin": [
+        "AS"
+      ],
+      "peak_wind_kt": 100.0,
+      "pre_registered_role": "candidate_test",
+      "proposed_role": "candidate_test",
+      "role_status": "PRE_REGISTERED",
+      "selected_granules": 14,
+      "catalog_total_in_window": 1064
+    },
+    {
+      "storm": "GATI",
+      "basin": [
+        "AS"
+      ],
+      "peak_wind_kt": 75.0,
+      "pre_registered_role": "candidate_test",
+      "proposed_role": "candidate_test",
+      "role_status": "PRE_REGISTERED",
+      "selected_granules": 14,
+      "catalog_total_in_window": 863
+    },
+    {
+      "storm": "NIVAR",
+      "basin": [
+        "BOB"
+      ],
+      "peak_wind_kt": 65.0,
+      "pre_registered_role": null,
+      "proposed_role": "candidate_val",
+      "role_status": "PROPOSED_PENDING_OWNER_APPROVAL",
+      "selected_granules": 14,
+      "catalog_total_in_window": 993
+    },
+    {
+      "storm": "MANDOUS",
+      "basin": [
+        "BOB"
+      ],
+      "peak_wind_kt": 50.0,
+      "pre_registered_role": null,
+      "proposed_role": "candidate_val",
+      "role_status": "PROPOSED_PENDING_OWNER_APPROVAL",
+      "selected_granules": 14,
+      "catalog_total_in_window": 967
+    },
+    {
+      "storm": "HAMOON",
+      "basin": [
+        "BOB"
+      ],
+      "peak_wind_kt": 65.0,
+      "pre_registered_role": "candidate_train",
+      "proposed_role": "candidate_train",
+      "role_status": "PRE_REGISTERED",
+      "selected_granules": 14,
+      "catalog_total_in_window": 947
+    },
+    {
+      "storm": "MIDHILI",
+      "basin": [
+        "BOB"
+      ],
+      "peak_wind_kt": 50.0,
+      "pre_registered_role": "candidate_train",
+      "proposed_role": "candidate_train",
+      "role_status": "PRE_REGISTERED",
+      "selected_granules": 14,
+      "catalog_total_in_window": 238
+    },
+    {
+      "storm": "DANA",
+      "basin": [
+        "BOB"
+      ],
+      "peak_wind_kt": 60.0,
+      "pre_registered_role": "candidate_test",
+      "proposed_role": "candidate_test",
+      "role_status": "PRE_REGISTERED",
+      "selected_granules": 14,
+      "catalog_total_in_window": 231
+    },
+    {
+      "storm": "FENGAL",
+      "basin": [
+        "BOB"
+      ],
+      "peak_wind_kt": 45.0,
+      "pre_registered_role": "candidate_train",
+      "proposed_role": "candidate_train",
+      "role_status": "PRE_REGISTERED",
+      "selected_granules": 14,
+      "catalog_total_in_window": 413
+    },
+    {
+      "storm": "OCKHI",
+      "pre_registered_role": "candidate_test",
+      "proposed_role": "candidate_test",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    },
+    {
+      "storm": "TITLI",
+      "pre_registered_role": "candidate_test",
+      "proposed_role": "candidate_test",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    },
+    {
+      "storm": "KYARR",
+      "pre_registered_role": "candidate_test",
+      "proposed_role": "candidate_test",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    },
+    {
+      "storm": "FANI",
+      "pre_registered_role": "development_only",
+      "proposed_role": "development_only",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    },
+    {
+      "storm": "AMPHAN",
+      "pre_registered_role": "development_only",
+      "proposed_role": "development_only",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    },
+    {
+      "storm": "BIPARJOY",
+      "pre_registered_role": "development_only",
+      "proposed_role": "development_only",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    },
+    {
+      "storm": "REMAL",
+      "pre_registered_role": "development_only",
+      "proposed_role": "development_only",
+      "role_status": "PRE_REGISTERED_EXISTING",
+      "selected_granules": 0,
+      "note": "already acquired in P1.5B or reserved as development-only diagnostics"
+    }
+  ],
+  "by_role": {
+    "candidate_test": [
+      "TAUKTAE",
+      "GATI",
+      "DANA",
+      "OCKHI",
+      "TITLI",
+      "KYARR"
+    ],
+    "candidate_val": [
+      "NIVAR",
+      "MANDOUS"
+    ],
+    "candidate_train": [
+      "HAMOON",
+      "MIDHILI",
+      "FENGAL"
+    ],
+    "development_only": [
+      "FANI",
+      "AMPHAN",
+      "BIPARJOY",
+      "REMAL"
+    ]
+  },
+  "storm_disjointness_conflicts": [],
+  "notes": [
+    "Same-cyclone frames must never span partitions.",
+    "OCKHI / TITLI / KYARR retain their pre-registered candidate_test role.",
+    "FANI / AMPHAN / BIPARJOY / REMAL remain development_only diagnostics.",
+    "candidate_val was empty in the pre-registered design; MANDOUS and NIVAR carry no pre-registered role, so proposing them changes nothing already fixed.",
+    "P1.5B storms have informed data-pipeline QA and are therefore not wholly untouched external cases; genuinely unexamined storms are reserved for final confirmation."
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "expected": 112,
+  "present": 112,
+  "problems": [],
+  "extra_files": [],
+  "total_bytes": 7945074456,
+  "total_gib": 7.3994,
+  "all_six_channels": true,
+  "rows": [
+    {
+      "identifier": "3RIMG_01DEC2024_1115_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14695033",
+      "actual_size": 93441527,
+      "sha256": "88056707ba60dbdfae2518a9fa33a66799200e6c25e23408c4b63e6a7f822a0f",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_01DEC2024_2045_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14697113",
+      "actual_size": 80676279,
+      "sha256": "cf4952364ba848ca1bb74f1fed0ee17329a1671223727093febd46ad22ebfa84",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_06DEC2022_1215_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10872376",
+      "actual_size": 90585237,
+      "sha256": "eab7d748f3271e311ff7de228e5d14b2077ebb0fee8099c9bb9e737b3fcdc7de",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_06DEC2022_1915_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10873602",
+      "actual_size": 80126762,
+      "sha256": "f9f487a9d9b93c16b459580195e7232d433c3d77a6ec8a232a3e9aab57971272",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_07DEC2022_0245_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10875160",
+      "actual_size": 49832387,
+      "sha256": "d3397ae4bf14519cbd279794f6582d8fa093b404fd38c4d0f27e425e6b85394d",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_07DEC2022_1007_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10876910",
+      "actual_size": 50920497,
+      "sha256": "47eeba6c55d4a3c6afe5b883cfb36903a30f00ce6fa3de1d3d9af214ae81665c",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_07DEC2022_1732_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10911772",
+      "actual_size": 43070827,
+      "sha256": "9821f1e530b18c0d8f5ef2a42650b1f3462bf9b1377871eb30c580dd3d1a6b84",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_0054_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10917910",
+      "actual_size": 46771833,
+      "sha256": "00ccfb0b2221b8b2275f5779cd41ff8e2ea4be4a281638b1872f8519aa12534a",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_0819_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10927424",
+      "actual_size": 53876603,
+      "sha256": "6a89867edf1bdd9051e778467fbca58982d8efae17dc14dd860cd88870d3a206",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_1545_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10881660",
+      "actual_size": 43244036,
+      "sha256": "772983e7aa4beb8f282070958a37f58dde1849104419fd326862e263a4584a0e",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_08DEC2022_2307_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10883522",
+      "actual_size": 44314838,
+      "sha256": "58ac4c7b6681df74374fe50875b4e2bb81c0efb0b27180ee8875a3b030061c69",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_09DEC2022_0628_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10885376",
+      "actual_size": 54265430,
+      "sha256": "2a5b8812a2e3f5a3fe8ad7135c2121109976d46c394d2d1b1aa438b8b0fbca79",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_09DEC2022_1349_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10887208",
+      "actual_size": 44869340,
+      "sha256": "c6900bc946ac3f8bf396801843ee2df56d65506357a45be53c417e0c9edbfdd1",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_09DEC2022_2115_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10889150",
+      "actual_size": 42968650,
+      "sha256": "88985b65b2b97fa3a5c4b4202addfa0636970fd5fbdbdf9fffda74f6a9080b16",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_10DEC2022_0515_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10890796",
+      "actual_size": 101187535,
+      "sha256": "fc32cb5815cd33db78c62993703a7f5beede20f8800946e66e034e7ffb63b16b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_10DEC2022_0845_L1C_SGP_V01R00.h5",
+      "storm": "MANDOUS",
+      "gId": "10891464",
+      "actual_size": 101047678,
+      "sha256": "925f683c5aa693ec1ff95324d58264b9980926dd360f3bd9a34da0c1b9cdc37b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_14MAY2021_0315_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9288058",
+      "actual_size": 97244146,
+      "sha256": "7ff19c46cb1f85157f4324ebf2757034d43c58f6bf08c70f48f34b7388bd5bb6",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_14MAY2021_1253_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9289270",
+      "actual_size": 46626865,
+      "sha256": "1ddca58c1c0d854a02c4dfdec8f92e1826513356633ff991a7bcfb5905fff51e",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_14MAY2021_2249_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9289817",
+      "actual_size": 44449040,
+      "sha256": "d7f72c326a53468eb468b797c80138a7f5e794b2af1280de1cac619d681c5142",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15MAY2021_0845_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9290960",
+      "actual_size": 55370665,
+      "sha256": "f96656926bbd81c07913bb2e5a43a08bd204c205c5d24820f3663016437b211b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15MAY2021_1836_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9291799",
+      "actual_size": 44064813,
+      "sha256": "1ad95b88f2f23d758aa596004aceacf3430edeea16ccb0ceda1103a92aa810be",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15MAY2021_2353_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9292107",
+      "actual_size": 46238028,
+      "sha256": "052af46fab49d5cad4251ca9061a18ef1b1ed25debf0c5284f8f34109e01361d",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_0615_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12614555",
+      "actual_size": 103212577,
+      "sha256": "e09e3f28e1c80039ee177c17f8fc739099cae54e36b3bad2d2753ea64136275b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_1115_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12615509",
+      "actual_size": 93766598,
+      "sha256": "a33cfec92c26eceeb2b7b177320bbc4d126a21b39df5c924f6b409e6bddc0f0c",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_1645_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12616599",
+      "actual_size": 80731287,
+      "sha256": "3144c45d71b8edba5372f306d7f211709deba17a93491d884bcdf0ba93936612",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_15NOV2023_2145_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12617525",
+      "actual_size": 82872302,
+      "sha256": "d6632e0b83dd6c3bdf2021759b53467cde6cb70df1699e6063c381e5e4ca1cad",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_16MAY2021_1432_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9293166",
+      "actual_size": 45556893,
+      "sha256": "93ce79fab520e7597896fec4e3830be0d581c104acf710fc9a31e5d2985d9534",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_0315_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12618523",
+      "actual_size": 96766641,
+      "sha256": "6800881665bf3e9e85f3ea0c4eb490857a442a191f369c6d61d50abd731750b5",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_0845_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12620039",
+      "actual_size": 101660191,
+      "sha256": "c0585e2ac31dce863a2a6b0a6d43aed5be12a55ed0782444ea21a16e08e26ddc",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_1345_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12621599",
+      "actual_size": 87200875,
+      "sha256": "0048fb9ecd8092c021541a1e3f54df53fdfab9f5495e401919ce19317ba8903e",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_16NOV2023_1915_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12622683",
+      "actual_size": 79764057,
+      "sha256": "d4a4d82bfc0f9f245a9621aababbbade527e48376231a57c0bff7ffc29743cc4",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17MAY2021_0028_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9293890",
+      "actual_size": 47070293,
+      "sha256": "426d025bed86f92725dfd5f7eca7ffb3613ca807f82ca312902c4970e8cfdf91",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17MAY2021_1023_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9294961",
+      "actual_size": 52694546,
+      "sha256": "a418b55b6bab1d412d4dcb1367a07995431c5ba7fb04dff7173ed0b05963596f",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17MAY2021_2019_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9295743",
+      "actual_size": 43663525,
+      "sha256": "79742739badd88bc00b8f5fbda2e19a7188301445f09c27d943c1d076fa14e0d",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_0015_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12624167",
+      "actual_size": 88787239,
+      "sha256": "5ae95765ba402eaaa2486078f86d06894e3691bb3d2a1ba56a3cbcc75fde8143",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_0545_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12625323",
+      "actual_size": 102957688,
+      "sha256": "58a954739fd70f074bf210dbf16a11223a246ae752eb3887fd4142e416629f1c",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_1115_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12626755",
+      "actual_size": 94456722,
+      "sha256": "ced9484684daab1d25398bd9699c842d5e08257c7c90c250169d7531effe9257",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_1615_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12627875",
+      "actual_size": 81904292,
+      "sha256": "46b7ae1acbf92198bd13e4539ac6b57001baf0cbac322f8284363e71a45e184b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_17NOV2023_2145_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12629353",
+      "actual_size": 83088287,
+      "sha256": "f6484bf0a763d2bad2a5eeabc0672f8a94ec04ee11c229a7f034199346fc7df0",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_18MAY2021_0615_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9296535",
+      "actual_size": 56134935,
+      "sha256": "43195523b514a0077d4bdc3189336153384ae866fd30c1b255bb4a00bb6f2e3e",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_18MAY2021_1615_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9297498",
+      "actual_size": 82898959,
+      "sha256": "5ee4485c3ec2a628488477930b9cdbf0d37a613cc22f823acc59b9ffd0699c38",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_18NOV2023_0245_L1C_SGP_V01R00.h5",
+      "storm": "MIDHILI",
+      "gId": "12630429",
+      "actual_size": 95555727,
+      "sha256": "d0144e3d5c8f59dc52a1be261ce2e232be894c110de9909ac46e0dc6e15a5fd0",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_19MAY2021_0215_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9298202",
+      "actual_size": 94580161,
+      "sha256": "272cad737dcea04c22fb0e97b2e741032a4af26dfc4cafb5858dcf84dbbd145d",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_19MAY2021_0845_L1C_SGP_V01R00.h5",
+      "storm": "TAUKTAE",
+      "gId": "9299173",
+      "actual_size": 103665264,
+      "sha256": "b9f709b7a371b3259cd335c16044e785e831ccf66947e821b211de8d5c4d1655",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_21NOV2020_1815_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8821392",
+      "actual_size": 71680803,
+      "sha256": "153aa221563b6bcd7d554dd6d07f6e23a295006da923bc87c8bdfb6debe07f15",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_21NOV2020_2245_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8821790",
+      "actual_size": 75818485,
+      "sha256": "d00ba1f0e31ce129123a0d838d18a2dd9400b474021eb68eba6efbeb67f99285",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_21OCT2023_1707_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12480189",
+      "actual_size": 43455289,
+      "sha256": "67145f4561fa8a5da99767e7857b11c46360ab4539f37612c61efe385538fa08",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_0315_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8822203",
+      "actual_size": 86823248,
+      "sha256": "64e9d613f897267d0fc25109d83b24bfe7e86c94cc58145b3174b8190935940b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_0745_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8822774",
+      "actual_size": 92334375,
+      "sha256": "0cf257e6cae31417047a11f54649d9a209bffcd5f8d9376e26ccb40bf0c5dce3",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_1215_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8823265",
+      "actual_size": 81934689,
+      "sha256": "aaf82a371d346b189f67e60ef38e642829bb129d1ab03bbfc4c5363fb5e54c36",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_1715_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8823761",
+      "actual_size": 71377390,
+      "sha256": "a7dd956e2db3716adf976bc5a49415734bcf0eed616420c3fe55f9e4d20f64f3",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_2115_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8824072",
+      "actual_size": 72811295,
+      "sha256": "ac7116a8821aee8f2ac6ad7e806de90210b1d26a6d10ee3b5e9bf4f910f777d4",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22NOV2020_2145_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8824121",
+      "actual_size": 73735117,
+      "sha256": "75754e05f8e6aa8593947c511f9c879d18244e1c19042baed961c9b7b1e11cf4",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_0054_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12481787",
+      "actual_size": 47342435,
+      "sha256": "2bf09b1f1165f0ddce11b74be0ea1f748d4ced37dcd28c5848d167788d0072d5",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_0749_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12483797",
+      "actual_size": 55154525,
+      "sha256": "bf32fd6aabfecb43d6870b1662916a3966f47a7ef1f55f23d2bd0cf56b17458a",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_1445_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12485807",
+      "actual_size": 44395019,
+      "sha256": "d4efeddaa94c6038ba9c71e7469bb862fea27f23e2b57b0a6ad2f5c54078c0d7",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2023_2237_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12491949",
+      "actual_size": 44561070,
+      "sha256": "6bebd921c0721a87ac2369b6fb63a40f00d9172ff2ac4f9b6d8891ee7520cc9f",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_0015_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14487681",
+      "actual_size": 88564151,
+      "sha256": "1057b68cb9b6388e54c71cc3bc050712c3df7b60b3cc399310a32f88754ba0f5",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_0715_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14489041",
+      "actual_size": 103734286,
+      "sha256": "0acbb39e7f1f7ba9fc8bc4e729079a55cd213408978eb05c7322c2aeded0238f",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_1445_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14490743",
+      "actual_size": 84107587,
+      "sha256": "d518c14d173cfe43667798062401de30e1959f2fd2b3bd0397fa7a81860a836c",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_22OCT2024_2215_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14492131",
+      "actual_size": 83805943,
+      "sha256": "425d749deae8ec350fc7608c6155840846bff5dbd87d2fe9de53fab3e4471645",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_0215_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8824507",
+      "actual_size": 84675191,
+      "sha256": "129d1e1c4e77f8f14f7c8715c83543e337a29e73d49b518b31dd92f6365c2aef",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_0445_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8824770",
+      "actual_size": 90657875,
+      "sha256": "3e3ab6955c5d01eb173319f5169a062949ff1c14cc487f6a3d42be2f5999d068",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_0645_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8824959",
+      "actual_size": 92682878,
+      "sha256": "6112adc8ed7725c5f09783ac94a918266005d6b38979155716f9a5c3096d7191",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1132_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8825914",
+      "actual_size": 39110940,
+      "sha256": "ee2eb383222b7302a4c88e7ec737fe6ed71e80ebcdb2bc14ec6f469b07265fa9",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1215_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8826056",
+      "actual_size": 37994987,
+      "sha256": "68e88940d5a02ed4a728f36048300eba9981716e748f8f2745fd1c69806253f9",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1606_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8826859",
+      "actual_size": 33538368,
+      "sha256": "2081867b3abd2b0b1c41b0b4355a1f29916abf9df4244148dad4172a4db0115d",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_1949_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8827411",
+      "actual_size": 33692744,
+      "sha256": "04cc92bae0855c3f1e85501829321321ee86a86e1d1aa6ad5f5d30dfd87789aa",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23NOV2020_2045_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8827556",
+      "actual_size": 33554049,
+      "sha256": "f0f8eb8441c03a301cf348adcb280c9c290192612bfd95791b648f9e20a50caf",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23OCT2023_0437_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12488403",
+      "actual_size": 54305954,
+      "sha256": "2a34f5022a7803b0a819147a07b6f3b48c7a960325f686d3e890e9e3687e5e5e",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23OCT2023_1132_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12490433",
+      "actual_size": 48550413,
+      "sha256": "c7d3d52bd84f286a3a847d7c340913b232bcb05e95a58ca4d369233d69a06edc",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23OCT2023_1707_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12491877",
+      "actual_size": 43257791,
+      "sha256": "af5bd0939f626bc0d52466d58ff52f2766a1799e44963419f5baaf2f5d4fdedf",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23OCT2024_0615_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14493613",
+      "actual_size": 103900270,
+      "sha256": "2cfd9ba39dec645725f6f1de5b103c2bcf09ef4982d2a592d162cc93b5590d26",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23OCT2024_1245_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14494897",
+      "actual_size": 89817503,
+      "sha256": "b84f075dc8ba822c4fe79a22a8b4bbc5eddda3c1357dad7cacf89ac80ce94678",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_23OCT2024_2045_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14496041",
+      "actual_size": 81016419,
+      "sha256": "c59febd1331d710184ca9faec66a97a0305c6f72d31e6734c4fb44870257e0fe",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_0123_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8828426",
+      "actual_size": 38581838,
+      "sha256": "7c9eb60db075c08620f4f27a7ace8193aa40876d97f4de178d54eae2190d6bd8",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_0328_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8828836",
+      "actual_size": 41466300,
+      "sha256": "96d43d0fd4c183db10d4a013754834b025273d982bb86f60cf7bfa1b82e6becb",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_0558_L1C_SGP_V01R00.h5",
+      "storm": "GATI",
+      "gId": "8829454",
+      "actual_size": 43665058,
+      "sha256": "010d11e5cce2e5ef7ebda5be4ace7601c84f5fefe17280c69b98a00f9f69af70",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_1106_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8830555",
+      "actual_size": 39758715,
+      "sha256": "76a617668ee46c6041671f1d4a8d2c3d51df07c923250a7042535915c29702f6",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24NOV2020_1845_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8832013",
+      "actual_size": 31819963,
+      "sha256": "183223b4543f87b3bbbf0d6dd4771f83cc6b94e25e2d078042bfa01fcc55af29",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_0124_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12493765",
+      "actual_size": 48823383,
+      "sha256": "f9236e1dc47c72ba48f7286b1e61f1ab63f763790986775f3a4db6b4387f6c90",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_0819_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12495687",
+      "actual_size": 55974414,
+      "sha256": "1bf0c900c8e67f213bdcff87cdddac31f8f5d2223f2427a9318f57b27fc10d6c",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_1515_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12497459",
+      "actual_size": 44419679,
+      "sha256": "514ec42143ecb814fd39f5f2d5bf6ef13042b6829c22ac6de4187c49d83563f2",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2023_2207_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12498787",
+      "actual_size": 44527086,
+      "sha256": "1bce14ae15425c3361bf8fbaaf6cbc2ea7169ae2654b7f65ef94b3a03498ea40",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2024_0345_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14497433",
+      "actual_size": 99395776,
+      "sha256": "795c6a2d0f5c507e977a5bc94ac5a0da0039095455de94d46757f425a0c1c568",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2024_1115_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14499445",
+      "actual_size": 94204878,
+      "sha256": "f1458b0b76cfd50de440390d236a88e608e5893641511c8c71d5b24078115193",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_24OCT2024_1645_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14501995",
+      "actual_size": 79955205,
+      "sha256": "f0fb929f88a34d204db791b73f0615eedca0a8ee5425aaedcf7caa5792baf4b3",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25NOV2020_0219_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8833322",
+      "actual_size": 39728617,
+      "sha256": "51ca12f506b3f319599eccfbf11445de779e222d71b2162af3b1acdb0dce9553",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25NOV2020_0953_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8835060",
+      "actual_size": 41743930,
+      "sha256": "5cf0482bc6140dfa7b112750d038b38c9e9accab1866df08e4dd6b4d27c5f485",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25NOV2020_1732_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8836571",
+      "actual_size": 30659330,
+      "sha256": "e06aac0caa47ca1a764b7217797af2205cdb62dff6cdf4d1e7c4ae2843071d83",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25NOV2024_0315_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14663079",
+      "actual_size": 96739141,
+      "sha256": "17eecea0b87a94d33ba7d91488d3109bc28a61bc743087db0f1507f0a9ac187c",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25NOV2024_1545_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14665767",
+      "actual_size": 82491592,
+      "sha256": "a401e1181ee6ae800686097c83b5f82b2f226052390ad6c0bbc954437f502c54",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25OCT2023_0515_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12500783",
+      "actual_size": 102047753,
+      "sha256": "ae7680d3ab634d261470bd5cc94a4c99da56ee370e02e493607266ee4e0bff52",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25OCT2023_0845_L1C_SGP_V01R00.h5",
+      "storm": "HAMOON",
+      "gId": "12501567",
+      "actual_size": 102262278,
+      "sha256": "1ffa1f8a1c40cb0171fc27032544de9e111e789210c892ea462d75aa54850a45",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_0145_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14505569",
+      "actual_size": 92334227,
+      "sha256": "1d4596467999bf7241a83c02dbf28b09b6bc6f2758e3d2a95f9c8f90ca5cb4b8",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_0915_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14507785",
+      "actual_size": 100914736,
+      "sha256": "2cfaad0ff8a8bdd57ecb0143e07b3dbf03989078e0209fc676e2d7a7dd67bafe",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_1645_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14511975",
+      "actual_size": 79708924,
+      "sha256": "441f1e9ce3a334c285c7a2d9d61a71ca8261ca11c889af023e1c79dc28aa22a6",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_25OCT2024_2045_L1C_SGP_V01R00.h5",
+      "storm": "DANA",
+      "gId": "14513743",
+      "actual_size": 80481831,
+      "sha256": "875c63cbe7b1d2d13a39ae1212065f53eaa24840c380549476ef6c3c53869f99",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_0106_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8837744",
+      "actual_size": 38453562,
+      "sha256": "777d92a6677653b2ec80d1c2e041f001b6d4b3b757e8400d70be7b755ac99f19",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_0845_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8838950",
+      "actual_size": 91429535,
+      "sha256": "8dc9688dd84262246895c65af750ff1c965b8b4bf58e525cd73246de864f0c3e",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_1615_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8839734",
+      "actual_size": 72682080,
+      "sha256": "9c43d52b308c90da28118b8ec9d36142163ae049c6d8c6e6b6329be8ce3ab06f",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_26NOV2020_2045_L1C_SGP_V01R00.h5",
+      "storm": "NIVAR",
+      "gId": "8840122",
+      "actual_size": 72822372,
+      "sha256": "ca238d30cfcaa7634ba530b5b04ca893e1c086648474781f58c68d162b05c022",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_26NOV2024_0415_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14668113",
+      "actual_size": 99327632,
+      "sha256": "10a4928d6411025b7df1a87899675d408cbb7aea70907e8b46fa1eef08df35aa",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_26NOV2024_1715_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14670837",
+      "actual_size": 80548020,
+      "sha256": "c18bf610605b39b9e6c55d8d0c42a7f7bb4407e0133e647d1d05917254cfc31f",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_27NOV2024_0545_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14673761",
+      "actual_size": 102775507,
+      "sha256": "c7b8d99f2d4a2e5ea4d34c7314e5b9a764b6246ca938d5c4bc10e7948fe37d81",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_27NOV2024_1815_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14676283",
+      "actual_size": 81321405,
+      "sha256": "fc15cb103c10d54568f8bc591cb8e7d56a313242f5782979662afd529170a051",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_28NOV2024_0715_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14679105",
+      "actual_size": 103536705,
+      "sha256": "c02ffa2dc2dfd5226a82977faba15b59169abeb7caaf91a88490a70f70914225",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_28NOV2024_1945_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14681877",
+      "actual_size": 81137674,
+      "sha256": "190475f91178d9403b0306fa613ee9bfb8ce3ac4e19d2a9d7b1512faecc6301b",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_29NOV2024_0845_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14684575",
+      "actual_size": 101512475,
+      "sha256": "e117cf03dab7bbc37a9896ded65976c8015246c400fecbe98844ae05f0ef9267",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_29NOV2024_2115_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14687111",
+      "actual_size": 82269177,
+      "sha256": "8ce91669eb81cc911b1b787d7e17ce238e44a32edcf713e6c661a712b6406e56",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_30NOV2024_0945_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14689697",
+      "actual_size": 98332984,
+      "sha256": "3d13c6506e3b20089e3848e8e7d5a725bde80fca08d0ec46c3c1880591722cda",
+      "channels": 6
+    },
+    {
+      "identifier": "3RIMG_30NOV2024_2245_L1C_SGP_V01R00.h5",
+      "storm": "FENGAL",
+      "gId": "14692405",
+      "actual_size": 84647510,
+      "sha256": "d5e3dad35bb6c48ea57c82fd1a962a17540658ddddfd9a28852fe3970356ba37",
+      "channels": 6
+    }
+  ]
+}

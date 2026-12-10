@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
+# VAYUMARG 4.0 Frontend (Cyclone Intelligence Studio)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Single-page React + TypeScript application bundled with Vite and served by the VAYUMARG FastAPI backend (`/`).
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React** `19.3.1` + **TypeScript** (`~7.0.2`)
+- **Vite** `8.3.5` (`@vitejs/plugin-react` + `@tailwindcss/vite` `4.3.3`)
+- **Geospatial / Mapping:** `cesium` (`1.147.0`), `leaflet` (`1.9.4`)
+- **Linting & Icons:** `oxlint` (`1.89.0`), `lucide-react` (`1.66.0`)
 
-## React Compiler
+## Commands
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Run from `frontend/`:
 
-## Expanding the Oxlint configuration
+```bash
+# Deterministic dependency install from package-lock.json
+npm ci
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+# Copy Cesium static assets into public/cesium/ (only when updating Cesium)
+npm run copy-cesium
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+# Lint TypeScript/React source (errors fail the check)
+npx oxlint src
+
+# Typecheck + production build into frontend/dist/
+npm run build
+
+# Local Vite development server
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Implemented Application Screens (`src/pages/`)
+
+- **Atlas Overview** (`OverviewScreen.tsx`, `AtmosphericAtlasScreen.tsx`)
+- **Ocean Atlas (3D)** (`AtmosphericEarth3DScreen.tsx`)
+- **Trajectory Studio / Historical Replay** (`HistoricalReplayScreen.tsx`, `ForecastLabScreen.tsx`)
+- **Satellite Laboratory** (`SatelliteScreen.tsx`)
+- **Model Observatory / AI Model Lab** (`AIModelLabScreen.tsx`)
+- **Cyclone Explorer** (`DatasetExplorerScreen.tsx`)
+- **Data Module (10 Subviews, 6 Dataset Profiles)** (`DataModuleScreen.tsx`)
+- **Scientific Evidence / Methodology** (`MethodologyScreen.tsx`)

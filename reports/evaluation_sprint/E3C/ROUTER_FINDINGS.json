@@ -1,0 +1,52 @@
+{
+  "generated_utc": "2026-11-30",
+  "inspected_file": "src/vayumarg/api/routers/unified_v1.py",
+  "head_at_inspection": "e054a9001bc6faef2aac02063b61ba55ef345349",
+  "findings": [
+    {
+      "id": "GATE1_MARKDOWN_ESCAPING",
+      "classification": "NOT_REPRODUCED",
+      "detail": "Repository unified_v1.py is valid Python; Markdown escaping only existed in external pasted text."
+    },
+    {
+      "id": "GATE2_SATELLITE_ASSET_PATH_TRAVERSAL",
+      "classification": "CONFIRMED",
+      "detail": "CROPS_DIR / crop_name lacked strict filename regex, symlink check, and resolve().is_relative_to(CROPS_DIR.resolve()) containment."
+    },
+    {
+      "id": "GATE3_FABRICATED_DEFAULT_75KT_AND_CATEGORY",
+      "classification": "CONFIRMED",
+      "detail": "Lines 401-402 used pred.get('predicted_max_sustained_wind_knots', 75.0) and a fabricated Super Cyclone category fallback."
+    },
+    {
+      "id": "GATE4_STORMS_FUTURE_SUMMARY_LEAKAGE",
+      "classification": "CONFIRMED",
+      "detail": "GET /v1/storms/{id}?up_to_time_utc=... filtered observations but returned full-storm end_time_utc, max_wind_observed_knots, and peak_imd_category."
+    },
+    {
+      "id": "GATE4_FORECAST_UNCONDITIONAL_VERIFICATION",
+      "classification": "CONFIRMED",
+      "detail": "POST /v1/forecast hardcoded include_verification=True, exposing future verification in issuance-time mode."
+    },
+    {
+      "id": "GATE5_SCIENTIFIC_INPUT_PARITY",
+      "classification": "ALREADY_PROTECTED_DOWNSTREAM",
+      "detail": "experimental_e2.py validates TIR1 and WV Kelvin [100,360] K, masks <=25% border-fill to NaN, rejects >25% invalid with INCOMPATIBLE_INPUT, and documents L1B_STD vs L1C_SGP caveat."
+    },
+    {
+      "id": "GATE6_HEALTH_SHA_AND_STATUS",
+      "classification": "CONFIRMED",
+      "detail": "/v1/health checked track_gru_best.pt existence without SHA-256 verification and hardcoded status='OPERATIONAL'."
+    },
+    {
+      "id": "GATE6_HARDCODED_HAS_CROPS",
+      "classification": "CONFIRMED",
+      "detail": "GET /v1/storms/{id} hardcoded has_authentic_satellite_crops=True regardless of storm crop inventory."
+    },
+    {
+      "id": "GATE6_HORIZON_TIMESTAMP_ERROR_LEAKAGE",
+      "classification": "CONFIRMED",
+      "detail": "Forecast horizons/timestamps lacked explicit 422 validation and generic 500 handler exposed raw exception text."
+    }
+  ]
+}

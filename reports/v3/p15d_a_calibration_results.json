@@ -1,0 +1,786 @@
+[
+  {
+    "identifier": "3RIMG_14MAY2021_0315_L1C_SGP_V01R00.h5",
+    "gId": "9288058",
+    "tir1_lut_planck_median_err_k": 0.03871627415816192,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_14MAY2021_1253_L1C_SGP_V01R00.h5",
+    "gId": "9289270",
+    "tir1_lut_planck_median_err_k": 0.038395806429122104,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_14MAY2021_2249_L1C_SGP_V01R00.h5",
+    "gId": "9289817",
+    "tir1_lut_planck_median_err_k": 0.04072323637660702,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15MAY2021_0845_L1C_SGP_V01R00.h5",
+    "gId": "9290960",
+    "tir1_lut_planck_median_err_k": 0.03853848364681767,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15MAY2021_1836_L1C_SGP_V01R00.h5",
+    "gId": "9291799",
+    "tir1_lut_planck_median_err_k": 0.039390873109965696,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15MAY2021_2353_L1C_SGP_V01R00.h5",
+    "gId": "9292107",
+    "tir1_lut_planck_median_err_k": 0.04001995739463382,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_16MAY2021_1432_L1C_SGP_V01R00.h5",
+    "gId": "9293166",
+    "tir1_lut_planck_median_err_k": 0.0384612442599348,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17MAY2021_0028_L1C_SGP_V01R00.h5",
+    "gId": "9293890",
+    "tir1_lut_planck_median_err_k": 0.03967043945959858,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17MAY2021_1023_L1C_SGP_V01R00.h5",
+    "gId": "9294961",
+    "tir1_lut_planck_median_err_k": 0.038410762252709674,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17MAY2021_2019_L1C_SGP_V01R00.h5",
+    "gId": "9295743",
+    "tir1_lut_planck_median_err_k": 0.04072323637660702,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_18MAY2021_0615_L1C_SGP_V01R00.h5",
+    "gId": "9296535",
+    "tir1_lut_planck_median_err_k": 0.03871627415816192,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_18MAY2021_1615_L1C_SGP_V01R00.h5",
+    "gId": "9297498",
+    "tir1_lut_planck_median_err_k": 0.03870570554056485,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_19MAY2021_0215_L1C_SGP_V01R00.h5",
+    "gId": "9298202",
+    "tir1_lut_planck_median_err_k": 0.03883066302768157,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_19MAY2021_0845_L1C_SGP_V01R00.h5",
+    "gId": "9299173",
+    "tir1_lut_planck_median_err_k": 0.03896953234576017,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_21NOV2020_1815_L1C_SGP_V01R00.h5",
+    "gId": "8821392",
+    "tir1_lut_planck_median_err_k": 0.03724193450133839,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_21NOV2020_2245_L1C_SGP_V01R00.h5",
+    "gId": "8821790",
+    "tir1_lut_planck_median_err_k": 0.037714928567709194,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22NOV2020_0315_L1C_SGP_V01R00.h5",
+    "gId": "8822203",
+    "tir1_lut_planck_median_err_k": 0.03591185785512607,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22NOV2020_0745_L1C_SGP_V01R00.h5",
+    "gId": "8822774",
+    "tir1_lut_planck_median_err_k": 0.03574310865002417,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22NOV2020_1215_L1C_SGP_V01R00.h5",
+    "gId": "8823265",
+    "tir1_lut_planck_median_err_k": 0.03576547953318254,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22NOV2020_1715_L1C_SGP_V01R00.h5",
+    "gId": "8823761",
+    "tir1_lut_planck_median_err_k": 0.03661763712688071,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22NOV2020_2145_L1C_SGP_V01R00.h5",
+    "gId": "8824121",
+    "tir1_lut_planck_median_err_k": 0.03799603578306687,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_0215_L1C_SGP_V01R00.h5",
+    "gId": "8824507",
+    "tir1_lut_planck_median_err_k": 0.03609482130909214,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_0645_L1C_SGP_V01R00.h5",
+    "gId": "8824959",
+    "tir1_lut_planck_median_err_k": 0.03574310865002417,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_1132_L1C_SGP_V01R00.h5",
+    "gId": "8825914",
+    "tir1_lut_planck_median_err_k": 0.035848195767783864,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_1606_L1C_SGP_V01R00.h5",
+    "gId": "8826859",
+    "tir1_lut_planck_median_err_k": 0.03620924964420169,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_2045_L1C_SGP_V01R00.h5",
+    "gId": "8827556",
+    "tir1_lut_planck_median_err_k": 0.038199377142063895,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24NOV2020_0123_L1C_SGP_V01R00.h5",
+    "gId": "8828426",
+    "tir1_lut_planck_median_err_k": 0.036412594497789996,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24NOV2020_0558_L1C_SGP_V01R00.h5",
+    "gId": "8829454",
+    "tir1_lut_planck_median_err_k": 0.03581452795921791,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22NOV2020_2115_L1C_SGP_V01R00.h5",
+    "gId": "8824072",
+    "tir1_lut_planck_median_err_k": 0.038115929952141414,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_0445_L1C_SGP_V01R00.h5",
+    "gId": "8824770",
+    "tir1_lut_planck_median_err_k": 0.03581452795921791,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_1215_L1C_SGP_V01R00.h5",
+    "gId": "8826056",
+    "tir1_lut_planck_median_err_k": 0.035848195767783864,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23NOV2020_1949_L1C_SGP_V01R00.h5",
+    "gId": "8827411",
+    "tir1_lut_planck_median_err_k": 0.03806964195496221,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24NOV2020_0328_L1C_SGP_V01R00.h5",
+    "gId": "8828836",
+    "tir1_lut_planck_median_err_k": 0.03591185785512607,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24NOV2020_1106_L1C_SGP_V01R00.h5",
+    "gId": "8830555",
+    "tir1_lut_planck_median_err_k": 0.03581452795921791,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24NOV2020_1845_L1C_SGP_V01R00.h5",
+    "gId": "8832013",
+    "tir1_lut_planck_median_err_k": 0.03742801463627643,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25NOV2020_0219_L1C_SGP_V01R00.h5",
+    "gId": "8833322",
+    "tir1_lut_planck_median_err_k": 0.036040570830152774,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25NOV2020_0953_L1C_SGP_V01R00.h5",
+    "gId": "8835060",
+    "tir1_lut_planck_median_err_k": 0.035704079321305926,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25NOV2020_1732_L1C_SGP_V01R00.h5",
+    "gId": "8836571",
+    "tir1_lut_planck_median_err_k": 0.03678832418182765,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_26NOV2020_0106_L1C_SGP_V01R00.h5",
+    "gId": "8837744",
+    "tir1_lut_planck_median_err_k": 0.03647152795144848,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_26NOV2020_0845_L1C_SGP_V01R00.h5",
+    "gId": "8838950",
+    "tir1_lut_planck_median_err_k": 0.035704079321305926,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_26NOV2020_1615_L1C_SGP_V01R00.h5",
+    "gId": "8839734",
+    "tir1_lut_planck_median_err_k": 0.03619320810173576,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_26NOV2020_2045_L1C_SGP_V01R00.h5",
+    "gId": "8840122",
+    "tir1_lut_planck_median_err_k": 0.038045267768325175,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_06DEC2022_1215_L1C_SGP_V01R00.h5",
+    "gId": "10872376",
+    "tir1_lut_planck_median_err_k": 0.036455343195200385,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_06DEC2022_1915_L1C_SGP_V01R00.h5",
+    "gId": "10873602",
+    "tir1_lut_planck_median_err_k": 0.038367789662601126,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_07DEC2022_0245_L1C_SGP_V01R00.h5",
+    "gId": "10875160",
+    "tir1_lut_planck_median_err_k": 0.03652201671724242,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_07DEC2022_1007_L1C_SGP_V01R00.h5",
+    "gId": "10876910",
+    "tir1_lut_planck_median_err_k": 0.03634541861117668,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_07DEC2022_1732_L1C_SGP_V01R00.h5",
+    "gId": "10911772",
+    "tir1_lut_planck_median_err_k": 0.037208185888772505,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_08DEC2022_0054_L1C_SGP_V01R00.h5",
+    "gId": "10917910",
+    "tir1_lut_planck_median_err_k": 0.0371558460110748,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_08DEC2022_0819_L1C_SGP_V01R00.h5",
+    "gId": "10927424",
+    "tir1_lut_planck_median_err_k": 0.03634541861117668,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_08DEC2022_1545_L1C_SGP_V01R00.h5",
+    "gId": "10881660",
+    "tir1_lut_planck_median_err_k": 0.03681581529150435,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_08DEC2022_2307_L1C_SGP_V01R00.h5",
+    "gId": "10883522",
+    "tir1_lut_planck_median_err_k": 0.03797627101005219,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_09DEC2022_0628_L1C_SGP_V01R00.h5",
+    "gId": "10885376",
+    "tir1_lut_planck_median_err_k": 0.03623545972629927,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_09DEC2022_1349_L1C_SGP_V01R00.h5",
+    "gId": "10887208",
+    "tir1_lut_planck_median_err_k": 0.03662324134501205,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_09DEC2022_2115_L1C_SGP_V01R00.h5",
+    "gId": "10889150",
+    "tir1_lut_planck_median_err_k": 0.03857421761577484,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_10DEC2022_0515_L1C_SGP_V01R00.h5",
+    "gId": "10890796",
+    "tir1_lut_planck_median_err_k": 0.036355359273954946,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_10DEC2022_0845_L1C_SGP_V01R00.h5",
+    "gId": "10891464",
+    "tir1_lut_planck_median_err_k": 0.03626804370489367,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_21OCT2023_1707_L1C_SGP_V01R00.h5",
+    "gId": "12480189",
+    "tir1_lut_planck_median_err_k": 0.03718322076679215,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2023_0054_L1C_SGP_V01R00.h5",
+    "gId": "12481787",
+    "tir1_lut_planck_median_err_k": 0.037592644265942,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2023_0749_L1C_SGP_V01R00.h5",
+    "gId": "12483797",
+    "tir1_lut_planck_median_err_k": 0.03617386107436005,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2023_1445_L1C_SGP_V01R00.h5",
+    "gId": "12485807",
+    "tir1_lut_planck_median_err_k": 0.03665445981422977,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2023_2237_L1C_SGP_V01R00.h5",
+    "gId": "12491949",
+    "tir1_lut_planck_median_err_k": 0.03903563991286774,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23OCT2023_0437_L1C_SGP_V01R00.h5",
+    "gId": "12488403",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23OCT2023_1132_L1C_SGP_V01R00.h5",
+    "gId": "12490433",
+    "tir1_lut_planck_median_err_k": 0.03637829498822498,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23OCT2023_1707_L1C_SGP_V01R00.h5",
+    "gId": "12491877",
+    "tir1_lut_planck_median_err_k": 0.037023789732245405,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2023_0124_L1C_SGP_V01R00.h5",
+    "gId": "12493765",
+    "tir1_lut_planck_median_err_k": 0.037212576860042645,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2023_0819_L1C_SGP_V01R00.h5",
+    "gId": "12495687",
+    "tir1_lut_planck_median_err_k": 0.03625599456609052,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2023_1515_L1C_SGP_V01R00.h5",
+    "gId": "12497459",
+    "tir1_lut_planck_median_err_k": 0.03667466241870443,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2023_2207_L1C_SGP_V01R00.h5",
+    "gId": "12498787",
+    "tir1_lut_planck_median_err_k": 0.03919464351088209,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25OCT2023_0515_L1C_SGP_V01R00.h5",
+    "gId": "12500783",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25OCT2023_0845_L1C_SGP_V01R00.h5",
+    "gId": "12501567",
+    "tir1_lut_planck_median_err_k": 0.036287201328036645,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15NOV2023_0615_L1C_SGP_V01R00.h5",
+    "gId": "12614555",
+    "tir1_lut_planck_median_err_k": 0.03617386107436005,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15NOV2023_1115_L1C_SGP_V01R00.h5",
+    "gId": "12615509",
+    "tir1_lut_planck_median_err_k": 0.03637829498822498,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15NOV2023_1645_L1C_SGP_V01R00.h5",
+    "gId": "12616599",
+    "tir1_lut_planck_median_err_k": 0.03718579166155678,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_15NOV2023_2145_L1C_SGP_V01R00.h5",
+    "gId": "12617525",
+    "tir1_lut_planck_median_err_k": 0.03873444186467623,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_16NOV2023_0315_L1C_SGP_V01R00.h5",
+    "gId": "12618523",
+    "tir1_lut_planck_median_err_k": 0.03643031480478953,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_16NOV2023_0845_L1C_SGP_V01R00.h5",
+    "gId": "12620039",
+    "tir1_lut_planck_median_err_k": 0.036287201328036645,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_16NOV2023_1345_L1C_SGP_V01R00.h5",
+    "gId": "12621599",
+    "tir1_lut_planck_median_err_k": 0.036699800091298584,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_16NOV2023_1915_L1C_SGP_V01R00.h5",
+    "gId": "12622683",
+    "tir1_lut_planck_median_err_k": 0.038723784159401475,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17NOV2023_0015_L1C_SGP_V01R00.h5",
+    "gId": "12624167",
+    "tir1_lut_planck_median_err_k": 0.0373334613195766,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17NOV2023_0545_L1C_SGP_V01R00.h5",
+    "gId": "12625323",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17NOV2023_1115_L1C_SGP_V01R00.h5",
+    "gId": "12626755",
+    "tir1_lut_planck_median_err_k": 0.0363993965087559,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17NOV2023_1615_L1C_SGP_V01R00.h5",
+    "gId": "12627875",
+    "tir1_lut_planck_median_err_k": 0.0368483688950505,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_17NOV2023_2145_L1C_SGP_V01R00.h5",
+    "gId": "12629353",
+    "tir1_lut_planck_median_err_k": 0.03866004912936205,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_18NOV2023_0245_L1C_SGP_V01R00.h5",
+    "gId": "12630429",
+    "tir1_lut_planck_median_err_k": 0.036415216915486326,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2024_0015_L1C_SGP_V01R00.h5",
+    "gId": "14487681",
+    "tir1_lut_planck_median_err_k": 0.03777870934106886,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2024_0715_L1C_SGP_V01R00.h5",
+    "gId": "14489041",
+    "tir1_lut_planck_median_err_k": 0.03625599456609052,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2024_1445_L1C_SGP_V01R00.h5",
+    "gId": "14490743",
+    "tir1_lut_planck_median_err_k": 0.03664243273013312,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_22OCT2024_2215_L1C_SGP_V01R00.h5",
+    "gId": "14492131",
+    "tir1_lut_planck_median_err_k": 0.03896819515216521,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23OCT2024_0615_L1C_SGP_V01R00.h5",
+    "gId": "14493613",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23OCT2024_1245_L1C_SGP_V01R00.h5",
+    "gId": "14494897",
+    "tir1_lut_planck_median_err_k": 0.03664243273013312,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_23OCT2024_2045_L1C_SGP_V01R00.h5",
+    "gId": "14496041",
+    "tir1_lut_planck_median_err_k": 0.03939917632933998,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2024_0345_L1C_SGP_V01R00.h5",
+    "gId": "14497433",
+    "tir1_lut_planck_median_err_k": 0.0363993965087559,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2024_1115_L1C_SGP_V01R00.h5",
+    "gId": "14499445",
+    "tir1_lut_planck_median_err_k": 0.0363993965087559,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_24OCT2024_1645_L1C_SGP_V01R00.h5",
+    "gId": "14501995",
+    "tir1_lut_planck_median_err_k": 0.037366081970787945,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25OCT2024_0145_L1C_SGP_V01R00.h5",
+    "gId": "14505569",
+    "tir1_lut_planck_median_err_k": 0.03693031096372579,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25OCT2024_0915_L1C_SGP_V01R00.h5",
+    "gId": "14507785",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25OCT2024_1645_L1C_SGP_V01R00.h5",
+    "gId": "14511975",
+    "tir1_lut_planck_median_err_k": 0.0372802343409262,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25OCT2024_2045_L1C_SGP_V01R00.h5",
+    "gId": "14513743",
+    "tir1_lut_planck_median_err_k": 0.039344960756437786,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25NOV2024_0315_L1C_SGP_V01R00.h5",
+    "gId": "14663079",
+    "tir1_lut_planck_median_err_k": 0.03643031480478953,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_25NOV2024_1545_L1C_SGP_V01R00.h5",
+    "gId": "14665767",
+    "tir1_lut_planck_median_err_k": 0.0368449234424304,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_26NOV2024_0415_L1C_SGP_V01R00.h5",
+    "gId": "14668113",
+    "tir1_lut_planck_median_err_k": 0.0363993965087559,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_26NOV2024_1715_L1C_SGP_V01R00.h5",
+    "gId": "14670837",
+    "tir1_lut_planck_median_err_k": 0.037370497730705665,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_27NOV2024_0545_L1C_SGP_V01R00.h5",
+    "gId": "14673761",
+    "tir1_lut_planck_median_err_k": 0.03637829498822498,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_27NOV2024_1815_L1C_SGP_V01R00.h5",
+    "gId": "14676283",
+    "tir1_lut_planck_median_err_k": 0.03801827120571488,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_28NOV2024_0715_L1C_SGP_V01R00.h5",
+    "gId": "14679105",
+    "tir1_lut_planck_median_err_k": 0.036287201328036645,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_28NOV2024_1945_L1C_SGP_V01R00.h5",
+    "gId": "14681877",
+    "tir1_lut_planck_median_err_k": 0.03861304309833713,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_29NOV2024_0845_L1C_SGP_V01R00.h5",
+    "gId": "14684575",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_29NOV2024_2115_L1C_SGP_V01R00.h5",
+    "gId": "14687111",
+    "tir1_lut_planck_median_err_k": 0.038625529001194536,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_30NOV2024_0945_L1C_SGP_V01R00.h5",
+    "gId": "14689697",
+    "tir1_lut_planck_median_err_k": 0.036359209035254025,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_30NOV2024_2245_L1C_SGP_V01R00.h5",
+    "gId": "14692405",
+    "tir1_lut_planck_median_err_k": 0.038099183426282934,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_01DEC2024_1115_L1C_SGP_V01R00.h5",
+    "gId": "14695033",
+    "tir1_lut_planck_median_err_k": 0.0363993965087559,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  },
+  {
+    "identifier": "3RIMG_01DEC2024_2045_L1C_SGP_V01R00.h5",
+    "gId": "14697113",
+    "tir1_lut_planck_median_err_k": 0.03866004912936205,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT",
+    "online_radiance_attrs_convention": "inverted (1023 - DN); provenance only"
+  }
+]

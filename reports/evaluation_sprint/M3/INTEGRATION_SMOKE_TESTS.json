@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-11-29",
+  "timeline_biparjoy": {
+    "status_code": 200,
+    "len": 113
+  },
+  "replay_step_biparjoy_b3_lgbm": {
+    "status_code": 200,
+    "active_satellite": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+    "executed_model_id": "hybrid_residual",
+    "executed_wind_model_id": "imd_lgbm",
+    "wind_predictions_kt": [
+      83.5,
+      78.5,
+      77.4
+    ]
+  },
+  "v1_analysis_issuance_aware": {
+    "status_code": 200,
+    "availability_status": "RETROSPECTIVE_HINDCAST",
+    "predicted_wind_knots": 49.2
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-11-28T19:40:00Z",
+  "suites": [
+    {
+      "name": "Existing API, Contracts & Module A/B Regression Suite",
+      "command": ".venv\\Scripts\\pytest.exe tests/unit/test_contracts.py tests/unit/test_export_contracts.py tests/unit/test_modular_server_api.py tests/unit/test_module_a_inference.py tests/unit/test_module_b_forecast.py -v",
+      "passed": 32,
+      "failed": 0,
+      "duration_sec": 80.0
+    },
+    {
+      "name": "E2 Reliability & Integration Suite",
+      "command": ".venv\\Scripts\\pytest.exe tests/unit/test_e2_integration.py -v",
+      "passed": 4,
+      "failed": 0,
+      "duration_sec": 89.72
+    },
+    {
+      "name": "M1/M2 Acceptance Suite",
+      "command": ".venv\\Scripts\\pytest.exe tests/unit/test_m1_m2_acceptance.py -v",
+      "passed": 3,
+      "failed": 0,
+      "duration_sec": 13.1
+    },
+    {
+      "name": "D0 Data & MOSDAC Downloader Acceptance Suite",
+      "command": ".venv\\Scripts\\pytest.exe tests/unit/test_d0_acceptance.py tests/unit/test_d0_mosdac_downloader.py tests/unit/test_p15b_batch_recovery.py tests/unit/test_mosdac_date_utils.py -v",
+      "passed": 31,
+      "failed": 0,
+      "duration_sec": 30.52
+    }
+  ],
+  "frontend_build": {
+    "command": "cd frontend && npm run build",
+    "status": "PASSED",
+    "duration_sec": 27.64
+  }
+}

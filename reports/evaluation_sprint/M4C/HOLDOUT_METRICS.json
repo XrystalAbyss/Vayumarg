@@ -1,0 +1,220 @@
+{
+  "generated_utc": "2026-11-29",
+  "scope": "UNSEEN_SATELLITE_MODULE_A_HOLDOUT (21 crops, 3 storms: MICHAUNG, SHAKHTI, MONTHA)",
+  "ensemble_metrics": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_3seed_ens": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 5.328,
+      "sample_mae_kt": 6.021,
+      "rmse_kt": 6.935,
+      "bias_kt": 4.708,
+      "pearson_r": 0.8813,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.863,
+        "2025275N22068": 4.531,
+        "2025298N11089": 4.59
+      }
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_3seed_ens": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 5.503,
+      "sample_mae_kt": 5.352,
+      "rmse_kt": 6.046,
+      "bias_kt": 1.531,
+      "pearson_r": 0.8405,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.061,
+        "2025275N22068": 3.002,
+        "2025298N11089": 7.446
+      }
+    }
+  },
+  "baseline_zero_shot": {
+    "M3_A3_resnet18_ir1_wv_seed42": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 7.992,
+      "sample_mae_kt": 6.766,
+      "rmse_kt": 7.854,
+      "bias_kt": -1.43,
+      "pearson_r": 0.6976,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.035,
+        "2025275N22068": 7.119,
+        "2025298N11089": 10.821
+      }
+    }
+  },
+  "per_seed_metrics": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed42": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 4.702,
+      "sample_mae_kt": 5.28,
+      "rmse_kt": 6.032,
+      "bias_kt": 3.426,
+      "pearson_r": 0.8913,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.225,
+        "2025275N22068": 3.315,
+        "2025298N11089": 4.566
+      }
+    },
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed123": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 6.21,
+      "sample_mae_kt": 6.355,
+      "rmse_kt": 7.026,
+      "bias_kt": 3.274,
+      "pearson_r": 0.8172,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 7.308,
+        "2025275N22068": 3.712,
+        "2025298N11089": 7.609
+      }
+    },
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed777": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 6.489,
+      "sample_mae_kt": 7.713,
+      "rmse_kt": 9.187,
+      "bias_kt": 7.423,
+      "pearson_r": 0.8857,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 7.409,
+        "2025275N22068": 10.463,
+        "2025298N11089": 1.595
+      }
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_seed42": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 5.44,
+      "sample_mae_kt": 5.25,
+      "rmse_kt": 5.806,
+      "bias_kt": 0.862,
+      "pearson_r": 0.8476,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 5.776,
+        "2025275N22068": 3.388,
+        "2025298N11089": 7.156
+      }
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_seed123": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 5.439,
+      "sample_mae_kt": 5.29,
+      "rmse_kt": 5.873,
+      "bias_kt": 1.279,
+      "pearson_r": 0.8525,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 5.858,
+        "2025275N22068": 3.364,
+        "2025298N11089": 7.094
+      }
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_seed777": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 6.137,
+      "sample_mae_kt": 6.052,
+      "rmse_kt": 6.671,
+      "bias_kt": 2.45,
+      "pearson_r": 0.8191,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.879,
+        "2025275N22068": 3.442,
+        "2025298N11089": 8.089
+      }
+    },
+    "M3_A3_resnet18_ir1_wv_seed42_seed42": {
+      "n_eligible_total": 21,
+      "n_evaluated_with_gt": 11,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 10,
+      "storm_equal_mae_kt": 7.992,
+      "sample_mae_kt": 6.766,
+      "rmse_kt": 7.854,
+      "bias_kt": -1.43,
+      "pearson_r": 0.6976,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.035,
+        "2025275N22068": 7.119,
+        "2025298N11089": 10.821
+      }
+    }
+  },
+  "latencies_ms_per_sample": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed42": {
+      "cpu": 71.475,
+      "cuda": 95.99
+    },
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed123": {
+      "cpu": 69.124,
+      "cuda": 1.898
+    },
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal_seed777": {
+      "cpu": 71.152,
+      "cuda": 9.384
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_seed42": {
+      "cpu": 72.446,
+      "cuda": 10.78
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_seed123": {
+      "cpu": 77.688,
+      "cuda": 10.433
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT_seed777": {
+      "cpu": 74.961,
+      "cuda": 5.251
+    },
+    "M3_A3_resnet18_ir1_wv_seed42": {
+      "cpu": 72.043,
+      "cuda": 11.056
+    }
+  }
+}

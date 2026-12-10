@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-11-29",
+  "new_unique_storms": 8,
+  "new_verified_granules": 55,
+  "new_labelled_crops": 55,
+  "new_causal_t3_sequences": 25,
+  "protected_holdout_storms": [
+    "2023334N08088",
+    "2025275N22068",
+    "2025298N11089"
+  ],
+  "splits": {
+    "train": 27,
+    "val": 7,
+    "test": 21
+  },
+  "intensity_coverage_usa_kt": {
+    "td_lt_34": 20,
+    "ts_34_63": 18,
+    "cat1_plus_ge_64": 1
+  },
+  "excluded_count": 0,
+  "excluded_samples": [],
+  "h5_path": "data\\processed\\satellite\\insat_l1c_crops_m4a_v2.h5",
+  "h5_sha256": "b7b45a6e8071f43ca3b577e5a96dba6d286d460d4ce2e31ce9616e91560e0061",
+  "csv_path": "data\\processed\\datasets_m4a\\dataset_a_insat_m4a_splits.csv"
+}

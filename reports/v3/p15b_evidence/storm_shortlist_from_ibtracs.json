@@ -1,0 +1,465 @@
+[
+  {
+    "name": "OCKHI",
+    "year": 2017,
+    "found_in_ibtracs": true,
+    "sid": "2017333N06082",
+    "n_fixes": 57,
+    "peak_usa_wind_kt": 100.0,
+    "peak_newdelhi_wind_kt": 85.0,
+    "peak_lat": 10.5,
+    "peak_lon": 70.3,
+    "peak_iso_time": "2017-12-02 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "TITLI",
+    "year": 2018,
+    "found_in_ibtracs": true,
+    "sid": "2018281N14088",
+    "n_fixes": 40,
+    "peak_usa_wind_kt": 105.0,
+    "peak_newdelhi_wind_kt": 80.0,
+    "peak_lat": 18.3,
+    "peak_lon": 85.0,
+    "peak_iso_time": "2018-10-10 18:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "FANI",
+    "year": 2019,
+    "found_in_ibtracs": true,
+    "sid": "2019116N02090",
+    "n_fixes": 71,
+    "peak_usa_wind_kt": 150.0,
+    "peak_newdelhi_wind_kt": 115.0,
+    "peak_lat": 17.6,
+    "peak_lon": 84.8,
+    "peak_iso_time": "2019-05-02 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "ESCS"
+    ]
+  },
+  {
+    "name": "AMPHAN",
+    "year": 2020,
+    "found_in_ibtracs": true,
+    "sid": "2020136N10088",
+    "n_fixes": 51,
+    "peak_usa_wind_kt": 145.0,
+    "peak_newdelhi_wind_kt": 130.0,
+    "peak_lat": 14.1,
+    "peak_lon": 86.4,
+    "peak_iso_time": "2020-05-18 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "ESCS"
+    ]
+  },
+  {
+    "name": "TAUKTAE",
+    "year": 2021,
+    "found_in_ibtracs": true,
+    "sid": "2021133N10071",
+    "n_fixes": 49,
+    "peak_usa_wind_kt": 120.0,
+    "peak_newdelhi_wind_kt": 100.0,
+    "peak_lat": 18.4,
+    "peak_lon": 71.7,
+    "peak_iso_time": "2021-05-17 00:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "ESCS"
+    ]
+  },
+  {
+    "name": "YAAS",
+    "year": 2021,
+    "found_in_ibtracs": true,
+    "sid": "2021143N15090",
+    "n_fixes": 39,
+    "peak_usa_wind_kt": 65.0,
+    "peak_newdelhi_wind_kt": 75.0,
+    "peak_lat": 19.5,
+    "peak_lon": 88.2,
+    "peak_iso_time": "2021-05-25 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "ASANI",
+    "year": 2022,
+    "found_in_ibtracs": true,
+    "sid": "2022126N07095",
+    "n_fixes": 63,
+    "peak_usa_wind_kt": 65.0,
+    "peak_newdelhi_wind_kt": 55.0,
+    "peak_lat": 11.9,
+    "peak_lon": 88.6,
+    "peak_iso_time": "2022-05-08 06:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "MOCHA",
+    "year": 2023,
+    "found_in_ibtracs": true,
+    "sid": "2023129N08091",
+    "n_fixes": 51,
+    "peak_usa_wind_kt": 145.0,
+    "peak_newdelhi_wind_kt": 115.0,
+    "peak_lat": 18.7,
+    "peak_lon": 91.7,
+    "peak_iso_time": "2023-05-14 00:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "ESCS"
+    ]
+  },
+  {
+    "name": "BIPARJOY",
+    "year": 2023,
+    "found_in_ibtracs": true,
+    "sid": "2023156N10067",
+    "n_fixes": 113,
+    "peak_usa_wind_kt": 110.0,
+    "peak_newdelhi_wind_kt": 90.0,
+    "peak_lat": 16.9,
+    "peak_lon": 67.4,
+    "peak_iso_time": "2023-06-10 09:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "ESCS"
+    ]
+  },
+  {
+    "name": "REMAL",
+    "year": 2024,
+    "found_in_ibtracs": true,
+    "sid": "2024145N14087",
+    "n_fixes": 40,
+    "peak_usa_wind_kt": 60.0,
+    "peak_newdelhi_wind_kt": 60.0,
+    "peak_lat": 21.5,
+    "peak_lon": 89.0,
+    "peak_iso_time": "2024-05-26 14:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "VARDAH",
+    "year": 2016,
+    "found_in_ibtracs": true,
+    "sid": "2016341N08092",
+    "n_fixes": 103,
+    "peak_usa_wind_kt": 85.0,
+    "peak_newdelhi_wind_kt": 70.0,
+    "peak_lat": 13.2,
+    "peak_lon": 82.0,
+    "peak_iso_time": "2016-12-11 21:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "OKHA",
+    "year": 2017,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "GULA",
+    "year": 2017,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "MAARUTHA",
+    "year": 2017,
+    "found_in_ibtracs": true,
+    "sid": "2017104N08085",
+    "n_fixes": 25,
+    "peak_usa_wind_kt": 50.0,
+    "peak_newdelhi_wind_kt": 40.0,
+    "peak_lat": 16.0,
+    "peak_lon": 92.0,
+    "peak_iso_time": "2017-04-16 00:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD"
+    ]
+  },
+  {
+    "name": "NADA",
+    "year": 2016,
+    "found_in_ibtracs": true,
+    "sid": "2016335N07088",
+    "n_fixes": 23,
+    "peak_usa_wind_kt": 45.0,
+    "peak_newdelhi_wind_kt": 40.0,
+    "peak_lat": 9.0,
+    "peak_lon": 84.9,
+    "peak_iso_time": "2016-11-30 06:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD"
+    ]
+  },
+  {
+    "name": "KYARR",
+    "year": 2019,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "MAHA",
+    "year": 2019,
+    "found_in_ibtracs": true,
+    "sid": "2019301N05081",
+    "n_fixes": 111,
+    "peak_usa_wind_kt": 105.0,
+    "peak_newdelhi_wind_kt": 100.0,
+    "peak_lat": 18.9,
+    "peak_lon": 64.1,
+    "peak_iso_time": "2019-11-04 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "ESCS"
+    ]
+  },
+  {
+    "name": "PABUK",
+    "year": 2019,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "BULBUL",
+    "year": 2019,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "GATI",
+    "year": 2020,
+    "found_in_ibtracs": true,
+    "sid": "2020326N11063",
+    "n_fixes": 33,
+    "peak_usa_wind_kt": 100.0,
+    "peak_newdelhi_wind_kt": 75.0,
+    "peak_lat": 10.4,
+    "peak_lon": 52.6,
+    "peak_iso_time": "2020-11-22 06:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "NIVAR",
+    "year": 2020,
+    "found_in_ibtracs": true,
+    "sid": "2020327N08086",
+    "n_fixes": 43,
+    "peak_usa_wind_kt": 70.0,
+    "peak_newdelhi_wind_kt": 65.0,
+    "peak_lat": 11.5,
+    "peak_lon": 80.9,
+    "peak_iso_time": "2020-11-25 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "BOUREA",
+    "year": 2020,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "JAWAD",
+    "year": 2021,
+    "found_in_ibtracs": true,
+    "sid": "2021335N08096",
+    "n_fixes": 45,
+    "peak_usa_wind_kt": 35.0,
+    "peak_newdelhi_wind_kt": 40.0,
+    "peak_lat": 13.6,
+    "peak_lon": 86.2,
+    "peak_iso_time": "2021-12-03 00:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD"
+    ]
+  },
+  {
+    "name": "SITRANG",
+    "year": 2021,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "MANDOUS",
+    "year": 2022,
+    "found_in_ibtracs": true,
+    "sid": "2022338N05100",
+    "n_fixes": 53,
+    "peak_usa_wind_kt": 55.0,
+    "peak_newdelhi_wind_kt": 50.0,
+    "peak_lat": 9.4,
+    "peak_lon": 84.3,
+    "peak_iso_time": "2022-12-08 00:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "SITRANG",
+    "year": 2022,
+    "found_in_ibtracs": true,
+    "sid": "2022295N13093",
+    "n_fixes": 27,
+    "peak_usa_wind_kt": 45.0,
+    "peak_newdelhi_wind_kt": 45.0,
+    "peak_lat": 19.4,
+    "peak_lon": 89.6,
+    "peak_iso_time": "2022-10-24 06:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD"
+    ]
+  },
+  {
+    "name": "SURYA",
+    "year": 2022,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  },
+  {
+    "name": "HAMOON",
+    "year": 2023,
+    "found_in_ibtracs": true,
+    "sid": "2023293N12089",
+    "n_fixes": 41,
+    "peak_usa_wind_kt": 90.0,
+    "peak_newdelhi_wind_kt": 65.0,
+    "peak_lat": 21.0,
+    "peak_lon": 91.2,
+    "peak_iso_time": "2023-10-24 12:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "MIDHILI",
+    "year": 2023,
+    "found_in_ibtracs": true,
+    "sid": "2023317N10094",
+    "n_fixes": 39,
+    "peak_usa_wind_kt": 40.0,
+    "peak_newdelhi_wind_kt": 50.0,
+    "peak_lat": 21.4,
+    "peak_lon": 89.7,
+    "peak_iso_time": "2023-11-17 06:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "DANA",
+    "year": 2024,
+    "found_in_ibtracs": true,
+    "sid": "2024295N15092",
+    "n_fixes": 39,
+    "peak_usa_wind_kt": 65.0,
+    "peak_newdelhi_wind_kt": 60.0,
+    "peak_lat": 19.3,
+    "peak_lon": 87.8,
+    "peak_iso_time": "2024-10-24 06:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD",
+      "SCS"
+    ]
+  },
+  {
+    "name": "FENGAL",
+    "year": 2024,
+    "found_in_ibtracs": true,
+    "sid": "2024329N04089",
+    "n_fixes": 87,
+    "peak_usa_wind_kt": 45.0,
+    "peak_newdelhi_wind_kt": 45.0,
+    "peak_lat": 12.4,
+    "peak_lon": 81.3,
+    "peak_iso_time": "2024-11-30 00:00:00",
+    "grade_sample": [
+      "CS",
+      "D",
+      "DD"
+    ]
+  },
+  {
+    "name": "SHAKTHI",
+    "year": 2025,
+    "found_in_ibtracs": false,
+    "note": "not present in the archived IBTracs NI extract; verify against IMD"
+  }
+]

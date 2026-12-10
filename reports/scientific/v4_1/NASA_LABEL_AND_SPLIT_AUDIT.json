@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "audit_timestamp_iso": "2026-11-22T22:40:00Z",
+    "auditor": "Antigravity (Gemini 3.8 Flash)",
+    "governing_contract": "Vayumarg 4.1 Scientific Integrity Directive"
+  },
+  "dataset_lineage": {
+    "dataset_name": "NASA Tropical Cyclone Wind Estimation Competition",
+    "curator_and_host": "DrivenData / NASA IMPACT / IEEE GRSS",
+    "original_release_year": "2021",
+    "canonical_license": "CC-BY-4.0 / Open Data",
+    "sensor_and_band": "Geostationary Satellite Infrared (GOES-East, GOES-West, Himawari-8 IR 10.3\u201311.2 \u00b5m)",
+    "spatial_resolution": "2.0 km native at nadir, resampled to fixed 366x366 pixel crops (~1000 km x 1000 km field of view)",
+    "temporal_sampling": "Variable (approx 15-minute to 1-hour cadence depending on geostationary scanning mode)"
+  },
+  "label_provenance_and_conventions": {
+    "target_variable": "wind_speed_knots",
+    "ground_truth_authority": "NOAA Automated Tropical Cyclone Forecasting (ATCF) System / NHC / JTWC Best Track",
+    "averaging_period": "1-minute sustained wind",
+    "wind_unit": "knots (kt)",
+    "imd_compatibility": {
+      "direct_equivalence_to_imd_3min": false,
+      "scientific_status": "NOT_DIRECTLY_EQUIVALENT",
+      "justification": "The competition target represents 1-minute maximum sustained surface wind (US NHC/JTWC standard). India Meteorological Department (IMD) defines cyclonic intensity strictly as 3-minute sustained wind. Calculating IMD categories directly from unconverted 1-minute targets is scientifically invalid. Applying a scalar conversion factor (e.g. 0.88 or 0.93) is rejected by Vayumarg scientific contracts.",
+      "evaluation_directive": "IMD category classification accuracy on NASA competition labels is officially designated NOT_COMPARABLE. Model performance must be evaluated strictly against native 1-minute labels."
+    }
+  },
+  "split_and_leakage_audit": {
+    "manifest_file": "data/processed/satellite/nasa_cyclone/dataset_manifest.csv",
+    "total_frames": 2500,
+    "total_storms": 25,
+    "storm_disjoint_guarantee": true,
+    "train_val_test_overlap": 0,
+    "split_statistics": {
+      "train": {
+        "storm_count": 15,
+        "storms": [
+          "blq",
+          "eoi",
+          "fcr",
+          "fna",
+          "gic",
+          "ing",
+          "ipa",
+          "kqu",
+          "ojv",
+          "psz",
+          "rml",
+          "vxf",
+          "vye",
+          "xjo",
+          "ywf"
+        ],
+        "sample_count": 1619,
+        "wind_min": 15.0,
+        "wind_max": 148.0,
+        "wind_mean": 50.76,
+        "wind_std": 25.94,
+        "wind_median": 45.0
+      },
+      "val": {
+        "storm_count": 5,
+        "storms": [
+          "bkh",
+          "pjj",
+          "woc",
+          "wsy",
+          "zny"
+        ],
+        "sample_count": 467,
+        "wind_min": 15.0,
+        "wind_max": 135.0,
+        "wind_mean": 55.65,
+        "wind_std": 30.52,
+        "wind_median": 50.0
+      },
+      "test": {
+        "storm_count": 5,
+        "storms": [
+          "dzw",
+          "gme",
+          "hig",
+          "qpq",
+          "xtd"
+        ],
+        "sample_count": 414,
+        "wind_min": 20.0,
+        "wind_max": 125.0,
+        "wind_mean": 56.08,
+        "wind_std": 27.36,
+        "wind_median": 49.5
+      }
+    },
+    "target_leakage_in_filenames": false,
+    "filename_format": "nasa_tropical_storm_competition_train_source_<storm_id>_<frame_seq>.jpg",
+    "target_leakage_in_metadata": false,
+    "feature_pipeline_isolation": "Images are loaded as raw grayscale arrays. Metadata (wind_speed_knots, storm_id) is used solely as regression target or evaluation grouping, never as model input."
+  },
+  "checkpoint_ancestry_and_epistemic_classification": {
+    "production_model_checkpoint": "models/vayumarg/vision/satellite_cnn_best.pt",
+    "checkpoint_sha256": "4b68427ef0558b355d09f79b29cbdf44da99b9cfecb1da090333ce540fd85974",
+    "training_ancestry": "Trained on the 15-storm training split of the NASA competition dataset, tuned on 5-storm validation split.",
+    "test_split_status": "Held-out 5 storms ('dzw', 'gme', 'hig', 'qpq', 'xtd', N=414 frames).",
+    "generalization_classification": "EXPLORATORY_BENCHMARK",
+    "scientific_qualification": "Because the storm identifiers are anonymized 3-letter codes and the original competition training regime involved hyperparameter sweeps, performance on the 5 held-out storms must be interpreted as an exploratory held-out benchmark rather than an open-domain operational generalization test. Furthermore, with only 5 independent storm clusters in the test cohort, statistical uncertainty intervals must be reported at the storm level rather than assuming 414 independent frames."
+  },
+  "ocean_basin_distribution": {
+    "unique_basin_identifiers": [
+      1,
+      2
+    ],
+    "sample_distribution_by_basin_code": {
+      "1": 2182,
+      "2": 318
+    },
+    "geographical_context": "Global multi-basin compilation (primarily North Atlantic, East Pacific, and Western North Pacific/Indian Ocean)."
+  }
+}

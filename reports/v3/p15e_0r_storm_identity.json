@@ -1,0 +1,211 @@
+{
+  "identity_source": "IMD/RSMC New Delhi best-track archive (authoritative)",
+  "basin_rule": "official identity; cross-checked by mean track longitude (AS < 78 E)",
+  "storms": {
+    "OCKHI": {
+      "canonical": "OCKHI",
+      "basin_official": "AS",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": [],
+      "mean_lon": 72.28,
+      "mean_lat": 11.66,
+      "basin_from_track": "AS",
+      "track_points": 53,
+      "peak_wind_kt": 85.0
+    },
+    "TITLI": {
+      "canonical": "TITLI",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": [],
+      "mean_lon": 85.8,
+      "mean_lat": 17.69,
+      "basin_from_track": "BOB",
+      "track_points": 35,
+      "peak_wind_kt": 80.0
+    },
+    "KYARR": {
+      "canonical": "KYARR",
+      "basin_official": "AS",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": [
+        "KYAAR"
+      ],
+      "mean_lon": 63.89,
+      "mean_lat": 17.04,
+      "basin_from_track": "AS",
+      "track_points": 75,
+      "peak_wind_kt": 130.0
+    },
+    "TAUKTAE": {
+      "canonical": "TAUKTAE",
+      "basin_official": "AS",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "GATI": {
+      "canonical": "GATI",
+      "basin_official": "AS",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "NIVAR": {
+      "canonical": "NIVAR",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "MANDOUS": {
+      "canonical": "MANDOUS",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "HAMOON": {
+      "canonical": "HAMOON",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "MIDHILI": {
+      "canonical": "MIDHILI",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "DANA": {
+      "canonical": "DANA",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "FENGAL": {
+      "canonical": "FENGAL",
+      "basin_official": "BOB",
+      "source": "P1.5B/P1.5D-A verified archive",
+      "aliases": []
+    },
+    "MEKUNU": {
+      "canonical": "MEKUNU",
+      "basin_official": "AS",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [],
+      "mean_lon": 55.13,
+      "mean_lat": 13.88,
+      "basin_from_track": "AS",
+      "track_points": 42,
+      "peak_wind_kt": 95.0
+    },
+    "MAHA": {
+      "canonical": "MAHA",
+      "basin_official": "AS",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [],
+      "mean_lon": 68.37,
+      "mean_lat": 16.43,
+      "basin_from_track": "AS",
+      "track_points": 69,
+      "peak_wind_kt": 100.0
+    },
+    "TEJ": {
+      "canonical": "TEJ",
+      "basin_official": "AS",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [],
+      "mean_lon": 55.27,
+      "mean_lat": 13.02,
+      "basin_from_track": "AS",
+      "track_points": 34,
+      "peak_wind_kt": 95.0
+    },
+    "MOCHA": {
+      "canonical": "MOCHA",
+      "basin_official": "BOB",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [],
+      "mean_lon": 90.02,
+      "mean_lat": 15.02,
+      "basin_from_track": "BOB",
+      "track_points": 41,
+      "peak_wind_kt": 115.0
+    },
+    "VAYU": {
+      "canonical": "VAYU",
+      "basin_official": "AS",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [],
+      "mean_lon": 68.45,
+      "mean_lat": 19.22,
+      "basin_from_track": "AS",
+      "track_points": 60,
+      "peak_wind_kt": 80.0
+    },
+    "HIKKA": {
+      "canonical": "HIKKA",
+      "basin_official": "AS",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [
+        "HIKAA",
+        "HIKKA"
+      ],
+      "mean_lon": 61.94,
+      "mean_lat": 20.02,
+      "basin_from_track": "AS",
+      "track_points": 23,
+      "peak_wind_kt": 75.0
+    },
+    "BULBUL": {
+      "canonical": "BULBUL",
+      "basin_official": "BOB",
+      "source": "P1.5E-0 named tracks",
+      "aliases": [],
+      "mean_lon": 88.93,
+      "mean_lat": 17.8,
+      "basin_from_track": "BOB",
+      "track_points": 42,
+      "peak_wind_kt": 75.0
+    }
+  },
+  "discrepancies": [],
+  "existing_population_basins": {
+    "raw": {
+      "AS": 68,
+      "BOB": 104
+    },
+    "qualified": {
+      "AS": 67,
+      "BOB": 99
+    },
+    "by_partition": {
+      "training": {
+        "raw": {
+          "BOB": 42
+        },
+        "qualified": {
+          "BOB": 40
+        }
+      },
+      "validation": {
+        "raw": {
+          "BOB": 28
+        },
+        "qualified": {
+          "BOB": 27
+        }
+      },
+      "held-out": {
+        "raw": {
+          "AS": 68,
+          "BOB": 34
+        },
+        "qualified": {
+          "AS": 67,
+          "BOB": 32
+        }
+      }
+    }
+  },
+  "corrections_vs_p15d_a": [
+    "KYARR/KYAAR was recorded as BOB in the P1.5D-A audit; the official IMD archive places it in the Arabian Sea. Its 20 observations move AS-ward: held-out raw becomes 68 AS / 34 BOB (was 48/54)."
+  ]
+}

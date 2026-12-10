@@ -1,0 +1,162 @@
+[
+  {
+    "identifier": "3RIMG_21MAY2018_1145_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03797115677139118,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_21MAY2018_2345_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03942511340792976,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_22MAY2018_1149_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03797115677139118,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_22MAY2018_1445_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03798224163563191,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_22MAY2018_2345_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03941884124236594,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_23MAY2018_0845_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.037993559260399934,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_23MAY2018_1445_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03798224163563191,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_23MAY2018_2345_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03941884124236594,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_24MAY2018_0845_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.037993559260399934,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_24MAY2018_1745_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03854212956611036,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_25MAY2018_0245_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03824797386172918,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_25MAY2018_0915_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03798224163563191,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_25MAY2018_1745_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03861975386496397,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_26MAY2018_0245_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03821363138735023,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_26MAY2018_1145_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03797115677139118,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_26MAY2018_2345_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03941884124236594,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_30OCT2019_1158_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038417667397027344,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_30OCT2019_1458_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03877384571470088,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_31OCT2019_0858_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03821173484470819,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_31OCT2019_1458_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038849125651069016,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_01NOV2019_1158_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038417667397027344,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_01NOV2019_2058_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.04134169532576948,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_02NOV2019_1458_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038849125651069016,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_02NOV2019_2058_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.04134169532576948,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_03NOV2019_1202_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038527052666836425,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_03NOV2019_2058_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.041449238766801955,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_04NOV2019_1458_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038849125651069016,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_20OCT2023_0245_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.036559063810273074,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_09MAY2023_1158_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03936589930756895,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_10JUN2019_0015_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03940004304718059,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_22SEP2019_0245_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.03861597079091439,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  },
+  {
+    "identifier": "3RIMG_05NOV2019_1206_L1C_SGP_V01R00.h5",
+    "tir1_lut_planck_median_err_k": 0.038527052666836425,
+    "calibration_convention": "direct DN indexing of IMG_*_TEMP LUT"
+  }
+]

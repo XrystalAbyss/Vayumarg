@@ -1,0 +1,8 @@
+{
+  "generated_utc": "2026-11-30T06:36:54.404445+00:00",
+  "storms_full_max_wind_kt": 90.0,
+  "storms_causal_prefix_max_wind_kt": 75.0,
+  "future_frame_rejected_422": true,
+  "forecast_issuance_hides_verification": true,
+  "forecast_retrospective_includes_verification": true
+}

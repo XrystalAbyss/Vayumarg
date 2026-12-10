@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-11-29T07:08:23Z",
+  "replay_step_forwards_wind_model_id": true,
+  "unknown_model_rejected": true,
+  "biparjoy_b1_6h_lat": 21.0999,
+  "biparjoy_b3_6h_lat": 21.1,
+  "b3_actually_differs_from_b1": true,
+  "b3_lgb_attribution": {
+    "requested_model_id": "track_hybrid_residual",
+    "resolved_model_id": "hybrid_residual",
+    "executed_model_id": "hybrid_residual",
+    "checkpoint_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+    "requested_wind_model_id": "imd_lgbm",
+    "executed_wind_model_id": "w0_persistence"
+  }
+}

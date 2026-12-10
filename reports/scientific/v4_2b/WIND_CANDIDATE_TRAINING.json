@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "title": "EXP-W1 Causal Wind Intensity Candidate Training Report",
+    "phase": "V4.2B",
+    "experiment_id": "EXP-W1",
+    "architecture": "CausalWindIntensityModel (GRU-48 + Attention + Bounded Heads)",
+    "date": "2026-11-22",
+    "device": "cuda",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)"
+  },
+  "seed_runs": [
+    {
+      "seed": 42,
+      "best_epoch": 11,
+      "val_mae_kt": 5.93,
+      "checkpoint_sha256": "ae796966fd5dbffa379c056b3ff12467ce849d987c600933daf13a24cfb95c58"
+    },
+    {
+      "seed": 100,
+      "best_epoch": 13,
+      "val_mae_kt": 5.92,
+      "checkpoint_sha256": "81c21dbf662c364c391c425a0dd7fb96d8a7c650cfdefb2b1fcb1710d5cb8794"
+    },
+    {
+      "seed": 2024,
+      "best_epoch": 15,
+      "val_mae_kt": 5.94,
+      "checkpoint_sha256": "bdd71124536d5267fa31eb753f2fe7a74ada497656da86a8b66c197fce0204dd"
+    }
+  ],
+  "champion_selection": {
+    "selection_criterion": "Lowest validation MAE across all 3 horizons",
+    "champion_seed": 100,
+    "champion_val_mae_kt": 5.92,
+    "champion_checkpoint_sha256": "81c21dbf662c364c391c425a0dd7fb96d8a7c650cfdefb2b1fcb1710d5cb8794"
+  },
+  "test_evaluation": {
+    "+6h": {
+      "candidate_mae_kt": 2.49,
+      "candidate_rmse_kt": 3.67,
+      "candidate_signed_bias_kt": -0.32,
+      "w0_persistence_mae_kt": 3.33,
+      "improvement_over_w0_kt": 0.84,
+      "skill_score_vs_w0_pct": 25.23
+    },
+    "+12h": {
+      "candidate_mae_kt": 5.1,
+      "candidate_rmse_kt": 7.21,
+      "candidate_signed_bias_kt": -0.58,
+      "w0_persistence_mae_kt": 6.55,
+      "improvement_over_w0_kt": 1.45,
+      "skill_score_vs_w0_pct": 22.16
+    },
+    "+24h": {
+      "candidate_mae_kt": 9.91,
+      "candidate_rmse_kt": 13.67,
+      "candidate_signed_bias_kt": -0.42,
+      "w0_persistence_mae_kt": 12.16,
+      "improvement_over_w0_kt": 2.25,
+      "skill_score_vs_w0_pct": 18.51
+    }
+  },
+  "scientific_verdict": "EXP-W1 Champion (Seed 100) achieves +6h MAE of 2.49 kt, +12h MAE of 5.1 kt, and +24h MAE of 9.91 kt on the held-out test cohort. It demonstrates positive skill over raw persistence W0 at all lead times, retaining full causality without leakage."
+}

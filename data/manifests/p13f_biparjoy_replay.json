@@ -1,0 +1,181 @@
+{
+  "storm": {
+    "name": "BIPARJOY",
+    "sid": "2023156N10067",
+    "season": 2023,
+    "basin": "AS",
+    "model_exposure": "VALIDATION_SET (Checkpoint was chosen by validation loss on a set containing Biparjoy; NOT an unseen test storm).",
+    "issue_time_utc": "2023-06-11T06:00:00+00:00",
+    "origin_position": {
+      "latitude": 18.3,
+      "longitude": 67.8,
+      "wind_knots": 90.0,
+      "imd_category": "Extremely Severe Cyclonic Storm (ESCS)",
+      "averaging_period": "3-min"
+    },
+    "history_fixes_count": 51,
+    "historical_track": [
+      {
+        "time_utc": "2023-06-10T09:00:00+00:00",
+        "latitude": 16.9,
+        "longitude": 67.4,
+        "wind_kt": 80.0
+      },
+      {
+        "time_utc": "2023-06-10T12:00:00+00:00",
+        "latitude": 17.2,
+        "longitude": 67.3,
+        "wind_kt": 80.0
+      },
+      {
+        "time_utc": "2023-06-10T15:00:00+00:00",
+        "latitude": 17.4,
+        "longitude": 67.3,
+        "wind_kt": 80.0
+      },
+      {
+        "time_utc": "2023-06-10T18:00:00+00:00",
+        "latitude": 17.5,
+        "longitude": 67.4,
+        "wind_kt": 85.0
+      },
+      {
+        "time_utc": "2023-06-10T21:00:00+00:00",
+        "latitude": 17.6,
+        "longitude": 67.4,
+        "wind_kt": 85.0
+      },
+      {
+        "time_utc": "2023-06-11T00:00:00+00:00",
+        "latitude": 17.8,
+        "longitude": 67.6,
+        "wind_kt": 90.0
+      },
+      {
+        "time_utc": "2023-06-11T03:00:00+00:00",
+        "latitude": 18.0,
+        "longitude": 67.7,
+        "wind_kt": 90.0
+      },
+      {
+        "time_utc": "2023-06-11T06:00:00+00:00",
+        "latitude": 18.3,
+        "longitude": 67.8,
+        "wind_kt": 90.0
+      }
+    ]
+  },
+  "horizons": {
+    "+6h": {
+      "valid_time_utc": "2023-06-11T12:00:00+00:00",
+      "ground_truth": {
+        "latitude": 18.7,
+        "longitude": 67.8,
+        "wind_knots": 90.0,
+        "category": "Extremely Severe Cyclonic Storm (ESCS)"
+      },
+      "b0_persistence": {
+        "latitude": 18.3,
+        "longitude": 67.8,
+        "wind_knots": 90.0,
+        "track_error_km": 44.48,
+        "wind_error_kt": 0.0
+      },
+      "b1_constant_motion": {
+        "latitude": 18.8999,
+        "longitude": 68.0007,
+        "wind_knots": 90.0,
+        "track_error_km": 30.67,
+        "wind_error_kt": 0.0
+      },
+      "b2_learned_gru": {
+        "latitude": 18.9068,
+        "longitude": 68.0933,
+        "wind_knots": 101.6,
+        "track_error_km": 38.5,
+        "wind_error_kt": 11.56
+      },
+      "hybrid_residual": {
+        "latitude": 18.7914,
+        "longitude": 68.0446,
+        "wind_knots": -0.0,
+        "track_error_km": 27.69,
+        "wind_error_kt": 90.04
+      }
+    },
+    "+12h": {
+      "valid_time_utc": "2023-06-11T18:00:00+00:00",
+      "ground_truth": {
+        "latitude": 18.9,
+        "longitude": 67.8,
+        "wind_knots": 90.0,
+        "category": "Extremely Severe Cyclonic Storm (ESCS)"
+      },
+      "b0_persistence": {
+        "latitude": 18.3,
+        "longitude": 67.8,
+        "wind_knots": 90.0,
+        "track_error_km": 66.72,
+        "wind_error_kt": 0.0
+      },
+      "b1_constant_motion": {
+        "latitude": 19.4997,
+        "longitude": 68.2029,
+        "wind_knots": 90.0,
+        "track_error_km": 78.97,
+        "wind_error_kt": 0.0
+      },
+      "b2_learned_gru": {
+        "latitude": 19.4098,
+        "longitude": 68.2473,
+        "wind_knots": 100.8,
+        "track_error_km": 73.63,
+        "wind_error_kt": 10.84
+      },
+      "hybrid_residual": {
+        "latitude": 19.261,
+        "longitude": 68.3323,
+        "wind_knots": 0.0,
+        "track_error_km": 68.85,
+        "wind_error_kt": 89.96
+      }
+    },
+    "+24h": {
+      "valid_time_utc": "2023-06-12T06:00:00+00:00",
+      "ground_truth": {
+        "latitude": 19.7,
+        "longitude": 67.5,
+        "wind_knots": 90.0,
+        "category": "Extremely Severe Cyclonic Storm (ESCS)"
+      },
+      "b0_persistence": {
+        "latitude": 18.3,
+        "longitude": 67.8,
+        "wind_knots": 90.0,
+        "track_error_km": 158.84,
+        "wind_error_kt": 0.0
+      },
+      "b1_constant_motion": {
+        "latitude": 20.6984,
+        "longitude": 68.6117,
+        "wind_knots": 90.0,
+        "track_error_km": 160.57,
+        "wind_error_kt": 0.0
+      },
+      "b2_learned_gru": {
+        "latitude": 19.8063,
+        "longitude": 68.1725,
+        "wind_knots": 95.6,
+        "track_error_km": 71.36,
+        "wind_error_kt": 5.64
+      },
+      "hybrid_residual": {
+        "latitude": 20.1664,
+        "longitude": 68.8939,
+        "wind_knots": 0.0,
+        "track_error_km": 154.67,
+        "wind_error_kt": 90.0
+      }
+    }
+  }
+}

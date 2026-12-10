@@ -34,6 +34,7 @@ TRUSTED_CHECKSUMS = {
     "satellite_cnn": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
     "convlstm": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
     "track_gru": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+    "track_hybrid_residual": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
 }
 
 
@@ -319,6 +320,30 @@ def get_model_registry() -> dict[str, Any]:
             "Module B deterministic geodesic extrapolation remains available alongside the neural GRU.",
         ],
     }
+
+    # --------------------------------------------------------------------------
+    # 4. Experimental Multispectral Candidates (P1.4 Research Recovery)
+    # --------------------------------------------------------------------------
+    candidates_dir = MODELS_DIR / "candidates"
+    if candidates_dir.is_dir():
+        for cand_file in sorted(candidates_dir.glob("*.pt")):
+            cand_hash = compute_file_sha256(cand_file)
+            cand_id = cand_file.stem
+            models[cand_id] = {
+                "model_id": cand_id,
+                "name": f"Experimental Multispectral CNN ({cand_file.name})",
+                "category": "Experimental Multispectral Satellite Vision",
+                "checkpoint_path": str(cand_file.relative_to(PROJECT_ROOT)),
+                "actual_sha256": cand_hash,
+                "status": "EXPERIMENTAL_CANDIDATE_UNVALIDATED",
+                "inference_available": True,
+                "scientific_verdict": "DATA_INSUFFICIENT_FOR_VALIDATED_FINETUNING",
+                "disclaimer": (
+                    "Research Candidate Model: Trained for pipeline verification across authentic INSAT crops. "
+                    "Current Indian Ocean sample size (N=10 observations across 4 cyclones) is statistically "
+                    "inadequate for validated deep learning generalization. Retained for scientific inspection only."
+                ),
+            }
 
     # Hardware Environment Telemetry
     import torch

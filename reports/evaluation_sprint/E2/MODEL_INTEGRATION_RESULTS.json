@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-11-28T19:28:48Z",
+  "status": "E2_INTEGRATION_READY_FOR_USER_ACCEPTANCE",
+  "routes_verified": [
+    "/v1/health",
+    "/v1/analysis",
+    "/v1/forecast",
+    "/api/replay/step"
+  ],
+  "biparjoy_a1_pred_kt": 59.3,
+  "biparjoy_a3_pred_kt": 56.4,
+  "remal_scan_end_shield_verified": true,
+  "tauktae_missing_satellite_graceful": true
+}

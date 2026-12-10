@@ -1,0 +1,18 @@
+{
+  "gate_id": "GATE_U2_A",
+  "status": "PASSED",
+  "timestamp": "2026-11-22T10:37:16.600377",
+  "isolated_repo_path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_U2_Integration",
+  "integration_branch": "integration/v3-single-root",
+  "head_commit": "52538b779dd54da1cf28286b859c596e57d18f56",
+  "fsck_clean": true,
+  "demo_baseline_verified": true,
+  "remote_push_disabled": true,
+  "baseline_checks": {
+    "frontend": true,
+    "package_json": true,
+    "backend": true,
+    "launcher": true,
+    "tests": true
+  }
+}

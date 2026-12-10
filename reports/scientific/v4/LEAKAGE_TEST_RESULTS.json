@@ -1,0 +1,34 @@
+{
+  "timestamp_iso": "2026-11-22T21:45:00Z",
+  "all_leakage_tests_passed": true,
+  "checks": {
+    "module_a_nasa": {
+      "status": "PASS",
+      "train_storms": 15,
+      "val_storms": 5,
+      "test_storms": 5,
+      "storm_overlap_train_test": [],
+      "storm_overlap_train_val": [],
+      "storm_overlap_val_test": []
+    },
+    "module_a_tcir_nio": {
+      "status": "PASS",
+      "train_storms": 52,
+      "val_storms": 11,
+      "test_storms": 12,
+      "storm_overlap_train_test": [],
+      "storm_overlap_train_val": [],
+      "storm_overlap_val_test": []
+    },
+    "module_b_ibtracs": {
+      "status": "PASS",
+      "train_storms": 331,
+      "val_storms": 70,
+      "test_storms": 72,
+      "test_sequence_windows": 1216,
+      "feature_shape_valid": true,
+      "nan_feature_count": 0,
+      "feature_target_leakage_detected": false
+    }
+  }
+}

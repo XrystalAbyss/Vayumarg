@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-11-29",
+  "holdout_touched": false,
+  "production_checkpoints_unchanged": {
+    "satellite_cnn": true,
+    "convlstm": false,
+    "track_gru": true
+  },
+  "candidate_smoke_runs": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": {
+      "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed42.pt",
+      "checkpoint_sha256": "2bc643f99b537339e8835a57e22995a4ca1f1c66aee6cf6e8ad0e7486dbe9bf5",
+      "dev_test_storm_id": "2025331N06083",
+      "dev_test_storm_name": "DITWAH",
+      "acquisition_time_utc": "2025-11-26T18:15:00Z",
+      "scan_end_time_utc": "26-NOV-2025T18:42:32",
+      "label_convention": "1-min (JTWC/USA_WIND)",
+      "confidence_interval_knots": null,
+      "device_runs": {
+        "cpu": {
+          "predicted_wind_jtwc_1min_kt": 29.85,
+          "latency_ms": 233.44
+        },
+        "cuda": {
+          "predicted_wind_jtwc_1min_kt": 29.83,
+          "latency_ms": 1528.59
+        }
+      }
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": {
+      "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed42.pt",
+      "checkpoint_sha256": "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+      "dev_test_storm_id": "2025331N06083",
+      "dev_test_storm_name": "DITWAH",
+      "acquisition_time_utc": "2025-11-26T18:15:00Z",
+      "scan_end_time_utc": "26-NOV-2025T18:42:32",
+      "label_convention": "1-min (JTWC/USA_WIND)",
+      "confidence_interval_knots": null,
+      "device_runs": {
+        "cpu": {
+          "predicted_wind_jtwc_1min_kt": 24.69,
+          "latency_ms": 135.31
+        },
+        "cuda": {
+          "predicted_wind_jtwc_1min_kt": 24.7,
+          "latency_ms": 40.83
+        }
+      }
+    }
+  }
+}

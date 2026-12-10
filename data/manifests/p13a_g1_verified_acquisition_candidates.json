@@ -1,0 +1,507 @@
+{
+  "manifest_version": "1.0.0",
+  "milestone": "P1.3A-G1",
+  "creation_date": "2026-11-14",
+  "status": "CATALOG_AVAILABILITY_INCOMPLETE",
+  "source_scope": {
+    "verified_against": "public GitHub protected release v3.1.0-backend-stabilized and public MOSDAC documentation",
+    "local_windows_git": false,
+    "local_sha256_executed": false,
+    "authenticated_mosdac_catalog": false,
+    "new_satellite_downloads": 0
+  },
+  "protected_release": {
+    "main_sha": "51a0a8888aa30df02e070f3511ed27c0e6878919",
+    "release_tag": "v3.1.0-backend-stabilized"
+  },
+  "canonical_checkpoints": [
+    {
+      "id": "satellite_cnn_best",
+      "path": "models/vayumarg/vision/satellite_cnn_best.pt",
+      "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "input_shape": [
+        1,
+        1,
+        128,
+        128
+      ]
+    },
+    {
+      "id": "satellite_convlstm_best",
+      "path": "models/vayumarg/vision/satellite_convlstm_best.pt",
+      "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+      "input_shape": [
+        1,
+        3,
+        1,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "track_gru_best",
+      "path": "models/vayumarg/track_gru_best.pt",
+      "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+      "input_shape": [
+        1,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "track_hybrid_residual_best",
+      "path": "models/vayumarg/track_hybrid_residual_best.pt",
+      "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "input_shape": [
+        1,
+        8,
+        10
+      ]
+    }
+  ],
+  "frozen_geometry": {
+    "crop_shape": [
+      201,
+      201
+    ],
+    "crop_extent_km": 800,
+    "nominal_pitch_km": 4,
+    "convlstm_input_shape": [
+      1,
+      3,
+      1,
+      64,
+      64
+    ],
+    "input_standardization": {
+      "mean": [
+        0.45
+      ],
+      "std": [
+        0.22
+      ]
+    }
+  },
+  "public_products_confirmed": [
+    {
+      "dataset_id": "3DIMG_L1B_STD",
+      "provider": "MOSDAC/ISRO",
+      "public_catalog_url": "https://mosdac.gov.in/doi/116/",
+      "claim": "Public dataset family is listed; no individual granule proved by this record"
+    }
+  ],
+  "reported_local_storm_inventory": {
+    "BIPARJOY": {
+      "year": 2023,
+      "basin": "Arabian Sea",
+      "usable_local_frames_reported": 4,
+      "source_status": "REPORTED_LOCAL_NOT_REVERIFIED",
+      "target_total": 4
+    },
+    "FANI": {
+      "year": 2019,
+      "basin": "Bay of Bengal",
+      "usable_local_frames_reported": 1,
+      "source_status": "REPORTED_LOCAL_NOT_REVERIFIED",
+      "target_total": 4
+    },
+    "AMPHAN": {
+      "year": 2020,
+      "basin": "Bay of Bengal",
+      "usable_local_frames_reported": 1,
+      "source_status": "REPORTED_LOCAL_NOT_REVERIFIED",
+      "target_total": 4
+    },
+    "TAUKTAE": {
+      "year": 2021,
+      "basin": "Arabian Sea",
+      "usable_local_frames_reported": 0,
+      "source_status": "REPORTED_ONE_LOCAL_FILE_WITH_UNUSABLE_CALIBRATION",
+      "target_total": 4
+    },
+    "REMAL": {
+      "year": 2024,
+      "basin": "Bay of Bengal",
+      "usable_local_frames_reported": 1,
+      "source_status": "REPORTED_LOCAL_NOT_REVERIFIED",
+      "target_total": 4
+    },
+    "MICHAUNG": {
+      "year": 2023,
+      "basin": "Bay of Bengal",
+      "usable_local_frames_reported": 0,
+      "source_status": "NO_LOCAL_FILE_REPORTED",
+      "target_total": 4
+    }
+  },
+  "scenarios": [
+    {
+      "id": "A_original_five_with_tauktae",
+      "storm_ids": [
+        "BIPARJOY",
+        "FANI",
+        "AMPHAN",
+        "TAUKTAE",
+        "MICHAUNG"
+      ],
+      "description": "TAUKTAE must use four independently valid granules; known defective local granule not reusable",
+      "target_observations": 20,
+      "reported_reusable_observations": 6,
+      "conditional_missing_count": 14,
+      "catalog_records_verified": 3,
+      "planning_transfer_GB_decimal_range": [
+        3.92,
+        4.76
+      ],
+      "transfer_size_status": "ESTIMATE_ONLY_NOT_ARCHIVE_CONFIRMED",
+      "download_authorized": false
+    },
+    {
+      "id": "B_replace_tauktae_with_remal",
+      "storm_ids": [
+        "BIPARJOY",
+        "FANI",
+        "AMPHAN",
+        "REMAL",
+        "MICHAUNG"
+      ],
+      "description": "Alternative cohort, not equivalent to original prespecified five-storm study",
+      "target_observations": 20,
+      "reported_reusable_observations": 7,
+      "conditional_missing_count": 13,
+      "catalog_records_verified": 3,
+      "planning_transfer_GB_decimal_range": [
+        3.64,
+        4.42
+      ],
+      "transfer_size_status": "ESTIMATE_ONLY_NOT_ARCHIVE_CONFIRMED",
+      "download_authorized": false
+    },
+    {
+      "id": "C_three_storm_feasibility",
+      "storm_ids": [
+        "BIPARJOY",
+        "FANI",
+        "AMPHAN"
+      ],
+      "description": "Descriptive pilot with one Arabian Sea cyclone and two Bay of Bengal cyclones",
+      "target_observations": 12,
+      "reported_reusable_observations": 6,
+      "conditional_missing_count": 6,
+      "catalog_records_verified": 3,
+      "planning_transfer_GB_decimal_range": [
+        1.68,
+        2.04
+      ],
+      "transfer_size_status": "ESTIMATE_ONLY_NOT_ARCHIVE_CONFIRMED",
+      "download_authorized": false
+    }
+  ],
+  "candidate_granules": [
+    {
+      "candidate_id": "FANI_1",
+      "storm": "FANI",
+      "target_slot_utc_unverified": "2019-05-02T17:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_02MAY2019_1758_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "FANI_2",
+      "storm": "FANI",
+      "target_slot_utc_unverified": "2019-05-02T20:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_02MAY2019_2058_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "FANI_3",
+      "storm": "FANI",
+      "target_slot_utc_unverified": "2019-05-03T02:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_03MAY2019_0258_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "AMPHAN_1",
+      "storm": "AMPHAN",
+      "target_slot_utc_unverified": "2020-05-19T17:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_VERIFIED",
+      "catalog_record_id": "8352670",
+      "catalog_dataset_id": "3RIMG_L1B_STD",
+      "catalog_verified_filename": "3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+      "catalog_verified_platform": "INSAT-3DR",
+      "catalog_acquisition_time_utc": "2020-05-19T17:58:00Z",
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": "https://mosdac.gov.in/uops/?metaid=8352670",
+      "access_rights_verified": true,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "AMPHAN_2",
+      "storm": "AMPHAN",
+      "target_slot_utc_unverified": "2020-05-19T20:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_VERIFIED",
+      "catalog_record_id": "8353049",
+      "catalog_dataset_id": "3RIMG_L1B_STD",
+      "catalog_verified_filename": "3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+      "catalog_verified_platform": "INSAT-3DR",
+      "catalog_acquisition_time_utc": "2020-05-19T20:58:00Z",
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": "https://mosdac.gov.in/uops/?metaid=8353049",
+      "access_rights_verified": true,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "AMPHAN_3",
+      "storm": "AMPHAN",
+      "target_slot_utc_unverified": "2020-05-20T02:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_VERIFIED",
+      "catalog_record_id": "8354282",
+      "catalog_dataset_id": "3RIMG_L1B_STD",
+      "catalog_verified_filename": "3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+      "catalog_verified_platform": "INSAT-3DR",
+      "catalog_acquisition_time_utc": "2020-05-20T02:58:00Z",
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": "https://mosdac.gov.in/uops/?metaid=8354282",
+      "access_rights_verified": true,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "TAUKTAE_1",
+      "storm": "TAUKTAE",
+      "target_slot_utc_unverified": "2021-05-16T17:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_16MAY2021_1758_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "TAUKTAE_2",
+      "storm": "TAUKTAE",
+      "target_slot_utc_unverified": "2021-05-16T20:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_16MAY2021_2058_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "TAUKTAE_3",
+      "storm": "TAUKTAE",
+      "target_slot_utc_unverified": "2021-05-16T23:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_16MAY2021_2358_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "TAUKTAE_4",
+      "storm": "TAUKTAE",
+      "target_slot_utc_unverified": "2021-05-17T02:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_17MAY2021_0258_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "REMAL_1",
+      "storm": "REMAL",
+      "target_slot_utc_unverified": "2024-05-26T12:00:00Z",
+      "prior_report_suggested_filename_unverified": "3RIMG_26MAY2024_1200_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "REMAL_2",
+      "storm": "REMAL",
+      "target_slot_utc_unverified": "2024-05-26T15:00:00Z",
+      "prior_report_suggested_filename_unverified": "3RIMG_26MAY2024_1500_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "REMAL_3",
+      "storm": "REMAL",
+      "target_slot_utc_unverified": "2024-05-26T21:00:00Z",
+      "prior_report_suggested_filename_unverified": "3RIMG_26MAY2024_2100_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "MICHAUNG_1",
+      "storm": "MICHAUNG",
+      "target_slot_utc_unverified": "2023-12-03T17:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_03DEC2023_1758_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D/3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "MICHAUNG_2",
+      "storm": "MICHAUNG",
+      "target_slot_utc_unverified": "2023-12-03T20:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_03DEC2023_2058_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D/3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "MICHAUNG_3",
+      "storm": "MICHAUNG",
+      "target_slot_utc_unverified": "2023-12-03T23:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_03DEC2023_2358_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D/3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    },
+    {
+      "candidate_id": "MICHAUNG_4",
+      "storm": "MICHAUNG",
+      "target_slot_utc_unverified": "2023-12-04T02:58:00Z",
+      "prior_report_suggested_filename_unverified": "3IMG_04DEC2023_0258_L1B_STD_V01R00.h5",
+      "prior_report_suggested_platform_unverified": "INSAT-3D/3DR",
+      "catalog_status": "CATALOG_NOT_VERIFIED",
+      "catalog_record_id": null,
+      "catalog_dataset_id": null,
+      "catalog_verified_filename": null,
+      "catalog_verified_platform": null,
+      "catalog_acquisition_time_utc": null,
+      "catalog_file_size_bytes": null,
+      "catalog_record_evidence_url": null,
+      "access_rights_verified": false,
+      "permission_to_download": false
+    }
+  ],
+  "known_source_constraint": {
+    "storm": "TAUKTAE",
+    "observation": "2021-05-16T23:58:00Z",
+    "status": "REPORTED_UPSTREAM_LUT_DECOMPRESSION_FAILURE",
+    "policy": "Do not reacquire same defective object absent evidence of corrected revision"
+  },
+  "site_policy_summary": {
+    "public_guidelines": "https://www.mosdac.gov.in/look/DOCS/mosdac-data-guidelines_english.pdf",
+    "data_access": "https://www.mosdac.gov.in/data-access-policy",
+    "public_metadata_search_possible": true,
+    "individual_granule_access_confirmed": false,
+    "general_access_fee": "Generally free as documented; customization/value-added services can incur fees",
+    "distribution": "Review product-specific user agreement; raw redistribution restricted"
+  },
+  "acquisition_ready": false,
+  "authorization_required": "Explicit separate owner approval after verified catalog identities and per-file size/rights checks"
+}

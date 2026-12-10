@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-12-06T14:15:39.578153+00:00",
+  "expected_files": 350,
+  "verified_files": 350,
+  "expected_bytes": 26909034061,
+  "verified_bytes": 26909034061,
+  "never_uploaded_to_cloud": true,
+  "single_copy_warning": "After C: cleanup, D:\\VAYUMARG_ARCHIVE\\mosdac_raw will be the ONLY verified copy of raw MOSDAC granules.",
+  "all_sha256_equal": true
+}

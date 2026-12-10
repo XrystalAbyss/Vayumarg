@@ -69,7 +69,7 @@ Forensic audit of historical satellite acquisitions identifies key observational
 
 ## 5. Existing Calibration & Preprocessing Pipeline
 
-The calibration codebase in [`src/vayumarg/satellite/calibration.py`](file:///c:/Users/astra/Desktop/Project/Vayumarg/src/vayumarg/satellite/calibration.py) and [`src/vayumarg/satellite/crop_engine.py`](file:///c:/Users/astra/Desktop/Project/Vayumarg/src/vayumarg/satellite/crop_engine.py) implements standardized radiometric conversion:
+The calibration codebase in [`src/vayumarg/satellite/mosdac_adapter.py`](file:///c:/Users/astra/Desktop/Project/Vayumarg/src/vayumarg/satellite/mosdac_adapter.py) and [`src/vayumarg/satellite/crop_engine.py`](file:///c:/Users/astra/Desktop/Project/Vayumarg/src/vayumarg/satellite/crop_engine.py) implements standardized radiometric conversion:
 
 1. **Digital Count to Radiance ($L_\lambda$):**
    $$L_\lambda = \text{Slope} \times \text{Count} + \text{Intercept}$$
@@ -97,10 +97,10 @@ The following 4 production checkpoints in `models/vayumarg/` are permanently fro
 
 | Model Architecture | Task | Canonical Input Specification | Target Output & Invariants | Checkpoint SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
-| **ResNet-18 (`cnn_intensity`)** | Cyclone Intensity Estimation | `[1, 1, 128, 128]` normalized thermal IR ($\mu=0.45, \sigma=0.22$) | Wind in knots (scalar) + 6 category logits | `678fa428...` |
-| **ConvLSTM (`convlstm`)** | Spatiotemporal Extrapolation | `[1, 3, 1, 64, 64]` (sequence length $T=3$) | Next frame `[1, 1, 64, 64]` + future wind | `8ef621db...` |
-| **Trajectory GRU (`gru_trajectory`)** | Track Prediction | `[1, 8, 10]` (8 history fixes, 10 kinematic features) | Displacement `[1, 3, 2]` (+6h, +12h, +24h) | `26b3a3ea...` |
-| **Physics-Informed Hybrid (`hybrid_physics`)** | Physics Residual Extrapolation | `[1, 8, 10]` features + `[1, 3, 2]` geodesic baseline displacement | Final displacement `[1, 3, 2]` + bounded physics residuals | `ecdf4567...` |
+| **ResNet-18 (`cnn_intensity`)** | Cyclone Intensity Estimation | `[1, 1, 128, 128]` normalized thermal IR ($\mu=0.45, \sigma=0.22$) | Wind in knots (scalar) + 6 category logits | `2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865` |
+| **ConvLSTM (`convlstm`)** | Spatiotemporal Extrapolation | `[1, 3, 1, 64, 64]` (sequence length $T=3$) | Next frame `[1, 1, 64, 64]` + future wind | `007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d` |
+| **Trajectory GRU (`gru_trajectory`)** | Track Prediction | `[1, 8, 10]` (8 history fixes, 10 kinematic features) | Displacement `[1, 3, 2]` (+6h, +12h, +24h) | `24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986` |
+| **Physics-Informed Hybrid (`hybrid_physics`)** | Physics Residual Extrapolation | `[1, 8, 10]` features + `[1, 3, 2]` geodesic baseline displacement | Final displacement `[1, 3, 2]` + bounded physics residuals | `7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0` |
 
 > [!WARNING]
 > These architectures and checkpoints serve as the scientific benchmark controls. P1.2 activities must compare against these numbers without overwriting the checkpoints.

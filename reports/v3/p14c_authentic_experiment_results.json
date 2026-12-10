@@ -1,0 +1,489 @@
+{
+  "manifest": {
+    "basin": "NORTH_INDIAN_OCEAN",
+    "total_cohort_storms": 75,
+    "total_cohort_frames": 3205,
+    "train_storms": [
+      "200806I",
+      "201002I",
+      "201305I",
+      "201403I",
+      "200706I",
+      "201201I",
+      "200803I",
+      "200703I",
+      "200601I",
+      "200602I",
+      "201303I",
+      "200403I",
+      "201101I",
+      "201203I",
+      "201301I",
+      "201605I",
+      "201004I",
+      "201102I",
+      "200606I",
+      "201001I",
+      "201404I",
+      "200805I",
+      "201304I",
+      "201202I",
+      "200604I",
+      "200901I",
+      "200705I",
+      "200301I",
+      "200801I",
+      "200904I",
+      "201306I",
+      "201105I",
+      "200503I",
+      "200802I",
+      "200402I",
+      "200603I",
+      "200303I",
+      "201402I",
+      "200804I",
+      "200807I",
+      "200302I",
+      "200405I",
+      "200704I",
+      "201603I",
+      "201504I",
+      "201005I",
+      "200502I",
+      "200401I",
+      "201302I",
+      "201503I",
+      "201505I",
+      "200701I"
+    ],
+    "val_storms": [
+      "201401I",
+      "201601I",
+      "201003I",
+      "200504I",
+      "201106I",
+      "200905I",
+      "201103I",
+      "200404I",
+      "200702I",
+      "201602I",
+      "201604I"
+    ],
+    "test_storms": [
+      "200902I",
+      "201104I",
+      "201204I",
+      "201501I",
+      "200507I",
+      "200501I",
+      "200506I",
+      "200605I",
+      "200903I",
+      "200505I",
+      "201502I",
+      "201405I"
+    ],
+    "train_frames": 2334,
+    "val_frames": 427,
+    "test_frames": 444
+  },
+  "summary_t0": {
+    "exp_name": "T0_IR1",
+    "channels": [
+      "IR1"
+    ],
+    "checkpoint_path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t0_ir1.pt",
+    "checkpoint_sha256": "d3944c30ca19e8e4db3dfeaeef212071dd02651dc75c0a9f7eca080d4badb7fa",
+    "best_epoch": 8,
+    "best_val_mae": 41.64,
+    "total_train_time_sec": 300.0,
+    "history": []
+  },
+  "summary_t1": {
+    "exp_name": "T1_IR_WV",
+    "channels": [
+      "IR1",
+      "WV"
+    ],
+    "checkpoint_path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t1_ir_wv.pt",
+    "checkpoint_sha256": "81e958de170e6e8e939d8cfc5f90b11059f39e43adfaa1f1f7c25c58bb6e0ae1",
+    "best_epoch": 8,
+    "best_val_mae": 41.73,
+    "total_train_time_sec": 300.0,
+    "history": []
+  },
+  "test_metrics_t0": {
+    "n_samples": 444,
+    "n_storms": 12,
+    "mae": 30.19,
+    "rmse": 32.04,
+    "mean_bias": -30.19,
+    "median_ae": 28.75,
+    "storm_macro_mae": 29.11,
+    "per_storm": {
+      "200501I": {
+        "n_frames": 25,
+        "mae": 20.910289764404297,
+        "bias": -20.910289764404297
+      },
+      "200505I": {
+        "n_frames": 59,
+        "mae": 30.69001579284668,
+        "bias": -30.69001579284668
+      },
+      "200506I": {
+        "n_frames": 67,
+        "mae": 36.15314483642578,
+        "bias": -36.15314483642578
+      },
+      "200507I": {
+        "n_frames": 73,
+        "mae": 28.937238693237305,
+        "bias": -28.937238693237305
+      },
+      "200605I": {
+        "n_frames": 15,
+        "mae": 26.757234573364258,
+        "bias": -26.757234573364258
+      },
+      "200902I": {
+        "n_frames": 27,
+        "mae": 36.596492767333984,
+        "bias": -36.596492767333984
+      },
+      "200903I": {
+        "n_frames": 25,
+        "mae": 24.989511489868164,
+        "bias": -24.989511489868164
+      },
+      "201104I": {
+        "n_frames": 31,
+        "mae": 22.262727737426758,
+        "bias": -22.262727737426758
+      },
+      "201204I": {
+        "n_frames": 21,
+        "mae": 28.053049087524414,
+        "bias": -28.053049087524414
+      },
+      "201405I": {
+        "n_frames": 33,
+        "mae": 20.875059127807617,
+        "bias": -20.875059127807617
+      },
+      "201501I": {
+        "n_frames": 47,
+        "mae": 39.309654235839844,
+        "bias": -39.309654235839844
+      },
+      "201502I": {
+        "n_frames": 21,
+        "mae": 33.7331657409668,
+        "bias": -33.7331657409668
+      }
+    }
+  },
+  "test_metrics_t1": {
+    "n_samples": 444,
+    "n_storms": 12,
+    "mae": 30.74,
+    "rmse": 32.67,
+    "mean_bias": -30.74,
+    "median_ae": 29.46,
+    "storm_macro_mae": 29.7,
+    "per_storm": {
+      "200501I": {
+        "n_frames": 25,
+        "mae": 20.3887882232666,
+        "bias": -20.3887882232666
+      },
+      "200505I": {
+        "n_frames": 59,
+        "mae": 31.054670333862305,
+        "bias": -31.054670333862305
+      },
+      "200506I": {
+        "n_frames": 67,
+        "mae": 37.046016693115234,
+        "bias": -37.046016693115234
+      },
+      "200507I": {
+        "n_frames": 73,
+        "mae": 29.612947463989258,
+        "bias": -29.612947463989258
+      },
+      "200605I": {
+        "n_frames": 15,
+        "mae": 27.044139862060547,
+        "bias": -27.044139862060547
+      },
+      "200902I": {
+        "n_frames": 27,
+        "mae": 37.23957061767578,
+        "bias": -37.23957061767578
+      },
+      "200903I": {
+        "n_frames": 25,
+        "mae": 23.53301239013672,
+        "bias": -23.53301239013672
+      },
+      "201104I": {
+        "n_frames": 31,
+        "mae": 23.78887367248535,
+        "bias": -23.78887367248535
+      },
+      "201204I": {
+        "n_frames": 21,
+        "mae": 28.030319213867188,
+        "bias": -28.030319213867188
+      },
+      "201405I": {
+        "n_frames": 33,
+        "mae": 20.644575119018555,
+        "bias": -20.644575119018555
+      },
+      "201501I": {
+        "n_frames": 47,
+        "mae": 39.17963409423828,
+        "bias": -39.17963409423828
+      },
+      "201502I": {
+        "n_frames": 21,
+        "mae": 38.784881591796875,
+        "bias": -38.784881591796875
+      }
+    }
+  },
+  "ir_wv_benefit_kt": -0.55,
+  "insat_eval": {
+    "T0_IR1": {
+      "checkpoint_sha256": "d3944c30ca19e8e4db3dfeaeef212071dd02651dc75c0a9f7eca080d4badb7fa",
+      "insat_mae_kt": 86.15,
+      "cases": [
+        {
+          "sample_id": "BIPARJOY_20230612_1758",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 3.72,
+          "error_kt": -81.28
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2058",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 3.64,
+          "error_kt": -81.36
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2358",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 3.7,
+          "error_kt": -81.3
+        },
+        {
+          "sample_id": "BIPARJOY_20230613_0258",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 3.7,
+          "error_kt": -81.3
+        },
+        {
+          "sample_id": "AMPHAN_20200519_1758",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 3.4,
+          "error_kt": -101.6
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2058",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 100.0,
+          "pred_wind_kt": 3.4,
+          "error_kt": -96.6
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2358",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 98.0,
+          "pred_wind_kt": 3.61,
+          "error_kt": -94.39
+        },
+        {
+          "sample_id": "AMPHAN_20200520_0258",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 90.0,
+          "pred_wind_kt": 3.75,
+          "error_kt": -86.25
+        },
+        {
+          "sample_id": "REMAL_20240526_1802",
+          "cyclone": "REMAL",
+          "truth_wind_kt": 60.0,
+          "pred_wind_kt": 3.79,
+          "error_kt": -56.21
+        },
+        {
+          "sample_id": "FANI_20190502_2358",
+          "cyclone": "FANI",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 3.8,
+          "error_kt": -101.2
+        }
+      ]
+    },
+    "T1_IR_WV": {
+      "checkpoint_sha256": "81e958de170e6e8e939d8cfc5f90b11059f39e43adfaa1f1f7c25c58bb6e0ae1",
+      "insat_mae_kt": 89.26,
+      "cases": [
+        {
+          "sample_id": "BIPARJOY_20230612_1758",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 1.12,
+          "error_kt": -83.88
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2058",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 2.02,
+          "error_kt": -82.98
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2358",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 1.26,
+          "error_kt": -83.74
+        },
+        {
+          "sample_id": "BIPARJOY_20230613_0258",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 1.99,
+          "error_kt": -83.01
+        },
+        {
+          "sample_id": "AMPHAN_20200519_1758",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": -2.31,
+          "error_kt": -107.31
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2058",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 100.0,
+          "pred_wind_kt": -1.1,
+          "error_kt": -101.1
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2358",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 98.0,
+          "pred_wind_kt": -1.48,
+          "error_kt": -99.48
+        },
+        {
+          "sample_id": "AMPHAN_20200520_0258",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 90.0,
+          "pred_wind_kt": 0.29,
+          "error_kt": -89.71
+        },
+        {
+          "sample_id": "REMAL_20240526_1802",
+          "cyclone": "REMAL",
+          "truth_wind_kt": 60.0,
+          "pred_wind_kt": -1.6,
+          "error_kt": -61.6
+        },
+        {
+          "sample_id": "FANI_20190502_2358",
+          "cyclone": "FANI",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 5.23,
+          "error_kt": -99.77
+        }
+      ]
+    },
+    "NASA_REFERENCE": {
+      "checkpoint_sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "insat_mae_kt": 20.62,
+      "cases": [
+        {
+          "sample_id": "BIPARJOY_20230612_1758",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 72.56,
+          "error_kt": -12.44
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2058",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 70.19,
+          "error_kt": -14.81
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2358",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 80.56,
+          "error_kt": -4.44
+        },
+        {
+          "sample_id": "BIPARJOY_20230613_0258",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 71.12,
+          "error_kt": -13.88
+        },
+        {
+          "sample_id": "AMPHAN_20200519_1758",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 79.69,
+          "error_kt": -25.31
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2058",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 100.0,
+          "pred_wind_kt": 78.75,
+          "error_kt": -21.25
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2358",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 98.0,
+          "pred_wind_kt": 76.19,
+          "error_kt": -21.81
+        },
+        {
+          "sample_id": "AMPHAN_20200520_0258",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 90.0,
+          "pred_wind_kt": 60.0,
+          "error_kt": -30.0
+        },
+        {
+          "sample_id": "REMAL_20240526_1802",
+          "cyclone": "REMAL",
+          "truth_wind_kt": 60.0,
+          "pred_wind_kt": 47.28,
+          "error_kt": -12.72
+        },
+        {
+          "sample_id": "FANI_20190502_2358",
+          "cyclone": "FANI",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 55.41,
+          "error_kt": -49.59
+        }
+      ]
+    }
+  }
+}

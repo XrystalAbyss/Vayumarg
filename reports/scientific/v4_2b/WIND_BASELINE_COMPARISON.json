@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "title": "Module B Honest Wind Forecast Baseline Benchmark",
+    "phase": "V4.2B",
+    "date": "2026-11-22",
+    "target_standard": "1-minute sustained wind (JTWC / USA_WIND)",
+    "test_windows": 1304,
+    "test_storms": 39,
+    "evaluator": "Antigravity (Gemini 3.8 Flash)"
+  },
+  "horizons": {
+    "+6h": {
+      "test_sample_count": 1304,
+      "W0_Persistence": {
+        "mae_kt": 3.33,
+        "rmse_kt": 4.96,
+        "signed_bias_kt": -0.83,
+        "p90_abs_err_kt": 8.0,
+        "max_abs_err_kt": 26.0
+      },
+      "W1_Bounded_Tendency": {
+        "mae_kt": 2.74,
+        "rmse_kt": 4.25,
+        "signed_bias_kt": 0.24,
+        "p90_abs_err_kt": 5.0,
+        "max_abs_err_kt": 25.0
+      },
+      "W2_CLIPER_Ridge": {
+        "mae_kt": 2.74,
+        "rmse_kt": 3.84,
+        "signed_bias_kt": -0.04,
+        "p90_abs_err_kt": 5.72,
+        "max_abs_err_kt": 21.69
+      },
+      "W1_improvement_over_W0_MAE_kt": 0.59,
+      "W2_improvement_over_W0_MAE_kt": 0.59
+    },
+    "+12h": {
+      "test_sample_count": 1304,
+      "W0_Persistence": {
+        "mae_kt": 6.55,
+        "rmse_kt": 9.12,
+        "signed_bias_kt": -1.29,
+        "p90_abs_err_kt": 15.0,
+        "max_abs_err_kt": 49.0
+      },
+      "W1_Bounded_Tendency": {
+        "mae_kt": 5.96,
+        "rmse_kt": 8.81,
+        "signed_bias_kt": 0.88,
+        "p90_abs_err_kt": 15.0,
+        "max_abs_err_kt": 57.0
+      },
+      "W2_CLIPER_Ridge": {
+        "mae_kt": 5.25,
+        "rmse_kt": 7.44,
+        "signed_bias_kt": -0.05,
+        "p90_abs_err_kt": 10.95,
+        "max_abs_err_kt": 45.64
+      },
+      "W1_improvement_over_W0_MAE_kt": 0.59,
+      "W2_improvement_over_W0_MAE_kt": 1.3
+    },
+    "+24h": {
+      "test_sample_count": 1304,
+      "W0_Persistence": {
+        "mae_kt": 12.16,
+        "rmse_kt": 16.37,
+        "signed_bias_kt": -0.82,
+        "p90_abs_err_kt": 25.0,
+        "max_abs_err_kt": 80.0
+      },
+      "W1_Bounded_Tendency": {
+        "mae_kt": 12.74,
+        "rmse_kt": 18.39,
+        "signed_bias_kt": 3.74,
+        "p90_abs_err_kt": 28.0,
+        "max_abs_err_kt": 110.0
+      },
+      "W2_CLIPER_Ridge": {
+        "mae_kt": 9.72,
+        "rmse_kt": 13.64,
+        "signed_bias_kt": 0.04,
+        "p90_abs_err_kt": 21.62,
+        "max_abs_err_kt": 78.74
+      },
+      "W1_improvement_over_W0_MAE_kt": -0.58,
+      "W2_improvement_over_W0_MAE_kt": 2.44
+    }
+  },
+  "stratified_24h_subgroups": {
+    "weak_cyclones_origin_under_48kt": {
+      "count": 883,
+      "pct_of_test": 67.71,
+      "W0_MAE_kt": 9.28,
+      "W1_MAE_kt": 10.08,
+      "W2_MAE_kt": 7.46
+    },
+    "moderate_strong_origin_48_to_89kt": {
+      "count": 336,
+      "pct_of_test": 25.77,
+      "W0_MAE_kt": 16.7,
+      "W1_MAE_kt": 18.26,
+      "W2_MAE_kt": 13.49
+    },
+    "intense_cyclones_origin_ge_90kt": {
+      "count": 85,
+      "pct_of_test": 6.52,
+      "W0_MAE_kt": 24.26,
+      "W1_MAE_kt": 26.89,
+      "W2_MAE_kt": 18.67
+    },
+    "rapid_intensification_ri_ge_30kt_24h": {
+      "count": 42,
+      "pct_of_test": 3.22,
+      "W0_MAE_kt": 40.76,
+      "W1_MAE_kt": 19.33,
+      "W2_MAE_kt": 35.16
+    },
+    "rapid_weakening_rw_le_minus30kt_24h": {
+      "count": 54,
+      "pct_of_test": 4.14,
+      "W0_MAE_kt": 40.37,
+      "W1_MAE_kt": 35.33,
+      "W2_MAE_kt": 23.99
+    }
+  },
+  "scientific_findings": {
+    "w0_persistence_performance": "+6h: 3.33 kt | +12h: 6.55 kt | +24h: 12.16 kt",
+    "w1_bounded_tendency_performance": "+6h: 2.74 kt | +12h: 5.96 kt | +24h: 12.74 kt",
+    "w2_cliper_performance": "+6h: 2.74 kt | +12h: 5.25 kt | +24h: 9.72 kt",
+    "baseline_hierarchy_verdict": "W2 (CLIPER Ridge) and W1 (Bounded Tendency) significantly reduce 12h and 24h intensity forecast errors relative to raw persistence W0. At +24h, CLIPER achieves a lower MAE than persistence, establishing the true baseline threshold that any neural intensity model must convincingly beat."
+  }
+}

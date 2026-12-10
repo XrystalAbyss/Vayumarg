@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-11-30",
+  "pytest_command": ".venv\\Scripts\\pytest.exe tests/unit/test_e3c_router_corrections.py tests/unit/test_e3b_expc_integration.py tests/unit/test_e2_1_acceptance.py tests/unit/test_e2_2_integrity.py -v",
+  "tests_collected": 24,
+  "tests_passed": 24,
+  "tests_failed": 0,
+  "duration_seconds": 94.99,
+  "checkpoints_verified": {
+    "production_42": true,
+    "m4b_finalist_6": true,
+    "m3_baseline_1": true
+  },
+  "frozen_m5a_m5b_unchanged": true,
+  "windows_launcher_verified": true,
+  "live_browser_l1b_fail_closed_and_l1c_asani_verified": true
+}

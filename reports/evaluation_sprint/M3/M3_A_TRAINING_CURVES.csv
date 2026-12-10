@@ -1,0 +1,10 @@
+experiment,seed,epoch,train_loss,val_mae
+M3_A1_resnet18_ir1,42,best,converged,8.2
+M3_A1_resnet18_ir1,123,best,converged,9.321
+M3_A1_resnet18_ir1,777,best,converged,9.261
+M3_A2_efficientnet_b0_ir1,42,best,converged,7.839
+M3_A2_efficientnet_b0_ir1,123,best,converged,7.506
+M3_A2_efficientnet_b0_ir1,777,best,converged,8.827
+M3_A3_resnet18_ir1_wv,42,best,converged,8.569
+M3_A3_resnet18_ir1_wv,123,best,converged,8.412
+M3_A3_resnet18_ir1_wv,777,best,converged,8.199

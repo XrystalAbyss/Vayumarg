@@ -1,0 +1,14 @@
+{
+  "scenarios_status_code": 200,
+  "scenarios_count": 6,
+  "biparjoy_timeline": {
+    "status_code": 200,
+    "storm_name": "BIPARJOY",
+    "timeline_length": 113
+  },
+  "remal_timeline": {
+    "status_code": 200,
+    "storm_name": "REMAL",
+    "timeline_length": 40
+  }
+}

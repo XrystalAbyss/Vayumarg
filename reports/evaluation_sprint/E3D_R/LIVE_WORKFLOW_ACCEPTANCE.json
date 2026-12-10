@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-11-30T09:22:30Z",
+  "human_acceptance": "DEFERRED",
+  "windows_launcher": {
+    "script": "start_vayumarg.ps1 -NoBrowser -Detach -Port 8000 -ForceRestart",
+    "checks_passed": "7/7",
+    "health_endpoint_200": true,
+    "clean_shutdown_verified": true
+  },
+  "satellite_laboratory": {
+    "url": "http://127.0.0.1:8000/#satellite-laboratory",
+    "biparjoy_l1b_default_cnn_kt": 80.3,
+    "biparjoy_l1b_default_cnn_convention": "JTWC_1min",
+    "biparjoy_l1b_expc_status": 422,
+    "biparjoy_l1b_expc_error": "INCOMPATIBLE_INPUT",
+    "asani_l1c_expc_kt": 37.9,
+    "asani_l1c_expc_badge": "EXPERIMENTAL_CANDIDATE",
+    "asani_l1c_expc_ensemble": "L1C_SGP · arithmetic_mean_3_seeds",
+    "uncaught_page_errors": 0,
+    "unexpected_console_errors": 0
+  },
+  "replay_studio": {
+    "url": "http://127.0.0.1:8000/#replay",
+    "storms_verified_api": [
+      "BIPARJOY",
+      "REMAL",
+      "TAUKTAE"
+    ],
+    "storm_verified_ui": "ASANI",
+    "track_model_verified": "hybrid_residual",
+    "wind_models_verified_api": [
+      "w0_persistence",
+      "imd_lgbm",
+      "imd_compact_gru"
+    ],
+    "causal_shield_visible": true,
+    "decoupled_wind_attribution_visible": true,
+    "uncaught_page_errors": 0,
+    "unexpected_console_errors": 0
+  }
+}

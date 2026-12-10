@@ -1,0 +1,67 @@
+{
+  "generated_utc": "2026-12-06T14:57:07.435981+00:00",
+  "launcher_ok": true,
+  "satellite_laboratory": {
+    "biparjoy_cnn_kt": 70.1,
+    "biparjoy_expc_422_incompatible_input": true,
+    "asani_expc_l1c_kt": 37.9
+  },
+  "replay": {
+    "BIPARJOY": {
+      "w0_persistence": {
+        "track": "hybrid_residual",
+        "wind": "w0_persistence"
+      },
+      "imd_lgbm": {
+        "track": "hybrid_residual",
+        "wind": "imd_lgbm"
+      },
+      "imd_compact_gru": {
+        "track": "hybrid_residual",
+        "wind": "imd_compact_gru"
+      }
+    },
+    "REMAL": {
+      "w0_persistence": {
+        "track": "hybrid_residual",
+        "wind": "w0_persistence"
+      },
+      "imd_lgbm": {
+        "track": "hybrid_residual",
+        "wind": "imd_lgbm"
+      },
+      "imd_compact_gru": {
+        "track": "hybrid_residual",
+        "wind": "imd_compact_gru"
+      }
+    },
+    "TAUKTAE": {
+      "w0_persistence": {
+        "track": "hybrid_residual",
+        "wind": "w0_persistence"
+      },
+      "imd_lgbm": {
+        "track": "hybrid_residual",
+        "wind": "imd_lgbm"
+      },
+      "imd_compact_gru": {
+        "track": "hybrid_residual",
+        "wind": "imd_compact_gru"
+      }
+    }
+  },
+  "focused_pytest": {
+    "passed": 54,
+    "failed": 0,
+    "duration_seconds": 47.95,
+    "suites": [
+      "tests/unit/test_storage_resolver_and_migration.py",
+      "tests/unit/test_e3c_r2_causality.py",
+      "tests/unit/test_e3c_router_corrections.py",
+      "tests/unit/test_e3b_expc_integration.py",
+      "tests/unit/test_module_b_forecast.py",
+      "tests/unit/test_v4_2c_causal_replay_and_contracts.py"
+    ]
+  },
+  "full_suite_note": "Full 752-test suite requires Docker Desktop container vayumarg-postgis on 127.0.0.1:5433 (Windows postgresql-x64-16 runs on 5432); DB-requiring tests timed out on 127.0.0.1:5433 while Docker was stopped."
+}

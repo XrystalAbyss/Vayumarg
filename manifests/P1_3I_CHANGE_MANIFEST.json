@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "milestone": "P1.3I-R Final Handoff",
+  "title": "Authoritative Knowledge Reconciliation & Safe Integration Handoff",
+  "generated_at": "2026-11-15T12:20:00Z",
+  "branch": "chore/v3-p13i-knowledge-consolidation",
+  "base_commit": "45406f8",
+  "parent_commits": [
+    "04aeb53",
+    "e179d73"
+  ],
+  "worktree_path": "C:/Users/astra/Desktop/Project/Vayumarg-p13i",
+  "governance_guarantees": {
+    "zero_database_mutations": true,
+    "zero_checkpoint_mutations": true,
+    "zero_tracked_file_deletions": true,
+    "zero_sibling_worktree_modifications": true,
+    "all_changes_reversible_via_git": true
+  },
+  "observation_span_vs_forecast_horizon": {
+    "total_sequence_duration": "9.0 hours from T1 (17:58 UTC) to T4 (02:58 UTC next day)",
+    "historical_input_duration": "6.0 hours across three frames: T1 (17:58 UTC, T0-6h), T2 (20:58 UTC, T0-3h), and T3 (23:58 UTC, T0)",
+    "forecast_lead_time": "3.0 hours from forecast issue time T3 (T0, 23:58 UTC) to target validity T4 (02:58 UTC next day)"
+  },
+  "reconciled_ground_truths": {
+    "module_a": {
+      "present_state_model": "satellite_cnn_best.pt (ResNet-18 IR Single-Channel, 129 MB)",
+      "training_dataset": "NASA IMPACT / NOAA GOES Clean IR (11 µm) subset (2,500 samples)",
+      "output_categories": "6 experimental native 1-minute wind bins (Bin 0 to Bin 5), not 7 IMD categories",
+      "zero_shot_transfer_insat3dr": "MAE 23.97 kt, RMSE 31.00 kt, r=0.1504, saturates on Category 4/5 storms",
+      "dual_head_discrepancy": "Classification head predicts Bin 5 (>=90 kt) while regression predicts 76-80 kt on intense storms",
+      "convlstm_distinction": "3-hour spatial nowcaster of Tb field, beaten by Advective Persistence in Suite B"
+    },
+    "module_b": {
+      "supported_horizons": "+6h, +12h, and +24h only (+48h and +72h are unsupported)",
+      "baselines": "B0 (Persistence), B1 (Geodesic Constant Motion), B2 (Learned GRU)",
+      "learned_gru_performance": "Exhibits drift and negative skill vs Constant Motion (-14.7% to -32.6%)",
+      "hybrid_residual_performance": "Geodesic constant motion + bounded neural residual; beats Constant Motion with +5.7% to +12.4% skill",
+      "intensity_head": "Untrained in hybrid model (MAE 40.39 kt at +6h); persistence intensity is the verified baseline",
+      "unsupported_capabilities": "Does not output central pressure, category probability distributions, or CLIPER uncertainty ellipses"
+    },
+    "scientific_benchmarks": {
+      "biparjoy_suite_b": {
+        "chronology": "2023-06-12 17:58 UTC to 2023-06-13 02:58 UTC (9.0h sequence duration, 3.0h forecast horizon)",
+        "scan_durations": "258s for T1 (17:58) and T2 (20:58); 257s for T3 (23:58) and T4 (02:58); source: data/manifests/p12e_r_reconciliation_ledger.json",
+        "convlstm": "RMSE 19.98 K, MAE 16.60 K, PSNR 16.27 dB, SSIM 0.5286, Skill -0.0354",
+        "advective_persistence": "RMSE 15.77 K, MAE 11.83 K, PSNR 18.32 dB, SSIM 0.4810, Skill +0.3553",
+        "intensity_t4": "IMD 85 kt (3-min), JTWC 88 kt (1-min), ConvLSTM 77.69 kt (delta -10.31 kt)"
+      },
+      "amphan_suite_b": {
+        "chronology": "2020-05-19 17:58 UTC to 2020-05-20 02:58 UTC (9.0h sequence duration, 3.0h forecast horizon)",
+        "scan_durations": "257s for T3 (23:58) and T4 (02:58); source: HDF5 header audit in reports/v3/P1_3D_CAUSALITY_AND_ORACLE_AUDIT.md",
+        "convlstm": "RMSE 20.27 K, MAE 16.42 K, PSNR 16.14 dB, SSIM 0.5035, Skill +0.1060",
+        "advective_persistence": "RMSE 18.08 K, MAE 12.84 K, PSNR 17.14 dB, SSIM 0.5455, Skill +0.2890",
+        "intensity_t4": "IMD 90-95 kt (3-min), JTWC 98 kt (1-min), ConvLSTM 74.55 kt (delta -23.45 kt)"
+      }
+    }
+  },
+  "cross_branch_dependencies": {
+    "module_a_service": {
+      "path": "src/vayumarg/module_a/service.py",
+      "origin_branch": "feat/v3-p13e-module-a-readiness",
+      "commit": "513ddc4",
+      "target_status": "Pending merge into feat/v3-p13h-unified-prototype (absent at 08c1ea8)"
+    },
+    "module_b_forecast_adapter": {
+      "path": "src/vayumarg/module_b/forecast_adapter.py",
+      "origin_branch": "feat/v3-p13f-module-b-forecast",
+      "commit": "ddcfa30",
+      "target_status": "Pending merge into feat/v3-p13h-unified-prototype (absent at 08c1ea8)"
+    }
+  },
+  "test_execution_record": {
+    "test_docs_index": "12/12 PASSED",
+    "test_primary_database_untouched": "SKIPPED in test environment due to PostgreSQL authentication requirements on port 5433 (no password supplied in environment). Direct code and git audit confirms zero database writes/mutations."
+  },
+  "safe_integration_instructions": {
+    "base_commit": "45406f8",
+    "cumulative_diff_command": "git diff 45406f8..chore/v3-p13i-knowledge-consolidation",
+    "no_isolated_cherry_pick": "DO NOT cherry-pick commit e179d73 alone; P1.3I-R builds directly on 04aeb53. Apply full cumulative diff 45406f8..HEAD.",
+    "reversible_rollback": "Preserve git history via git revert -m 1 <merge-commit>. Never use git reset --hard."
+  },
+  "corrected_files": [
+    "docs/active/SCIENTIFIC_STATUS.md",
+    "docs/active/CURRENT_STATE.md",
+    "docs/active/SYSTEM_ARCHITECTURE.md",
+    "docs/models/MODEL_REGISTRY.md",
+    "docs/data/DATA_CATALOG.md",
+    "docs/decisions/RESEARCH_DECISIONS.md",
+    "AGENTS.md",
+    "docs/agent_context/MODULE_A.md",
+    "docs/agent_context/MODULE_B.md",
+    "docs/agent_context/SCIENTIFIC_AUDIT.md",
+    "docs/agent_context/INTEGRATION.md",
+    "scripts/maintenance/docs_index.py",
+    "tests/unit/test_docs_index.py",
+    "manifests/docs_index.json",
+    "P1_3I_FINAL_MAINTENANCE_REPORT.md",
+    "P1_3I_CONTENT_MIGRATION_PLAN.md"
+  ]
+}

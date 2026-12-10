@@ -7,7 +7,7 @@ import tempfile
 import time
 from pathlib import Path
 
-SOURCE_FILE = Path(r"C:\Users\astra\Desktop\Project\Vayumarg\reports\v3\P0_REPOSITORY_REALITY_AUDIT.md")
+SOURCE_FILE = (Path(__file__).resolve().parent.parent.parent / "reports" / "v3" / "P0_REPOSITORY_REALITY_AUDIT.md")
 FILE_ID = "1iLBrCLqEuGObMGbycU78tgAw-XI74DcC"
 EXPECTED_NAME = "P0_REPOSITORY_REALITY_AUDIT.md"
 EXPECTED_SIZE = 11484

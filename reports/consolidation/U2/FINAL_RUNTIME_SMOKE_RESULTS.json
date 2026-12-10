@@ -1,0 +1,370 @@
+{
+  "timestamp_utc": "2026-11-22T08:33:06.732536+00:00",
+  "milestone": "VAYUMARG 3.0 \u2014 PHASE U2-R1 FINAL RELEASE ATTESTATION",
+  "status": "PASS",
+  "evaluation_scope": "Runtime smoke evidence across startup launchers, backend health probes, 8 main application screens, and 10 Data Module subviews",
+  "launchers": {
+    "canonical_batch_launcher": {
+      "file": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "Launch-Vayumarg.bat",
+        "size_bytes": 5380,
+        "sha256": "caac6e617d91d862b4dca82f75aa53038ac9eb163c7fb2f511d5b17260e7e2c6"
+      },
+      "description": "One-click Windows batch launcher with dynamic %~dp0 root discovery, UTF-8 65001 codepage, and fallback candidate search. Zero hardcoded absolute paths.",
+      "delegation_target": "demo/Launch-Vayumarg-Demo.ps1 -> start_vayumarg.ps1",
+      "offline_ready": true,
+      "elevation_required": false
+    },
+    "demo_powershell_launcher": {
+      "file": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "demo/Launch-Vayumarg-Demo.ps1",
+        "size_bytes": 2459,
+        "sha256": "438b78b46dd97209a1d0a6094ce00e04c5471f893fcbfcb3ee26e46ac2b421b4"
+      },
+      "description": "Saturday-demo validated launcher operating in offline-first mode (no MOSDAC/internet dependency, -NoBrowser, -Port 8000 support).",
+      "offline_ready": true,
+      "delegates_to": "start_vayumarg.ps1"
+    },
+    "core_application_launcher": {
+      "file": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "start_vayumarg.ps1",
+        "size_bytes": 16548,
+        "sha256": "4ab5be94e4158882e013e0bdef95f5249344ce3882ccc7a95a84a1387725c0a5"
+      },
+      "description": "Official PowerShell launcher initializing , logs/runtime directory, port check, and uvicorn backend.",
+      "offline_ready": true
+    }
+  },
+  "backend_health_and_governance_probes": {
+    "api_health": {
+      "endpoint": "GET /api/health",
+      "verified_status": "OPERATIONAL",
+      "database_backend_offline_fallback": "Offline Demo Cache",
+      "canonical_storms": 1860,
+      "satellite_provider": "ISRO MOSDAC (INSAT-3DR / INSAT-3DS L1B Standard)",
+      "available_satellite_crops": 17,
+      "graceful_offline_degradation": true
+    },
+    "unified_v1_health": {
+      "endpoint": "GET /v1/health",
+      "verified_status": "OPERATIONAL",
+      "version": "3.0.0-rc1",
+      "modules_reported": [
+        "module_a",
+        "module_b"
+      ],
+      "graceful_offline_degradation": true
+    },
+    "api_summary": {
+      "endpoint": "GET /api/summary",
+      "mode": "OFFLINE_DEMO_CACHE",
+      "demonstration_cyclones": [
+        "BIPARJOY",
+        "AMPHAN",
+        "DANA",
+        "REMAL"
+      ],
+      "offline_cache_ready": true
+    },
+    "api_governance": {
+      "endpoint": "GET /api/governance",
+      "synthetic_data_count": 0,
+      "fabricated_accuracy_scores": false,
+      "quarantined_samples_documented": true
+    },
+    "api_methodology": {
+      "endpoint": "GET /api/methodology",
+      "version": "2.1.0",
+      "leakage_protection_enforced": true
+    }
+  },
+  "main_application_screens_8": {
+    "1_cyclone_explorer": {
+      "title": "Cyclone Explorer & Historical Overview",
+      "description": "Landing screen displaying authentic IBTrACS historical storms (1,860 systems), basin filtering (ARB/BOB), and intensity classification.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-explorer.png",
+          "size_bytes": 330293,
+          "sha256": "c9c68e0fb123ae0d546649c807e3f9a3827d65b556c704fb383b13ec6a9d9e0e"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/screenshots/01_overview_1080p.png",
+          "size_bytes": 157055,
+          "sha256": "174602512bdf707ee1d909cb62c27431954b9587f4b145dfe0f7f14a09454a15"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/shots/02-cyclone-explorer.png",
+          "size_bytes": 46790,
+          "sha256": "819ae15d540aeb0cd5d6d6496569aaecd7c0d0cfece21fe1a4b09c24f89bbe15"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "2_satellite_lab": {
+      "title": "Satellite Viewer & Multispectral Laboratory",
+      "description": "Real-time and cached multispectral satellite viewer rendering 4/4 channels (TIR-1, TIR-2, WV, MIR) from ISRO INSAT-3DR/3DS.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-satlab.png",
+          "size_bytes": 193871,
+          "sha256": "a996ed4e141a0c4ccabd529e1c2abbe7b99e2cf85ccccd3ab5b38abe1dd0581a"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/shots/03-satellite-lab.png",
+          "size_bytes": 46771,
+          "sha256": "9337723f530788e5a727a4c7e04283eaad4d30e72a5579648bb223b98661d23c"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/v3/p15c_derived/p15c_channel_gallery.png",
+          "size_bytes": 2389513,
+          "sha256": "ff71ac9d254e0ecae4ea15bd69ee7334fcf24d2c90789d6884f70124db6f46f8"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "3_forecast_studio": {
+      "title": "Forecast Studio & Kinematic Trajectory Engine",
+      "description": "Operational deterministic baseline forecasting (+6h, +12h, +24h) with strict temporal leakage shields and separate post-issue hindsight verification.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/screenshots/03_forecast_screen.png",
+          "size_bytes": 119344,
+          "sha256": "7961f289e73d6d902bf580d016f363a374762b23295a4f93892bff29bf67b3c7"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/screenshots/03_forecast_with_hindsight.png",
+          "size_bytes": 124255,
+          "sha256": "f023bf6bd2d4978ed80d0db12c707916335fab5d1816bc229a0f013719dfab02"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "4_methodology_and_cards": {
+      "title": "Methodology & Model Cards",
+      "description": "Scientific governance, model provenance, and algorithm limitation documentation.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/screenshots/04_methodology_1080p.png",
+          "size_bytes": 186524,
+          "sha256": "845a6e0f2cd1e75f591c976c0a53b8a6a5e3d3b35f4d687ceb78da1b296d15d8"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/screenshots/04_methodology_screen.png",
+          "size_bytes": 128380,
+          "sha256": "2f2fd6451045da626f84f83780b3e902d11273e95bd4b4ffb3baa2e2867195a5"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "5_trajectory_studio": {
+      "title": "Trajectory Studio & Agency Comparison",
+      "description": "Multi-agency track comparison (IMD vs JTWC) with geodesic constant-velocity extrapolation.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-traj.png",
+          "size_bytes": 278322,
+          "sha256": "1459e334e17baa270ec2d62bb004383e47a78b9993df78b172224ebffdc55e54"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/shots/05-trajectory-studio.png",
+          "size_bytes": 64204,
+          "sha256": "d392b2f1d8e3c66cf9e5b0ee2081a54a0010a8c55f0dd2825eefc82f9dc61b9e"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "6_3d_earth_globe": {
+      "title": "3D Earth Globe / Ocean Atlas",
+      "description": "Interactive 3D planetary rendering displaying bathymetry, SST, and cyclone tracks with dynamic WebGL canvas.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-atlas.png",
+          "size_bytes": 385677,
+          "sha256": "17312f86a2599c2e9688feec6e7b9d32115539b3ce2fa93edf9ddf02d1639231"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-ocean.png",
+          "size_bytes": 127726,
+          "sha256": "e678c800567201a0d36f5be3577f94408cb1261f29cf89ae5f66156868d26c7e"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "7_model_observatory": {
+      "title": "Model Observatory & Benchmark Evaluation",
+      "description": "Evaluation dashboards comparing kinematic baselines, ML regressors, and scientific error metrics across N=1,216 benchmark fixes.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-modelobs.png",
+          "size_bytes": 215209,
+          "sha256": "36d016e998a007b7aed6faea64837cb675b8066611e20c7fc3b6c62c99f1b508"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/shots/04-model-observatory.png",
+          "size_bytes": 55429,
+          "sha256": "2a8daa1a218907b98e68f136d47d8f7edb7df14f1447100a2c1a4681314314da"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    },
+    "8_scientific_evidence": {
+      "title": "Scientific Evidence & Attribution",
+      "description": "Auditable validation metrics, error distributions, and rigorous cross-calibration comparisons.",
+      "evidence_captures": [
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/final_presentation_shots/1920-main-evidence.png",
+          "size_bytes": 191215,
+          "sha256": "2bfa4cf8f450b1f5a5f71d6c62e329efc2ff2dfc34d377c8ce90876d1f85d37a"
+        },
+        {
+          "status": "VERIFIED_ON_DISK",
+          "relative_path": "reports/demo/shots/06-scientific-evidence.png",
+          "size_bytes": 47519,
+          "sha256": "d4cfd99e354948136176501c9d8efcab9d11d158643e22297c2136c52a06f8dc"
+        }
+      ],
+      "horizontal_overflow": false,
+      "verified": true
+    }
+  },
+  "data_module_subviews_10": {
+    "1_overview": {
+      "subview": "Overview",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-01-data-overview.png",
+        "size_bytes": 217004,
+        "sha256": "60d3cc523e49cb9cdfcc780bb69b04bf229eb7c499d51cf16a4d85d5cef7483e"
+      },
+      "verified": true
+    },
+    "2_sources": {
+      "subview": "Sources",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-10-sources.png",
+        "size_bytes": 198598,
+        "sha256": "a6fea20bb74e977d6a55c7c7f6de86e1206e95096e1f26fbf222c8fe4f2d29b1"
+      },
+      "verified": true
+    },
+    "3_explorer": {
+      "subview": "Explorer",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-05-observation-explorer.png",
+        "size_bytes": 175628,
+        "sha256": "9843228c94a3f8a0a0842cbf18da19d1370f6fd973482d4e4b5cb30db5c9e67a"
+      },
+      "verified": true
+    },
+    "4_gallery_grid": {
+      "subview": "Gallery Grid",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-04-image-laboratory.png",
+        "size_bytes": 796304,
+        "sha256": "afb0be3520fa51f5d3ac66049863091bcaa36c0e5a3bdf9827abb85d59372621"
+      },
+      "verified": true
+    },
+    "5_eda": {
+      "subview": "EDA (Exploratory Data Analysis)",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-06-eda.png",
+        "size_bytes": 118165,
+        "sha256": "61284ae4c635bda4d8ee5bbccd1ed47400e9b6dd3fe651487ce5cd95126b8251"
+      },
+      "verified": true
+    },
+    "6_pipeline": {
+      "subview": "Pipeline",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-07-pipeline.png",
+        "size_bytes": 145852,
+        "sha256": "6f24ab1c3b65a775c718d53d81efa90497619237d8f14aaef4e48e235d330dbb"
+      },
+      "verified": true
+    },
+    "7_splits": {
+      "subview": "Splits & Partitions",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-08-splits.png",
+        "size_bytes": 135380,
+        "sha256": "480a626380978e41c887ab448f93296539723661597d42d6878d128aec85844e"
+      },
+      "verified": true
+    },
+    "8_qa": {
+      "subview": "QA & Data Integrity",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-09-qa.png",
+        "size_bytes": 129188,
+        "sha256": "d4f9c570b64c2455441c45c1c48e4cd239c33e52c398815d2e2642ebb5150ff8"
+      },
+      "verified": true
+    },
+    "9_comparison_mode": {
+      "subview": "Comparison Mode & Dataset Library",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-02-dataset-library.png",
+        "size_bytes": 164103,
+        "sha256": "9cb8e6a698ea690132738bcfe9a04c6d76ed5311687eb539d62cf54b82f9241f"
+      },
+      "verified": true
+    },
+    "10_multichannel_viewer": {
+      "subview": "Multichannel Viewer & Models",
+      "evidence_capture": {
+        "status": "VERIFIED_ON_DISK",
+        "relative_path": "reports/demo/final_presentation_shots/1920-03-models-training.png",
+        "size_bytes": 239501,
+        "sha256": "a3d37baa84723a9a68f811e0d33abce3a2325158b12ae22de162da586ed082dc"
+      },
+      "preview_cache_assets_count": 32,
+      "verified": true
+    }
+  },
+  "runtime_smoke_summary": {
+    "total_screens_verified": 8,
+    "total_data_subviews_verified": 10,
+    "launchers_verified": 3,
+    "endpoints_verified": 5,
+    "all_evidence_captures_present_on_disk": true,
+    "zero_missing_assets": true,
+    "overall_smoke_gate": "PASS"
+  }
+}

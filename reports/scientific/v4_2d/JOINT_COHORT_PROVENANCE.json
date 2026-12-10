@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "title": "Joint Test Cohort Provenance and Storm Audit",
+    "phase": "V4.2D",
+    "gate": "GATE_1",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23",
+    "source_dataset_path": "data/raw/ibtracs_ni_v04r01.csv",
+    "source_dataset_sha256": "6e0dd2dde1f22c4bf03995beb21944bf5976536c747b23ba85c6d300aeab69ff"
+  },
+  "storm_2026299N16089_forensic_audit": {
+    "storm_id": "2026299N16089",
+    "cyclone_name": "ARNAB",
+    "season_year": 2026,
+    "first_observation_time_utc": "2026-10-26 00:00:00",
+    "last_observation_time_utc": "2026-10-28 12:00:00",
+    "raw_fixes_count": 21,
+    "windows_in_manifest": 6,
+    "exists_in_canonical_source": true,
+    "source_dataset_coverage_scope": "Canonical IBTrACS NI v04r01 repository file spans historical records from 1842 through operational year 2026 (including 2024 REMAL/ASNA/DANA/FENGAL, 2025 NIO events, and 2026 storms). Earlier narrative shorthand describing the corpus as '1980-2024' was a descriptive colloquialism for the historical training baseline era, not a truncation of the actual file.",
+    "track_partition_assignment": "test (RandomState(42) on all 473 storms >= 1980)",
+    "wind_partition_assignment": "test (RandomState(42) on 261 storms with unbroken USA_WIND)",
+    "trained_on_by_track_model": false,
+    "trained_on_by_wind_model": false,
+    "status": "LEGITIMATE_CANONICAL_TEST_RECORD"
+  },
+  "cohort_isolation_verification": {
+    "matched_storms_count": 10,
+    "matched_storms_list": [
+      "1987030N06089",
+      "1992207N18090",
+      "1994317N07070",
+      "1997133N03092",
+      "1999334N11118",
+      "2004332N02072",
+      "2014003N08086",
+      "2017147N14087",
+      "2021312N07090",
+      "2026299N16089"
+    ],
+    "leakage_audit": [
+      {
+        "sid": "1987030N06089",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "1992207N18090",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "1994317N07070",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "1997133N03092",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "1999334N11118",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "2004332N02072",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "2014003N08086",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "2017147N14087",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "2021312N07090",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      },
+      {
+        "sid": "2026299N16089",
+        "in_track_train": false,
+        "in_track_val": false,
+        "in_track_test": true,
+        "in_wind_train": false,
+        "in_wind_val": false,
+        "in_wind_test": true,
+        "leakage_detected": false
+      }
+    ],
+    "zero_leakage_guarantee": true
+  }
+}

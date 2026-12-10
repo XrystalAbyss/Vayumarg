@@ -1,0 +1,28 @@
+{
+  "retrospective_2358": {
+    "status_code": 200,
+    "availability_status": "RETROSPECTIVE_ARCHIVAL_ANALYSIS",
+    "observation_time_utc": "2023-06-13T00:02:47+00:00",
+    "predicted_wind_knots": 56.4,
+    "ground_truth_available": false
+  },
+  "issuance_aware_2358_rejected": {
+    "status_code": 422,
+    "detail": {
+      "status": "FUTURE_FRAME_REJECTED",
+      "causal_status": "FUTURE_FRAME_REJECTED",
+      "message": "Satellite crop 'BIPARJOY_20230612_2358_MULTICHANNEL.h5' scan_end_time_utc (2023-06-13T00:02:47+00:00) is after issue_time_utc (2023-06-13T00:00:00+00:00).",
+      "satellite_asset_ref": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "scan_start_time_utc": "2023-06-12T23:58:30+00:00",
+      "scan_end_time_utc": "2023-06-13T00:02:47+00:00",
+      "product_creation_time_utc": "2023-06-13T05:36:02+00:00",
+      "issue_time_utc": "2023-06-13T00:00:00+00:00"
+    }
+  },
+  "issuance_aware_2058_accepted": {
+    "status_code": 200,
+    "availability_status": "RETROSPECTIVE_HINDCAST",
+    "ingestion_availability": "UNVERIFIED",
+    "predicted_wind_knots": 49.2
+  }
+}

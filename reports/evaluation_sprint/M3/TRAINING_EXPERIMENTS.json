@@ -1,0 +1,15 @@
+{
+  "generated_utc": "2026-11-29",
+  "total_optuna_trials": 69,
+  "module_a_elapsed_seconds": 87.68,
+  "module_b_elapsed_seconds": 1376.7,
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "temp_c": 56.15,
+    "mem_used_mb": 1245.0,
+    "mem_total_mb": 6141.0
+  },
+  "tcir_dataset_sha256": "4f45f654f577891178ab6017a5ba969706094a6c5c07a85860ec89ea9604b9a4",
+  "insat_dataset_sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc",
+  "imd_wind_dataset_sha256": "6886ccb6a6cfdf6e781f0f4cdf8ace25022d3e74f4f80bbd5a207af671b434d9"
+}

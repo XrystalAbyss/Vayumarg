@@ -1,0 +1,700 @@
+<USER_REQUEST>
+# VAYUMARG 3.0 — G2.4A
+## Full Historical Storm Coverage, Remal/Fani Recovery & Scientific Data Completeness
+
+**Repository worktree:** `C:\Users\astra\Desktop\Project\Vayumarg-p13h`
+
+**Branch:** `feat/v3-p13h-unified-prototype`
+
+**Last reported accepted commit:** `a88df96`
+
+**Internal review:** November 18, 2026  
+**Release-candidate target:** November 24, 2026  
+**Hard deadline:** November 27, 2026
+
+## MISSION
+
+VAYUMARG currently demonstrates Biparjoy and Amphan effectively but does not provide consistently usable historical paths, named storm identities, satellite coverage, and available meteorological fields for other cyclones.
+
+Specific problems reported by the project owner:
+
+1. Cyclone Remal (2024) has only one satellite observation in the demo assets.
+2. Cyclone Fani (2019) has only one satellite observation in the demo assets.
+3. Other storms from the reported 51-storm IBTrACS test cohort may appear with missing measurements, incomplete tracks, blank panels, or `UNKNOWN STORM`.
+4. The 3D Earth, Cyclone Explorer, Trajectory Studio and Satellite Laboratory do not yet communicate historical data availability consistently.
+5. The application must be useful for historical cyclone exploration, not just two hand-curated demonstration cases.
+
+Your job is to investigate and correct the actual data pipeline, restore valid historical paths, resolve storm identities and expose all genuinely available scientific information.
+
+**Do not fabricate data or train new models.**
+
+---
+
+## PHASE 1 — Repository-wide data coverage audit
+
+Before modifying code, inventory the actual available datasets and their provenance.
+
+Inspect:
+
+- IBTrACS source CSV/NetCDF files.
+- Normalized historical storm records.
+- PostgreSQL-backed historical data.
+- Offline historical caches.
+- Replay scenario manifests.
+- Satellite granule inventories.
+- INSAT HDF5 crop manifests.
+- Satellite image paths.
+- Module A input manifests.
+- Module B training/evaluation manifests.
+- Model-ready historical sequences.
+- Files referenced by `ReplayService`.
+- Cyclone Explorer source data.
+- 2D/3D selection and rendering paths.
+
+Reconcile:
+- Total unique storms in the locally available North Indian Ocean catalog.
+- Number of storms in the reported independent test cohort.
+- Number of evaluation windows.
+- Number of storms with valid geographical tracks.
+- Number with usable Module B history.
+- Number with one authentic satellite observation.
+- Number with two or more authentic observations.
+- Number with three temporally valid frames.
+- Number with four-frame retrospective episodes.
+- Number with no local satellite imagery.
+
+Do not assume the reported 51 test storms represent the entire North Indian Ocean archive.
+
+Do not add Remal and Fani to that count unless their exact SIDs and cohort membership are verified.
+
+Produce one machine-readable coverage manifest keyed by canonical SID.
+
+---
+
+## PHASE 2 — Canonical storm identity resolution
+
+Fix every case where a known historical cyclone appears as `UNKNOWN STORM` because of a name, alias or database mapping failure.
+
+Use IBTrACS SID as the primary key.
+
+Preserve:
+
+- SID
+- Official or source-provided name
+- Season/year
+- Basin/subbasin
+- Agency identifiers and aliases
+- Earliest and latest verified records
+- Source filename/version
+- Available observation count
+- Track and satellite readiness
+
+Audit name resolution across:
+- IBTrACS CSV and normalized data.
+- Database ORM.
+- Offline cache.
+- FastAPI storm endpoints.
+- HistoricalReplayScreen.
+- AtmosphericEarth3DScreen.
+- Cyclone Explorer.
+- Satellite Laboratory.
+- Model Observatory.
+
+Match by stable SID rather than name-only strings.
+
+Normalize harmless formatting differences such as:
+- Case.
+- Whitespace.
+- Known agency aliases.
+- Storm identifier formatting.
+
+Never merge two distinct storms just because their names match.
+
+### Required display fallback
+
+If the source provides a valid named storm:
+
+`FANI (2019)`
+
+or:
+
+`REMAL (2024)`
+
+If the historical storm genuinely has no confirmed name:
+
+`Unnamed Cyclone — 2019 — [verified SID]`
+
+If source identity is unresolved:
+
+`Identity unresolved — [source SID]`
+
+Do not label a valid known SID as `UNKNOWN STORM` simply because a display-name field is empty.
+
+Do not invent names for genuinely unnamed storms.
+
+Add deterministic identity-resolution tests.
+
+---
+
+## PHASE 3 — Restore complete historical trajectories
+
+This is the highest-priority functional task.
+
+For Fani, Remal and each qualifying IBTrACS storm:
+
+1. Locate all source-backed historical position fixes.
+2. Verify the storm SID.
+3. Parse UTC timestamps.
+4. Validate latitude and longitude.
+5. Sort observations chronologically.
+6. Deduplicate exact repeated source records appropriately.
+7. Preserve original source provenance.
+8. Construct a geographical historical track.
+9. Render it on the CesiumJS Earth.
+10. Render it on the Leaflet precision map.
+11. Fit camera bounds to the selected cyclone.
+12. Provide a usable historical replay timeline.
+
+Do not require satellite imagery to render historical IBTrACS trajectories.
+
+Do not require a curated four-frame satellite scenario to make a cyclone selectable.
+
+Separate **generic historical track replay** from **curated satellite demonstration replay**.
+
+The original Biparjoy and Amphan curated scenarios must remain intact.
+
+### Map acceptance
+
+Selecting Fani or Remal must show its genuine historical track if available locally.
+
+Selecting a qualifying storm in the test cohort must show its available track, not an empty ocean map.
+
+The track should be spatially continuous for visualization, but interpolated points must not be represented as independently observed records.
+
+Handle missing fixes, unusually large observation gaps, duplicate timestamps and antimeridian cases correctly.
+
+Expose temporal gaps honestly.
+
+---
+
+## PHASE 4 — Make Module B usable for eligible storms
+
+The existing Module B methods are:
+
+- B0: Stationary persistence.
+- B1: Constant-motion geodesic baseline.
+- B2: Learned track GRU.
+- B3: Hybrid residual track forecast.
+
+Supported forecast horizons:
+- +6h
+- +12h
+- +24h
+
+Audit the actual history requirements of each model.
+
+For each storm and selected T0:
+
+- Determine whether the required historical observation sequence exists.
+- Apply the accepted source-specific preprocessing.
+- Load the actual frozen model.
+- Generate model predictions where eligible.
+- Preserve valid-time attribution.
+- Render all available projected trajectories.
+- Expose model readiness and fallback reasons.
+
+Expected behavior:
+
+**Track available, insufficient learned-model history**
+
+Display the historical track and the baseline methods that have enough inputs.
+
+Mark B2/B3 as `INSUFFICIENT_HISTORY` where necessary.
+
+**Track available, all input requirements satisfied**
+
+Execute the supported frozen models and render +6/+12/+24h positions.
+
+**No valid track**
+
+Report `TRACK_UNAVAILABLE` with an exact reason and source audit status.
+
+Do not silently substitute B1 for B2 or B3.
+
+Do not invent ML forecasts for storms without valid model inputs.
+
+Do not use post-T0 records as model input.
+
+For test-cohort storms, clearly distinguish replaying a frozen model on historical data from retraining or measuring independent generalization.
+
+---
+
+## PHASE 5 — Recover Remal and Fani satellite coverage
+
+This phase needs special care.
+
+### Step A — Discover existing genuine satellite data
+
+Search the local project and manifests for authentic INSAT imagery associated with:
+
+- Cyclone Fani (2019).
+- Cyclone Remal (2024).
+
+Search:
+- Raw HDF5 files.
+- Processed crops.
+- Multi-channel assets.
+- Archived granule manifests.
+- Existing downloaded observations.
+- Previously indexed but unregistered data.
+- Duplicate filenames and alternate folders.
+
+Determine whether each storm genuinely has only one frame or whether more data already exist but were never indexed.
+
+Distinguish:
+
+- One acquisition timestamp.
+- One spectral channel.
+- A single multi-channel acquisition.
+- A sequence of separate acquisition timestamps.
+
+These are not equivalent.
+
+### Step B — Establish model eligibility
+
+For a genuine single-frame TIR-1 crop:
+
+- Allow Module A CNN inference if preprocessing and checkpoint requirements are met.
+- Display the native predicted wind convention.
+- Preserve agency/source metadata.
+- Show the experimental cross-sensor warning.
+
+For the ConvLSTM:
+
+- Determine the exact required number of actual frames and temporal spacing.
+- Do not repeat one image to create a fake sequence.
+- Do not treat a visually interpolated frame as a genuine satellite observation.
+- Do not run the sequence model when the required observations are missing.
+
+### Step C — Assess missing archive acquisition
+
+If only one genuine observation is available locally, investigate whether additional historical L1B observations exist through legitimate ISRO MOSDAC access.
+
+Use only official archive sources and documented access methods.
+
+For each requested granule:
+- Record satellite.
+- Instrument.
+- Product type.
+- Acquisition timestamp.
+- Channel availability.
+- Spatial resolution.
+- Scan duration.
+- Archive reference.
+- Download permission.
+- Checksum where provided.
+
+Do not claim archival availability without verification.
+
+Do not download large multi-gigabyte archives automatically.
+
+First estimate required granules, file sizes and available local storage.
+
+If additional downloads require authentication or owner approval, produce an explicit acquisition plan and stop that operation.
+
+Never bypass MOSDAC access controls.
+
+### Step D — Ingestion if real additional data already exist
+
+When legitimate source files are locally available:
+
+1. Verify integrity.
+2. Preserve raw originals.
+3. Extract genuinely available channels.
+4. Reuse approved INSAT preprocessing.
+5. Associate the source with the correct SID and timestamp.
+6. Preserve scan metadata.
+7. Produce or update processed crop manifests.
+8. Index the resulting observation.
+9. Verify the viewer can render it.
+10. Verify Module A eligibility independently.
+
+No fabricated imagery.
+
+No unsupported synthetic multi-frame sequences.
+
+---
+
+## PHASE 6 — Unified data-availability contract
+
+Introduce or extend one authoritative coverage object for each storm.
+
+Suggested fields:
+
+```text
+storm_sid
+display_name
+season
+basin
+subbasin
+track:
+    available
+    observed_fix_count
+    first_time_utc
+    last_time_utc
+    source
+    quality_flags
+
+meteorology:
+    wind_available
+    wind_source_agency
+    wind_averaging_period
+    pressure_available
+    category_available
+    missing_fields
+
+satellite:
+    authentic_observation_count
+    acquisition_times
+    available_channels
+    source_instrument
+    module_a_eligible
+    convlstm_sequence_eligible
+    availability_status
+
+forecast:
+    b0_eligible
+    b1_eligible
+    b2_eligible
+    b3_eligible
+    supported_horizons
+    readiness_reasons
+
+verification:
+    future_truth_available
+    matched_horizons
+    cohort_membership
+    data_split
+
+provenance:
+    source_dataset
+    dataset_version
+    manifest_reference
+```
+
+Adapt this to existing schemas.
+
+Do not introduce a parallel database or duplicate source of truth unnecessarily.
+
+Make the status contract usable in:
+- Cyclone Explorer.
+- Atmospheric Atlas.
+- Cesium Earth.
+- Trajectory Studio.
+- Satellite Laboratory.
+- Model Observatory.
+
+---
+
+## PHASE 7 — Correct missing meteorological values
+
+Audit the selection of wind, pressure and classification fields.
+
+Use the actual source records.
+
+IBTrACS contains source-specific wind and pressure variables.
+
+Do not assume one agency's field is automatically interchangeable with another agency's field.
+
+Prioritize a configured native source convention and record the field used.
+
+For example:
+- `USA_WIND` is one-minute sustained.
+- A valid IMD wind measurement must preserve the appropriate IMD three-minute convention.
+- `WMO_WIND` must not automatically be labeled as IMD without checking the originating agency.
+
+Do not convert between averaging periods using unsupported universal factors.
+
+For each selected historical fix, show available values with:
+- Numeric value.
+- Unit.
+- Agency.
+- Averaging convention, where relevant.
+- Observation time.
+- Data quality/status.
+
+If the preferred field is missing but another legitimate agency provides the measurement:
+
+Display the alternative source value with explicit source labeling.
+
+Do not silently call it an IMD value.
+
+If no valid measurement exists:
+
+Display `Not reported by available source`, not a fabricated number.
+
+Do not default a missing wind measurement to the Depression category.
+
+Do not confuse historical peak intensity with intensity at the selected T0.
+
+Distinguish actual zero from missing/null.
+
+---
+
+## PHASE 8 — Upgrade Cyclone Explorer and 3D Earth
+
+Use the existing approved Atmospheric Atlas design.
+
+Do not redesign the interface.
+
+### Cyclone Explorer
+
+Make the list dynamically reflect the actual catalog.
+
+Provide:
+- Search by storm name.
+- Search by SID.
+- Season/year.
+- Basin.
+- Historical track availability.
+- Satellite observation count.
+- Module A eligibility.
+- Module B eligibility.
+- Retrospective verification availability.
+
+Do not label all cataloged storms as fully satellite-ready.
+
+### Detail screen
+
+For a selected storm, show:
+
+**Storm identity**
+
+Name, year, basin, SID.
+
+**Historical track**
+
+Real geographical route and chronological coverage.
+
+**Meteorological observations**
+
+Available position, native wind, pressure, classification, and timestamps.
+
+**Satellite intelligence**
+
+Available observations and channel coverage.
+
+**Forecast readiness**
+
+Which models can actually predict from the selected T0.
+
+**Data limitations**
+
+Missing values and missing satellite frames, with reasons.
+
+### 3D Earth
+
+Selecting any eligible catalog storm should update:
+- Earth camera.
+- Historical path.
+- T0 location.
+- Timeline.
+- Forecast markers.
+- Model inspector.
+- Satellite inset.
+- Verification state.
+
+Use the selected storm SID everywhere.
+
+Prevent stale Biparjoy labels from remaining after selecting Fani, Remal or another storm.
+
+### Satellite Laboratory
+
+If a storm has one authentic image, render that image rather than leaving the entire screen blank.
+
+Clearly show:
+
+`1 authentic satellite observation available`
+
+And, where true:
+
+`Multi-frame temporal nowcasting unavailable — insufficient distinct acquisitions.`
+
+Avoid reporting `NO DATA` when a valid single observation exists.
+
+---
+
+## PHASE 9 — Browser and scientific tests
+
+Add acceptance tests covering:
+
+1. Known name resolution for Fani.
+2. Known name resolution for Remal.
+3. SID-based storm lookup.
+4. Genuine unnamed cyclone handling.
+5. Missing name but valid SID.
+6. No collision between identical storm names in different years.
+7. Full historical track reconstruction.
+8. Correct chronology.
+9. Missing timestamp gaps.
+10. Baseline forecasting eligibility.
+11. GRU/hybrid history eligibility.
+12. Module A single-frame CNN eligibility.
+13. ConvLSTM rejection of insufficient distinct frames.
+14. Available alternative-agency wind values.
+15. Correct missing-wind behavior.
+16. Native wind averaging conventions.
+17. Satellite observation count.
+18. Accurate model fallback labeling.
+19. T0 causal cutoff.
+20. No future observations in training/inference inputs.
+21. 2D/3D storm selection consistency.
+22. No `UNKNOWN STORM` for valid named catalog entries.
+23. Offline-cache catalog access without PostgreSQL.
+24. Actual replay for Fani.
+25. Actual replay for Remal.
+26. At least three additional storm IDs drawn deterministically from the verified test cohort.
+
+Do not rely only on mocked API responses.
+
+Run actual integration and browser tests against the available historical source data.
+
+Preserve existing scientific regression tests.
+
+---
+
+## PHASE 10 — Coverage acceptance report
+
+Produce a machine-derived matrix for the actual dataset.
+
+For each relevant storm, report:
+
+| Storm | SID | Track fixes | Wind coverage | Pressure coverage | Satellite frames | CNN eligible | ConvLSTM eligible | B0/B1/B2/B3 eligibility |
+|---|---|---|---|---|---|---|---|---|
+
+Include all 51 reported independent test storms if they are present and identifiable in the verified evaluation manifest.
+
+Also include Fani and Remal, whether or not they belong to those 51.
+
+Do not manually invent rows or counts.
+
+If the locally available evaluation manifest does not expose all 51 storm SIDs, report the exact blocker.
+
+Distinguish:
+- Verified source record.
+- Available local asset.
+- Model-ready observation.
+- Missing local asset.
+- Archive availability not yet verified.
+
+### Required demonstration
+
+Demonstrate:
+
+**Fani (2019)**
+- Correct identity.
+- Authentic historical path.
+- Valid available historical observations.
+- Available model forecasts.
+- Truthful satellite frame status.
+
+**Remal (2024)**
+- Same criteria.
+
+**At least three additional test-cohort cyclones**
+- Correct identity.
+- Historical track.
+- Actual values where source-backed.
+- Supported forecast model outputs.
+- Honest missing-data handling.
+
+**Biparjoy and Amphan**
+- No regressions to existing full satellite and forecast demos.
+
+Take actual browser screenshots.
+
+---
+
+## SCOPE & SAFETY
+
+Do not train new models.
+Do not modify frozen checkpoints.
+Do not fabricate satellite frames.
+Do not replace authentic raw files.
+Do not mutate the original IBTrACS source.
+Do not reset or alter the primary database.
+Do not create a new repository.
+Do not consolidate worktrees.
+Do not overwrite active G2.4 ML-provenance work.
+Do not execute large historical downloads without authorization.
+Do not push or deploy.
+Do not release-tag without owner acceptance.
+
+If database credentials are unavailable, use and validate the existing authorized read-only/local-cache routes.
+
+Ensure the original two curated scenarios continue to work.
+
+## COMPLETION CRITERIA
+
+This milestone is complete only when:
+
+1. Fani and Remal show correct storm identities.
+2. Their actual historical tracks are accessible.
+3. Their legitimate satellite observations are discoverable and displayed.
+4. Satellite-frame limitations are reported accurately.
+5. Qualified Module B models run where sufficient history exists.
+6. Source-backed wind and pressure are displayed when available.
+7. The reported 51-storm cohort is indexed by actual SID.
+8. No valid named catalog storm is incorrectly displayed as `UNKNOWN STORM`.
+9. 3D and 2D mapping use the same canonical storm identity.
+10. Tests and actual browser replays support the result.
+
+### Final report
+
+STATUS:
+
+BRANCH / COMMIT:
+
+TOTAL UNIQUE HISTORICAL STORMS:
+
+VERIFIED TEST COHORT:
+
+FANI COVERAGE:
+
+REMAL COVERAGE:
+
+STORM IDENTITY FIX:
+
+TRACK REPLAY COVERAGE:
+
+SATELLITE FRAME INVENTORY:
+
+MODEL ELIGIBILITY COUNTS:
+
+MISSING METEOROLOGICAL FIELDS:
+
+ARCHIVE ACQUISITION REQUIREMENTS:
+
+TESTS PASSED / FAILED / SKIPPED:
+
+REAL SCREENSHOTS:
+
+REMAINING LIMITATIONS:
+
+NEXT THREE ACTIONS:
+
+**Primary objective: Make VAYUMARG a genuine multi-cyclone historical forecasting platform, not a two-cyclone showcase with an incomplete catalog.**
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-15T18:02:16+05:30.
+
+The user's current state is as follows:
+Active Document: c:\Users\astra\Desktop\Project\Vayumarg-p13h\reports\v3\G2_4_IBTRACS_MODULE_B_AUDIT.md (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1
+Other open documents:
+- c:\Users\astra\Desktop\Project\Vayumarg-p13h\reports\v3\G2_4_TCIR_AND_INSAT_AUDIT.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\astra\Desktop\Project\Vayumarg-p13h\reports\v3\G2_4_MODEL_INVENTORY.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\astra\Desktop\Project\Vayumarg-p13h\reports\v3\P1_3H_G23_C3D_ACCEPTANCE_REPORT.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\astra\Desktop\Project\Vayumarg-p13h\tests\unit\test_p13h_g22_trajectory_projection.py (LANGUAGE_UNSPECIFIED)
+- c:\Users\astra\Desktop\Project\Vayumarg-p13h\docs\coordination\P1_3H_G1R_ACCEPTANCE_REPORT.md (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>

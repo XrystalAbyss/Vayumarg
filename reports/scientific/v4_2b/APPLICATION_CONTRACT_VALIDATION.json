@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "validation_title": "Vayumarg 4.2B Application Contract and Provenance Audit",
+    "phase": "V4.2B",
+    "audit_timestamp_iso": "2026-11-22T23:55:00Z",
+    "auditor": "Antigravity (Gemini 3.8 Flash)",
+    "canonical_root": "C:/Users/astra/Desktop/Project/Vayumarg"
+  },
+  "api_contracts": {
+    "fastapi_endpoints_audited": [
+      "/api/v1/cyclone/{sid}/replay",
+      "/api/v1/forecast",
+      "/api/v1/diagnostics/system-health",
+      "/api/v1/audit/dataset-manifests"
+    ],
+    "decoupled_architecture": {
+      "module_b_independent_of_module_a": true,
+      "track_model_independent_of_wind_model": true,
+      "response_schema_separation": {
+        "track_forecast": {
+          "model_id": "B3_Hybrid",
+          "provenance": "track_hybrid_residual_best.pt",
+          "horizons_supported_h": [6, 12, 24],
+          "target_horizons_unsupported": [48, 72]
+        },
+        "wind_forecast": {
+          "model_id": "W0_Persistence_Operational",
+          "provenance": "Observed origin fix",
+          "convention_tag": "PRESERVE_AGENCY_CONVENTION",
+          "legacy_b2_convention_tag": "UNVERIFIED_MIXED_AGENCY"
+        }
+      }
+    },
+    "provenance_and_label_integrity": {
+      "universal_088_factor_eliminated": true,
+      "unsupported_1min_claims_removed_for_b2": true,
+      "b2_conventions_status": "Officially tagged UNVERIFIED_MIXED_AGENCY in API documentation and schema responses",
+      "missing_observation_handling": "Returns observed_status: MISSING with null coordinates and null wind speed; zero synthetic data hallucination",
+      "terminal_dissipation_handling": "Cyclone termination halts forecast generation without extrapolating unphysical fixes beyond dissipation"
+    }
+  },
+  "frontend_ui_contracts": {
+    "screens_verified": [
+      "OverviewScreen",
+      "CycloneExplorerScreen",
+      "SatelliteLabScreen",
+      "TrajectoryStudioScreen",
+      "AtmosphericEarth3DScreen",
+      "HistoricalReplayScreen",
+      "ModelLabScreen",
+      "DatasetLabScreen"
+    ],
+    "null_safety_guards_present": true,
+    "provenance_pills_displayed": true,
+    "agency_convention_badges_displayed": true,
+    "cesium_3d_globe_null_coordinate_resilience": true,
+    "production_build_clean": true
+  },
+  "checkpoint_immutability_status": {
+    "models/vayumarg/vision/satellite_cnn_best.pt": {
+      "verified_sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "mutation_detected": false
+    },
+    "models/vayumarg/track_hybrid_residual_best.pt": {
+      "verified_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "mutation_detected": false
+    },
+    "models/vayumarg/track_gru_best.pt": {
+      "verified_sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+      "mutation_detected": false
+    }
+  },
+  "validation_verdict": "V4_2B_APPLICATION_CONTRACTS_PASSED_ALL_CHECKS"
+}

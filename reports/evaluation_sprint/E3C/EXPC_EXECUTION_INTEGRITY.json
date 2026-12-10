@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2026-11-30T05:32:36.206419+00:00",
+  "production_default": "satellite_cnn",
+  "opt_in_experimental": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+  "three_seeds_executed": true,
+  "sha256_verified_before_load": true,
+  "ensemble_arithmetic_mean_verified": true,
+  "unknown_model_rejected_422": true,
+  "jtwc_1min_preserved": true,
+  "imd_3min_separate": true,
+  "l1b_vs_l1c_domain_caveat_documented": true
+}

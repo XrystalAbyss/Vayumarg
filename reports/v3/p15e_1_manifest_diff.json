@@ -1,0 +1,129 @@
+{
+  "from": "p15e_0_candidate_granules.json",
+  "to": "p15e_1_frozen_manifest.json",
+  "storms": {
+    "BULBUL": {
+      "retained": 14,
+      "added": [
+        "3RIMG_05NOV2019_2353_L1C_SGP_V01R00.h5",
+        "3RIMG_06NOV2019_2353_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5",
+        "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5"
+      ]
+    },
+    "HIKKA": {
+      "retained": 16,
+      "added": [],
+      "removed": []
+    },
+    "MAHA": {
+      "retained": 16,
+      "added": [],
+      "removed": []
+    },
+    "MEKUNU": {
+      "retained": 16,
+      "added": [],
+      "removed": []
+    },
+    "MOCHA": {
+      "retained": 16,
+      "added": [],
+      "removed": []
+    },
+    "TEJ": {
+      "retained": 15,
+      "added": [
+        "3RIMG_24OCT2023_1215_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_24OCT2023_1458_L1C_SGP_V01R00.h5"
+      ]
+    },
+    "VAYU": {
+      "retained": 15,
+      "added": [
+        "3RIMG_17JUN2019_1428_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_17JUN2019_1758_L1C_SGP_V01R00.h5"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "storm": "BULBUL",
+      "removed": "3RIMG_05NOV2019_2358_L1C_SGP_V01R00.h5",
+      "added": "3RIMG_05NOV2019_2353_L1C_SGP_V01R00.h5",
+      "reason": "source scene shared with MAHA (coexisting cyclones, Nov 2019)",
+      "removed_daylight": "twilight",
+      "added_daylight": "twilight",
+      "removed_wind_kt": 30.0,
+      "added_wind_kt": 30.0,
+      "removed_phase": "early",
+      "added_phase": null,
+      "added_gId": "7803609",
+      "added_utc": "2019-11-05T23:53:00Z",
+      "added_nearest_fix_utc": "2019-11-06T00:00:00Z",
+      "added_offset_minutes": 7.0,
+      "added_solar_elevation_deg": -5.7,
+      "added_size_mb_estimate": 37.39
+    },
+    {
+      "storm": "BULBUL",
+      "removed": "3RIMG_06NOV2019_2358_L1C_SGP_V01R00.h5",
+      "added": "3RIMG_06NOV2019_2353_L1C_SGP_V01R00.h5",
+      "reason": "source scene shared with MAHA (coexisting cyclones, Nov 2019)",
+      "removed_daylight": "twilight",
+      "added_daylight": "night",
+      "removed_wind_kt": 35.0,
+      "added_wind_kt": 35.0,
+      "removed_phase": "intensifying",
+      "added_phase": null,
+      "added_gId": "7809038",
+      "added_utc": "2019-11-06T23:53:00Z",
+      "added_nearest_fix_utc": "2019-11-07T00:00:00Z",
+      "added_offset_minutes": 7.0,
+      "added_solar_elevation_deg": -6.36,
+      "added_size_mb_estimate": 37.3
+    },
+    {
+      "storm": "TEJ",
+      "removed": "3RIMG_24OCT2023_1458_L1C_SGP_V01R00.h5",
+      "added": "3RIMG_24OCT2023_1215_L1C_SGP_V01R00.h5",
+      "reason": "nearest IMD fix has no position, so solar geometry is unknown",
+      "removed_daylight": "unknown",
+      "added_daylight": "day",
+      "removed_wind_kt": null,
+      "added_wind_kt": 25.0,
+      "removed_phase": "weakening",
+      "added_phase": null,
+      "added_gId": "12496681",
+      "added_utc": "2023-10-24T12:15:00Z",
+      "added_nearest_fix_utc": "2023-10-24T12:00:00Z",
+      "added_offset_minutes": 15.0,
+      "added_solar_elevation_deg": 28.6,
+      "added_size_mb_estimate": 47.15
+    },
+    {
+      "storm": "VAYU",
+      "removed": "3RIMG_17JUN2019_1758_L1C_SGP_V01R00.h5",
+      "added": "3RIMG_17JUN2019_1428_L1C_SGP_V01R00.h5",
+      "reason": "nearest IMD fix has no position, so solar geometry is unknown",
+      "removed_daylight": "unknown",
+      "added_daylight": "twilight",
+      "removed_wind_kt": null,
+      "added_wind_kt": 20.0,
+      "removed_phase": "weakening",
+      "added_phase": null,
+      "added_gId": "7423793",
+      "added_utc": "2019-06-17T14:28:00Z",
+      "added_nearest_fix_utc": "2019-06-17T12:00:00Z",
+      "added_offset_minutes": 148.0,
+      "added_solar_elevation_deg": -3.71,
+      "added_size_mb_estimate": 37.83
+    }
+  ]
+}

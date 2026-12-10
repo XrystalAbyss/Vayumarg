@@ -1,0 +1,68 @@
+{
+  "generated_utc": "2026-11-29",
+  "total_crops": 69,
+  "usa_wind_bins": {
+    "td_lt_34kt": 10,
+    "ts_34_63kt": 28,
+    "cat1_plus_ge_64kt": 31,
+    "major_ge_96kt": 3
+  },
+  "by_storm": {
+    "2016341N08092": {
+      "storm_name": "VARDAH",
+      "basin": "BB",
+      "split": "val",
+      "crops": 10,
+      "ge_64kt": 5,
+      "max_usa_wind_kt": 80.0
+    },
+    "2017147N14087": {
+      "storm_name": "MORA",
+      "basin": "BB",
+      "split": "test",
+      "crops": 10,
+      "ge_64kt": 5,
+      "max_usa_wind_kt": 80.0
+    },
+    "2018136N11054": {
+      "storm_name": "SAGAR",
+      "basin": "AS",
+      "split": "test",
+      "crops": 10,
+      "ge_64kt": 1,
+      "max_usa_wind_kt": 65.0
+    },
+    "2018281N14088": {
+      "storm_name": "TITLI",
+      "basin": "BB",
+      "split": "val",
+      "crops": 9,
+      "ge_64kt": 5,
+      "max_usa_wind_kt": 100.0
+    },
+    "2018314N12093": {
+      "storm_name": "GAJA",
+      "basin": "BB",
+      "split": "test",
+      "crops": 10,
+      "ge_64kt": 5,
+      "max_usa_wind_kt": 80.0
+    },
+    "2020153N13072": {
+      "storm_name": "NISARGA",
+      "basin": "AS",
+      "split": "test",
+      "crops": 10,
+      "ge_64kt": 5,
+      "max_usa_wind_kt": 85.0
+    },
+    "2026299N16089": {
+      "storm_name": "ARNAB",
+      "basin": "BB",
+      "split": "test",
+      "crops": 10,
+      "ge_64kt": 5,
+      "max_usa_wind_kt": 115.0
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "2017147N14087": {
+    "storm_name": "MORA",
+    "basin": "BB",
+    "track_type": "main",
+    "valid_sample_count": 10,
+    "intensity_range_kt": [
+      25.0,
+      80.0
+    ],
+    "expb_mae_kt": 22.1676,
+    "expc_mae_kt": 20.599,
+    "zero_shot_mae_kt": 22.3729,
+    "expb_bias_kt": -20.8622,
+    "expc_bias_kt": -19.5614,
+    "zero_shot_bias_kt": -19.7875,
+    "failure_count": 0
+  },
+  "2018136N11054": {
+    "storm_name": "SAGAR",
+    "basin": "AS",
+    "track_type": "main",
+    "valid_sample_count": 10,
+    "intensity_range_kt": [
+      20.0,
+      65.0
+    ],
+    "expb_mae_kt": 15.4194,
+    "expc_mae_kt": 13.657,
+    "zero_shot_mae_kt": 13.2488,
+    "expb_bias_kt": -10.2144,
+    "expc_bias_kt": -11.9875,
+    "zero_shot_bias_kt": -12.4091,
+    "failure_count": 0
+  },
+  "2018314N12093": {
+    "storm_name": "GAJA",
+    "basin": "BB",
+    "track_type": "main",
+    "valid_sample_count": 10,
+    "intensity_range_kt": [
+      30.0,
+      80.0
+    ],
+    "expb_mae_kt": 13.4293,
+    "expc_mae_kt": 8.0854,
+    "zero_shot_mae_kt": 13.8263,
+    "expb_bias_kt": 10.0415,
+    "expc_bias_kt": 4.0026,
+    "zero_shot_bias_kt": -8.5238,
+    "failure_count": 0
+  },
+  "2020153N13072": {
+    "storm_name": "NISARGA",
+    "basin": "AS",
+    "track_type": "main",
+    "valid_sample_count": 10,
+    "intensity_range_kt": [
+      20.0,
+      85.0
+    ],
+    "expb_mae_kt": 24.4264,
+    "expc_mae_kt": 22.0516,
+    "zero_shot_mae_kt": 26.5363,
+    "expb_bias_kt": -22.0354,
+    "expc_bias_kt": -20.7192,
+    "zero_shot_bias_kt": -25.5087,
+    "failure_count": 0
+  },
+  "2026299N16089": {
+    "storm_name": "ARNAB",
+    "basin": "BB",
+    "track_type": "PROVISIONAL",
+    "valid_sample_count": 10,
+    "intensity_range_kt": [
+      35.0,
+      115.0
+    ],
+    "expb_mae_kt": 15.1842,
+    "expc_mae_kt": 16.5211,
+    "zero_shot_mae_kt": 27.6557,
+    "expb_bias_kt": -6.9878,
+    "expc_bias_kt": -15.7263,
+    "zero_shot_bias_kt": -26.7494,
+    "failure_count": 0
+  }
+}

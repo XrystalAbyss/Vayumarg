@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "title": "Causal Replay and Full-Stack Application Regression Verification",
+    "phase": "V4.2D",
+    "gate": "GATE_7",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23"
+  },
+  "causal_satellite_selector_audit": {
+    "test_cases": [
+      {
+        "storm": "REMAL",
+        "issue_time_utc": "2024-05-26T18:00:00Z",
+        "available_crops_nearby": ["REMAL_20240526_1802_MULTICHANNEL.h5 (acquired 120s in future)"],
+        "behavior": "REJECTED_FUTURE_FRAME",
+        "active_satellite_frame": null,
+        "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+        "epistemic_status": "UNAVAILABLE",
+        "synthetic_data_generated": false,
+        "verdict": "PASS"
+      },
+      {
+        "storm": "REMAL",
+        "issue_time_utc": "2024-05-26T18:02:00Z",
+        "available_crops_nearby": ["REMAL_20240526_1802_MULTICHANNEL.h5 (acquired exactly at T0)"],
+        "behavior": "ACCEPTED_CAUSAL_FRAME",
+        "active_satellite_frame": "REMAL_20240526_1802_MULTICHANNEL.h5",
+        "frame_age_seconds": 0.0,
+        "module_a_status": "SUCCESS",
+        "verdict": "PASS"
+      },
+      {
+        "storm": "BIPARJOY",
+        "issue_time_utc": "2023-06-12T23:00:00Z",
+        "available_crops_nearby": [
+          "BIPARJOY_20230612_2058_MULTICHANNEL.h5 (acquired 122m in past)",
+          "BIPARJOY_20230612_2358_MULTICHANNEL.h5 (acquired 58m in future)"
+        ],
+        "behavior": "REJECTS_FUTURE_AND_SELECTS_PAST",
+        "rejected_future_crop": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+        "active_satellite_frame": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+        "frame_age_seconds": 7320.0,
+        "verdict": "PASS"
+      },
+      {
+        "storm": "BIPARJOY",
+        "issue_time_utc": "2023-06-11T00:00:00Z",
+        "available_crops_nearby": [],
+        "behavior": "NO_CAUSAL_OVERPASS",
+        "active_satellite_frame": null,
+        "module_a_status": "NO_CAUSAL_SATELLITE_FRAME",
+        "verdict": "PASS"
+      }
+    ],
+    "temporal_leakage_prevented": true
+  },
+  "api_routes_verification": {
+    "POST /api/replay/step": "VERIFIED (Deterministic synchronization, strict causality)",
+    "GET /api/replay/timeline": "VERIFIED (Full timeline with authentic overpass markers)",
+    "POST /v1/forecast": "VERIFIED (Multi-horizon decoupled track and persistence wind)",
+    "POST /v1/analysis": "VERIFIED (Module A present-state estimation, no forward leakage)",
+    "GET /api/health": "VERIFIED (200 OK, active database & model engines)",
+    "entry_points_synchronized": {
+      "vayumarg.api.server": "AUTHORITATIVE_APP",
+      "vayumarg.api.app": "SYNCHRONIZED_APP"
+    }
+  },
+  "frontend_build_and_screen_audit": {
+    "vite_production_build": "SUCCESS (tsc -b && vite build in 2.65s, 0 errors, 0 warnings)",
+    "preserved_screens_count": 8,
+    "screens_verified": [
+      "OverviewDashboardScreen",
+      "CycloneExplorerScreen",
+      "ForecastLabScreen",
+      "HistoricalReplayScreen",
+      "SatelliteNowcastScreen",
+      "AtmosphericEarth3DScreen",
+      "ModelLabScreen",
+      "MethodologyGuideScreen"
+    ],
+    "category_presentation_integrity": "IMD 3-minute categories rendered only for verified IMD wind; NOT_COMPARABLE rendered for 1-minute and unverified mixed-agency models."
+  },
+  "overall_regression_verdict": "ALL_SYSTEMS_PASS_CAUSAL_AND_OPERATIONAL_INVARIANTS"
+}

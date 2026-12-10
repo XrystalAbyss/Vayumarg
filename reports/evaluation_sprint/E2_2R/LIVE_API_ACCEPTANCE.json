@@ -1,0 +1,15 @@
+{
+  "v1_health_status_code": 200,
+  "v1_health_status": "OPERATIONAL",
+  "cold_replay_step_ms": 3428.13,
+  "v1_forecast_lgbm": {
+    "status_code": 200,
+    "executed_model_id": "hybrid_residual",
+    "executed_wind_model_id": "imd_lgbm",
+    "wind_predictions_kt": [
+      87.3,
+      86.1,
+      82.8
+    ]
+  }
+}

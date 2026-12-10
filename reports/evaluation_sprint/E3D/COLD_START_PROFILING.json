@@ -1,0 +1,13 @@
+{
+  "torch_import_ms": 15126.54,
+  "cuda_context_init_ms": 1006.53,
+  "db_and_storm_history_load_ms": 5154.41,
+  "replay_service_import_ms": 14851.92,
+  "first_get_replay_step_ms": 10906.69,
+  "second_warm_get_replay_step_ms": 228.19,
+  "lgbm_cold_load_ms": 39.33,
+  "compact_gru_cold_load_ms": 29.22,
+  "total_cold_script_ms": 32194.17,
+  "executed_model_id": "hybrid_residual",
+  "executed_wind_model_id": "w0_persistence"
+}

@@ -10,10 +10,12 @@ Provides:
 import json
 import os
 import platform
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -191,6 +193,134 @@ def secure_wipe_file(file_path: Path) -> None:
         logger.warning("Secure wipe warning for %s: %s", file_path, e)
 
 
+# --- Sanitized subprocess diagnostics ---------------------------------------
+# The official client prints account identifiers, URLs and auth material. Raw
+# output must never reach persistent logs, so only an allowlisted summary plus a
+# redacted excerpt is retained.
+_DIAG_DIR = Path("reports/v3/diagnostics")
+
+_SENSITIVE_RE = [
+    (re.compile(r"Bearer\s+[A-Za-z0-9._\-]+", re.IGNORECASE), "Bearer [REDACTED]"),
+    (re.compile(r"\b(password|passwd|pwd)\b\s*[:=]\s*\S+", re.IGNORECASE), r"\1=[REDACTED]"),
+    (re.compile(r"\b(username|email)\b\s*[:=]\s*\S+", re.IGNORECASE), r"\1=[REDACTED]"),
+    (re.compile(r"\b(access_token|refresh_token|token)\b\s*[:=]\s*\S+", re.IGNORECASE), r"\1=[REDACTED]"),
+    (re.compile(r"authorization\s*[:=]\s*\S+", re.IGNORECASE), "authorization=[REDACTED]"),
+]
+
+_CLIENT_MARKERS = [
+    "File Not Available on the Server",
+    "Already Exists",
+    "Validation Error",
+    "Invalid Username/Password",
+    "Invalid/Expired Token",
+    "NOT_RELEASED",
+    "No Permission to Write",
+    "Network Error",
+    "Server Unavailable",
+    "Download Complete!",
+    "Files Skipped for Download",
+]
+
+
+def _redact_text(text: str, secrets: list[str] | None = None) -> str:
+    out = text or ""
+    for pat, repl in _SENSITIVE_RE:
+        out = pat.sub(repl, out)
+    for secret in secrets or []:
+        if secret:
+            out = out.replace(secret, "[REDACTED]")
+    return out
+
+
+def _classify_client_output(stdout: str, stderr: str) -> dict[str, Any]:
+    """Return an allowlisted diagnostic summary extracted from client output."""
+    blob = "\n".join([stdout or "", stderr or ""])
+    categories = [m for m in _CLIENT_MARKERS if m in blob]
+    status = None
+    m = re.search(r"Status Code:\s*(\d{3})", blob)
+    if m:
+        status = int(m.group(1))
+    return {
+        "provider_error_categories": categories,
+        "http_status": status,
+        "files_announced_downloading": len(re.findall(r"Downloading:\s", blob)),
+        "skipped_reported": _safe_int(r"Files Skipped for Download:\s*(\d+)", blob),
+        "downloaded_reported": _safe_int(r"Total No\. of Files Downloaded:\s*(\d+)", blob),
+    }
+
+
+def _safe_int(pattern: str, text: str) -> int | None:
+    m = re.search(pattern, text)
+    return int(m.group(1)) if m else None
+
+
+def _write_diagnostic(payload: dict[str, Any]) -> None:
+    try:
+        _DIAG_DIR.mkdir(parents=True, exist_ok=True)
+        ts = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
+        name = f"p15b_diag_{payload.get('granule_id') or 'batch'}_{ts}.json"
+        (_DIAG_DIR / name).write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    except Exception as e:  # pragma: no cover - diagnostics must never break a download
+        logger.warning("Could not write sanitized diagnostic: %s", e)
+
+
+def _apply_resume_hardening(script_text: str) -> str:
+    """Resume an interrupted transfer with HTTP Range instead of restarting.
+
+    Applied only to the ephemeral client copy; the vendored official client is
+    never modified.  On a 206 response Content-Length is the *remaining* payload,
+    so the true total is the resumed prefix plus those bytes.
+    """
+    if "# Range-resume hardening" in script_text:
+        return script_text
+
+    # 1. send a Range header when a partial payload is already on disk
+    script_text = script_text.replace(
+        "                response = requests.get(download_url, headers=headers, params=params, stream=True, timeout=(15, 120))",
+        "                # Range-resume hardening\n"
+        "                # tmp_file_path is only assigned after the request upstream,\n"
+        "                # so derive it here or the first attempt can never resume\n"
+        "                if not tmp_file_path and file_path:\n"
+        "                    tmp_file_path = file_path + \".part\"\n"
+        "                _resume_bytes = 0\n"
+        "                if tmp_file_path and os.path.exists(tmp_file_path):\n"
+        "                    _resume_bytes = os.path.getsize(tmp_file_path)\n"
+        "                if _resume_bytes:\n"
+        "                    headers = dict(headers)\n"
+        '                    headers["Range"] = "bytes=%d-" % _resume_bytes\n'
+        "                response = requests.get(download_url, headers=headers, params=params, stream=True, timeout=(15, 120))\n",
+    )
+
+    # 2. keep the partial payload instead of deleting it
+    script_text = script_text.replace(
+        "                    os.remove(tmp_file_path)",
+        "                    pass  # keep the partial payload for a Range resume",
+    )
+    script_text = script_text.replace("Deleting and Restarting", "Resuming")
+
+    # 3. append only when the server honoured the Range request (206)
+    script_text = script_text.replace(
+        '                with open(tmp_file_path, "wb") as file:',
+        '                _mode = "ab" if (response.status_code == 206 and tmp_file_path and os.path.exists(tmp_file_path)) else "wb"\n'
+        '                with open(tmp_file_path, _mode) as file:',
+    )
+
+    # 4. rename only once the true full payload is present
+    script_text = script_text.replace(
+        "                os.rename(tmp_file_path, file_path)",
+        "                if response.status_code == 416:\n"
+        "                    os.rename(tmp_file_path, file_path)\n"
+        "                    return file_path\n"
+        "                # On a 206 resume Content-Length is the REMAINING payload\n"
+        "                _expected_total = (_resume_bytes + total_size) if response.status_code == 206 else total_size\n"
+        "                if _expected_total and os.path.getsize(tmp_file_path) < _expected_total:\n"
+        '                    print("[WARNING] %s incomplete (%d/%d bytes); will retry" % (filename, os.path.getsize(tmp_file_path), _expected_total))\n'
+        "                    return None\n"
+        "                os.rename(tmp_file_path, file_path)",
+    )
+    return script_text
+
+
 class SecureMOSDACDownloader:
     """Ephemeral execution harness for official ISRO MOSDAC downloader (mdapi.py)."""
 
@@ -267,7 +397,14 @@ class SecureMOSDACDownloader:
                     "stream=True, timeout=5)",
                     "stream=True, timeout=(15, 120))",
                 )
-                dest_script.write_text(script_text, encoding="utf-8")
+
+            # Defensive hardening: resume an interrupted transfer with HTTP Range
+            # instead of the upstream client's delete-and-restart-from-zero, which
+            # can never finish a large granule on an unstable link.  Applied only to
+            # this ephemeral copy; the vendored official client is never modified.
+            script_text = _apply_resume_hardening(script_text)
+            resume_hardened = "# Range-resume hardening" in script_text
+            dest_script.write_text(script_text, encoding="utf-8")
 
             # Build ephemeral config
             config_payload = {
@@ -309,7 +446,8 @@ class SecureMOSDACDownloader:
             )
 
             # Inspect output for authentication error indicators
-            stdout = proc.stdout or ""
+            stdout = proc.stdout if isinstance(proc.stdout, str) else ""
+            stderr = proc.stderr if isinstance(proc.stderr, str) else ""
 
             if "Invalid Username/Password" in stdout or "Validation Error: Status 401" in stdout:
                 logger.error("MOSDAC Authentication failed: Invalid credentials.")
@@ -327,17 +465,45 @@ class SecureMOSDACDownloader:
             )
             new_files = sorted(current_files - pre_existing)
 
+            # Persist only sanitized, allowlisted diagnostics (never raw output).
+            diag = _classify_client_output(stdout, stderr)
+            diag.update(
+                {
+                    "granule_id": granule_id,
+                    "expected_filename": expected_filename,
+                    "exit_code": proc.returncode,
+                    "execution_directory": str(temp_dir),
+                    "resolved_download_directory": str(download_target_dir),
+                    "new_file_count": len(new_files),
+                    "new_files": [str(p) for p in new_files],
+                    "redacted_output_excerpt": _redact_text(
+                        "\n".join([stdout, stderr]), [username, password]
+                    )[:4000],
+                }
+            )
+            _write_diagnostic(diag)
+            logger.info(
+                "Sanitized diagnostic: gId=%s exit=%s categories=%s new_files=%d",
+                granule_id,
+                proc.returncode,
+                diag["provider_error_categories"],
+                len(new_files),
+            )
+
             if expected_filename and new_files:
-                for f in new_files:
-                    if f.name != expected_filename:
-                        logger.error(
-                            "Downloaded filename mismatch: got %s, expected %s",
-                            f.name,
-                            expected_filename,
-                        )
-                        raise ValueError(
-                            f"Downloaded file '{f.name}' does not match expected granule '{expected_filename}'."
-                        )
+                # Accept the expected granule even if an unrelated file also
+                # appeared in the target directory (e.g. a concurrent run).
+                names = [f.name for f in new_files]
+                if expected_filename not in names:
+                    logger.error(
+                        "Downloaded filename mismatch: got %s, expected %s",
+                        names,
+                        expected_filename,
+                    )
+                    raise ValueError(
+                        f"Downloaded file set {names} does not match expected granule '{expected_filename}'."
+                    )
+                new_files = [f for f in new_files if f.name == expected_filename]
 
             return new_files
 

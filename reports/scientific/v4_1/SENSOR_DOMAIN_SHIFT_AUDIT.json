@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "audit_title": "Vayumarg 4.1 Cross-Sensor Physical Calibration and Domain Shift Audit",
+    "audit_timestamp_iso": "2026-11-22T22:45:00Z",
+    "auditor": "Antigravity (Gemini 3.8 Flash)",
+    "authority": "Vayumarg Scientific Contract V4.1"
+  },
+  "sensor_provenance_matrix": {
+    "TCIR_IR1": {
+      "satellite_constellation": "Global Geo Composite (GOES-East/West, Meteosat, MTSAT/Himawari)",
+      "central_wavelength_um": 10.8,
+      "bandwidth_um": "~1.0",
+      "spatial_resolution_nadir": "4.0 km (interpolated to 0.04 deg grid, 201x201 pixels)",
+      "physical_unit": "Kelvin (brightness temperature) or standardized float32 [0, 1]",
+      "valid_range_kelvin": [
+        170.0,
+        320.0
+      ],
+      "fill_value": "NaN or -999.0",
+      "calibrated_radiometric_table": "Pre-calibrated by NASA / CIRA TCIR curators"
+    },
+    "TCIR_WV": {
+      "satellite_constellation": "Global Geo Composite (Water Vapor Absorption)",
+      "central_wavelength_um": 6.7,
+      "bandwidth_um": "~0.8",
+      "spatial_resolution_nadir": "4.0 km (resampled to match IR1 grid)",
+      "physical_unit": "Kelvin (upper-tropospheric brightness temperature)",
+      "valid_range_kelvin": [
+        200.0,
+        260.0
+      ],
+      "fill_value": "NaN or -999.0",
+      "calibrated_radiometric_table": "Pre-calibrated by NASA / CIRA TCIR curators"
+    },
+    "INSAT_3DR_3DS_TIR1": {
+      "satellite_constellation": "ISRO INSAT-3DR / INSAT-3DS (Geostationary 74\u00b0E / 82\u00b0E)",
+      "central_wavelength_um": 10.8,
+      "bandwidth_um": "10.3 - 11.3",
+      "spatial_resolution_nadir": "4.0 km native",
+      "physical_unit": "Raw Count (10-bit integer 0..1023) or Radiance (mW/m^2/sr/cm^-1) or Kelvin (via lookup table)",
+      "valid_range_kelvin": [
+        180.0,
+        320.0
+      ],
+      "fill_value": 0,
+      "calibrated_radiometric_table": "ISRO MOSDAC L1B/L1C calibration lookup LUT embedded in HDF5"
+    },
+    "INSAT_3DR_3DS_WV": {
+      "satellite_constellation": "ISRO INSAT-3DR / INSAT-3DS (Water Vapor band)",
+      "central_wavelength_um": 6.8,
+      "bandwidth_um": "6.5 - 7.1",
+      "spatial_resolution_nadir": "8.0 km native (Coarser than 4km TIR-1!)",
+      "physical_unit": "Raw Count or Radiance or Brightness Temperature (Kelvin)",
+      "valid_range_kelvin": [
+        190.0,
+        270.0
+      ],
+      "fill_value": 0,
+      "calibrated_radiometric_table": "ISRO MOSDAC L1B/L1C calibration lookup LUT embedded in HDF5"
+    },
+    "NASA_Competition_IR": {
+      "satellite_constellation": "NOAA GOES-13/15/16, Himawari-8/9",
+      "central_wavelength_um": 11.2,
+      "bandwidth_um": "~1.0",
+      "spatial_resolution_nadir": "2.0 km native, cropped to 366x366, converted to 8-bit JPEG grayscale",
+      "physical_unit": "Uncalibrated 8-bit digital value [0, 255] (Lossy compression applied!)",
+      "valid_range_kelvin": "Unspecified (inverse brightness temperature mapped monotonically)",
+      "fill_value": "None (solid black borders where outside swath)",
+      "calibrated_radiometric_table": "Not provided in raw JPEG competition release"
+    }
+  },
+  "physical_domain_shift_risks": [
+    {
+      "risk_id": "RISK_01_SPATIAL_RESOLUTION_MISMATCH",
+      "description": "INSAT WV channel is native 8.0 km, whereas NASA/TCIR is 2.0 km / 4.0 km. Direct pixel-wise feeding without bicubic alignment causes artificial high-frequency spatial distortion.",
+      "mitigation": "Bicubic anti-aliased interpolation to common physical grid (e.g. 128x128 or 201x201) before feature extraction."
+    },
+    {
+      "risk_id": "RISK_02_RADIOMETRIC_CALIBRATION_DISCREPANCY",
+      "description": "NASA benchmark images are 8-bit JPEGs with lossy compression artifacts and uncalibrated counts, whereas TCIR and INSAT are physical brightness temperatures (Kelvin). Models trained on NASA JPEGs cannot be fed raw Kelvin without domain re-centering.",
+      "mitigation": "Standardized min-max or mean-std normalization calibrated specifically per sensor domain."
+    },
+    {
+      "risk_id": "RISK_03_UNLABELLED_INSAT_DATA",
+      "description": "The raw INSAT granules in data/raw/satellite/insat/ (e.g. p15b, p15e_1) lack official time-synchronized JTWC or IMD ground-truth wind labels for full-disc or raw segments.",
+      "mitigation": "Strict enforcement: Unlabelled INSAT data is strictly classified as EVALUATION_ONLY or UNLABELLED_DOMAIN_DATA. Supervised candidate models must NEVER be trained on unlabelled or heuristically labelled INSAT crops."
+    },
+    {
+      "risk_id": "RISK_04_TCIR_MULTISPECTRAL_FEASIBILITY",
+      "description": "While TCIR has simultaneous IR1 and WV channels with 8,740 records, its wind labels are derived from ATCF best tracks (1-minute sustained wind).",
+      "mitigation": "Retain 1-minute native wind convention; do not advertise IMD categories on TCIR models without authentic IMD ground truth."
+    }
+  ],
+  "tcir_inspection_summary": {
+    "file_exists": true,
+    "file_size_gb": 13.92,
+    "h5_keys": [
+      "info",
+      "matrix"
+    ],
+    "sample_shape": null,
+    "sample_channels": [],
+    "pixel_stats": {},
+    "group_keys_sample": [
+      "axis0",
+      "axis1",
+      "block0_items",
+      "block0_values",
+      "block1_items",
+      "block1_values"
+    ]
+  },
+  "insat_inspection_summary": {
+    "sample_file_found": "3RIMG_01DEC2017_0245_L1C_SGP_V01R00.h5",
+    "channels_present": [
+      "IMG_MIR",
+      "IMG_MIR_RADIANCE",
+      "IMG_MIR_TEMP",
+      "IMG_SWIR",
+      "IMG_SWIR_RADIANCE",
+      "IMG_TIR1",
+      "IMG_TIR1_RADIANCE",
+      "IMG_TIR1_TEMP",
+      "IMG_TIR2",
+      "IMG_TIR2_RADIANCE",
+      "IMG_TIR2_TEMP",
+      "IMG_VIS",
+      "IMG_VIS_ALBEDO",
+      "IMG_VIS_RADIANCE",
+      "IMG_WV",
+      "IMG_WV_RADIANCE",
+      "IMG_WV_TEMP"
+    ],
+    "calibration_tables": [],
+    "metadata_attributes": {},
+    "root_keys": [
+      "GreyCount",
+      "IMG_MIR",
+      "IMG_MIR_RADIANCE",
+      "IMG_MIR_TEMP",
+      "IMG_SWIR",
+      "IMG_SWIR_RADIANCE",
+      "IMG_TIR1",
+      "IMG_TIR1_RADIANCE",
+      "IMG_TIR1_TEMP",
+      "IMG_TIR2",
+      "IMG_TIR2_RADIANCE",
+      "IMG_TIR2_TEMP",
+      "IMG_VIS",
+      "IMG_VIS_ALBEDO",
+      "IMG_VIS_RADIANCE",
+      "IMG_WV",
+      "IMG_WV_RADIANCE",
+      "IMG_WV_TEMP",
+      "Projection_Information",
+      "Sat_Azimuth",
+      "Sat_Elevation",
+      "Sun_Azimuth",
+      "Sun_Elevation",
+      "X",
+      "Y",
+      "proj_dim",
+      "time"
+    ]
+  },
+  "scientific_verdict_on_multispectral_training": {
+    "status": "DUAL_CHANNEL_TRAINING_CONDITIONAL",
+    "conditions_for_go": [
+      "Only train IR+WV candidates on datasets where both channels share physical Kelvin calibration (TCIR HDF5).",
+      "Do NOT mix 8-bit JPEG NASA IR with raw INSAT HDF5 without domain adaptation.",
+      "Do NOT treat unlabelled INSAT crops as supervised ground truth."
+    ]
+  }
+}

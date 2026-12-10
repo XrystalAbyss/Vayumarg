@@ -1,0 +1,105 @@
+{
+  "generated_utc": "2026-11-29T19:12:40.774898+00:00",
+  "scope": "UNSEEN_SATELLITE_MODULE_A_EVALUATION",
+  "models": {
+    "MODEL_A": {
+      "id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "aggregation": "3-seed arithmetic mean (seeds 42, 123, 777)",
+      "seeds": [
+        42,
+        123,
+        777
+      ]
+    },
+    "MODEL_B": {
+      "id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "aggregation": "3-seed arithmetic mean (seeds 42, 123, 777)",
+      "seeds": [
+        42,
+        123,
+        777
+      ]
+    },
+    "BASELINE": {
+      "id": "M3_A3_resnet18_ir1_wv_seed42",
+      "aggregation": "single zero-shot checkpoint (seed 42)",
+      "seeds": [
+        42
+      ]
+    }
+  },
+  "preprocessing": {
+    "grid_size": [
+      224,
+      224
+    ],
+    "ir1_norm": "(clip(TIR1, 170, 320) - 245) / 35",
+    "wv_norm": "(clip(WV, 180, 270) - 235) / 18"
+  },
+  "input_processing_hash": "a479e8c5bdd52d9f7ec0509cfaa31e798a1e711e1dc9e95b08e172798e5662da",
+  "target": "USA_WIND (JTWC 1-min sustained wind, kt)",
+  "primary_metric": "storm_equal_mae_kt",
+  "secondary_metrics": [
+    "sample_mae_kt",
+    "rmse_kt",
+    "bias_kt",
+    "pearson_r",
+    "per_storm_mae_kt",
+    "ge_64kt_mae_kt",
+    "prediction_failure_rate",
+    "inference_latency_ms_per_crop"
+  ],
+  "paired_comparison": {
+    "convention": "ExpB minus comparator (negative means ExpB has lower error)",
+    "bootstrap_method": "storm_cluster_bootstrap",
+    "n_resamples": 2000,
+    "seed": 42,
+    "note": "With n=5 storms, bootstrap confidence intervals are exploratory only."
+  },
+  "pre_registered_sensitivity_views": {
+    "A_all_five_storms": {
+      "n_crops": 50,
+      "n_storms": 5,
+      "storms": [
+        "ARNAB",
+        "NISARGA",
+        "GAJA",
+        "MORA",
+        "SAGAR"
+      ]
+    },
+    "B_final_main_track_only": {
+      "n_crops": 40,
+      "n_storms": 4,
+      "storms": [
+        "MORA",
+        "SAGAR",
+        "GAJA",
+        "NISARGA"
+      ]
+    },
+    "C_provisional_arnab_only": {
+      "n_crops": 10,
+      "n_storms": 1,
+      "storms": [
+        "ARNAB"
+      ],
+      "track_type": "PROVISIONAL"
+    },
+    "D_high_intensity_all": {
+      "n_crops": 21,
+      "condition": "ground_truth_kt >= 64"
+    },
+    "E_high_intensity_excl_arnab": {
+      "n_crops": 16,
+      "condition": "ground_truth_kt >= 64 and storm_name != ARNAB"
+    },
+    "F_basin_descriptive": {
+      "basins": [
+        "BB",
+        "AS"
+      ],
+      "note": "descriptive only"
+    }
+  }
+}

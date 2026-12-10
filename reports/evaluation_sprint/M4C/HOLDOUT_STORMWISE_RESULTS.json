@@ -1,0 +1,155 @@
+{
+  "2023334N08088": {
+    "storm_name": "MICHAUNG",
+    "ExpB_3seed_ens": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 7,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 0,
+      "storm_equal_mae_kt": 6.863,
+      "sample_mae_kt": 6.863,
+      "rmse_kt": 7.559,
+      "bias_kt": 6.293,
+      "pearson_r": 0.684,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.863
+      }
+    },
+    "ExpC_3seed_ens": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 7,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 0,
+      "storm_equal_mae_kt": 6.061,
+      "sample_mae_kt": 6.061,
+      "rmse_kt": 6.642,
+      "bias_kt": 3.907,
+      "pearson_r": 0.4991,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.061
+      }
+    },
+    "M3_A3_ZeroShot": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 7,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 0,
+      "storm_equal_mae_kt": 6.035,
+      "sample_mae_kt": 6.035,
+      "rmse_kt": 7.37,
+      "bias_kt": 2.35,
+      "pearson_r": 0.3684,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2023334N08088": 6.035
+      }
+    }
+  },
+  "2025275N22068": {
+    "storm_name": "SHAKHTI",
+    "ExpB_3seed_ens": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 3,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 4,
+      "storm_equal_mae_kt": 4.531,
+      "sample_mae_kt": 4.531,
+      "rmse_kt": 5.998,
+      "bias_kt": 4.108,
+      "pearson_r": 0.8114,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2025275N22068": 4.531
+      }
+    },
+    "ExpC_3seed_ens": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 3,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 4,
+      "storm_equal_mae_kt": 3.002,
+      "sample_mae_kt": 3.002,
+      "rmse_kt": 3.552,
+      "bias_kt": -1.021,
+      "pearson_r": 0.9035,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2025275N22068": 3.002
+      }
+    },
+    "M3_A3_ZeroShot": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 3,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 4,
+      "storm_equal_mae_kt": 7.119,
+      "sample_mae_kt": 7.119,
+      "rmse_kt": 7.774,
+      "bias_kt": -7.119,
+      "pearson_r": 0.8845,
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2025275N22068": 7.119
+      }
+    }
+  },
+  "2025298N11089": {
+    "storm_name": "MONTHA",
+    "ExpB_3seed_ens": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 1,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 6,
+      "storm_equal_mae_kt": 4.59,
+      "sample_mae_kt": 4.59,
+      "rmse_kt": 4.59,
+      "bias_kt": -4.59,
+      "pearson_r": "NOT_ESTIMABLE",
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2025298N11089": 4.59
+      }
+    },
+    "ExpC_3seed_ens": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 1,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 6,
+      "storm_equal_mae_kt": 7.446,
+      "sample_mae_kt": 7.446,
+      "rmse_kt": 7.446,
+      "bias_kt": -7.446,
+      "pearson_r": "NOT_ESTIMABLE",
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2025298N11089": 7.446
+      }
+    },
+    "M3_A3_ZeroShot": {
+      "n_eligible_total": 7,
+      "n_evaluated_with_gt": 1,
+      "prediction_failures": 0,
+      "missing_ground_truth_count": 6,
+      "storm_equal_mae_kt": 10.821,
+      "sample_mae_kt": 10.821,
+      "rmse_kt": 10.821,
+      "bias_kt": -10.821,
+      "pearson_r": "NOT_ESTIMABLE",
+      "high_intensity_ge_64kt_n": 0,
+      "high_intensity_ge_64kt_mae_kt": "NOT_ESTIMABLE",
+      "per_storm_mae_kt": {
+        "2025298N11089": 10.821
+      }
+    }
+  }
+}

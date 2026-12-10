@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "VAYUMARG 4.0: AI/ML Decision-Support Research Platform for North Indian Ocean Tropical Cyclone Analysis & Short-Range Forecasting"
+message: "If you reference this software, its scientific methodology, or its evaluation protocol in academic or technical work, please cite it using the metadata below. Note that third-party meteorological and satellite datasets remain governed by their respective providers."
+type: software
+version: "4.0.0-research-demo-rc1"
+date-released: "2026-12-11"
+repository-code: "https://github.com/XrystalAbyss/Vayumarg"
+license: "MIT"
+authors:
+  - family-names: "Goyal"
+    given-names: "Ishaan"
+    alias: "XrystalAbyss"
+  - name: "Team VortexA - SIH 2026"
+keywords:
+  - tropical-cyclones
+  - north-indian-ocean
+  - satellite-imagery
+  - deep-learning
+  - forecasting
+  - hydrology-meteorology
+  - scientific-reproducibility
+references:
+  - type: dataset
+    title: "International Best Track Archive for Climate Stewardship (IBTrACS) v04r01"
+    authors:
+      - name: "NOAA National Centers for Environmental Information (NCEI)"
+  - type: software
+    title: "VAYUMARG Private Research Archive"
+    url: "https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive"

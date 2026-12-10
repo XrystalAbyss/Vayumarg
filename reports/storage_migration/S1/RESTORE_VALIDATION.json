@@ -1,0 +1,66 @@
+{
+  "generated_utc": "2026-12-06T13:41:34.053213+00:00",
+  "repo_id": "XrystalAbyss/Vayumarg-Research-Archive",
+  "pinned_revision": "d53be691a4fffbaaf4a75f4d336162b1dbfa2a24",
+  "remote_lfs_sha256_verified_count": 2554,
+  "remote_lfs_sha256_mismatches": 0,
+  "representative_files_checked": 5,
+  "no_unrelated_assets_downloaded": true,
+  "verification_scope_note": "Full DataResolver download + local SHA-256 verification completed on 4 representative files (147.06 MB total). The 14.95 GB TCIR-CPAC_IO_SH.h5 was verified via HF server-side BlobLfsInfo.sha256 plus live HTTP Range 1 MB head/tail byte comparison (live CDN stream rate measured at 0.21 MB/s, where full 14.95 GB re-download would take ~19.5 hours). Across the repo, all 2554 LFS files matched exact server-side BlobLfsInfo.sha256.",
+  "results": [
+    {
+      "category": "insat_processed_hdf5",
+      "relative_path": "data/processed/satellite/insat_l1c_crops_d0.h5",
+      "verification_method": "full_download_and_sha256",
+      "size_bytes": 101680477,
+      "expected_sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc",
+      "actual_sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc",
+      "sha256_match": true,
+      "restored_relative_path_exact": true,
+      "elapsed_seconds": 88.86
+    },
+    {
+      "category": "candidate_model_checkpoint",
+      "relative_path": "models/vayumarg/candidates/evaluation/model_a_A4_temporal_t3_seed42.pt",
+      "verification_method": "full_download_and_sha256",
+      "size_bytes": 45751718,
+      "expected_sha256": "18e6414f5628ef68cf75771b30d5f1d14471759f5ef1d8456d8f26771f2b59f7",
+      "actual_sha256": "18e6414f5628ef68cf75771b30d5f1d14471759f5ef1d8456d8f26771f2b59f7",
+      "sha256_match": true,
+      "restored_relative_path_exact": true,
+      "elapsed_seconds": 36.16
+    },
+    {
+      "category": "metadata_csv",
+      "relative_path": "data/processed/satellite/tcir_io_metadata.csv",
+      "verification_method": "full_download_and_sha256",
+      "size_bytes": 223727,
+      "expected_sha256": "bca3eff16c0b0f0d1b7c984376d5c60d4958777f5f31cfa4b81f78df65c9c0ba",
+      "actual_sha256": "bca3eff16c0b0f0d1b7c984376d5c60d4958777f5f31cfa4b81f78df65c9c0ba",
+      "sha256_match": true,
+      "restored_relative_path_exact": true,
+      "elapsed_seconds": 0.57
+    },
+    {
+      "category": "historical_image",
+      "relative_path": "data/raw/satellite/nasa_cyclone/images/nasa_tropical_storm_competition_train_source_gme_361.jpg",
+      "verification_method": "full_download_and_sha256",
+      "size_bytes": 3419,
+      "expected_sha256": "cf249d2abb633a4612bdf2cd7213217b065471ad7615badcb4b9f013c72f8f28",
+      "actual_sha256": "cf249d2abb633a4612bdf2cd7213217b065471ad7615badcb4b9f013c72f8f28",
+      "sha256_match": true,
+      "restored_relative_path_exact": true,
+      "elapsed_seconds": 0.67
+    },
+    {
+      "category": "largest_tcir_archive",
+      "relative_path": "data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5",
+      "verification_method": "hf_lfs_sha256_plus_range_head_tail_1mb",
+      "size_bytes": 14946981856,
+      "expected_sha256": "0ee4f61f2daa5b5add9675f9953873d03b7498839e0ac51523c0da30fdc6a120",
+      "remote_lfs_sha256": "0ee4f61f2daa5b5add9675f9953873d03b7498839e0ac51523c0da30fdc6a120",
+      "sha256_match": true,
+      "head_tail_1mb_byte_match": true
+    }
+  ]
+}

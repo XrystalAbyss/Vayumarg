@@ -1,0 +1,99 @@
+{
+  "measurements": [
+    {
+      "endpoint": "GET /v1/health",
+      "latency_ms": 1888.42,
+      "status": 200
+    },
+    {
+      "endpoint": "GET /api/replay/scenarios",
+      "latency_ms": 60.84,
+      "status": 200
+    },
+    {
+      "endpoint": "GET /api/replay/timeline (BIPARJOY)",
+      "latency_ms": 748.48,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (BIPARJOY, w0_persistence)",
+      "latency_ms": 61104.78,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (BIPARJOY, imd_lgbm)",
+      "latency_ms": 10290.5,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (BIPARJOY, imd_compact_gru)",
+      "latency_ms": 8807.63,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /v1/analysis (BIPARJOY)",
+      "latency_ms": 1302.96,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /v1/forecast (BIPARJOY, imd_lgbm)",
+      "latency_ms": 5456.58,
+      "status": 200
+    },
+    {
+      "endpoint": "GET /api/replay/timeline (REMAL)",
+      "latency_ms": 94.01,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (REMAL, w0_persistence)",
+      "latency_ms": 12864.07,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (REMAL, imd_lgbm)",
+      "latency_ms": 20059.78,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (REMAL, imd_compact_gru)",
+      "latency_ms": 15841.01,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /v1/analysis (REMAL)",
+      "latency_ms": 3801.98,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /v1/forecast (REMAL, imd_lgbm)",
+      "latency_ms": 7328.48,
+      "status": 200
+    },
+    {
+      "endpoint": "GET /api/replay/timeline (TAUKTAE)",
+      "latency_ms": 138.87,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (TAUKTAE, w0_persistence)",
+      "latency_ms": 284.0,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (TAUKTAE, imd_lgbm)",
+      "latency_ms": 289.82,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /api/replay/step (TAUKTAE, imd_compact_gru)",
+      "latency_ms": 552.9,
+      "status": 200
+    },
+    {
+      "endpoint": "POST /v1/forecast (TAUKTAE, imd_lgbm)",
+      "latency_ms": 551.85,
+      "status": 200
+    }
+  ]
+}

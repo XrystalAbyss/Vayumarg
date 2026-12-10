@@ -1,0 +1,111 @@
+{
+  "generated_utc": "2026-11-29T20:38:55.068531+00:00",
+  "health": {
+    "status": "OPERATIONAL",
+    "version": "4.0.0",
+    "system_time_utc": "2026-11-29T20:37:49.437309+00:00",
+    "database_backend": "PostgreSQL 16.4 / PostGIS 3.4.3",
+    "database_connected": true,
+    "modules": {
+      "module_a": {
+        "status": "READY",
+        "model_id": "satellite_cnn",
+        "checkpoint_verified": true,
+        "supported_sensor": "INSAT-3DR / INSAT-3DS Imager TIR-1",
+        "registered_experimental_models": [
+          "a1_resnet18_ir1",
+          "a3_resnet18_ir1_wv",
+          "ExpC_ResNet18_IR_WV_BoundedFullFT"
+        ]
+      },
+      "module_b": {
+        "status": "READY",
+        "primary_baseline": "constant_velocity_geodesic",
+        "ml_models_available": [
+          "track_gru",
+          "track_hybrid_residual"
+        ],
+        "supported_horizons": [
+          6,
+          12,
+          24
+        ]
+      }
+    },
+    "available_satellite_crops": 17,
+    "satellite_crops_scope": "DEMO_AND_REPLAY_SHOWCASE_INVENTORY",
+    "license": "WMO / Open Science / Non-commercial Research"
+  },
+  "cases": {
+    "BIPARJOY": {
+      "production_baseline": {
+        "executed_model_id": "satellite_cnn",
+        "prediction_knots": 70.1,
+        "wind_convention": "JTWC_1min",
+        "latency_ms": 3978.69
+      },
+      "expc_candidate": {
+        "requested_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+        "executed_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+        "model_status": "EXPERIMENTAL_CANDIDATE",
+        "ensemble_method": "arithmetic_mean_3_seeds",
+        "checkpoint_sha256s": [
+          "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+          "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+          "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968"
+        ],
+        "seed_predictions_knots": {
+          "seed_42": 44.33,
+          "seed_123": 44.14,
+          "seed_777": 44.98
+        },
+        "prediction_knots": 44.5,
+        "wind_convention": "JTWC_1min",
+        "availability_status": "RETROSPECTIVE_HINDCAST",
+        "scan_start_time_utc": "2023-06-12T20:58:00+00:00",
+        "scan_end_time_utc": "2023-06-12T21:25:00+00:00",
+        "confidence_interval_status": "UNAVAILABLE_UNCALIBRATED",
+        "latency_ms": 3204.35
+      }
+    },
+    "REMAL": {
+      "production_baseline": {
+        "executed_model_id": "satellite_cnn",
+        "prediction_knots": 46.9,
+        "wind_convention": "JTWC_1min",
+        "latency_ms": 1337.09
+      },
+      "expc_candidate": {
+        "requested_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+        "executed_model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+        "model_status": "EXPERIMENTAL_CANDIDATE",
+        "ensemble_method": "arithmetic_mean_3_seeds",
+        "checkpoint_sha256s": [
+          "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+          "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+          "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968"
+        ],
+        "seed_predictions_knots": {
+          "seed_42": 27.46,
+          "seed_123": 26.28,
+          "seed_777": 28.16
+        },
+        "prediction_knots": 27.3,
+        "wind_convention": "JTWC_1min",
+        "availability_status": "RETROSPECTIVE_HINDCAST",
+        "scan_start_time_utc": "2024-05-26T18:02:58+00:00",
+        "scan_end_time_utc": "2024-05-26T18:07:16+00:00",
+        "confidence_interval_status": "UNAVAILABLE_UNCALIBRATED",
+        "latency_ms": 2443.58
+      }
+    }
+  },
+  "unknown_model_rejection": {
+    "status_code": 422,
+    "detail": {
+      "status": "UNKNOWN_MODEL_ID",
+      "message": "Unsupported Module A model_id 'nonexistent_model_xyz'. Allowed: ['satellite_cnn', 'a1_resnet18_ir1', 'a3_resnet18_ir1_wv', 'ExpC_ResNet18_IR_WV_BoundedFullFT']",
+      "requested_model_id": "nonexistent_model_xyz"
+    }
+  }
+}

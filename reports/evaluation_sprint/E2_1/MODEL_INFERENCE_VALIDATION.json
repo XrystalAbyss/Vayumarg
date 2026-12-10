@@ -1,0 +1,267 @@
+{
+  "generated_utc": "2026-11-28T19:50:22Z",
+  "devices_tested": [
+    "cpu",
+    "cuda"
+  ],
+  "module_a_experimental": {
+    "cpu": {
+      "a1_resnet18_ir1": {
+        "model_id": "a1_resnet18_ir1",
+        "model_identity": "ResNet-18 IR1 (TCIR M1/M2 Seed 42)",
+        "checkpoint_sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+        "target_wind_convention": "1-min",
+        "predicted_wind_knots": 52.7,
+        "ground_truth_wind_jtwc_1min_kt": 85.0,
+        "absolute_error_kt": 32.3,
+        "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+        "missing_pixel_fraction": 0.0,
+        "device": "cpu",
+        "latency_ms": 4172.42
+      },
+      "a3_resnet18_ir1_wv": {
+        "model_id": "a3_resnet18_ir1_wv",
+        "model_identity": "ResNet-18 IR1+WV (TCIR M1/M2 Seed 42)",
+        "checkpoint_sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+        "target_wind_convention": "1-min",
+        "predicted_wind_knots": 49.2,
+        "ground_truth_wind_jtwc_1min_kt": 85.0,
+        "absolute_error_kt": 35.8,
+        "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+        "missing_pixel_fraction": 0.0,
+        "device": "cpu",
+        "latency_ms": 2015.7
+      }
+    },
+    "cuda": {
+      "a1_resnet18_ir1": {
+        "model_id": "a1_resnet18_ir1",
+        "model_identity": "ResNet-18 IR1 (TCIR M1/M2 Seed 42)",
+        "checkpoint_sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+        "target_wind_convention": "1-min",
+        "predicted_wind_knots": 52.7,
+        "ground_truth_wind_jtwc_1min_kt": 85.0,
+        "absolute_error_kt": 32.3,
+        "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+        "missing_pixel_fraction": 0.0,
+        "device": "cuda",
+        "latency_ms": 2598.6
+      },
+      "a3_resnet18_ir1_wv": {
+        "model_id": "a3_resnet18_ir1_wv",
+        "model_identity": "ResNet-18 IR1+WV (TCIR M1/M2 Seed 42)",
+        "checkpoint_sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "input_sensor": "INSAT-3DR/3DS Imager (Calibrated Kelvin Crop)",
+        "target_wind_convention": "1-min",
+        "predicted_wind_knots": 49.2,
+        "ground_truth_wind_jtwc_1min_kt": 85.0,
+        "absolute_error_kt": 35.8,
+        "domain_compatibility_status": "CROSS_SENSOR_TCIR_TO_INSAT_EXPERIMENTAL",
+        "missing_pixel_fraction": 0.0,
+        "device": "cuda",
+        "latency_ms": 1796.08
+      }
+    }
+  },
+  "module_b_experimental": {
+    "cpu": {
+      "imd_lgbm": {
+        "status": "SUCCESS",
+        "model_id": "imd_lgbm",
+        "model_identity": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)",
+        "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+        "wind_averaging_convention": "3-min",
+        "required_history_coverage": "11 causal fixes",
+        "missing_data_status": "COMPLETE_LAGS",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "horizons": [
+          {
+            "lead_time_hours": 6,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T00:00:00+00:00",
+            "predicted_wind_knots": 86.6,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_lgbm",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 12,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T06:00:00+00:00",
+            "predicted_wind_knots": 92.2,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_lgbm",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 24,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T18:00:00+00:00",
+            "predicted_wind_knots": 100.9,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_lgbm",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          }
+        ],
+        "latency_ms": 66.73
+      },
+      "imd_compact_gru": {
+        "status": "SUCCESS",
+        "model_id": "imd_compact_gru",
+        "model_identity": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)",
+        "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+        "wind_averaging_convention": "3-min",
+        "required_history_coverage": "11 causal fixes",
+        "missing_data_status": "HISTORY_STEPS_6_OF_6",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "horizons": [
+          {
+            "lead_time_hours": 6,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T00:00:00+00:00",
+            "predicted_wind_knots": 76.0,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_compact_gru",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 12,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T06:00:00+00:00",
+            "predicted_wind_knots": 71.5,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_compact_gru",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 24,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T18:00:00+00:00",
+            "predicted_wind_knots": 64.3,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_compact_gru",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          }
+        ],
+        "latency_ms": 62.6
+      }
+    },
+    "cuda": {
+      "imd_lgbm": {
+        "status": "SUCCESS",
+        "model_id": "imd_lgbm",
+        "model_identity": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)",
+        "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+        "wind_averaging_convention": "3-min",
+        "required_history_coverage": "11 causal fixes",
+        "missing_data_status": "COMPLETE_LAGS",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "horizons": [
+          {
+            "lead_time_hours": 6,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T00:00:00+00:00",
+            "predicted_wind_knots": 86.6,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_lgbm",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 12,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T06:00:00+00:00",
+            "predicted_wind_knots": 92.2,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_lgbm",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 24,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T18:00:00+00:00",
+            "predicted_wind_knots": 100.9,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_lgbm",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          }
+        ],
+        "latency_ms": 68.1
+      },
+      "imd_compact_gru": {
+        "status": "SUCCESS",
+        "model_id": "imd_compact_gru",
+        "model_identity": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)",
+        "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+        "wind_averaging_convention": "3-min",
+        "required_history_coverage": "11 causal fixes",
+        "missing_data_status": "HISTORY_STEPS_6_OF_6",
+        "epistemic_status": "EXPERIMENTAL_CANDIDATE",
+        "horizons": [
+          {
+            "lead_time_hours": 6,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T00:00:00+00:00",
+            "predicted_wind_knots": 76.0,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_compact_gru",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 12,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T06:00:00+00:00",
+            "predicted_wind_knots": 71.5,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_compact_gru",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          },
+          {
+            "lead_time_hours": 24,
+            "issue_time_utc": "2023-06-06T18:00:00+00:00",
+            "valid_time_utc": "2023-06-07T18:00:00+00:00",
+            "predicted_wind_knots": 64.3,
+            "wind_averaging_convention": "3-min",
+            "model_id": "imd_compact_gru",
+            "model_version": "1.0.0-m1_m2",
+            "checkpoint_sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+            "epistemic_status": "EXPERIMENTAL_CANDIDATE"
+          }
+        ],
+        "latency_ms": 70.73
+      }
+    }
+  },
+  "cpu_vs_cuda_abs_diff_kt": {
+    "a1_resnet18_ir1": 0.0,
+    "a3_resnet18_ir1_wv": 0.0
+  }
+}

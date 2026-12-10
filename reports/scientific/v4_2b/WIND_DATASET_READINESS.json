@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "Homogeneous Wind Forecast Dataset Readiness Report",
+    "phase": "V4.2B",
+    "manifest_file": "data/processed/wind/wind_forecast_manifest_v4_2b.csv",
+    "date": "2026-11-22",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)"
+  },
+  "chosen_target_standard": {
+    "field": "USA_WIND",
+    "agency": "JTWC / Joint Typhoon Warning Center",
+    "convention": "1-minute sustained wind (knots)",
+    "justification": "JTWC provides unbroken 3-hourly reporting for North Indian Ocean cyclones back to 1980. In contrast, IMD NEWDELHI_WIND was reported 6-hourly prior to ~2010, yielding inadequate 3h sequences. USA_WIND satisfies the requirement for a clean, non-contaminated, 100% verified single-agency target."
+  },
+  "dataset_splits": {
+    "split_seed": 42,
+    "train": {
+      "storm_count": 183,
+      "window_count": 6438,
+      "pct": 70.51
+    },
+    "validation": {
+      "storm_count": 39,
+      "window_count": 1388,
+      "pct": 15.2
+    },
+    "test": {
+      "storm_count": 39,
+      "window_count": 1304,
+      "pct": 14.28
+    },
+    "total_windows": 9130,
+    "total_storms": 261
+  },
+  "readiness_verdict": "DATASET_READY: A clean, homogeneous 1-minute sustained wind forecast dataset of 9130 windows across 261 storms has been extracted and frozen. Zero synthetic values or cross-agency fallbacks exist in this corpus."
+}

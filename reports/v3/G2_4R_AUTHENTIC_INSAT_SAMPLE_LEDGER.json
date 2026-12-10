@@ -1,0 +1,1237 @@
+{
+  "metadata": {
+    "title": "VAYUMARG Authoritative Authentic INSAT Sample Ledger",
+    "milestone": "G2.4R",
+    "verification_status": "AUTHENTIC_PHYSICAL_OBSERVATIONS_VERIFIED",
+    "total_raw_granules": 7,
+    "total_processed_crops": 17
+  },
+  "raw_granules": [
+    {
+      "filename": "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+      "relative_path": "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+      "size_bytes": 309107199,
+      "sha256": "73968d1823493d4648cc927a6b167dfb066746bc3713d6aa70d91a4a6b6c0292"
+    },
+    {
+      "filename": "3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+      "relative_path": "insat_real\\3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 303911822,
+      "sha256": "5850b9c489785196d8281ba5ec96b1d441abbb7c580811ee2555e75f10c9dcdc"
+    },
+    {
+      "filename": "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+      "relative_path": "insat_real\\3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 303022442,
+      "sha256": "b2f15cae5139468e2bac1804fd25138bff402b266c7939a7f2cd91a4b5a15220"
+    },
+    {
+      "filename": "3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5",
+      "relative_path": "insat_real\\3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 301621093,
+      "sha256": "7ff7aefedf27576d1f5a837bbe85113f2a28f4c79d93a571a005e4a06c1e0ac4"
+    },
+    {
+      "filename": "3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+      "relative_path": "insat_real\\3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+      "size_bytes": 302500294,
+      "sha256": "032cde43fbd6741fd85e86e118144f63137c60f7ce023555cdf04ac38a3f0abb"
+    },
+    {
+      "filename": "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+      "relative_path": "insat_real\\3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+      "size_bytes": 294275518,
+      "sha256": "5cfa552f68cebd1ab6c387b457803634b3bc9b211f84ed8d313cf8c0d4a80807"
+    },
+    {
+      "filename": "3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5",
+      "relative_path": "insat_real\\3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5",
+      "size_bytes": 275275100,
+      "sha256": "98f3e5640bbc8c1d42da0fd090c0b93ead2d239718946ce69c25d59921ad4fcf"
+    }
+  ],
+  "processed_crops": [
+    {
+      "filename": "AMPHAN_20200519_1758_MULTICHANNEL.h5",
+      "size_bytes": 542081,
+      "sha256": "2c4ea64785b7d5c8351deb32d8188ce1507993483b1d3a348367db728372eea3",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 18.4,
+        "center_target_lon": 87.2,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 290.96,
+          "mean_kelvin": 226.94,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 277.11,
+          "mean_kelvin": 199.61,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 272.14,
+          "mean_kelvin": 198.95,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 179.69,
+          "max_kelvin": 238.14,
+          "mean_kelvin": 205.25,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "AMPHAN_20200519_2058_MULTICHANNEL.h5",
+      "size_bytes": 593218,
+      "sha256": "9c477c2c7e74950c978e0d2d852ba5018baa7536e3e1a661ba9e967ea30ac49b",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 18.7,
+        "center_target_lon": 87.2,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 295.75,
+          "mean_kelvin": 234.29,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 283.46,
+          "mean_kelvin": 208.08,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 277.69,
+          "mean_kelvin": 204.92,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 180.84,
+          "max_kelvin": 241.43,
+          "mean_kelvin": 211.01,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "AMPHAN_20200519_2358_MULTICHANNEL.h5",
+      "size_bytes": 604505,
+      "sha256": "9c0404ad5dc228116f7cb3ea53e9f795954c153181a18c2d209446cb50f7d5a7",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 19.1,
+        "center_target_lon": 87.5,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 297.8,
+          "mean_kelvin": 247.77,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 288.33,
+          "mean_kelvin": 207.52,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 283.9,
+          "mean_kelvin": 205.34,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 181.64,
+          "max_kelvin": 242.94,
+          "mean_kelvin": 211.33,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "AMPHAN_20200519_3FRAME_CONVLSTM_STANDARDIZED.h5",
+      "size_bytes": 46197,
+      "sha256": "598b53230384b84cd07f379deff29eb599bb135a2722152163e1c6c6968ddedd",
+      "keys": [
+        "sequence_image_01",
+        "sequence_standardized"
+      ],
+      "attrs": {
+        "channel": "TIR-1",
+        "checkpoint_sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+        "input_time_deltas_minutes": "[180.0, 180.0]",
+        "mapping_formula": "np.clip((310.0 - arr_k) / (310.0 - 180.0), 0.0, 1.0)",
+        "model_architecture": "CycloneConvLSTM-32-64",
+        "normalization_mean": 0.45,
+        "normalization_std": 0.22,
+        "storm_id": "16501a91-4e33-4393-b6ea-872b6ee1f4e9",
+        "storm_name": "AMPHAN"
+      },
+      "channels": {
+        "sequence_image_01": {
+          "shape": [
+            3,
+            1,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "min": 0.1725,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "filename": "AMPHAN_20200520_0258_EARTH_FIXED_MULTICHANNEL.h5",
+      "size_bytes": 665385,
+      "sha256": "92a715e72adf23a5cea6ca60b03988f7545b7b1135e232ae940de705f4bd53e3",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 19.1,
+        "center_target_lon": 87.5,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 301.77,
+          "mean_kelvin": 259.32,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 289.37,
+          "mean_kelvin": 211.22,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 286.59,
+          "mean_kelvin": 208.7,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 187.95,
+          "max_kelvin": 245.65,
+          "mean_kelvin": 214.66,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "AMPHAN_20200520_0258_MULTICHANNEL.h5",
+      "size_bytes": 667821,
+      "sha256": "521e5e992863970a837bf8b7013db5981b3ed15e1b9e08d359f585bc1cf183c1",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 19.8,
+        "center_target_lon": 87.7,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 300.14,
+          "mean_kelvin": 258.36,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 287.3,
+          "mean_kelvin": 211.43,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 282.87,
+          "mean_kelvin": 209.35,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 187.95,
+          "max_kelvin": 245.91,
+          "mean_kelvin": 215.13,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "BIPARJOY_20230612_1758_MULTICHANNEL.h5",
+      "size_bytes": 744898,
+      "sha256": "7ee0ffa047fe4b3ef3e8838aa6f70623848adfb856815d553dc1bdb72b1d67e5",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 20.1,
+        "center_target_lon": 67.2,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_12JUN2023_1758_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 302.31,
+          "mean_kelvin": 257.96,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 296.52,
+          "mean_kelvin": 235.42,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 293.48,
+          "mean_kelvin": 232.92,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 181.16,
+          "max_kelvin": 251.15,
+          "mean_kelvin": 224.48,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+      "size_bytes": 701398,
+      "sha256": "b81e2a6266fc65916f78e479bd8cdb651349d163313ec179d6ddce1dc427782b",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 20.3,
+        "center_target_lon": 67.2,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 302.3,
+          "mean_kelvin": 251.25,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 296.02,
+          "mean_kelvin": 233.25,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 292.61,
+          "mean_kelvin": 229.44,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 190.56,
+          "max_kelvin": 251.2,
+          "mean_kelvin": 225.23,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+      "size_bytes": 697937,
+      "sha256": "a4ce1ee39cb21cc016fb7d2cd929d775f31773ef4813d8cfc351f60cac1a835c",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 20.6,
+        "center_target_lon": 67.0,
+        "channels": [
+          "TIR-1",
+          "WV",
+          "TIR-2",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 300.78,
+          "mean_kelvin": 246.87,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 296.84,
+          "mean_kelvin": 231.39,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 294.57,
+          "mean_kelvin": 228.05,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 183.98,
+          "max_kelvin": 251.39,
+          "mean_kelvin": 223.61,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "BIPARJOY_20230612_3FRAME_CONVLSTM_INPUT.h5",
+      "size_bytes": 50464,
+      "sha256": "58112d133f5be2e382f0f3bc18f03e0023aa007496d0f044c3e2f191be9d16f3",
+      "keys": [
+        "frame_0",
+        "frame_1",
+        "frame_2",
+        "sequence_tir1_normalized"
+      ],
+      "attrs": {
+        "channel": "TIR-1",
+        "label": "CROSS_DOMAIN_EXPLORATORY_INFERENCE",
+        "model_target": "NONE - exploratory only",
+        "shape_TCHW": "[3, 1, 64, 64]",
+        "storm": "BIPARJOY",
+        "time_deltas_minutes": "[180.0, 180.0]"
+      },
+      "channels": {}
+    },
+    {
+      "filename": "BIPARJOY_20230612_3FRAME_CONVLSTM_STANDARDIZED.h5",
+      "size_bytes": 78782,
+      "sha256": "9369df411900c9c6180b661f04110fc419d544fe6faa479f7dabfa5289789d21",
+      "keys": [
+        "frame_0",
+        "frame_1",
+        "frame_2",
+        "predicted_next_frame",
+        "sequence_image_01",
+        "sequence_standardized"
+      ],
+      "attrs": {
+        "channel": "TIR-1",
+        "checkpoint_sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+        "inference_latency_ms": 206.28699999360833,
+        "input_time_deltas_minutes": "[180.0, 180.0]",
+        "mapping_formula": "np.clip((310.0 - arr_k) / (310.0 - 180.0), 0.0, 1.0)",
+        "model_architecture": "CycloneConvLSTM-32-64",
+        "normalization_mean": 0.45,
+        "normalization_std": 0.22,
+        "predicted_wind_kmh": 143.88148889160158,
+        "predicted_wind_knots": 77.68978881835938,
+        "scientific_label": "CROSS_DOMAIN_EXPLORATORY_INFERENCE",
+        "storm_id": "b343731d-ed85-4d1b-ab83-27b4210ba5e0",
+        "storm_name": "BIPARJOY"
+      },
+      "channels": {
+        "sequence_image_01": {
+          "shape": [
+            3,
+            1,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "min": 0.102,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "filename": "BIPARJOY_20230613_0258_EARTH_FIXED_MULTICHANNEL.h5",
+      "size_bytes": 708644,
+      "sha256": "552317eb031d00510417b0be3b14997239e68e3ea1621f9fe87ba4c6fdb0c15f",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 20.6,
+        "center_target_lon": 67.0,
+        "channels": [
+          "TIR-1",
+          "WV",
+          "TIR-2",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 309.12,
+          "mean_kelvin": 266.3,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 298.6,
+          "mean_kelvin": 229.84,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 295.48,
+          "mean_kelvin": 226.74,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 187.99,
+          "max_kelvin": 252.5,
+          "mean_kelvin": 222.83,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "BIPARJOY_20230613_0258_MULTICHANNEL.h5",
+      "size_bytes": 705755,
+      "sha256": "f22d99ffdd9398e9d967a83a751f2b6d50800a870ee38d9306c295093654e891",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 20.9,
+        "center_target_lon": 66.9,
+        "channels": [
+          "TIR-1",
+          "WV",
+          "TIR-2",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 309.62,
+          "mean_kelvin": 266.55,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 300.03,
+          "mean_kelvin": 230.32,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 297.0,
+          "mean_kelvin": 227.27,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 187.99,
+          "max_kelvin": 252.5,
+          "mean_kelvin": 223.13,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "DANA_20241025_2330_MULTICHANNEL.h5",
+      "size_bytes": 683336,
+      "sha256": "71915613322d06949b43b6a6343359fad58c5e8c82603216ef4229efc12b9463",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 21.2,
+        "center_target_lon": 86.4,
+        "channels": [
+          "TIR-1",
+          "WV",
+          "TIR-2",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": false,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 180.0,
+          "max_kelvin": 298.23,
+          "mean_kelvin": 280.71,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 180.0,
+          "max_kelvin": 293.38,
+          "mean_kelvin": 275.83,
+          "lut_floor_clamped": false
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 180.0,
+          "max_kelvin": 290.22,
+          "mean_kelvin": 273.3,
+          "lut_floor_clamped": false
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 208.81,
+          "max_kelvin": 259.74,
+          "mean_kelvin": 245.0,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "FANI_20190502_2358_MULTICHANNEL.h5",
+      "size_bytes": 720860,
+      "sha256": "f3221a5147b9c87f75d2877b2d88b003cb2aae178664d5ee9f98a74f3fdab5f9",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 19.1,
+        "center_target_lon": 85.5,
+        "channels": [
+          "TIR-1",
+          "TIR-2",
+          "WV",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": true,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 300.33,
+          "mean_kelvin": 255.51,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 292.58,
+          "mean_kelvin": 228.33,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 288.75,
+          "mean_kelvin": 225.76,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 196.7,
+          "max_kelvin": 245.78,
+          "mean_kelvin": 224.39,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "REMAL_20240526_1802_MULTICHANNEL.h5",
+      "size_bytes": 633554,
+      "sha256": "7649f8f0711dd88a146b33ec96b000bdf9819e65a5fe3552294f96b27faebd90",
+      "keys": [
+        "coregistered",
+        "masks",
+        "native"
+      ],
+      "attrs": {
+        "center_target_lat": 21.7,
+        "center_target_lon": 89.2,
+        "channels": [
+          "TIR-1",
+          "WV",
+          "TIR-2",
+          "MIR"
+        ],
+        "extent_km": 800.0,
+        "granule_filename": "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5",
+        "is_fully_on_disk": false,
+        "target_resolution_km": 4.0
+      },
+      "channels": {
+        "MIR": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.69,
+          "max_kelvin": 298.58,
+          "mean_kelvin": 228.14,
+          "lut_floor_clamped": false
+        },
+        "TIR-1": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.86,
+          "max_kelvin": 290.24,
+          "mean_kelvin": 211.05,
+          "lut_floor_clamped": true
+        },
+        "TIR-2": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float32",
+          "min_kelvin": 179.93,
+          "max_kelvin": 286.57,
+          "mean_kelvin": 210.72,
+          "lut_floor_clamped": true
+        },
+        "WV": {
+          "shape": [
+            201,
+            201
+          ],
+          "dtype": "float64",
+          "min_kelvin": 0.0,
+          "max_kelvin": 256.25,
+          "mean_kelvin": 211.1,
+          "lut_floor_clamped": false
+        }
+      }
+    },
+    {
+      "filename": "REMAL_20240526_1802_TIR1.h5",
+      "size_bytes": 101758,
+      "sha256": "036b84007e9ab8395e8466d3b27c832ee0ac2a81e4e9b216117548959932fd9f",
+      "keys": [
+        "TIR1_brightness_temp_k",
+        "TIR1_counts"
+      ],
+      "attrs": {
+        "center_lat": 21.69999885559082,
+        "center_lon": 89.20999908447266,
+        "storm_name": "REMAL",
+        "timestamp_utc": "2024-05-26T18:02:00Z",
+        "verification_status": "REAL_VERIFIED"
+      },
+      "channels": {}
+    }
+  ],
+  "cyclone_catalog": {
+    "BIPARJOY_2023": {
+      "storm_name": "BIPARJOY",
+      "sid": "2023160N12067",
+      "basin": "North Indian Ocean (Arabian Sea)",
+      "partition": "VAL (Module B) / BENCHMARK (Module A)",
+      "official_peak": "100 kt (JTWC) / 90 kt (IMD ESCS)",
+      "available_frames": 4,
+      "temporal_coverage": "2023-06-12 17:58 UTC to 2023-06-13 02:58 UTC (9-hour window, 3h cadence)",
+      "sequence_status": "COMPLETE_4_FRAME_SEQUENCE",
+      "frames": [
+        {
+          "role": "T-6h (Input Frame 0)",
+          "timestamp_utc": "2023-06-12T17:58:00Z",
+          "crop_file": "BIPARJOY_20230612_1758_MULTICHANNEL.h5",
+          "imd_wind_kt": 85.0,
+          "jtwc_wind_kt": 85.0,
+          "cnn_predicted_wind_kt": 72.4,
+          "status": "VERIFIED_AUTHENTIC"
+        },
+        {
+          "role": "T-3h (Input Frame 1)",
+          "timestamp_utc": "2023-06-12T20:58:00Z",
+          "crop_file": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+          "imd_wind_kt": 85.0,
+          "jtwc_wind_kt": 85.0,
+          "cnn_predicted_wind_kt": 75.8,
+          "status": "VERIFIED_AUTHENTIC"
+        },
+        {
+          "role": "T0 (Input Frame 2 / Forecast Origin)",
+          "timestamp_utc": "2023-06-12T23:58:00Z",
+          "crop_file": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+          "imd_wind_kt": 85.0,
+          "jtwc_wind_kt": 85.0,
+          "cnn_predicted_wind_kt": 80.3,
+          "status": "VERIFIED_AUTHENTIC"
+        },
+        {
+          "role": "T+3h (Target Frame / Ground Truth)",
+          "timestamp_utc": "2023-06-13T02:58:00Z",
+          "crop_file": "BIPARJOY_20230613_0258_MULTICHANNEL.h5",
+          "imd_wind_kt": 80.0,
+          "jtwc_wind_kt": 85.0,
+          "cnn_predicted_wind_kt": 78.4,
+          "status": "VERIFIED_AUTHENTIC"
+        }
+      ]
+    },
+    "AMPHAN_2020": {
+      "storm_name": "AMPHAN",
+      "sid": "2020137N10087",
+      "basin": "North Indian Ocean (Bay of Bengal)",
+      "partition": "TRAIN (Module B) / EXTERNAL_VALIDATION (Module A)",
+      "official_peak": "140 kt (JTWC) / 130 kt (IMD Super Cyclone)",
+      "available_frames": 4,
+      "temporal_coverage": "2020-05-19 17:58 UTC to 2020-05-20 02:58 UTC (9-hour window, 3h cadence)",
+      "sequence_status": "COMPLETE_4_FRAME_SEQUENCE",
+      "frames": [
+        {
+          "role": "T-6h (Input Frame 0)",
+          "timestamp_utc": "2020-05-19T17:58:00Z",
+          "crop_file": "AMPHAN_20200519_1758_MULTICHANNEL.h5",
+          "imd_wind_kt": 100.0,
+          "jtwc_wind_kt": 105.0,
+          "cnn_predicted_wind_kt": 79.7,
+          "status": "VERIFIED_AUTHENTIC"
+        },
+        {
+          "role": "T-3h (Input Frame 1)",
+          "timestamp_utc": "2020-05-19T20:58:00Z",
+          "crop_file": "AMPHAN_20200519_2058_MULTICHANNEL.h5",
+          "imd_wind_kt": 100.0,
+          "jtwc_wind_kt": 100.0,
+          "cnn_predicted_wind_kt": 78.9,
+          "status": "VERIFIED_AUTHENTIC"
+        },
+        {
+          "role": "T0 (Input Frame 2 / Forecast Origin)",
+          "timestamp_utc": "2020-05-19T23:58:00Z",
+          "crop_file": "AMPHAN_20200519_2358_MULTICHANNEL.h5",
+          "imd_wind_kt": 95.0,
+          "jtwc_wind_kt": 98.0,
+          "cnn_predicted_wind_kt": 76.1,
+          "status": "VERIFIED_AUTHENTIC"
+        },
+        {
+          "role": "T+3h (Target Frame / Ground Truth)",
+          "timestamp_utc": "2020-05-20T02:58:00Z",
+          "crop_file": "AMPHAN_20200520_0258_MULTICHANNEL.h5",
+          "imd_wind_kt": 90.0,
+          "jtwc_wind_kt": 90.0,
+          "cnn_predicted_wind_kt": 60.0,
+          "status": "VERIFIED_AUTHENTIC"
+        }
+      ]
+    },
+    "FANI_2019": {
+      "storm_name": "FANI",
+      "sid": "2019116N02090",
+      "basin": "North Indian Ocean (Bay of Bengal)",
+      "partition": "TEST (Module B Strictly Held-Out)",
+      "official_peak": "135 kt (JTWC) / 115 kt (IMD ESCS)",
+      "available_frames": 1,
+      "temporal_coverage": "2019-05-02 23:58 UTC (Single Maritime Frame)",
+      "sequence_status": "SINGLE_FRAME_AVAILABLE",
+      "frames": [
+        {
+          "role": "Maritime Pre-Landfall Anchor",
+          "timestamp_utc": "2019-05-02T23:58:00Z",
+          "crop_file": "FANI_20190502_2358_MULTICHANNEL.h5",
+          "imd_wind_kt": 100.0,
+          "jtwc_wind_kt": 105.0,
+          "cnn_predicted_wind_kt": 78.2,
+          "status": "VERIFIED_AUTHENTIC"
+        }
+      ]
+    },
+    "REMAL_2024": {
+      "storm_name": "REMAL",
+      "sid": "2024146N18088",
+      "basin": "North Indian Ocean (Bay of Bengal)",
+      "partition": "EXTERNAL_BENCHMARK (Module A)",
+      "official_peak": "60 kt (JTWC) / 60 kt (IMD SCS)",
+      "available_frames": 1,
+      "temporal_coverage": "2024-05-26 18:02 UTC",
+      "sequence_status": "SINGLE_FRAME_AVAILABLE",
+      "frames": [
+        {
+          "role": "Peak SCS Maritime Observation",
+          "timestamp_utc": "2024-05-26T18:02:00Z",
+          "crop_file": "REMAL_20240526_1802_MULTICHANNEL.h5",
+          "imd_wind_kt": 60.0,
+          "jtwc_wind_kt": 60.0,
+          "cnn_predicted_wind_kt": 46.9,
+          "status": "VERIFIED_AUTHENTIC"
+        }
+      ]
+    },
+    "DANA_2024": {
+      "storm_name": "DANA",
+      "sid": "2024296N15091",
+      "basin": "North Indian Ocean (Bay of Bengal)",
+      "partition": "INELIGIBLE_OVERLAND_CONTROL",
+      "official_peak": "60 kt (JTWC) / 60 kt (IMD SCS)",
+      "available_frames": 1,
+      "temporal_coverage": "2024-10-25 23:30 UTC",
+      "sequence_status": "SINGLE_FRAME_AVAILABLE",
+      "frames": [
+        {
+          "role": "Post-Landfall Overland Dissipated Control",
+          "timestamp_utc": "2024-10-25T23:30:00Z",
+          "crop_file": "DANA_20241025_2330_MULTICHANNEL.h5",
+          "imd_wind_kt": null,
+          "jtwc_wind_kt": 20.0,
+          "cnn_predicted_wind_kt": 35.6,
+          "status": "VERIFIED_AUTHENTIC_BUT_INELIGIBLE_FOR_MARITIME_SCORECARDS"
+        }
+      ]
+    }
+  }
+}

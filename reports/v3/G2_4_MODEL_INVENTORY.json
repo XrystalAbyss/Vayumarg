@@ -1,0 +1,212 @@
+{
+  "audit_title": "VAYUMARG 3.0 G2.4 Authoritative Model Inventory",
+  "audit_timestamp_utc": "2026-11-15T12:22:26Z",
+  "auditor_role": "Independent ML Research Auditor & Scientific Verification Lead",
+  "total_models_audited": 4,
+  "total_checkpoint_bytes": 141726361,
+  "models": [
+    {
+      "model_id": "satellite_cnn_best",
+      "model_name": "Vayumarg-CNN-ResNet18-IR",
+      "purpose": "Single-frame infrared satellite intensity estimation and classification",
+      "checkpoint_path": "models\\vayumarg\\vision\\satellite_cnn_best.pt",
+      "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+      "file_size_bytes": 135432053,
+      "parameter_count": 11283420,
+      "architecture": "ResNet18-IR-SingleChannel",
+      "input_tensor_shape": [
+        1,
+        1,
+        128,
+        128
+      ],
+      "preprocessing_contract": "Kelvin [180K, 310K] inverted to [0, 255] grayscale, resized to 128x128, normalized mean=0.45, std=0.22",
+      "output_tensor_shape": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "training_script": "scripts/ml/train_satellite_cnn.py",
+      "source_datasets": "NASA Tropical Cyclone Wind Estimation Benchmark Subset (NOAA GOES-16/17 clean IR 11 \u00b5m)",
+      "training_metadata": {
+        "epoch": 15,
+        "val_metrics": {
+          "mae_knots": 8.61,
+          "rmse_knots": 12.02,
+          "mape_percent": 19.24,
+          "pearson_r": 0.9234,
+          "category_accuracy_percent": 57.6,
+          "sample_count": 467
+        },
+        "model_architecture": "ResNet18-IR-SingleChannel",
+        "training_timestamp_utc": "2026-11-02 21:33:47Z"
+      },
+      "inference_entrypoint": "vayumarg.ml.vision.inference.SatelliteInferenceEngine.predict_single_image",
+      "checksum_verified": true
+    },
+    {
+      "model_id": "satellite_convlstm_best",
+      "model_name": "Vayumarg-ConvLSTM-Spatiotemporal",
+      "purpose": "Spatiotemporal 3-frame infrared cloud-top nowcasting and future intensity estimation",
+      "checkpoint_path": "models\\vayumarg\\vision\\satellite_convlstm_best.pt",
+      "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+      "file_size_bytes": 4353804,
+      "parameter_count": 360900,
+      "architecture": "CycloneConvLSTM-32-64 (2-layer recurrent spatiotemporal)",
+      "input_tensor_shape": [
+        1,
+        3,
+        1,
+        64,
+        64
+      ],
+      "preprocessing_contract": "3 sequential IR frames resized to 64x64, normalized mean=0.45, std=0.22",
+      "output_tensor_shape": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          64,
+          64
+        ]
+      ],
+      "training_script": "scripts/ml/train_satellite_convlstm.py",
+      "source_datasets": "NASA Tropical Cyclone Wind Sequence Benchmark (NOAA GOES sequences)",
+      "training_metadata": {
+        "epoch": 12,
+        "val_metrics": {
+          "mae_knots": 16.7,
+          "rmse_knots": 23.68,
+          "pearson_r": 0.6876,
+          "next_frame_pixel_mse": 0.01134,
+          "sample_count": 452
+        },
+        "model_architecture": "CycloneConvLSTM-32-64",
+        "training_timestamp_utc": "2026-11-02 21:37:21Z"
+      },
+      "inference_entrypoint": "vayumarg.ml.vision.inference.SatelliteInferenceEngine.predict_sequence",
+      "checksum_verified": true
+    },
+    {
+      "model_id": "track_gru_best",
+      "model_name": "VayumargTrackGRU",
+      "purpose": "Multi-horizon recurrent cyclone track displacement and wind prediction (+6h, +12h, +24h)",
+      "checkpoint_path": "models\\vayumarg\\track_gru_best.pt",
+      "sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+      "file_size_bytes": 1729622,
+      "parameter_count": 141802,
+      "architecture": "VayumargTrackGRU (2-layer GRU, 96 hidden units, temporal self-attention)",
+      "input_tensor_shape": [
+        1,
+        8,
+        10
+      ],
+      "preprocessing_contract": "8 historical 3-hourly fixes with 10 kinematic/spatial features normalized",
+      "output_tensor_shape": [
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "training_script": "scripts/ml/train_track_gru.py",
+      "source_datasets": "NOAA IBTrACS v04r01 North Indian Ocean (1980-2024)",
+      "training_metadata": {
+        "epoch": 24,
+        "val_loss": 60.4996851512364,
+        "architecture": "VayumargTrackGRU",
+        "in_features": 10,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "horizons": [
+          6,
+          12,
+          24
+        ]
+      },
+      "inference_entrypoint": "vayumarg.ml.track.inference.TrackInferenceEngine.predict",
+      "checksum_verified": true
+    },
+    {
+      "model_id": "track_hybrid_residual_best",
+      "model_name": "VayumargHybridTrackModel",
+      "purpose": "Physics-guided hybrid trajectory prediction (Geodesic Prior + Learned Bounded Residual)",
+      "checkpoint_path": "models\\vayumarg\\track_hybrid_residual_best.pt",
+      "sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0",
+      "file_size_bytes": 210882,
+      "parameter_count": 50288,
+      "architecture": "VayumargHybridTrackModel (2-layer GRU, 64 hidden units + bounded tanh MLP residuals)",
+      "input_tensor_shape": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "preprocessing_contract": "8 historical 3-hourly fixes + spherical great-circle geodesic baseline displacement",
+      "output_tensor_shape": [
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "training_script": "scripts/ml/train_hybrid_track_gru.py",
+      "source_datasets": "NOAA IBTrACS v04r01 North Indian Ocean with spherical geodesic errors",
+      "training_metadata": {
+        "epoch": 13,
+        "val_eval": {
+          "horizons": [
+            6,
+            12,
+            24
+          ],
+          "mean_track_error_km_hybrid": {
+            "+6h": 30.144146729473487,
+            "+12h": 61.09386936081382,
+            "+24h": 132.69492302511324
+          },
+          "mean_track_error_km_geodesic": {
+            "+6h": 33.490370996193114,
+            "+12h": 70.91814217320855,
+            "+24h": 156.82890335062223
+          },
+          "mean_track_error_km_stationary": {
+            "+6h": 78.98873668196549,
+            "+12h": 156.15202381502493,
+            "+24h": 312.6775425080468
+          }
+        },
+        "val_mean_km": 74.64431303846685
+      },
+      "inference_entrypoint": "vayumarg.ml.track.inference.TrackInferenceEngine.predict",
+      "checksum_verified": true
+    }
+  ]
+}

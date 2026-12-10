@@ -15,6 +15,16 @@ from vayumarg.ml.vision.models import (
     CycloneCNNRegressor,
     CycloneConvLSTM,
 )
+from vayumarg.ml.vision.multispectral_dataset import (
+    ABLATION_CONFIGS,
+    CHANNEL_PHYSICAL_BOUNDS,
+    INSATMultispectralDataset,
+    validate_channel_selection,
+)
+from vayumarg.ml.vision.multispectral_models import (
+    ModalitySpecificStem,
+    MultispectralCycloneCNN,
+)
 
 __all__ = [
     "CycloneCNNRegressor",
@@ -26,4 +36,10 @@ __all__ = [
     "wind_to_category_index",
     "SatelliteInferenceEngine",
     "PredictionAPIContract",
+    "INSATMultispectralDataset",
+    "MultispectralCycloneCNN",
+    "ModalitySpecificStem",
+    "CHANNEL_PHYSICAL_BOUNDS",
+    "ABLATION_CONFIGS",
+    "validate_channel_selection",
 ]

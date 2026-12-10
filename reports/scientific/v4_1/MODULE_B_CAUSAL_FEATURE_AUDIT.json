@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "audit_title": "Module B Causal Feature Construction and Target Leakage Audit",
+    "audit_timestamp_iso": "2026-11-22T22:46:00Z",
+    "auditor": "Antigravity (Gemini 3.8 Flash)",
+    "authority": "Vayumarg Scientific Contract V4.1"
+  },
+  "dataset_and_split_proof": {
+    "source_file": "data/raw/ibtracs_ni_v04r01.csv",
+    "total_storms_analyzed": 473,
+    "train_storms_count": 331,
+    "val_storms_count": 70,
+    "test_storms_count": 72,
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "storm_disjoint_guarantee": true
+  },
+  "causal_feature_specifications": {
+    "total_features": 10,
+    "feature_dictionary": [
+      {
+        "index": 0,
+        "name": "norm_latitude",
+        "formula": "lat / 30.0",
+        "causal_source": "Fix at t (t <= T0)"
+      },
+      {
+        "index": 1,
+        "name": "norm_longitude",
+        "formula": "(lon - 75.0) / 30.0",
+        "causal_source": "Fix at t (t <= T0)"
+      },
+      {
+        "index": 2,
+        "name": "norm_dx_prev",
+        "formula": "dx_prev / 50.0",
+        "causal_source": "Delta from fix at t-1 to t (<= T0)"
+      },
+      {
+        "index": 3,
+        "name": "norm_dy_prev",
+        "formula": "dy_prev / 50.0",
+        "causal_source": "Delta from fix at t-1 to t (<= T0)"
+      },
+      {
+        "index": 4,
+        "name": "norm_speed_kmh",
+        "formula": "sqrt(dx^2 + dy^2) / dt / 50.0",
+        "causal_source": "Translation speed over preceding 3h (<= T0)"
+      },
+      {
+        "index": 5,
+        "name": "bearing_sin",
+        "formula": "sin(atan2(dx, dy))",
+        "causal_source": "Instantaneous motion bearing at t (<= T0)"
+      },
+      {
+        "index": 6,
+        "name": "bearing_cos",
+        "formula": "cos(atan2(dx, dy))",
+        "causal_source": "Instantaneous motion bearing at t (<= T0)"
+      },
+      {
+        "index": 7,
+        "name": "norm_wind_kt",
+        "formula": "wind_kt / 150.0",
+        "causal_source": "Sustained wind at t (<= T0)"
+      },
+      {
+        "index": 8,
+        "name": "norm_delta_wind",
+        "formula": "(wind_t - wind_{t-1}) / 10.0",
+        "causal_source": "Intensity trend over preceding 3h (<= T0)"
+      },
+      {
+        "index": 9,
+        "name": "step_progression",
+        "formula": "t / 7.0",
+        "causal_source": "Static progression index [0.0 ... 1.0]"
+      }
+    ],
+    "scaler_fitting_leakage": false,
+    "scaler_type": "Analytical static physical scaling constants (Zero dataset-wide statistics fitted on val/test)"
+  },
+  "sliding_window_audit": {
+    "test_sliding_windows_audited": 1216,
+    "history_window_length_steps": 8,
+    "history_duration_hours": 24,
+    "synoptic_interval_hours": 3.0,
+    "synoptic_interval_tolerance_hours": 0.5,
+    "irregular_interval_violations_detected": 0,
+    "future_leakage_violations_detected": 0,
+    "future_derived_velocity_leakage": false,
+    "geodesic_baseline_causality": "VERIFIED: Derived strictly from T_{-1} to T_0 fixes."
+  },
+  "retrospective_vs_operational_classification": {
+    "evaluation_mode": "RETROSPECTIVE_BEST_TRACK_HINDCAST",
+    "epistemic_qualification": "These evaluations use post-season IBTrACS best-track re-analyzed fixes as historical inputs. In real-time operations, operational fixes have real-time fix position uncertainty (+/- 20-40 km). Results must be stated as retrospective benchmark skill rather than operational advisory accuracy."
+  },
+  "audit_verdict": "CAUSAL_INTEGRITY_PROVED_ZERO_LEAKAGE"
+}

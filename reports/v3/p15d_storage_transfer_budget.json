@@ -1,0 +1,68 @@
+{
+  "granules": 112,
+  "estimated_transfer_bytes": 7320216771,
+  "estimated_transfer_gib": 6.817,
+  "estimated_on_disk_gib": 6.817,
+  "existing_p15c_on_disk_bytes": 3355415886,
+  "combined_on_disk_gib": 9.942,
+  "free_space_gib_now": 147.2,
+  "per_storm": {
+    "TAUKTAE": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 1064,
+      "catalog_total_size_mb": 55133.0,
+      "catalog_mean_size_mb": 51.82,
+      "estimated_bytes": 760672903
+    },
+    "GATI": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 863,
+      "catalog_total_size_mb": 35529.0,
+      "catalog_mean_size_mb": 41.17,
+      "estimated_bytes": 604366157
+    },
+    "NIVAR": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 993,
+      "catalog_total_size_mb": 44130.0,
+      "catalog_mean_size_mb": 44.44,
+      "estimated_bytes": 652398010
+    },
+    "MANDOUS": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 967,
+      "catalog_total_size_mb": 49201.0,
+      "catalog_mean_size_mb": 50.88,
+      "estimated_bytes": 746922264
+    },
+    "HAMOON": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 947,
+      "catalog_total_size_mb": 47741.0,
+      "catalog_mean_size_mb": 50.41,
+      "estimated_bytes": 740064346
+    },
+    "MIDHILI": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 238,
+      "catalog_total_size_mb": 20603.0,
+      "catalog_mean_size_mb": 86.57,
+      "estimated_bytes": 1270812431
+    },
+    "DANA": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 231,
+      "catalog_total_size_mb": 20234.0,
+      "catalog_mean_size_mb": 87.59,
+      "estimated_bytes": 1285871926
+    },
+    "FENGAL": {
+      "selected_granules": 14,
+      "catalog_total_in_window": 413,
+      "catalog_total_size_mb": 35423.0,
+      "catalog_mean_size_mb": 85.77,
+      "estimated_bytes": 1259108734
+    }
+  },
+  "basis": "catalog-reported mean granule size (totalSizeMB / totalResults) x selected granules"
+}

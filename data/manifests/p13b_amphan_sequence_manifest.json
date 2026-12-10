@@ -1,0 +1,51 @@
+{
+  "cyclone": "AMPHAN",
+  "input_tensor": {
+    "path": "data\\derived\\amphan_convlstm_t3_input.npy",
+    "shape": [
+      1,
+      3,
+      1,
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "sha256": "d035a15b7f1c6bfc66be20d0aa2c1d4d3d62d391c05f059d9378bc5594b3274d",
+    "min": -1.2611408233642578,
+    "max": 2.5,
+    "mean": 1.6159816980361938,
+    "std": 0.9422295689582825
+  },
+  "target_oracle": {
+    "path": "data\\derived\\amphan_observed_target_t3_gt.npy",
+    "shape": [
+      1,
+      1,
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "sha256": "3f6213008f223916c853bb021174a2db3a74905c6469d24836a3efd832eb07e5",
+    "min": 0.20392157137393951,
+    "max": 1.0,
+    "mean": 0.7563486099243164
+  },
+  "target_earth_fixed": {
+    "path": "data\\derived\\amphan_observed_target_t3_earth_fixed_gt.npy",
+    "shape": [
+      1,
+      1,
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "sha256": "b5ab32edea1e7341194ff09b44400f303fd0b8e707c23f8c00461ed69c37c5a9",
+    "min": 0.20392157137393951,
+    "max": 1.0,
+    "mean": 0.7579580545425415
+  },
+  "standardized_h5": {
+    "path": "data\\processed\\satellite\\crops\\AMPHAN_20200519_3FRAME_CONVLSTM_STANDARDIZED.h5",
+    "sha256": "598b53230384b84cd07f379deff29eb599bb135a2722152163e1c6c6968ddedd"
+  }
+}

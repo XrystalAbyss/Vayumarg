@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-11-30T09:15:05Z",
+  "command": ".venv\\Scripts\\pytest.exe tests/ -q",
+  "exit_code": 0,
+  "collected": 739,
+  "passed": 739,
+  "failed": 0,
+  "skipped": 0,
+  "xfailed": 0,
+  "warnings": 1,
+  "duration_seconds": 1383.08,
+  "duration_human": "0:23:03"
+}

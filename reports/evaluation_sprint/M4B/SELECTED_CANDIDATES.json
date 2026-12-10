@@ -1,0 +1,92 @@
+{
+  "generated_utc": "2026-11-29",
+  "selection_rule": "Top 2 configurations by 3-fold storm-grouped OOF storm_equal_mae_kt on 19 legitimate development storms.",
+  "selected": {
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": {
+      "arch": "resnet18",
+      "channels": 2,
+      "freeze_mode": "partial_last",
+      "loss_type": "storm_balanced_huber",
+      "oof_3fold_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 11.417,
+        "storm_equal_mae_kt": 10.611,
+        "storm_mae_std_kt": 5.834,
+        "rmse_kt": 15.487,
+        "bias_kt": -5.275,
+        "high_intensity_ge_64kt_mae_kt": 20.27,
+        "low_intensity_lt_34kt_mae_kt": 6.235
+      },
+      "finalist_seeds": [
+        {
+          "seed": 42,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed42.pt",
+          "checkpoint_sha256": "2bc643f99b537339e8835a57e22995a4ca1f1c66aee6cf6e8ad0e7486dbe9bf5",
+          "size_mb": 42.7,
+          "best_epoch": 11,
+          "fold0_val_storm_equal_mae": 12.628
+        },
+        {
+          "seed": 123,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed123.pt",
+          "checkpoint_sha256": "06c7adacb3b8e42463332c2f25554492033b379efabe9a56895b265e47060c53",
+          "size_mb": 42.7,
+          "best_epoch": 8,
+          "fold0_val_storm_equal_mae": 13.567
+        },
+        {
+          "seed": 777,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expb_resnet18_ir_wv_partialft_bal_seed777.pt",
+          "checkpoint_sha256": "e0a848d1e0938aca784f6e34c8268c0103515d4ef7f3b8047990adfb6eaa4bd8",
+          "size_mb": 42.7,
+          "best_epoch": 24,
+          "fold0_val_storm_equal_mae": 13.018
+        }
+      ]
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": {
+      "arch": "resnet18",
+      "channels": 2,
+      "freeze_mode": "full_bounded",
+      "loss_type": "smooth_l1",
+      "oof_3fold_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.126,
+        "storm_equal_mae_kt": 10.954,
+        "storm_mae_std_kt": 6.45,
+        "rmse_kt": 16.592,
+        "bias_kt": -7.935,
+        "high_intensity_ge_64kt_mae_kt": 24.619,
+        "low_intensity_lt_34kt_mae_kt": 5.455
+      },
+      "finalist_seeds": [
+        {
+          "seed": 42,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed42.pt",
+          "checkpoint_sha256": "6c94364fac664d323771761d85eb057719117940c5945ba299de4d10b792d0ba",
+          "size_mb": 42.7,
+          "best_epoch": 22,
+          "fold0_val_storm_equal_mae": 12.997
+        },
+        {
+          "seed": 123,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed123.pt",
+          "checkpoint_sha256": "df5e9bfbd1154e383cccd2c57117eb2355e1649d7cc7968fe74c2f3eccc5f9b0",
+          "size_mb": 42.7,
+          "best_epoch": 13,
+          "fold0_val_storm_equal_mae": 13.31
+        },
+        {
+          "seed": 777,
+          "checkpoint": "models\\vayumarg\\candidates\\m4b\\m4b_expc_resnet18_ir_wv_boundedfullft_seed777.pt",
+          "checkpoint_sha256": "c6bd647a6009c4cb8dfc2a9b72814c1625ca54844e478671902a669fb05cb968",
+          "size_mb": 42.7,
+          "best_epoch": 7,
+          "fold0_val_storm_equal_mae": 13.393
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "identifier": "3RIMG_29NOV2017_0014_L1C_SGP_V01R00.h5",
+    "gId": "5613062",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-29T00:14:58Z",
+    "imd": {
+      "valid_utc": "2017-11-29T03:00:00Z",
+      "lat": 6.5,
+      "lon": 81.8,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1004.0,
+      "grade": "D",
+      "dt_seconds": 9902.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-29T00:00:00Z",
+      "lat": 5.9,
+      "lon": 81.7,
+      "dt_seconds": 898.0,
+      "wind_kt_newdelhi_3min": null,
+      "wind_kt_usa_1min": 30.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_29NOV2017_1615_L1C_SGP_V01R00.h5",
+    "gId": "5614708",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-29T16:15:24Z",
+    "imd": {
+      "valid_utc": "2017-11-29T18:00:00Z",
+      "lat": 6.3,
+      "lon": 79.2,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1002.0,
+      "grade": "D",
+      "dt_seconds": 6276.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-29T15:00:00Z",
+      "lat": 6.3,
+      "lon": 79.5,
+      "dt_seconds": 4524.0,
+      "wind_kt_newdelhi_3min": 25.0,
+      "wind_kt_usa_1min": 38.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_29NOV2017_2015_L1C_SGP_V01R00.h5",
+    "gId": "5615072",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-29T20:15:24Z",
+    "imd": {
+      "valid_utc": "2017-11-29T21:00:00Z",
+      "lat": 6.5,
+      "lon": 78.6,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1001.0,
+      "grade": "DD",
+      "dt_seconds": 2676.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-29T21:00:00Z",
+      "lat": 6.7,
+      "lon": 78.5,
+      "dt_seconds": 2676.0,
+      "wind_kt_newdelhi_3min": 30.0,
+      "wind_kt_usa_1min": 43.0,
+      "wind_kt_wmo": 30.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_0015_L1C_SGP_V01R00.h5",
+    "gId": "5615623",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-30T00:15:24Z",
+    "imd": {
+      "valid_utc": "2017-11-30T00:00:00Z",
+      "lat": 6.7,
+      "lon": 78.3,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1000.0,
+      "grade": "DD",
+      "dt_seconds": 924.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-30T00:00:00Z",
+      "lat": 7.0,
+      "lon": 78.1,
+      "dt_seconds": 924.0,
+      "wind_kt_newdelhi_3min": 30.0,
+      "wind_kt_usa_1min": 45.0,
+      "wind_kt_wmo": 30.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_0345_L1C_SGP_V01R00.h5",
+    "gId": "5616057",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-30T03:45:23Z",
+    "imd": {
+      "valid_utc": "2017-11-30T03:00:00Z",
+      "lat": 7.5,
+      "lon": 77.5,
+      "wind_kt": 35.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 999.0,
+      "grade": "CS",
+      "dt_seconds": 2723.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-30T03:00:00Z",
+      "lat": 7.5,
+      "lon": 77.4,
+      "dt_seconds": 2723.0,
+      "wind_kt_newdelhi_3min": 35.0,
+      "wind_kt_usa_1min": 48.0,
+      "wind_kt_wmo": 35.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_0745_L1C_SGP_V01R00.h5",
+    "gId": "5616417",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-30T07:45:23Z",
+    "imd": {
+      "valid_utc": "2017-11-30T09:00:00Z",
+      "lat": 7.9,
+      "lon": 76.4,
+      "wind_kt": 45.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 996.0,
+      "grade": "CS",
+      "dt_seconds": 4477.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-30T09:00:00Z",
+      "lat": 7.9,
+      "lon": 76.3,
+      "dt_seconds": 4477.0,
+      "wind_kt_newdelhi_3min": 45.0,
+      "wind_kt_usa_1min": 53.0,
+      "wind_kt_wmo": 45.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_1215_L1C_SGP_V01R00.h5",
+    "gId": "5616916",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-30T12:15:23Z",
+    "imd": {
+      "valid_utc": "2017-11-30T12:00:00Z",
+      "lat": 8.2,
+      "lon": 75.8,
+      "wind_kt": 45.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 996.0,
+      "grade": "CS",
+      "dt_seconds": 923.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-30T12:00:00Z",
+      "lat": 8.2,
+      "lon": 75.8,
+      "dt_seconds": 923.0,
+      "wind_kt_newdelhi_3min": 45.0,
+      "wind_kt_usa_1min": 55.0,
+      "wind_kt_wmo": 45.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_30NOV2017_1615_L1C_SGP_V01R00.h5",
+    "gId": "5617458",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-11-30T16:15:23Z",
+    "imd": {
+      "valid_utc": "2017-11-30T15:00:00Z",
+      "lat": 8.3,
+      "lon": 75.4,
+      "wind_kt": 45.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 996.0,
+      "grade": "CS",
+      "dt_seconds": 4523.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-11-30T15:00:00Z",
+      "lat": 8.3,
+      "lon": 75.4,
+      "dt_seconds": 4523.0,
+      "wind_kt_newdelhi_3min": 45.0,
+      "wind_kt_usa_1min": 58.0,
+      "wind_kt_wmo": 45.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_0245_L1C_SGP_V01R00.h5",
+    "gId": "5618157",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-01T02:45:23Z",
+    "imd": {
+      "valid_utc": "2017-12-01T03:00:00Z",
+      "lat": 8.9,
+      "lon": 73.8,
+      "wind_kt": 55.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 990.0,
+      "grade": "SCS",
+      "dt_seconds": 877.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-01T03:00:00Z",
+      "lat": 8.8,
+      "lon": 73.8,
+      "dt_seconds": 877.0,
+      "wind_kt_newdelhi_3min": 55.0,
+      "wind_kt_usa_1min": 68.0,
+      "wind_kt_wmo": 55.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_0715_L1C_SGP_V01R00.h5",
+    "gId": "5618614",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-01T07:15:23Z",
+    "imd": {
+      "valid_utc": "2017-12-01T06:00:00Z",
+      "lat": 9.0,
+      "lon": 73.4,
+      "wind_kt": 60.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 989.0,
+      "grade": "SCS",
+      "dt_seconds": 4523.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-01T06:00:00Z",
+      "lat": 8.9,
+      "lon": 73.4,
+      "dt_seconds": 4523.0,
+      "wind_kt_newdelhi_3min": 60.0,
+      "wind_kt_usa_1min": 70.0,
+      "wind_kt_wmo": 60.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_1045_L1C_SGP_V01R00.h5",
+    "gId": "5618987",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-01T10:45:24Z",
+    "imd": {
+      "valid_utc": "2017-12-01T12:00:00Z",
+      "lat": 9.2,
+      "lon": 72.8,
+      "wind_kt": 65.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 986.0,
+      "grade": "VSCS",
+      "dt_seconds": 4476.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-01T12:00:00Z",
+      "lat": 9.0,
+      "lon": 72.8,
+      "dt_seconds": 4476.0,
+      "wind_kt_newdelhi_3min": 65.0,
+      "wind_kt_usa_1min": 75.0,
+      "wind_kt_wmo": 65.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_1445_L1C_SGP_V01R00.h5",
+    "gId": "5619307",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-01T14:45:24Z",
+    "imd": {
+      "valid_utc": "2017-12-01T15:00:00Z",
+      "lat": 9.3,
+      "lon": 72.5,
+      "wind_kt": 65.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 984.0,
+      "grade": "VSCS",
+      "dt_seconds": 876.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-01T15:00:00Z",
+      "lat": 9.1,
+      "lon": 72.5,
+      "dt_seconds": 876.0,
+      "wind_kt_newdelhi_3min": 65.0,
+      "wind_kt_usa_1min": 78.0,
+      "wind_kt_wmo": 65.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_1845_L1C_SGP_V01R00.h5",
+    "gId": "5619767",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-01T18:45:24Z",
+    "imd": {
+      "valid_utc": "2017-12-01T18:00:00Z",
+      "lat": 9.4,
+      "lon": 72.1,
+      "wind_kt": 70.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 982.0,
+      "grade": "VSCS",
+      "dt_seconds": 2724.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-01T18:00:00Z",
+      "lat": 9.2,
+      "lon": 72.1,
+      "dt_seconds": 2724.0,
+      "wind_kt_newdelhi_3min": 70.0,
+      "wind_kt_usa_1min": 80.0,
+      "wind_kt_wmo": 70.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_01DEC2017_2245_L1C_SGP_V01R00.h5",
+    "gId": "5620200",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-01T22:45:24Z",
+    "imd": {
+      "valid_utc": "2017-12-02T00:00:00Z",
+      "lat": 9.6,
+      "lon": 71.5,
+      "wind_kt": 80.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 978.0,
+      "grade": "VSCS",
+      "dt_seconds": 4476.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-02T00:00:00Z",
+      "lat": 9.5,
+      "lon": 71.5,
+      "dt_seconds": 4476.0,
+      "wind_kt_newdelhi_3min": 80.0,
+      "wind_kt_usa_1min": 85.0,
+      "wind_kt_wmo": 80.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_0245_L1C_SGP_V01R00.h5",
+    "gId": "5620574",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-02T02:45:23Z",
+    "imd": {
+      "valid_utc": "2017-12-02T03:00:00Z",
+      "lat": 9.7,
+      "lon": 71.2,
+      "wind_kt": 80.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 978.0,
+      "grade": "VSCS",
+      "dt_seconds": 877.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-02T03:00:00Z",
+      "lat": 9.6,
+      "lon": 71.2,
+      "dt_seconds": 877.0,
+      "wind_kt_newdelhi_3min": 80.0,
+      "wind_kt_usa_1min": 88.0,
+      "wind_kt_wmo": 80.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_0645_L1C_SGP_V01R00.h5",
+    "gId": "5620877",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-02T06:45:23Z",
+    "imd": {
+      "valid_utc": "2017-12-02T06:00:00Z",
+      "lat": 9.8,
+      "lon": 71.0,
+      "wind_kt": 85.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 976.0,
+      "grade": "VSCS",
+      "dt_seconds": 2723.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-02T06:00:00Z",
+      "lat": 9.8,
+      "lon": 71.0,
+      "dt_seconds": 2723.0,
+      "wind_kt_newdelhi_3min": 85.0,
+      "wind_kt_usa_1min": 90.0,
+      "wind_kt_wmo": 85.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_1145_L1C_SGP_V01R00.h5",
+    "gId": "5621425",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-02T11:45:23Z",
+    "imd": {
+      "valid_utc": "2017-12-02T12:00:00Z",
+      "lat": 10.5,
+      "lon": 70.3,
+      "wind_kt": 85.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 976.0,
+      "grade": "VSCS",
+      "dt_seconds": 877.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-02T12:00:00Z",
+      "lat": 10.5,
+      "lon": 70.3,
+      "dt_seconds": 877.0,
+      "wind_kt_newdelhi_3min": 85.0,
+      "wind_kt_usa_1min": 100.0,
+      "wind_kt_wmo": 85.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_1415_L1C_SGP_V01R00.h5",
+    "gId": "5621648",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-02T14:15:23Z",
+    "imd": {
+      "valid_utc": "2017-12-02T15:00:00Z",
+      "lat": 10.8,
+      "lon": 70.0,
+      "wind_kt": 85.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 976.0,
+      "grade": "VSCS",
+      "dt_seconds": 2677.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-02T15:00:00Z",
+      "lat": 10.7,
+      "lon": 70.0,
+      "dt_seconds": 2677.0,
+      "wind_kt_newdelhi_3min": 85.0,
+      "wind_kt_usa_1min": 98.0,
+      "wind_kt_wmo": 85.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_1815_L1C_SGP_V01R00.h5",
+    "gId": "5622012",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-02T18:15:23Z",
+    "imd": {
+      "valid_utc": "2017-12-02T18:00:00Z",
+      "lat": 11.1,
+      "lon": 69.7,
+      "wind_kt": 85.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 976.0,
+      "grade": "VSCS",
+      "dt_seconds": 923.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-02T18:00:00Z",
+      "lat": 11.0,
+      "lon": 69.7,
+      "dt_seconds": 923.0,
+      "wind_kt_newdelhi_3min": 85.0,
+      "wind_kt_usa_1min": 95.0,
+      "wind_kt_wmo": 85.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_02DEC2017_2345_L1C_SGP_V01R00.h5",
+    "gId": "5622221",
+    "storm": "OCKHI",
+    "satellite_acquisition_utc": "2017-12-02T23:45:23Z",
+    "imd": {
+      "valid_utc": "2017-12-03T00:00:00Z",
+      "lat": 11.7,
+      "lon": 69.2,
+      "wind_kt": 85.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 976.0,
+      "grade": "VSCS",
+      "dt_seconds": 877.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2017"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2017-12-03T00:00:00Z",
+      "lat": 11.5,
+      "lon": 69.3,
+      "dt_seconds": 877.0,
+      "wind_kt_newdelhi_3min": 85.0,
+      "wind_kt_usa_1min": 90.0,
+      "wind_kt_wmo": 85.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0015_L1C_SGP_V01R00.h5",
+    "gId": "6588841",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T00:15:10Z",
+    "imd": {
+      "valid_utc": "2018-10-08T03:00:00Z",
+      "lat": 14.0,
+      "lon": 88.8,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1002.0,
+      "grade": "D",
+      "dt_seconds": 9890.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T00:00:00Z",
+      "lat": 14.2,
+      "lon": 88.4,
+      "dt_seconds": 910.0,
+      "wind_kt_newdelhi_3min": null,
+      "wind_kt_usa_1min": 20.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0319_L1C_SGP_V01R00.h5",
+    "gId": "6590050",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T03:19:31Z",
+    "imd": {
+      "valid_utc": "2018-10-08T03:00:00Z",
+      "lat": 14.0,
+      "lon": 88.8,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1002.0,
+      "grade": "D",
+      "dt_seconds": 1171.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T03:00:00Z",
+      "lat": 14.1,
+      "lon": 88.4,
+      "dt_seconds": 1171.0,
+      "wind_kt_newdelhi_3min": 25.0,
+      "wind_kt_usa_1min": 23.0,
+      "wind_kt_wmo": 25.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0619_L1C_SGP_V01R00.h5",
+    "gId": "6590938",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T06:19:31Z",
+    "imd": {
+      "valid_utc": "2018-10-08T06:00:00Z",
+      "lat": 14.0,
+      "lon": 88.8,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1002.0,
+      "grade": "D",
+      "dt_seconds": 1171.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T06:00:00Z",
+      "lat": 14.1,
+      "lon": 88.3,
+      "dt_seconds": 1171.0,
+      "wind_kt_newdelhi_3min": 25.0,
+      "wind_kt_usa_1min": 25.0,
+      "wind_kt_wmo": 25.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_0923_L1C_SGP_V01R00.h5",
+    "gId": "6591988",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T09:23:52Z",
+    "imd": {
+      "valid_utc": "2018-10-08T12:00:00Z",
+      "lat": 14.3,
+      "lon": 88.2,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1002.0,
+      "grade": "D",
+      "dt_seconds": 9368.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T09:00:00Z",
+      "lat": 14.2,
+      "lon": 88.1,
+      "dt_seconds": 1432.0,
+      "wind_kt_newdelhi_3min": 25.0,
+      "wind_kt_usa_1min": 28.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_1223_L1C_SGP_V01R00.h5",
+    "gId": "6592803",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T12:23:52Z",
+    "imd": {
+      "valid_utc": "2018-10-08T12:00:00Z",
+      "lat": 14.3,
+      "lon": 88.2,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1002.0,
+      "grade": "D",
+      "dt_seconds": 1432.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T12:00:00Z",
+      "lat": 14.3,
+      "lon": 87.9,
+      "dt_seconds": 1432.0,
+      "wind_kt_newdelhi_3min": 25.0,
+      "wind_kt_usa_1min": 30.0,
+      "wind_kt_wmo": 25.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_1528_L1C_SGP_V01R00.h5",
+    "gId": "6593708",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T15:28:13Z",
+    "imd": {
+      "valid_utc": "2018-10-08T18:00:00Z",
+      "lat": 14.5,
+      "lon": 87.6,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1000.0,
+      "grade": "DD",
+      "dt_seconds": 9107.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T15:00:00Z",
+      "lat": 14.4,
+      "lon": 87.7,
+      "dt_seconds": 1693.0,
+      "wind_kt_newdelhi_3min": 28.0,
+      "wind_kt_usa_1min": 30.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_08OCT2018_2158_L1C_SGP_V01R00.h5",
+    "gId": "6594580",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-08T21:58:13Z",
+    "imd": {
+      "valid_utc": "2018-10-09T00:00:00Z",
+      "lat": 14.7,
+      "lon": 87.1,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1000.0,
+      "grade": "DD",
+      "dt_seconds": 7307.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-08T21:00:00Z",
+      "lat": 14.6,
+      "lon": 87.3,
+      "dt_seconds": 3493.0,
+      "wind_kt_newdelhi_3min": 30.0,
+      "wind_kt_usa_1min": 33.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_0102_L1C_SGP_V01R00.h5",
+    "gId": "6595414",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T01:02:33Z",
+    "imd": {
+      "valid_utc": "2018-10-09T00:00:00Z",
+      "lat": 14.7,
+      "lon": 87.1,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1000.0,
+      "grade": "DD",
+      "dt_seconds": 3753.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-09T00:00:00Z",
+      "lat": 14.7,
+      "lon": 87.1,
+      "dt_seconds": 3753.0,
+      "wind_kt_newdelhi_3min": 30.0,
+      "wind_kt_usa_1min": 35.0,
+      "wind_kt_wmo": 30.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_0402_L1C_SGP_V01R00.h5",
+    "gId": "6596274",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T04:02:33Z",
+    "imd": {
+      "valid_utc": "2018-10-09T03:00:00Z",
+      "lat": 14.7,
+      "lon": 86.9,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 999.0,
+      "grade": "DD",
+      "dt_seconds": 3753.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-09T03:00:00Z",
+      "lat": 14.7,
+      "lon": 86.9,
+      "dt_seconds": 3753.0,
+      "wind_kt_newdelhi_3min": 30.0,
+      "wind_kt_usa_1min": 38.0,
+      "wind_kt_wmo": 30.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_0706_L1C_SGP_V01R00.h5",
+    "gId": "6597216",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T07:06:53Z",
+    "imd": {
+      "valid_utc": "2018-10-09T06:00:00Z",
+      "lat": 14.8,
+      "lon": 86.7,
+      "wind_kt": 35.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 998.0,
+      "grade": "CS",
+      "dt_seconds": 4013.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-09T06:00:00Z",
+      "lat": 14.8,
+      "lon": 86.8,
+      "dt_seconds": 4013.0,
+      "wind_kt_newdelhi_3min": 35.0,
+      "wind_kt_usa_1min": 40.0,
+      "wind_kt_wmo": 35.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_1006_L1C_SGP_V01R00.h5",
+    "gId": "6598129",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T10:06:53Z",
+    "imd": {
+      "valid_utc": "2018-10-09T09:00:00Z",
+      "lat": 14.9,
+      "lon": 86.6,
+      "wind_kt": 35.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 997.0,
+      "grade": "CS",
+      "dt_seconds": 4013.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-09T09:00:00Z",
+      "lat": 14.9,
+      "lon": 86.7,
+      "dt_seconds": 4013.0,
+      "wind_kt_newdelhi_3min": 35.0,
+      "wind_kt_usa_1min": 43.0,
+      "wind_kt_wmo": 35.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_1315_L1C_SGP_V01R00.h5",
+    "gId": "6598981",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T13:15:10Z",
+    "imd": {
+      "valid_utc": "2018-10-09T12:00:00Z",
+      "lat": 15.1,
+      "lon": 86.4,
+      "wind_kt": 40.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 996.0,
+      "grade": "CS",
+      "dt_seconds": 4510.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-09T12:00:00Z",
+      "lat": 15.1,
+      "lon": 86.6,
+      "dt_seconds": 4510.0,
+      "wind_kt_newdelhi_3min": 40.0,
+      "wind_kt_usa_1min": 45.0,
+      "wind_kt_wmo": 40.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_1615_L1C_SGP_V01R00.h5",
+    "gId": "6599849",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T16:15:10Z",
+    "imd": {
+      "valid_utc": "2018-10-09T15:00:00Z",
+      "lat": 15.3,
+      "lon": 86.2,
+      "wind_kt": 40.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 995.0,
+      "grade": "CS",
+      "dt_seconds": 4510.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-09T15:00:00Z",
+      "lat": 15.3,
+      "lon": 86.5,
+      "dt_seconds": 4510.0,
+      "wind_kt_newdelhi_3min": 40.0,
+      "wind_kt_usa_1min": 48.0,
+      "wind_kt_wmo": 40.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_09OCT2018_2249_L1C_SGP_V01R00.h5",
+    "gId": "6600844",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-09T22:49:31Z",
+    "imd": {
+      "valid_utc": "2018-10-10T00:00:00Z",
+      "lat": 16.0,
+      "lon": 85.8,
+      "wind_kt": 55.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 990.0,
+      "grade": "SCS",
+      "dt_seconds": 4229.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T00:00:00Z",
+      "lat": 16.1,
+      "lon": 86.0,
+      "dt_seconds": 4229.0,
+      "wind_kt_newdelhi_3min": 55.0,
+      "wind_kt_usa_1min": 65.0,
+      "wind_kt_wmo": 55.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_0149_L1C_SGP_V01R00.h5",
+    "gId": "6601867",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-10T01:49:31Z",
+    "imd": {
+      "valid_utc": "2018-10-10T03:00:00Z",
+      "lat": 16.5,
+      "lon": 85.8,
+      "wind_kt": 60.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 988.0,
+      "grade": "SCS",
+      "dt_seconds": 4229.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T03:00:00Z",
+      "lat": 16.5,
+      "lon": 85.9,
+      "dt_seconds": 4229.0,
+      "wind_kt_newdelhi_3min": 60.0,
+      "wind_kt_usa_1min": 70.0,
+      "wind_kt_wmo": 60.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_0453_L1C_SGP_V01R00.h5",
+    "gId": "6603072",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-10T04:53:51Z",
+    "imd": {
+      "valid_utc": "2018-10-10T06:00:00Z",
+      "lat": 17.0,
+      "lon": 85.6,
+      "wind_kt": 70.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 982.0,
+      "grade": "VSCS",
+      "dt_seconds": 3969.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T06:00:00Z",
+      "lat": 17.0,
+      "lon": 85.6,
+      "dt_seconds": 3969.0,
+      "wind_kt_newdelhi_3min": 70.0,
+      "wind_kt_usa_1min": 75.0,
+      "wind_kt_wmo": 70.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_0753_L1C_SGP_V01R00.h5",
+    "gId": "6604287",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-10T07:53:51Z",
+    "imd": {
+      "valid_utc": "2018-10-10T09:00:00Z",
+      "lat": 17.3,
+      "lon": 85.4,
+      "wind_kt": 75.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 976.0,
+      "grade": "VSCS",
+      "dt_seconds": 3969.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T09:00:00Z",
+      "lat": 17.3,
+      "lon": 85.4,
+      "dt_seconds": 3969.0,
+      "wind_kt_newdelhi_3min": 75.0,
+      "wind_kt_usa_1min": 83.0,
+      "wind_kt_wmo": 75.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_1058_L1C_SGP_V01R00.h5",
+    "gId": "6605628",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-10T10:58:12Z",
+    "imd": {
+      "valid_utc": "2018-10-10T12:00:00Z",
+      "lat": 17.5,
+      "lon": 85.3,
+      "wind_kt": 80.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 972.0,
+      "grade": "VSCS",
+      "dt_seconds": 3708.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T12:00:00Z",
+      "lat": 17.6,
+      "lon": 85.3,
+      "dt_seconds": 3708.0,
+      "wind_kt_newdelhi_3min": 80.0,
+      "wind_kt_usa_1min": 90.0,
+      "wind_kt_wmo": 80.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_1358_L1C_SGP_V01R00.h5",
+    "gId": "6606472",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-10T13:58:12Z",
+    "imd": {
+      "valid_utc": "2018-10-10T15:00:00Z",
+      "lat": 17.7,
+      "lon": 85.2,
+      "wind_kt": 80.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 972.0,
+      "grade": "VSCS",
+      "dt_seconds": 3708.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T15:00:00Z",
+      "lat": 17.8,
+      "lon": 85.1,
+      "dt_seconds": 3708.0,
+      "wind_kt_newdelhi_3min": 80.0,
+      "wind_kt_usa_1min": 98.0,
+      "wind_kt_wmo": 80.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_10OCT2018_1706_L1C_SGP_V01R00.h5",
+    "gId": "6607338",
+    "storm": "TITLI",
+    "satellite_acquisition_utc": "2018-10-10T17:06:53Z",
+    "imd": {
+      "valid_utc": "2018-10-10T18:00:00Z",
+      "lat": 18.2,
+      "lon": 85.1,
+      "wind_kt": 80.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 972.0,
+      "grade": "VSCS",
+      "dt_seconds": 3187.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2018"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2018-10-10T18:00:00Z",
+      "lat": 18.3,
+      "lon": 85.0,
+      "dt_seconds": 3187.0,
+      "wind_kt_newdelhi_3min": 80.0,
+      "wind_kt_usa_1min": 105.0,
+      "wind_kt_wmo": 80.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_24OCT2019_0015_L1C_SGP_V01R00.h5",
+    "gId": "7745354",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-24T00:15:02Z",
+    "imd": {
+      "valid_utc": "2019-10-24T03:00:00Z",
+      "lat": 15.4,
+      "lon": 70.4,
+      "wind_kt": 25.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 1000.0,
+      "grade": "D",
+      "dt_seconds": 9898.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-24T00:00:00Z",
+      "lat": 15.5,
+      "lon": 70.5,
+      "dt_seconds": 902.0,
+      "wind_kt_newdelhi_3min": null,
+      "wind_kt_usa_1min": 25.0,
+      "wind_kt_wmo": null,
+      "wmo_agency": " ",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_24OCT2019_1245_L1C_SGP_V01R00.h5",
+    "gId": "7746867",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-24T12:45:01Z",
+    "imd": {
+      "valid_utc": "2019-10-24T12:00:00Z",
+      "lat": 15.5,
+      "lon": 70.8,
+      "wind_kt": 30.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 998.0,
+      "grade": "DD",
+      "dt_seconds": 2701.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-24T12:00:00Z",
+      "lat": 15.5,
+      "lon": 71.0,
+      "dt_seconds": 2701.0,
+      "wind_kt_newdelhi_3min": 30.0,
+      "wind_kt_usa_1min": 30.0,
+      "wind_kt_wmo": 30.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_25OCT2019_0445_L1C_SGP_V01R00.h5",
+    "gId": "7748197",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-25T04:45:01Z",
+    "imd": {
+      "valid_utc": "2019-10-25T06:00:00Z",
+      "lat": 16.1,
+      "lon": 71.8,
+      "wind_kt": 45.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 994.0,
+      "grade": "CS",
+      "dt_seconds": 4499.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-25T06:00:00Z",
+      "lat": 16.0,
+      "lon": 71.8,
+      "dt_seconds": 4499.0,
+      "wind_kt_newdelhi_3min": 45.0,
+      "wind_kt_usa_1min": 50.0,
+      "wind_kt_wmo": 45.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_25OCT2019_1645_L1C_SGP_V01R00.h5",
+    "gId": "7749536",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-25T16:45:01Z",
+    "imd": {
+      "valid_utc": "2019-10-25T18:00:00Z",
+      "lat": 16.4,
+      "lon": 71.5,
+      "wind_kt": 55.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 990.0,
+      "grade": "SCS",
+      "dt_seconds": 4499.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-25T18:00:00Z",
+      "lat": 16.5,
+      "lon": 71.5,
+      "dt_seconds": 4499.0,
+      "wind_kt_newdelhi_3min": 55.0,
+      "wind_kt_usa_1min": 65.0,
+      "wind_kt_wmo": 55.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_26OCT2019_0945_L1C_SGP_V01R00.h5",
+    "gId": "7750814",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-26T09:45:00Z",
+    "imd": {
+      "valid_utc": "2019-10-26T09:00:00Z",
+      "lat": 16.6,
+      "lon": 69.8,
+      "wind_kt": 80.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 974.0,
+      "grade": "VSCS",
+      "dt_seconds": 2700.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-26T09:00:00Z",
+      "lat": 16.6,
+      "lon": 69.7,
+      "dt_seconds": 2700.0,
+      "wind_kt_newdelhi_3min": 80.0,
+      "wind_kt_usa_1min": 88.0,
+      "wind_kt_wmo": 80.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_26OCT2019_2345_L1C_SGP_V01R00.h5",
+    "gId": "7751911",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-26T23:45:00Z",
+    "imd": {
+      "valid_utc": "2019-10-27T00:00:00Z",
+      "lat": 17.0,
+      "lon": 68.2,
+      "wind_kt": 120.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 934.0,
+      "grade": "SuCS",
+      "dt_seconds": 900.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-27T00:00:00Z",
+      "lat": 17.0,
+      "lon": 68.2,
+      "dt_seconds": 900.0,
+      "wind_kt_newdelhi_3min": 120.0,
+      "wind_kt_usa_1min": 135.0,
+      "wind_kt_wmo": 120.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_0815_L1C_SGP_V01R00.h5",
+    "gId": "7752832",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-27T08:15:01Z",
+    "imd": {
+      "valid_utc": "2019-10-27T09:00:00Z",
+      "lat": 17.4,
+      "lon": 67.0,
+      "wind_kt": 130.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 922.0,
+      "grade": "SuCS",
+      "dt_seconds": 2699.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-27T09:00:00Z",
+      "lat": 17.4,
+      "lon": 67.1,
+      "dt_seconds": 2699.0,
+      "wind_kt_newdelhi_3min": 130.0,
+      "wind_kt_usa_1min": 133.0,
+      "wind_kt_wmo": 130.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1015_L1C_SGP_V01R00.h5",
+    "gId": "7753429",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-27T10:15:00Z",
+    "imd": {
+      "valid_utc": "2019-10-27T09:00:00Z",
+      "lat": 17.4,
+      "lon": 67.0,
+      "wind_kt": 130.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 922.0,
+      "grade": "SuCS",
+      "dt_seconds": 4500.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-27T09:00:00Z",
+      "lat": 17.4,
+      "lon": 67.1,
+      "dt_seconds": 4500.0,
+      "wind_kt_newdelhi_3min": 130.0,
+      "wind_kt_usa_1min": 133.0,
+      "wind_kt_wmo": 130.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1219_L1C_SGP_V01R00.h5",
+    "gId": "7753966",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-27T12:19:21Z",
+    "imd": {
+      "valid_utc": "2019-10-27T12:00:00Z",
+      "lat": 17.5,
+      "lon": 66.7,
+      "wind_kt": 130.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 922.0,
+      "grade": "SuCS",
+      "dt_seconds": 1161.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-27T12:00:00Z",
+      "lat": 17.5,
+      "lon": 66.8,
+      "dt_seconds": 1161.0,
+      "wind_kt_newdelhi_3min": 130.0,
+      "wind_kt_usa_1min": 130.0,
+      "wind_kt_wmo": 130.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1432_L1C_SGP_V01R00.h5",
+    "gId": "7754504",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-27T14:32:23Z",
+    "imd": {
+      "valid_utc": "2019-10-27T15:00:00Z",
+      "lat": 17.5,
+      "lon": 66.5,
+      "wind_kt": 130.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 922.0,
+      "grade": "SuCS",
+      "dt_seconds": 1657.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-27T15:00:00Z",
+      "lat": 17.6,
+      "lon": 66.5,
+      "dt_seconds": 1657.0,
+      "wind_kt_newdelhi_3min": 130.0,
+      "wind_kt_usa_1min": 128.0,
+      "wind_kt_wmo": 130.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_1649_L1C_SGP_V01R00.h5",
+    "gId": "7755095",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-27T16:49:21Z",
+    "imd": {
+      "valid_utc": "2019-10-27T18:00:00Z",
+      "lat": 17.8,
+      "lon": 66.3,
+      "wind_kt": 130.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 922.0,
+      "grade": "SuCS",
+      "dt_seconds": 4239.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-27T18:00:00Z",
+      "lat": 17.8,
+      "lon": 66.3,
+      "dt_seconds": 4239.0,
+      "wind_kt_newdelhi_3min": 130.0,
+      "wind_kt_usa_1min": 125.0,
+      "wind_kt_wmo": 130.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_27OCT2019_2236_L1C_SGP_V01R00.h5",
+    "gId": "7755714",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-27T22:36:44Z",
+    "imd": {
+      "valid_utc": "2019-10-28T00:00:00Z",
+      "lat": 18.1,
+      "lon": 65.4,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 4996.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T00:00:00Z",
+      "lat": 18.2,
+      "lon": 65.5,
+      "dt_seconds": 4996.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 130.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0045_L1C_SGP_V01R00.h5",
+    "gId": "7756225",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T00:45:00Z",
+    "imd": {
+      "valid_utc": "2019-10-28T00:00:00Z",
+      "lat": 18.1,
+      "lon": 65.4,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 2700.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T00:00:00Z",
+      "lat": 18.2,
+      "lon": 65.5,
+      "dt_seconds": 2700.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 130.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0523_L1C_SGP_V01R00.h5",
+    "gId": "7756850",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T05:23:42Z",
+    "imd": {
+      "valid_utc": "2019-10-28T06:00:00Z",
+      "lat": 18.3,
+      "lon": 64.7,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 2178.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T06:00:00Z",
+      "lat": 18.3,
+      "lon": 64.8,
+      "dt_seconds": 2178.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 130.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0745_L1C_SGP_V01R00.h5",
+    "gId": "7757480",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T07:45:00Z",
+    "imd": {
+      "valid_utc": "2019-10-28T09:00:00Z",
+      "lat": 18.4,
+      "lon": 64.5,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 4500.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T09:00:00Z",
+      "lat": 18.4,
+      "lon": 64.5,
+      "dt_seconds": 4500.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 128.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_0949_L1C_SGP_V01R00.h5",
+    "gId": "7758140",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T09:49:21Z",
+    "imd": {
+      "valid_utc": "2019-10-28T09:00:00Z",
+      "lat": 18.4,
+      "lon": 64.5,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 2961.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T09:00:00Z",
+      "lat": 18.4,
+      "lon": 64.5,
+      "dt_seconds": 2961.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 128.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_1206_L1C_SGP_V01R00.h5",
+    "gId": "7758692",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T12:06:44Z",
+    "imd": {
+      "valid_utc": "2019-10-28T12:00:00Z",
+      "lat": 18.5,
+      "lon": 64.3,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 404.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T12:00:00Z",
+      "lat": 18.5,
+      "lon": 64.4,
+      "dt_seconds": 404.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 125.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_1428_L1C_SGP_V01R00.h5",
+    "gId": "7759280",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T14:28:02Z",
+    "imd": {
+      "valid_utc": "2019-10-28T15:00:00Z",
+      "lat": 18.7,
+      "lon": 64.1,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 1918.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T15:00:00Z",
+      "lat": 18.7,
+      "lon": 64.1,
+      "dt_seconds": 1918.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 123.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_1628_L1C_SGP_V01R00.h5",
+    "gId": "7759789",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T16:28:02Z",
+    "imd": {
+      "valid_utc": "2019-10-28T15:00:00Z",
+      "lat": 18.7,
+      "lon": 64.1,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 928.0,
+      "grade": "SuCS",
+      "dt_seconds": 5282.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T15:00:00Z",
+      "lat": 18.7,
+      "lon": 64.1,
+      "dt_seconds": 5282.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 123.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  },
+  {
+    "identifier": "3RIMG_28OCT2019_2219_L1C_SGP_V01R00.h5",
+    "gId": "7762220",
+    "storm": "KYARR",
+    "satellite_acquisition_utc": "2019-10-28T22:19:20Z",
+    "imd": {
+      "valid_utc": "2019-10-28T21:00:00Z",
+      "lat": 18.9,
+      "lon": 63.8,
+      "wind_kt": 125.0,
+      "wind_averaging": "3-minute sustained (IMD/RSMC standard)",
+      "pressure_hpa": 930.0,
+      "grade": "SuCS",
+      "dt_seconds": 4760.0,
+      "method": "direct",
+      "directly_observed": true,
+      "source": "IMD/RSMC New Delhi - Best Tracks Data (1982-2025), sheet 2019"
+    },
+    "ibtracs_secondary": {
+      "valid_utc": "2019-10-28T21:00:00Z",
+      "lat": 18.9,
+      "lon": 63.8,
+      "dt_seconds": 4760.0,
+      "wind_kt_newdelhi_3min": 125.0,
+      "wind_kt_usa_1min": 118.0,
+      "wind_kt_wmo": 125.0,
+      "wmo_agency": "newdelhi",
+      "source": "NOAA IBTrACS NI v04r01 (secondary evidence)"
+    }
+  }
+]

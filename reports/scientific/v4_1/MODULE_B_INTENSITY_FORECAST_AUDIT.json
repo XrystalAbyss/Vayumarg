@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "audit_title": "Module B Wind Intensity Forecast Completeness & Skill Audit",
+    "audit_timestamp_iso": "2026-11-22T22:50:00Z",
+    "auditor": "Antigravity (Gemini 3.8 Flash)",
+    "authority": "Vayumarg Scientific Contract V4.1"
+  },
+  "model_capability_matrix": {
+    "B0_Persistence": {
+      "track_position": "STATIONARY (T0)",
+      "wind_intensity": "PERSISTENCE (T0)"
+    },
+    "B1_Constant_Motion": {
+      "track_position": "GEODESIC_EXTRAPOLATION",
+      "wind_intensity": "PERSISTENCE (T0)"
+    },
+    "B2_Learned_GRU": {
+      "track_position": "RECURRENT_DISPLACEMENT",
+      "wind_intensity": "ACTIVE_NEURAL_HEAD"
+    },
+    "B3_Hybrid_Residual": {
+      "track_position": "BOUNDED_RESIDUAL_CORRECTOR",
+      "wind_intensity": "MISSING_FALLBACK_TO_PERSISTENCE"
+    }
+  },
+  "multi_horizon_wind_metrics": {
+    "+6h": {
+      "samples_evaluated": 1216,
+      "coverage_pct": 100.0,
+      "B0_B1_Intensity_Persistence": {
+        "capability_status": "OPERATIONAL_BASELINE",
+        "mae_knots": 3.98,
+        "rmse_knots": 6.81,
+        "signed_bias_knots": -0.55
+      },
+      "B2_Learned_GRU_Wind_Head": {
+        "capability_status": "OPERATIONAL_NEURAL_PREDICTOR",
+        "mae_knots": 6.41,
+        "rmse_knots": 9.58,
+        "signed_bias_knots": 0.34,
+        "pearson_r": 0.912,
+        "skill_vs_persistence_pct": -61.11
+      },
+      "B3_Hybrid_Residual": {
+        "capability_status": "MISSING_NEURAL_INTENSITY (TRACK_ONLY)",
+        "operational_fallback": "Falls back to origin intensity persistence",
+        "mae_knots": 3.98,
+        "rmse_knots": 6.81,
+        "scientific_finding": "B3 is strictly a trajectory displacement corrector. Its auxiliary wind head was not trained during track residual optimization; hence in production adapter, B3 intensity output is mathematically identical to B1 persistence."
+      }
+    },
+    "+12h": {
+      "samples_evaluated": 1216,
+      "coverage_pct": 100.0,
+      "B0_B1_Intensity_Persistence": {
+        "capability_status": "OPERATIONAL_BASELINE",
+        "mae_knots": 6.83,
+        "rmse_knots": 10.57,
+        "signed_bias_knots": -0.68
+      },
+      "B2_Learned_GRU_Wind_Head": {
+        "capability_status": "OPERATIONAL_NEURAL_PREDICTOR",
+        "mae_knots": 7.94,
+        "rmse_knots": 11.46,
+        "signed_bias_knots": 0.45,
+        "pearson_r": 0.8682,
+        "skill_vs_persistence_pct": -16.26
+      },
+      "B3_Hybrid_Residual": {
+        "capability_status": "MISSING_NEURAL_INTENSITY (TRACK_ONLY)",
+        "operational_fallback": "Falls back to origin intensity persistence",
+        "mae_knots": 6.83,
+        "rmse_knots": 10.57,
+        "scientific_finding": "B3 is strictly a trajectory displacement corrector. Its auxiliary wind head was not trained during track residual optimization; hence in production adapter, B3 intensity output is mathematically identical to B1 persistence."
+      }
+    },
+    "+24h": {
+      "samples_evaluated": 1216,
+      "coverage_pct": 100.0,
+      "B0_B1_Intensity_Persistence": {
+        "capability_status": "OPERATIONAL_BASELINE",
+        "mae_knots": 11.1,
+        "rmse_knots": 16.7,
+        "signed_bias_knots": -0.01
+      },
+      "B2_Learned_GRU_Wind_Head": {
+        "capability_status": "OPERATIONAL_NEURAL_PREDICTOR",
+        "mae_knots": 10.87,
+        "rmse_knots": 15.43,
+        "signed_bias_knots": 0.48,
+        "pearson_r": 0.7406,
+        "skill_vs_persistence_pct": 2.06
+      },
+      "B3_Hybrid_Residual": {
+        "capability_status": "MISSING_NEURAL_INTENSITY (TRACK_ONLY)",
+        "operational_fallback": "Falls back to origin intensity persistence",
+        "mae_knots": 11.1,
+        "rmse_knots": 16.7,
+        "scientific_finding": "B3 is strictly a trajectory displacement corrector. Its auxiliary wind head was not trained during track residual optimization; hence in production adapter, B3 intensity output is mathematically identical to B1 persistence."
+      }
+    }
+  },
+  "intensity_stage_breakdown_24h": {
+    "Depression (<34 kt)": {
+      "count": 688,
+      "persistence_mae_knots": 6.93,
+      "b2_gru_mae_knots": 7.77,
+      "b2_advantage_knots": -0.84
+    },
+    "Cyclonic Storm (34-47 kt)": {
+      "count": 249,
+      "persistence_mae_knots": 11.84,
+      "b2_gru_mae_knots": 9.89,
+      "b2_advantage_knots": 1.95
+    },
+    "Severe Cyclone (48-63 kt)": {
+      "count": 102,
+      "persistence_mae_knots": 18.78,
+      "b2_gru_mae_knots": 15.92,
+      "b2_advantage_knots": 2.86
+    },
+    "Very Severe / Super Cyclone (>=64 kt)": {
+      "count": 177,
+      "persistence_mae_knots": 21.85,
+      "b2_gru_mae_knots": 21.43,
+      "b2_advantage_knots": 0.42
+    }
+  },
+  "strategic_recommendation": {
+    "status": "DUAL_OBJECTIVE_GAP_IDENTIFIED",
+    "finding": "While B3 is our champion track trajectory predictor (+12.4% skill at 24h), it currently has ZERO learned intensity skill and relies 100% on persistence. B2 has a functioning neural wind head but underperforms track trajectory.",
+    "next_step": "In V4.1 / V4.2 candidate development (EXP-B1), train an integrated dual-head model that pairs B3's bounded track residual with a calibrated physics-informed intensity trend head."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "allocated_test_storms": 72,
+    "active_test_storms": 51,
+    "total_windows": 1216,
+    "checkpoint_gru_sha256": "24d4788f8ebe2b02e0e9a8d7c9b7715f6fa20a33cdae1a29c321f7e4e48b6986",
+    "checkpoint_hybrid_sha256": "7f23988c92e86b3c1a2ca170ffe2c53f897ef1d6484ffff2c5a83230258186a0"
+  },
+  "sample_weighted_mean": {
+    "+6h": {
+      "b0_stationary_km": 97.51,
+      "b1_geodesic_km": 35.32,
+      "b2_gru_km": 42.19,
+      "b3_hybrid_km": 33.31
+    },
+    "+12h": {
+      "b0_stationary_km": 193.84,
+      "b1_geodesic_km": 78.27,
+      "b2_gru_km": 89.77,
+      "b3_hybrid_km": 70.62
+    },
+    "+24h": {
+      "b0_stationary_km": 388.47,
+      "b1_geodesic_km": 180.49,
+      "b2_gru_km": 239.35,
+      "b3_hybrid_km": 158.06
+    }
+  },
+  "window_median": {
+    "+6h": {
+      "b0_stationary_km": 93.71,
+      "b1_geodesic_km": 30.15,
+      "b2_gru_km": 36.0,
+      "b3_hybrid_km": 26.93
+    },
+    "+12h": {
+      "b0_stationary_km": 186.89,
+      "b1_geodesic_km": 66.42,
+      "b2_gru_km": 77.5,
+      "b3_hybrid_km": 60.28
+    },
+    "+24h": {
+      "b0_stationary_km": 380.5,
+      "b1_geodesic_km": 156.74,
+      "b2_gru_km": 217.93,
+      "b3_hybrid_km": 138.96
+    }
+  },
+  "storm_macro_mean": {
+    "+6h": {
+      "b0_stationary_km": 94.73,
+      "b1_geodesic_km": 42.33,
+      "b2_gru_km": 44.69,
+      "b3_hybrid_km": 39.49
+    },
+    "+12h": {
+      "b0_stationary_km": 186.76,
+      "b1_geodesic_km": 89.08,
+      "b2_gru_km": 88.57,
+      "b3_hybrid_km": 80.46
+    },
+    "+24h": {
+      "b0_stationary_km": 369.45,
+      "b1_geodesic_km": 197.41,
+      "b2_gru_km": 223.88,
+      "b3_hybrid_km": 171.24
+    }
+  }
+}

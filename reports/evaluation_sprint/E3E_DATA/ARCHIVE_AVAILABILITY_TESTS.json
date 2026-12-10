@@ -1,0 +1,34 @@
+{
+  "generated_utc": "2026-12-06T15:35:18.543156+00:00",
+  "d_connected_dataset_statuses": {
+    "nasa_tropical_cyclone": "EXTERNAL_ARCHIVED",
+    "tcir": "EXTERNAL_ARCHIVED",
+    "ibtracs": "LOCAL_CORE",
+    "insat3dr_l1c": "EXTERNAL_ARCHIVED",
+    "imd_rsmc": "LOCAL_CORE",
+    "module_b_windows": "EXTERNAL_ARCHIVED"
+  },
+  "d_disconnected_dataset_statuses": {
+    "nasa_tropical_cyclone": "HF_PRIVATE_ARCHIVED",
+    "tcir": "HF_PRIVATE_ARCHIVED",
+    "ibtracs": "LOCAL_CORE",
+    "insat3dr_l1c": "UNAVAILABLE",
+    "imd_rsmc": "LOCAL_CORE",
+    "module_b_windows": "HF_PRIVATE_ARCHIVED"
+  },
+  "d_connected_on_disk_obs_statuses": [
+    "EXTERNAL_ARCHIVED",
+    "EXTERNAL_ARCHIVED",
+    "EXTERNAL_ARCHIVED",
+    "EXTERNAL_ARCHIVED",
+    "EXTERNAL_ARCHIVED"
+  ],
+  "d_disconnected_obs_statuses": [
+    "UNAVAILABLE",
+    "UNAVAILABLE",
+    "UNAVAILABLE",
+    "UNAVAILABLE",
+    "UNAVAILABLE"
+  ],
+  "no_unintended_downloads_triggered": true
+}

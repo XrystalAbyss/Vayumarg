@@ -1,0 +1,115 @@
+{
+  "generated_utc": "2026-11-28T15:41:48Z",
+  "authentic_source_path": "data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5",
+  "authentic_source_bytes": 14946981856,
+  "authentic_source_gib": 13.9205,
+  "authentic_source_digest": "headtail16m:9dc8ee6f0cd55fb59b54b77b057248bb9b05696030eb2769d1baff241127af4d",
+  "compressed_archive_path": "data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5.tar.gz",
+  "compressed_archive_bytes": 4444961287,
+  "synthetic_pilot_excluded": "data/interim/tcir_nio_pilot.h5",
+  "hdf5_top_keys": [
+    "info",
+    "matrix"
+  ],
+  "matrix_shape": [
+    23118,
+    201,
+    201,
+    4
+  ],
+  "matrix_dtype": "float32",
+  "info_columns": [
+    "lon",
+    "lat",
+    "Vmax",
+    "R35_4qAVG",
+    "MSLP",
+    "data_set",
+    "ID",
+    "time"
+  ],
+  "regions": {
+    "SH": {
+      "frames": 18434,
+      "unique_storms": 330
+    },
+    "IO": {
+      "frames": 3205,
+      "unique_storms": 75
+    },
+    "CPAC": {
+      "frames": 1479,
+      "unique_storms": 19
+    }
+  },
+  "io_subset": {
+    "raw_frames": 3205,
+    "temporal_duplicates_removed": 0,
+    "clean_frames": 3205,
+    "unique_storms": 75,
+    "years": [
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016
+    ],
+    "vmax_min_kt": 15.0,
+    "vmax_max_kt": 145.0,
+    "vmax_mean_kt": 40.9,
+    "wind_label_origin": "JTWC/IBTrACS 1-minute sustained wind (knots)",
+    "spatial_shape": [
+      201,
+      201
+    ],
+    "sensor_resolution": "~4 km (0.036 deg grid)",
+    "channel_statistics": {
+      "IR1": {
+        "nan_frames": 1,
+        "all_zero_frames": 0,
+        "min": 166.06,
+        "max": 344.63,
+        "count": 129433304,
+        "mean": 265.015
+      },
+      "WV": {
+        "nan_frames": 1,
+        "all_zero_frames": 0,
+        "min": 122.56,
+        "max": 268.75,
+        "count": 129444740,
+        "mean": 235.205
+      },
+      "VIS": {
+        "nan_frames": 361,
+        "all_zero_frames": 0,
+        "min": 0.0,
+        "max": 2.2,
+        "count": 107122071,
+        "mean": 0.443
+      },
+      "PMW": {
+        "nan_frames": 2,
+        "all_zero_frames": 0,
+        "min": -0.0,
+        "max": 44.448,
+        "count": 129403484,
+        "mean": 0.489
+      }
+    }
+  },
+  "extracted_cache_path": "data/processed/satellite/tcir_io_clean.h5",
+  "extracted_cache_bytes": 834068244,
+  "extracted_cache_gib": 0.7768,
+  "extracted_metadata_csv": "data/processed/satellite/tcir_io_metadata.csv",
+  "elapsed_sec": 44.34
+}

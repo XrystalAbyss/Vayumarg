@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-12-10T21:05:00Z",
+  "public_repository": "https://github.com/XrystalAbyss/Vayumarg",
+  "remote_default_branch": "main",
+  "remote_v3_head_sha": "51a0a8888aa30df02e070f3511ed27c0e6878919",
+  "remote_check_method": [
+    "git -c http.sslBackend=openssl ls-remote origin heads/main",
+    "GitHub REST API GET /repos/XrystalAbyss/Vayumarg/branches/main (200 OK)"
+  ],
+  "windows_schannel_fetch_note": "Default git fetch failed under Windows Schannel with SEC_E_UNTRUSTED_ROOT; OpenSSL backend and GitHub REST API both confirmed origin/main at 51a0a8888aa30df02e070f3511ed27c0e6878919.",
+  "frozen_v4_source_commit": "b843ed0c934433ab7e1f7d92715dec6d06d5c967",
+  "frozen_local_tag": "v4.0.0-research-demo-rc1",
+  "frozen_tag_object_sha": "aba90f3bc3baab9e923e678e80c3a140e7bcb721",
+  "candidate_evaluation_branch": "release/v4-github-evaluation",
+  "candidate_evaluation_commit_before_g1_reports": "eeb662beaa0e85ddf33f6dfadaad28c1bf219094",
+  "shares_ancestry": true,
+  "merge_base_sha": "51a0a8888aa30df02e070f3511ed27c0e6878919",
+  "commits_behind_origin_main": 0,
+  "commits_ahead_of_origin_main_at_rc1": 97,
+  "safe_to_push_raw_97_commit_history": false,
+  "remote_push_executed": false,
+  "force_push_executed": false
+}

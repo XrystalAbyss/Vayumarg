@@ -1,0 +1,29 @@
+{
+  "generated_utc": "2026-11-29",
+  "tcir_corpus": {
+    "path": "data\\processed\\satellite\\tcir_io_clean.h5",
+    "size_mib": 795.43,
+    "sha256": "4f45f654f577891178ab6017a5ba969706094a6c5c07a85860ec89ea9604b9a4",
+    "frames": 3204,
+    "storms": 75,
+    "label_source": "TCIR IBTrACS/JTWC 1-min sustained wind",
+    "channels": [
+      "IR1 (~10.8um)",
+      "WV (~6.7um, native lower resolution)"
+    ]
+  },
+  "insat_corpus": {
+    "path": "data\\processed\\satellite\\insat_l1c_crops_d0.h5",
+    "size_mib": 96.97,
+    "sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc",
+    "frames": 203,
+    "storms": 17,
+    "raw_l1c_gib": 12.505,
+    "processing_level": "MOSDAC 3RIMG_L1C_SGP Mercator calibrated Kelvin (TIR1 4km, WV native ~8km resampled to 4km grid)",
+    "label_sources_separated": [
+      "NEWDELHI_WIND (IMD 3-min)",
+      "USA_WIND (JTWC 1-min)"
+    ],
+    "wv_resolution_note": "INSAT WV is native ~8 km; resampling onto 4 km grid does not create 4 km physical information."
+  }
+}

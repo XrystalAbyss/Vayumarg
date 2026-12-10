@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-12-06T16:32:00Z",
+  "status": "E3E_RESEARCH_DEMO_FROZEN",
+  "branch": "research/v4-scientific-baselines",
+  "base_commit": "29306529ab25fd9a66f42c868a9e19633c2e4f6f",
+  "tag_created": true,
+  "target_tag": "v4.0.0-research-demo-rc1",
+  "human_acceptance": "HUMAN_ACCEPTANCE_DEFERRED",
+  "public_release": false,
+  "passed_gates": [
+    "Gate 0 (Repository & Integrity)",
+    "Gate 1 (Docker PostGIS 127.0.0.1:5433)",
+    "Gate 2 (Full Pytest Suite: 731 passed, 21 skipped, 0 failed)",
+    "Gate 3 (Data Module & Live Workflows)",
+    "Gate 4 (Storage & External Archive D:\\VAYUMARG_ARCHIVE)",
+    "Gate 5 (Release Freeze, Tag & Recovery Bundle)"
+  ]
+}

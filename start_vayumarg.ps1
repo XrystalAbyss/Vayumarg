@@ -9,6 +9,7 @@ param (
     [string]$HostAddress = "127.0.0.1",
     [switch]$NoBrowser,
     [switch]$OpenDataset,
+    [switch]$OpenReplay,
     [switch]$Detach,
     [switch]$ForceRestart
 )
@@ -18,6 +19,7 @@ $ErrorActionPreference = "Stop"
 # 1. Resolve Project Root (literal path supports spaces and arbitrary current directories)
 $ProjectRoot = $PSScriptRoot
 Set-Location -LiteralPath $ProjectRoot
+$env:PYTHONPATH = "$ProjectRoot\src;$env:PYTHONPATH"
 
 # 2. Initialize Runtime Logging Directory
 $LogDir = Join-Path $ProjectRoot "logs\runtime"
@@ -114,7 +116,7 @@ $CacheValid = (Test-Path -LiteralPath $DemoSummary) -and
               (Test-Path -LiteralPath $DemoStorms)
 
 if ($CacheValid) {
-    Write-Host '[PASS] Historical dataset (104,374 fixes, 4 demo storms cached)' -ForegroundColor Green
+    Write-Host '[PASS] Historical dataset (offline IBTrACS archive, 4 demo storms cached)' -ForegroundColor Green
     Write-LauncherLog 'Historical dataset and offline demo cache validated.' 'INFO'
 } else {
     Write-Host '[FAIL] Historical dataset: Demo cache missing at data\demo_cache' -ForegroundColor Red
@@ -222,7 +224,7 @@ if (-not $ExistingInstanceReused) {
     Write-LauncherLog "Launching Uvicorn server on http://$($HostAddress):$Port..." 'INFO'
     if ($Detach) {
         $procParams = @{
-            CommandLine = "`"$VenvPython`" -m uvicorn vayumarg.api.server:app --host $HostAddress --port $Port"
+            CommandLine = "`"$VenvPython`" -m uvicorn vayumarg.api.server:app --app-dir `"$ProjectRoot\src`" --host $HostAddress --port $Port"
             CurrentDirectory = $ProjectRoot
         }
         $cimRes = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments $procParams
@@ -231,7 +233,7 @@ if (-not $ExistingInstanceReused) {
         Write-LauncherLog "Spawned detached server process PID: $spawnedPid" 'INFO'
     } else {
         $ServerProcess = Start-Process -FilePath $VenvPython `
-            -ArgumentList "-m", "uvicorn", "vayumarg.api.server:app", "--host", $HostAddress, "--port", "$Port" `
+            -ArgumentList "-m", "uvicorn", "vayumarg.api.server:app", "--app-dir", "$ProjectRoot\src", "--host", $HostAddress, "--port", "$Port" `
             -RedirectStandardOutput $ServerStdout `
             -RedirectStandardError $ServerStderr `
             -PassThru
@@ -239,17 +241,29 @@ if (-not $ExistingInstanceReused) {
         Write-LauncherLog "Spawned server process PID: $($ServerProcess.Id)" 'INFO'
     }
 
-    # Wait for Application Readiness
-    $MaxAttempts = 35
+    # Wait for Application Readiness.
+    # A cold start imports the scientific stack (torch, h5py, pandas) and can take
+    # well over 30 s on a laptop; the original 35-attempt budget declared FAILURE
+    # while the server was still booting. Poll patiently and re-confirm at the end.
+    $MaxAttempts = 90
     $IsReady = $false
     for ($i = 1; $i -le $MaxAttempts; $i++) {
-        Start-Sleep -Milliseconds 800
+        Start-Sleep -Milliseconds 700
         try {
-            $health = Invoke-RestMethod -Uri "http://$($HostAddress):$Port/api/health" -TimeoutSec 1.5 -ErrorAction SilentlyContinue
+            $health = Invoke-RestMethod -Uri "http://$($HostAddress):$Port/api/health" -TimeoutSec 5 -ErrorAction SilentlyContinue
             if ($health -and $health.status -eq "OPERATIONAL") {
                 $IsReady = $true
                 break
             }
+        } catch {}
+    }
+
+    if (-not $IsReady) {
+        # Final confirmation: a slow scientific import can land just after the loop.
+        Start-Sleep -Seconds 5
+        try {
+            $health = Invoke-RestMethod -Uri "http://$($HostAddress):$Port/api/health" -TimeoutSec 5 -ErrorAction SilentlyContinue
+            if ($health -and $health.status -eq "OPERATIONAL") { $IsReady = $true }
         } catch {}
     }
 
@@ -274,6 +288,7 @@ if (-not $ExistingInstanceReused) {
 # STEP 9: Display Operational Banner & Entrypoints
 # ------------------------------------------------------------------------------
 $MainUrl = "http://$($HostAddress):$Port/"
+$ReplayUrl = "http://$($HostAddress):$Port/#replay"
 $SatUrl  = "http://$($HostAddress):$Port/#satellite"
 $FallbackUrl = "http://$($HostAddress):$Port/ui/index.html"
 
@@ -285,16 +300,17 @@ Write-Host ""
 Write-Host "Application Ready." -ForegroundColor Green
 Write-Host ""
 Write-Host "------------------------------------------------------------------------" -ForegroundColor Gray
-Write-Host "   Visual Satellite Dataset: $SatUrl" -ForegroundColor DarkCyan
-Write-Host "   Standalone HTML Fallback: $FallbackUrl" -ForegroundColor DarkCyan
-Write-Host "   Shutdown Command:         powershell -File scripts\stop_vayumarg.ps1" -ForegroundColor DarkCyan
+Write-Host "   Historical Cyclone Replay: $ReplayUrl (Gate G1 Primary)" -ForegroundColor Green
+Write-Host "   Visual Satellite Dataset:  $SatUrl" -ForegroundColor DarkCyan
+Write-Host "   Standalone HTML Fallback:  $FallbackUrl" -ForegroundColor DarkCyan
+Write-Host "   Shutdown Command:          powershell -File scripts\stop_vayumarg.ps1" -ForegroundColor DarkCyan
 Write-Host "------------------------------------------------------------------------" -ForegroundColor Gray
 
 # ------------------------------------------------------------------------------
 # STEP 10: Launch Browser
 # ------------------------------------------------------------------------------
 if (-not $NoBrowser) {
-    $OpenTarget = if ($OpenDataset) { $SatUrl } else { $MainUrl }
+    $OpenTarget = if ($OpenDataset) { $SatUrl } elseif ($OpenReplay) { $ReplayUrl } else { $MainUrl }
     try {
         Start-Process $OpenTarget
         Write-LauncherLog "Opened browser to: $OpenTarget" 'INFO'

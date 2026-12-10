@@ -1,0 +1,108 @@
+{
+  "storms": {
+    "BULBUL": {
+      "added": [
+        "3RIMG_09NOV2019_0958_L1C_SGP_V01R00.h5",
+        "3RIMG_09NOV2019_1106_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_08NOV2019_1502_L1C_SGP_V01R00.h5",
+        "3RIMG_08NOV2019_2102_L1C_SGP_V01R00.h5"
+      ],
+      "retained": 14
+    },
+    "HIKKA": {
+      "added": [
+        "3RIMG_24SEP2019_1428_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_24SEP2019_0606_L1C_SGP_V01R00.h5"
+      ],
+      "retained": 15
+    },
+    "MAHA": {
+      "added": [],
+      "removed": [],
+      "retained": 16
+    },
+    "MEKUNU": {
+      "added": [],
+      "removed": [],
+      "retained": 16
+    },
+    "MOCHA": {
+      "added": [
+        "3RIMG_10MAY2023_1158_L1C_SGP_V01R00.h5",
+        "3RIMG_10MAY2023_1758_L1C_SGP_V01R00.h5",
+        "3RIMG_11MAY2023_1437_L1C_SGP_V01R00.h5",
+        "3RIMG_11MAY2023_1458_L1C_SGP_V01R00.h5",
+        "3RIMG_12MAY2023_1154_L1C_SGP_V01R00.h5",
+        "3RIMG_12MAY2023_1158_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_1458_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_1758_L1C_SGP_V01R00.h5",
+        "3RIMG_14MAY2023_1458_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_13MAY2023_2307_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2319_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2324_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2328_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2332_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2337_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2345_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2349_L1C_SGP_V01R00.h5",
+        "3RIMG_13MAY2023_2354_L1C_SGP_V01R00.h5"
+      ],
+      "retained": 7
+    },
+    "TEJ": {
+      "added": [
+        "3RIMG_20OCT2023_1145_L1C_SGP_V01R00.h5",
+        "3RIMG_20OCT2023_1645_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_1158_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_1458_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2058_L1C_SGP_V01R00.h5",
+        "3RIMG_22OCT2023_0858_L1C_SGP_V01R00.h5",
+        "3RIMG_22OCT2023_0902_L1C_SGP_V01R00.h5",
+        "3RIMG_22OCT2023_1432_L1C_SGP_V01R00.h5",
+        "3RIMG_22OCT2023_1545_L1C_SGP_V01R00.h5",
+        "3RIMG_23OCT2023_1158_L1C_SGP_V01R00.h5",
+        "3RIMG_23OCT2023_1202_L1C_SGP_V01R00.h5",
+        "3RIMG_23OCT2023_2058_L1C_SGP_V01R00.h5",
+        "3RIMG_24OCT2023_1458_L1C_SGP_V01R00.h5"
+      ],
+      "removed": [
+        "3RIMG_21OCT2023_2207_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2307_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2315_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2319_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2324_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2328_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2332_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2337_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2345_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2349_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2354_L1C_SGP_V01R00.h5",
+        "3RIMG_21OCT2023_2358_L1C_SGP_V01R00.h5",
+        "3RIMG_22OCT2023_2237_L1C_SGP_V01R00.h5"
+      ],
+      "retained": 3
+    },
+    "VAYU": {
+      "added": [],
+      "removed": [],
+      "retained": 16
+    }
+  },
+  "summary": {
+    "old_total": 112,
+    "new_total": 112,
+    "added": 25,
+    "removed": 25,
+    "reasons": [
+      "IMD track repair (TEJ 4->34 fixes, MOCHA 7->41) changed the nearest-fix matching",
+      "solar geometry added, so daylight-balanced top-up replaced pure intensity top-up",
+      "basin corrected (KYARR AS) and full provenance fields added per record"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-12-06T16:05:39.279745+00:00",
+  "dataset_profiles": 6,
+  "model_entries": 9,
+  "expc_m5b_mae_kt": 16.1828,
+  "storage_statuses": {
+    "nasa_tropical_cyclone": "EXTERNAL_ARCHIVED",
+    "tcir": "EXTERNAL_ARCHIVED",
+    "ibtracs": "LOCAL_CORE",
+    "insat3dr_l1c": "EXTERNAL_ARCHIVED",
+    "imd_rsmc": "LOCAL_CORE",
+    "module_b_windows": "EXTERNAL_ARCHIVED"
+  }
+}

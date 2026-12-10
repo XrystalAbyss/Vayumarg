@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-11-28T19:28:48Z",
+  "module_a_production": "satellite_cnn (NASA 1-min, 128x128, satellite_cnn_best.pt)",
+  "module_a_experimental": {
+    "a1_resnet18_ir1": {
+      "filename": "model_a_A1_resnet18_ir1_seed42.pt",
+      "channels": 1,
+      "required_keys": [
+        "TIR1"
+      ],
+      "architecture": "ResNet-18 IR1 (TCIR M1/M2 Seed 42)"
+    },
+    "a3_resnet18_ir1_wv": {
+      "filename": "model_a_A3_resnet18_ir1_wv_seed42.pt",
+      "channels": 2,
+      "required_keys": [
+        "TIR1",
+        "WV"
+      ],
+      "architecture": "ResNet-18 IR1+WV (TCIR M1/M2 Seed 42)"
+    }
+  },
+  "module_b_track_champion": "track_hybrid_residual (B3, track_hybrid_residual_best.pt)",
+  "module_b_wind_default": "w0_persistence",
+  "module_b_wind_experimental": {
+    "imd_lgbm": {
+      "filename": "model_b_wind_lgbm_seed42.pkl",
+      "architecture": "LightGBM 3-Horizon Regressor (IMD 3-min Seed 42)"
+    },
+    "imd_compact_gru": {
+      "filename": "model_b_wind_compactgru_seed42.pt",
+      "architecture": "CompactGRU 3-Horizon Regressor (IMD 3-min Seed 42)"
+    }
+  }
+}

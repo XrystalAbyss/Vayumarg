@@ -1,0 +1,178 @@
+{
+  "generated_utc": "2026-11-29",
+  "d0_h5_sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc",
+  "m4a_h5_sha256": "b7b45a6e8071f43ca3b577e5a96dba6d286d460d4ce2e31ce9616e91560e0061",
+  "total_legitimate_dev_storms": 19,
+  "total_legitimate_dev_samples": 180,
+  "excluded_d0_test_storms": [
+    "2018279N11069",
+    "2019296N15066",
+    "2023129N08091"
+  ],
+  "excluded_m4a_protected_holdout_storms": [
+    "2023334N08088",
+    "2025275N22068",
+    "2025298N11089"
+  ],
+  "label_convention": "USA_WIND (JTWC 1-min sustained wind, kt)",
+  "primary_validation_metric": "storm_equal_mae_kt (3-fold storm-grouped OOF)",
+  "secondary_metrics": [
+    "sample_mae_kt",
+    "rmse_kt",
+    "bias_kt",
+    "high_intensity_ge_64kt_mae_kt"
+  ],
+  "folds": {
+    "fold_0": {
+      "n_storms": 7,
+      "n_samples": 57,
+      "storms": [
+        {
+          "storm_id": "2019264N19071",
+          "storm_name": "HIKAA:HIKKA",
+          "source_corpus": "D0",
+          "count": 1,
+          "max": 28.0
+        },
+        {
+          "storm_id": "2025331N06083",
+          "storm_name": "DITWAH",
+          "source_corpus": "M4A",
+          "count": 6,
+          "max": 35.0
+        },
+        {
+          "storm_id": "2023317N10094",
+          "storm_name": "MIDHILI",
+          "source_corpus": "D0",
+          "count": 12,
+          "max": 40.0
+        },
+        {
+          "storm_id": "2020327N08086",
+          "storm_name": "NIVAR",
+          "source_corpus": "D0",
+          "count": 7,
+          "max": 65.0
+        },
+        {
+          "storm_id": "2023293N12089",
+          "storm_name": "HAMOON",
+          "source_corpus": "D0",
+          "count": 3,
+          "max": 75.0
+        },
+        {
+          "storm_id": "2018141N08059",
+          "storm_name": "MEKUNU",
+          "source_corpus": "D0",
+          "count": 16,
+          "max": 100.0
+        },
+        {
+          "storm_id": "2021133N10071",
+          "storm_name": "TAUKTAE",
+          "source_corpus": "D0",
+          "count": 12,
+          "max": 120.0
+        }
+      ]
+    },
+    "fold_1": {
+      "n_storms": 6,
+      "n_samples": 55,
+      "storms": [
+        {
+          "storm_id": "2019160N11073",
+          "storm_name": "VAYU",
+          "source_corpus": "D0",
+          "count": 1,
+          "max": 30.0
+        },
+        {
+          "storm_id": "2021143N15090",
+          "storm_name": "YAAS",
+          "source_corpus": "M4A",
+          "count": 6,
+          "max": 40.0
+        },
+        {
+          "storm_id": "2024329N04089",
+          "storm_name": "FENGAL",
+          "source_corpus": "D0",
+          "count": 14,
+          "max": 45.0
+        },
+        {
+          "storm_id": "2022126N07095",
+          "storm_name": "ASANI",
+          "source_corpus": "M4A",
+          "count": 7,
+          "max": 65.0
+        },
+        {
+          "storm_id": "2020326N11063",
+          "storm_name": "GATI",
+          "source_corpus": "D0",
+          "count": 20,
+          "max": 95.0
+        },
+        {
+          "storm_id": "2019301N05081",
+          "storm_name": "MAHA",
+          "source_corpus": "D0",
+          "count": 7,
+          "max": 105.0
+        }
+      ]
+    },
+    "fold_2": {
+      "n_storms": 6,
+      "n_samples": 68,
+      "storms": [
+        {
+          "storm_id": "2024238N25077",
+          "storm_name": "ASNA",
+          "source_corpus": "M4A",
+          "count": 2,
+          "max": 30.0
+        },
+        {
+          "storm_id": "2021267N18094",
+          "storm_name": "GULAB:SHAHEEN-GU",
+          "source_corpus": "M4A",
+          "count": 7,
+          "max": 40.0
+        },
+        {
+          "storm_id": "2022338N05100",
+          "storm_name": "MANDOUS",
+          "source_corpus": "D0",
+          "count": 14,
+          "max": 55.0
+        },
+        {
+          "storm_id": "2024295N15092",
+          "storm_name": "DANA",
+          "source_corpus": "D0",
+          "count": 14,
+          "max": 65.0
+        },
+        {
+          "storm_id": "2017333N06082",
+          "storm_name": "OCKHI",
+          "source_corpus": "D0",
+          "count": 20,
+          "max": 100.0
+        },
+        {
+          "storm_id": "2023292N11063",
+          "storm_name": "TEJ",
+          "source_corpus": "D0",
+          "count": 11,
+          "max": 105.0
+        }
+      ]
+    }
+  }
+}

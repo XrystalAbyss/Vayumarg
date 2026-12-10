@@ -1,0 +1,86 @@
+{
+  "generated_utc": "2026-12-06T15:36:57.210771+00:00",
+  "models": [
+    {
+      "model_id": "satellite_cnn",
+      "role": "PRODUCTION_BASELINE",
+      "wind_convention": "JTWC_1min",
+      "test_mae_kt": null,
+      "ge_64kt_mae_kt": null,
+      "test_rmse_kt": null,
+      "cohort": null
+    },
+    {
+      "model_id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "role": "EXPERIMENTAL_CANDIDATE",
+      "wind_convention": "JTWC_1min",
+      "test_mae_kt": 16.1828,
+      "ge_64kt_mae_kt": 23.2822,
+      "test_rmse_kt": 21.2052,
+      "cohort": "M5B_5_STORM_50_CROPS"
+    },
+    {
+      "model_id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "role": "EXPERIMENTAL_CANDIDATE",
+      "wind_convention": "JTWC_1min",
+      "test_mae_kt": 18.1254,
+      "ge_64kt_mae_kt": 24.8612,
+      "test_rmse_kt": 22.3728,
+      "cohort": "M5B_5_STORM_50_CROPS"
+    },
+    {
+      "model_id": "M3_A3_resnet18_ir1_wv_seed42",
+      "role": "RESEARCH_BASELINE",
+      "wind_convention": "JTWC_1min",
+      "test_mae_kt": 20.728,
+      "ge_64kt_mae_kt": 31.8569,
+      "test_rmse_kt": 25.6898,
+      "cohort": "M5B_5_STORM_50_CROPS"
+    },
+    {
+      "model_id": "track_hybrid_residual",
+      "role": "PRODUCTION_BASELINE",
+      "wind_convention": "DECOUPLED_TRACK_ONLY (paired with W0 / LightGBM / CompactGRU 3-min wind)",
+      "test_mae_kt": null,
+      "ge_64kt_mae_kt": null,
+      "test_rmse_kt": null,
+      "cohort": null
+    },
+    {
+      "model_id": "track_gru",
+      "role": "RESEARCH_BASELINE",
+      "wind_convention": "DECOUPLED_TRACK_ONLY",
+      "test_mae_kt": null,
+      "ge_64kt_mae_kt": null,
+      "test_rmse_kt": null,
+      "cohort": null
+    },
+    {
+      "model_id": "imd_lgbm",
+      "role": "EXPERIMENTAL_CANDIDATE",
+      "wind_convention": "IMD_3min",
+      "test_mae_kt": null,
+      "ge_64kt_mae_kt": null,
+      "test_rmse_kt": null,
+      "cohort": null
+    },
+    {
+      "model_id": "imd_compact_gru",
+      "role": "EXPERIMENTAL_CANDIDATE",
+      "wind_convention": "IMD_3min",
+      "test_mae_kt": null,
+      "ge_64kt_mae_kt": null,
+      "test_rmse_kt": null,
+      "cohort": null
+    },
+    {
+      "model_id": "satellite_convlstm",
+      "role": "PRODUCTION_BASELINE",
+      "wind_convention": "BRIGHTNESS_TEMP_KELVIN",
+      "test_mae_kt": null,
+      "ge_64kt_mae_kt": null,
+      "test_rmse_kt": null,
+      "cohort": null
+    }
+  ]
+}

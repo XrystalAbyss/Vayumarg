@@ -1,0 +1,145 @@
+{
+  "partition_status": "NOT_APPROVED_FOR_MODEL_TRAINING",
+  "owner_approval_scope": "acquisition and physical scientific validation only",
+  "historical_roles_preserved": true,
+  "historical_role_field": "historical_role (immutable)",
+  "future_eligibility_field": "future_protocol_status",
+  "storms": [
+    {
+      "storm": "HAMOON",
+      "historical_role": "candidate_train",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_train_pending_acquisition",
+      "peak_wind_kt_imd_3min": 65.0
+    },
+    {
+      "storm": "MIDHILI",
+      "historical_role": "candidate_train",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_train_pending_acquisition",
+      "peak_wind_kt_imd_3min": 50.0
+    },
+    {
+      "storm": "FENGAL",
+      "historical_role": "candidate_train",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_train_pending_acquisition",
+      "peak_wind_kt_imd_3min": 45.0
+    },
+    {
+      "storm": "NIVAR",
+      "historical_role": "candidate_val",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_validation_pending_acquisition",
+      "peak_wind_kt_imd_3min": 65.0
+    },
+    {
+      "storm": "MANDOUS",
+      "historical_role": "candidate_val",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_validation_pending_acquisition",
+      "peak_wind_kt_imd_3min": 50.0
+    },
+    {
+      "storm": "TAUKTAE",
+      "historical_role": "candidate_test",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_external_evaluation",
+      "peak_wind_kt_imd_3min": 100.0
+    },
+    {
+      "storm": "GATI",
+      "historical_role": "candidate_test",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_external_evaluation",
+      "peak_wind_kt_imd_3min": 75.0
+    },
+    {
+      "storm": "DANA",
+      "historical_role": "candidate_test",
+      "historical_role_mutable": false,
+      "future_protocol_status": "eligible_external_evaluation",
+      "peak_wind_kt_imd_3min": 60.0
+    },
+    {
+      "storm": "OCKHI",
+      "historical_role": "candidate_test",
+      "historical_role_mutable": false,
+      "future_protocol_status": "external_evaluation_preregistered",
+      "peak_wind_kt_imd_3min": 85.0
+    },
+    {
+      "storm": "TITLI",
+      "historical_role": "candidate_test",
+      "historical_role_mutable": false,
+      "future_protocol_status": "external_evaluation_preregistered",
+      "peak_wind_kt_imd_3min": 80.0
+    },
+    {
+      "storm": "KYARR",
+      "historical_role": "candidate_test",
+      "historical_role_mutable": false,
+      "future_protocol_status": "external_evaluation_preregistered",
+      "peak_wind_kt_imd_3min": 130.0
+    },
+    {
+      "storm": "FANI",
+      "historical_role": "development_only",
+      "historical_role_mutable": false,
+      "future_protocol_status": "development_diagnostic_only",
+      "peak_wind_kt_imd_3min": null
+    },
+    {
+      "storm": "AMPHAN",
+      "historical_role": "development_only",
+      "historical_role_mutable": false,
+      "future_protocol_status": "development_diagnostic_only",
+      "peak_wind_kt_imd_3min": null
+    },
+    {
+      "storm": "BIPARJOY",
+      "historical_role": "development_only",
+      "historical_role_mutable": false,
+      "future_protocol_status": "development_diagnostic_only",
+      "peak_wind_kt_imd_3min": null
+    },
+    {
+      "storm": "REMAL",
+      "historical_role": "development_only",
+      "historical_role_mutable": false,
+      "future_protocol_status": "development_diagnostic_only",
+      "peak_wind_kt_imd_3min": null
+    }
+  ],
+  "by_historical_role": {
+    "candidate_train": [
+      "HAMOON",
+      "MIDHILI",
+      "FENGAL"
+    ],
+    "candidate_val": [
+      "NIVAR",
+      "MANDOUS"
+    ],
+    "candidate_test": [
+      "TAUKTAE",
+      "GATI",
+      "DANA",
+      "OCKHI",
+      "TITLI",
+      "KYARR"
+    ],
+    "development_only": [
+      "FANI",
+      "AMPHAN",
+      "BIPARJOY",
+      "REMAL"
+    ]
+  },
+  "scientific_warnings": [
+    "The proposed training group (HAMOON, MIDHILI, FENGAL) peaks at 65 kt, i.e. Very Severe Cyclonic Storm intensity.",
+    "The proposed training cohort contains no Extremely Severe Cyclonic Storm (90 kt+) examples; its per-image wind labels top out in the Very Severe Cyclonic Storm band (64-89 kt).",
+    "Held-out test storms include peaks up to 130 kt, so evaluation is partly extrapolation in intensity.",
+    "P1.5B storms have informed data-pipeline QA and are not wholly untouched external cases."
+  ]
+}

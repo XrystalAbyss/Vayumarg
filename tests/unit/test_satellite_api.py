@@ -14,11 +14,11 @@ def client():
 
 
 def test_root_and_health(client: TestClient):
-    """Verify root and health endpoints."""
+    """Verify root SPA and satellite health endpoints."""
     res = client.get("/")
     assert res.status_code == 200
-    assert res.json()["status"] == "OPERATIONAL"
-    assert res.json()["module_a"] == "AUTHENTIC_SATELLITE_INTELLIGENCE_READY"
+    assert "text/html" in res.headers["content-type"]
+    assert "<div id=\"root\">" in res.text
 
     res_health = client.get("/api/v1/satellite/health")
     assert res_health.status_code == 200

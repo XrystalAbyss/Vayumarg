@@ -1,0 +1,550 @@
+{
+  "generated_utc": "2026-11-28T15:36:48Z",
+  "canonical_root": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg",
+  "disk": {
+    "drive_total_gib": 475.668,
+    "drive_used_gib": 253.044,
+    "drive_free_gib": 222.624,
+    "reserved_safety_capacity_gib": 40.0,
+    "usable_budget_gib": 182.624,
+    "canonical_repo_bytes": 44953123303,
+    "canonical_repo_gib": 41.866,
+    "canonical_repo_files": 42484
+  },
+  "top_level_directories": {
+    ".git": {
+      "bytes": 44265468,
+      "gib": 0.0412,
+      "files": 244
+    },
+    ".github": {
+      "bytes": 7981,
+      "gib": 0.0,
+      "files": 1
+    },
+    ".playwright-mcp": {
+      "bytes": 22475588,
+      "gib": 0.0209,
+      "files": 270
+    },
+    ".pytest_cache": {
+      "bytes": 66973,
+      "gib": 0.0001,
+      "files": 5
+    },
+    ".ruff_cache": {
+      "bytes": 29306,
+      "gib": 0.0,
+      "files": 63
+    },
+    ".venv": {
+      "bytes": 5086482251,
+      "gib": 4.7372,
+      "files": 25053
+    },
+    "archive": {
+      "bytes": 132708406,
+      "gib": 0.1236,
+      "files": 976
+    },
+    "configs": {
+      "bytes": 2611,
+      "gib": 0.0,
+      "files": 1
+    },
+    "data": {
+      "bytes": 36847338604,
+      "gib": 34.3168,
+      "files": 3003
+    },
+    "demo": {
+      "bytes": 2459,
+      "gib": 0.0,
+      "files": 1
+    },
+    "docs": {
+      "bytes": 9639481,
+      "gib": 0.009,
+      "files": 89
+    },
+    "frontend": {
+      "bytes": 319278970,
+      "gib": 0.2974,
+      "files": 11111
+    },
+    "hackathon": {
+      "bytes": 6312047,
+      "gib": 0.0059,
+      "files": 43
+    },
+    "logs": {
+      "bytes": 24957,
+      "gib": 0.0,
+      "files": 4
+    },
+    "manifests": {
+      "bytes": 308755,
+      "gib": 0.0003,
+      "files": 2
+    },
+    "migrations": {
+      "bytes": 63812,
+      "gib": 0.0001,
+      "files": 16
+    },
+    "models": {
+      "bytes": 2409935306,
+      "gib": 2.2444,
+      "files": 56
+    },
+    "reports": {
+      "bytes": 58449326,
+      "gib": 0.0544,
+      "files": 880
+    },
+    "scripts": {
+      "bytes": 2095921,
+      "gib": 0.002,
+      "files": 243
+    },
+    "src": {
+      "bytes": 2298156,
+      "gib": 0.0021,
+      "files": 172
+    },
+    "submission": {
+      "bytes": 2446621,
+      "gib": 0.0023,
+      "files": 24
+    },
+    "tests": {
+      "bytes": 2893057,
+      "gib": 0.0027,
+      "files": 187
+    }
+  },
+  "top_level_files": {
+    "count": 40,
+    "bytes": 5997247,
+    "gib": 0.0056
+  },
+  "data_subdirectories": {
+    "data": {
+      "bytes": 36847338604,
+      "gib": 34.3168,
+      "files": 3003
+    },
+    "data/backups": {
+      "bytes": 42071784,
+      "gib": 0.0392,
+      "files": 1
+    },
+    "data/catalog": {
+      "bytes": 8450048,
+      "gib": 0.0079,
+      "files": 1
+    },
+    "data/demo_cache": {
+      "bytes": 2107319,
+      "gib": 0.002,
+      "files": 110
+    },
+    "data/demo_cache/forecasts": {
+      "bytes": 37493,
+      "gib": 0.0,
+      "files": 13
+    },
+    "data/demo_cache/metrics": {
+      "bytes": 63108,
+      "gib": 0.0001,
+      "files": 32
+    },
+    "data/demo_cache/previews": {
+      "bytes": 1489766,
+      "gib": 0.0014,
+      "files": 32
+    },
+    "data/demo_cache/storms": {
+      "bytes": 486697,
+      "gib": 0.0005,
+      "files": 30
+    },
+    "data/derived": {
+      "bytes": 98816,
+      "gib": 0.0001,
+      "files": 5
+    },
+    "data/indexes": {
+      "bytes": 8450048,
+      "gib": 0.0079,
+      "files": 1
+    },
+    "data/interim": {
+      "bytes": 5461605,
+      "gib": 0.0051,
+      "files": 2
+    },
+    "data/manifests": {
+      "bytes": 3653490,
+      "gib": 0.0034,
+      "files": 29
+    },
+    "data/processed": {
+      "bytes": 18224445,
+      "gib": 0.017,
+      "files": 127
+    },
+    "data/processed/satellite": {
+      "bytes": 16917988,
+      "gib": 0.0158,
+      "files": 125
+    },
+    "data/processed/satellite/crops": {
+      "bytes": 8946593,
+      "gib": 0.0083,
+      "files": 17
+    },
+    "data/processed/satellite/nasa_cyclone": {
+      "bytes": 3907738,
+      "gib": 0.0036,
+      "files": 3
+    },
+    "data/processed/satellite/previews": {
+      "bytes": 4063657,
+      "gib": 0.0038,
+      "files": 105
+    },
+    "data/processed/wind": {
+      "bytes": 1306405,
+      "gib": 0.0012,
+      "files": 1
+    },
+    "data/raw": {
+      "bytes": 35273502693,
+      "gib": 32.851,
+      "files": 2719
+    },
+    "data/raw/satellite": {
+      "bytes": 35220113226,
+      "gib": 32.8013,
+      "files": 2716
+    },
+    "data/raw/satellite/insat": {
+      "bytes": 13353874845,
+      "gib": 12.4368,
+      "files": 205
+    },
+    "data/raw/satellite/insat/p15b": {
+      "bytes": 3355415886,
+      "gib": 3.125,
+      "files": 60
+    },
+    "data/raw/satellite/insat/p15d_a": {
+      "bytes": 7945074456,
+      "gib": 7.3994,
+      "files": 112
+    },
+    "data/raw/satellite/insat/p15e_1": {
+      "bytes": 2053384503,
+      "gib": 1.9124,
+      "files": 33
+    },
+    "data/raw/satellite/insat_real": {
+      "bytes": 2121196861,
+      "gib": 1.9755,
+      "files": 8
+    },
+    "data/raw/satellite/nasa_cyclone": {
+      "bytes": 43991178,
+      "gib": 0.041,
+      "files": 2500
+    },
+    "data/raw/satellite/nasa_cyclone/images": {
+      "bytes": 43991178,
+      "gib": 0.041,
+      "files": 2500
+    },
+    "data/raw/satellite/tcir": {
+      "bytes": 19391943143,
+      "gib": 18.0602,
+      "files": 2
+    },
+    "data/staging": {
+      "bytes": 1485273973,
+      "gib": 1.3833,
+      "files": 5
+    },
+    "data/staging/satellite": {
+      "bytes": 1485273973,
+      "gib": 1.3833,
+      "files": 5
+    },
+    "data/staging/satellite/mosdac_p12b": {
+      "bytes": 591353940,
+      "gib": 0.5507,
+      "files": 2
+    },
+    "data/staging/satellite/mosdac_p12d": {
+      "bytes": 0,
+      "gib": 0.0,
+      "files": 0
+    },
+    "data/staging/satellite/mosdac_p13b": {
+      "bytes": 893920033,
+      "gib": 0.8325,
+      "files": 3
+    },
+    "data/tools": {
+      "bytes": 44383,
+      "gib": 0.0,
+      "files": 3
+    },
+    "data/tools/mosdac_client": {
+      "bytes": 44383,
+      "gib": 0.0,
+      "files": 3
+    },
+    "data/tools/mosdac_client/extracted": {
+      "bytes": 35809,
+      "gib": 0.0,
+      "files": 2
+    }
+  },
+  "file_type_summary": {
+    "hdf5": {
+      "count": 241,
+      "bytes": 31976230826,
+      "gib": 29.7802
+    },
+    "archives": {
+      "count": 8,
+      "bytes": 4447308014,
+      "gib": 4.1419
+    },
+    "satellite_images_arrays": {
+      "count": 4364,
+      "bytes": 135769719,
+      "gib": 0.1264
+    },
+    "csv_parquet": {
+      "count": 58,
+      "bytes": 52203490,
+      "gib": 0.0486
+    },
+    "download_manifests": {
+      "count": 65,
+      "bytes": 10897295,
+      "gib": 0.0101
+    },
+    "model_checkpoints": {
+      "count": 56,
+      "bytes": 2409916067,
+      "gib": 2.2444
+    },
+    "incomplete_part_tmp": {
+      "count": 4,
+      "bytes": 398589952,
+      "gib": 0.3712,
+      "files": [
+        {
+          "path": "data/raw/ibtracs_ni_v04r01.csv.part",
+          "bytes": 25493504
+        },
+        {
+          "path": "data/raw/satellite/insat/p15e_1/3RIMG_04NOV2019_2058_L1C_SGP_V01R00.h5.part",
+          "bytes": 32505856
+        },
+        {
+          "path": "data/raw/satellite/insat_real/3RIMG_27MAY2024_1915_L1B_STD_V01R00.h5.part",
+          "bytes": 31457280
+        },
+        {
+          "path": "data/raw/satellite/insat_real/3SIMG_29NOV2024_2330_L1B_STD_V01R00.h5.part",
+          "bytes": 309133312
+        }
+      ]
+    }
+  },
+  "existing_download_and_preprocessing_scripts": [
+    "scripts/acquire_amphan_p13b.py",
+    "scripts/acquire_biparjoy_temporal_pair.py",
+    "scripts/acquire_f2_3_batch.py",
+    "scripts/acquire_p12d_target_granule.py",
+    "scripts/backup/verify_authentic_insat_crops.py",
+    "scripts/build_dataset_index.py",
+    "scripts/build_file_catalog.py",
+    "scripts/catalog/search_biparjoy_target.py",
+    "scripts/catalog_query_demo.py",
+    "scripts/catalog_workflows.py",
+    "scripts/generate_tcir_pilot.py",
+    "scripts/inspect_crop_h5.py",
+    "scripts/ml/acquire_nasa_cyclone_data.py",
+    "scripts/ml/check_public_datasets.py",
+    "scripts/ml/download_tcir_archive.py",
+    "scripts/ml/inspect_crops_metadata.py",
+    "scripts/ml/inspect_tcir_external_basins.py",
+    "scripts/ml/inspect_tcir_grid_metadata.py",
+    "scripts/ml/inspect_tcir_test_predictions.py",
+    "scripts/ml/reproduce_tcir_test_metrics.py",
+    "scripts/ml/train_tcir_ir_wv_experiment.py",
+    "scripts/mosdac/generate_p15b_budget_report.py",
+    "scripts/mosdac/p15b_build_manifest.py",
+    "scripts/mosdac/p15b_catalog_dedup.py",
+    "scripts/mosdac/p15b_discover.py",
+    "scripts/mosdac_acquire.py",
+    "scripts/multi_storm_mosdac_discovery.py",
+    "scripts/p15b_complete_batch.py",
+    "scripts/p15b_smoke_driver.py",
+    "scripts/p15d_a_acquire.py",
+    "scripts/p15d_a_inventory.py",
+    "scripts/p15d_a_provenance.py",
+    "scripts/p15d_a_qualify.py",
+    "scripts/p15d_a_r_audit.py",
+    "scripts/p15d_a_report.py",
+    "scripts/p15d_a_size_audit.py",
+    "scripts/p15d_budget.py",
+    "scripts/p15d_label_qa.py",
+    "scripts/p15d_partition.py",
+    "scripts/p15d_select.py",
+    "scripts/p15d_storm_discovery.py",
+    "scripts/p15e_0_catalog_probe.py",
+    "scripts/p15e_0_named_tracks.py",
+    "scripts/p15e_0_plan.py",
+    "scripts/p15e_0_reconcile.py",
+    "scripts/p15e_0_report.py",
+    "scripts/p15e_0_select.py",
+    "scripts/p15e_0_storm_discovery.py",
+    "scripts/p15e_0r_budget.py",
+    "scripts/p15e_0r_diff.py",
+    "scripts/p15e_0r_identity.py",
+    "scripts/p15e_0r_overlap.py",
+    "scripts/p15e_0r_report.py",
+    "scripts/p15e_1_acquire.py",
+    "scripts/p15e_1_inventory.py",
+    "scripts/p15e_1_manifest_repair.py",
+    "scripts/p15e_1_qualify.py",
+    "scripts/p15e_1_report.py",
+    "scripts/process_acquired_granules.py",
+    "scripts/scientific/audit_datasets_v4.py",
+    "scripts/scientific/v4_3b_task_c_tcir_audit.py",
+    "scripts/test_multichannel_crop.py",
+    "scripts/verification/inspect_crops_detail.py"
+  ],
+  "duplicate_granules_across_dirs": {},
+  "corrupt_hdf5_files": [],
+  "datasets": [
+    {
+      "dataset_name": "INSAT-3DR L1C_SGP (P15B Pilot: OCKHI/TITLI/KYARR)",
+      "source": "ISRO MOSDAC",
+      "product": "3RIMG_L1C_SGP",
+      "physical_files": 60,
+      "unique_acquisitions": 60,
+      "raw_bytes": 3355415886,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 0,
+      "verified_sample_count": 60,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 1539,
+      "training_usability": "USABLE_AFTER_CROPPING_AND_CALIBRATION_CHECK"
+    },
+    {
+      "dataset_name": "INSAT-3DR L1C_SGP (P15D-A Multi-Storm Cohort)",
+      "source": "ISRO MOSDAC",
+      "product": "3RIMG_L1C_SGP",
+      "physical_files": 112,
+      "unique_acquisitions": 112,
+      "raw_bytes": 7945074456,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 0,
+      "verified_sample_count": 112,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 0,
+      "training_usability": "USABLE_AFTER_CROPPING_AND_CALIBRATION_CHECK"
+    },
+    {
+      "dataset_name": "INSAT-3DR L1C_SGP (P15E-1 High-Intensity Cohort)",
+      "source": "ISRO MOSDAC",
+      "product": "3RIMG_L1C_SGP",
+      "physical_files": 32,
+      "unique_acquisitions": 32,
+      "raw_bytes": 2053384503,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 0,
+      "verified_sample_count": 32,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 80,
+      "training_usability": "PARTIAL_COHORT_USABLE"
+    },
+    {
+      "dataset_name": "INSAT-3DR/3DS L1B_STD (Diagnostic Reference Granules)",
+      "source": "ISRO MOSDAC",
+      "product": "3RIMG_L1B_STD / 3SIMG_L1B_STD",
+      "physical_files": 6,
+      "unique_acquisitions": 6,
+      "raw_bytes": 1780606269,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 8946593,
+      "verified_sample_count": 6,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 2,
+      "training_usability": "DIAGNOSTIC_ONLY_2_PART_INCOMPLETE"
+    },
+    {
+      "dataset_name": "TCIR Authentic Archive (CPAC_IO_SH)",
+      "source": "NTU TCIR (Chen et al.)",
+      "product": "TCIR-CPAC_IO_SH.h5",
+      "physical_files": 1,
+      "unique_acquisitions": 1,
+      "raw_bytes": 14946981856,
+      "compressed_bytes": 4444961287,
+      "derived_cache_bytes": 0,
+      "verified_sample_count": 1,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 0,
+      "training_usability": "READY_FOR_NIO_EXTRACTION_AND_TRAINING"
+    },
+    {
+      "dataset_name": "TCIR NIO Synthetic Pilot (DO NOT TRAIN)",
+      "source": "Historical Synthetic Pilot",
+      "product": "tcir_nio_pilot.h5",
+      "physical_files": 1,
+      "unique_acquisitions": 0,
+      "raw_bytes": 5461555,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 0,
+      "verified_sample_count": 0,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 0,
+      "training_usability": "EXCLUDED_SYNTHETIC_PILOT"
+    },
+    {
+      "dataset_name": "NASA Tropical Cyclone Competition (Small Pilot)",
+      "source": "NASA Radiant MLHub",
+      "product": "GOES-16/Himawari-8 IR Band 13",
+      "physical_files": 2500,
+      "unique_acquisitions": 2500,
+      "raw_bytes": 43991178,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 3907738,
+      "verified_sample_count": 2500,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 0,
+      "training_usability": "LEGACY_SMALL_PILOT_ONLY"
+    },
+    {
+      "dataset_name": "Wind Forecast / Best-Track Dataset (Module B)",
+      "source": "IBTrACS v04r01 / IMD",
+      "product": "wind_forecast_manifest_v4_2b.csv",
+      "physical_files": 1,
+      "unique_acquisitions": 1,
+      "raw_bytes": 1306405,
+      "compressed_bytes": 0,
+      "derived_cache_bytes": 0,
+      "verified_sample_count": 1,
+      "corrupt_sample_count": 0,
+      "missing_sample_count": 0,
+      "training_usability": "NEEDS_SINGLE_CONVENTION_IMD_3MIN_CONTRACT"
+    }
+  ],
+  "elapsed_sec": 73.32
+}

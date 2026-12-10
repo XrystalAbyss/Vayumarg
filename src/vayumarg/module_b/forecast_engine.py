@@ -714,25 +714,60 @@ def resolve_storm_in_database(
     """
     ident = storm_identifier.strip()
 
-    # 1. Try canonical SID lookup via StormAlias (e.g. 2023156N10067)
-    alias = session.execute(
-        select(StormAlias).where(
-            StormAlias.source_agency == "IBTRACS",
-            StormAlias.agency_storm_id == ident,
-        )
-    ).scalar_one_or_none()
+    # Normalize prefix (e.g., 'Cyclone Fani' -> 'FANI', 'TC Remal' -> 'REMAL')
+    clean_ident = ident
+    for pfx in ("CYCLONE ", "TC ", "TROPICAL CYCLONE "):
+        if clean_ident.upper().startswith(pfx):
+            clean_ident = clean_ident[len(pfx):].strip()
 
-    if alias:
-        storm = session.execute(
-            select(Storm).where(Storm.id == alias.storm_id)
+    # Parse potential parenthesized year, e.g. "FANI (2019)"
+    parsed_year = None
+    if "(" in clean_ident and clean_ident.endswith(")"):
+        parts = clean_ident[:-1].split("(")
+        clean_ident = parts[0].strip()
+        year_candidate = parts[1].strip()
+        if year_candidate.isdigit():
+            parsed_year = int(year_candidate)
+
+    # 1. Try canonical SID lookup via StormAlias (e.g. 2023156N10067)
+    for candidate_sid in (ident, clean_ident):
+        alias = session.execute(
+            select(StormAlias).where(
+                StormAlias.source_agency == "IBTRACS",
+                StormAlias.agency_storm_id == candidate_sid,
+            )
         ).scalar_one_or_none()
-        if storm:
-            return storm, alias.agency_storm_id
+
+        if alias:
+            storm = session.execute(
+                select(Storm).where(Storm.id == alias.storm_id)
+            ).scalar_one_or_none()
+            if storm:
+                return storm, alias.agency_storm_id
 
     # 2. Try UUID lookup
-    try:
-        val_uuid = uuid.UUID(ident)
-        storm = session.execute(select(Storm).where(Storm.id == val_uuid)).scalar_one_or_none()
+    for candidate_uuid in (ident, clean_ident):
+        try:
+            val_uuid = uuid.UUID(candidate_uuid)
+            storm = session.execute(select(Storm).where(Storm.id == val_uuid)).scalar_one_or_none()
+            if storm:
+                ibtracs_alias = session.execute(
+                    select(StormAlias.agency_storm_id).where(
+                        StormAlias.storm_id == storm.id,
+                        StormAlias.source_agency == "IBTRACS",
+                    )
+                ).scalar_one_or_none()
+                return storm, ibtracs_alias or str(storm.id)
+        except (ValueError, AttributeError):
+            pass
+
+    # 3. Try canonical name lookup (case-insensitive)
+    for candidate_name in (clean_ident, ident):
+        stmt = select(Storm).where(Storm.canonical_name.ilike(candidate_name))
+        if parsed_year is not None:
+            stmt = stmt.where(Storm.season_year == parsed_year)
+        storm = session.execute(stmt.order_by(Storm.season_year.desc())).scalars().first()
+
         if storm:
             ibtracs_alias = session.execute(
                 select(StormAlias.agency_storm_id).where(
@@ -741,28 +776,6 @@ def resolve_storm_in_database(
                 )
             ).scalar_one_or_none()
             return storm, ibtracs_alias or str(storm.id)
-    except (ValueError, AttributeError):
-        pass
-
-    # 3. Try canonical name lookup (case-insensitive)
-    storm = (
-        session.execute(
-            select(Storm)
-            .where(Storm.canonical_name.ilike(ident))
-            .order_by(Storm.season_year.desc())
-        )
-        .scalars()
-        .first()
-    )
-
-    if storm:
-        ibtracs_alias = session.execute(
-            select(StormAlias.agency_storm_id).where(
-                StormAlias.storm_id == storm.id,
-                StormAlias.source_agency == "IBTRACS",
-            )
-        ).scalar_one_or_none()
-        return storm, ibtracs_alias or str(storm.id)
 
     raise ValueError(f"Cyclone not found in database for identifier: '{storm_identifier}'")
 

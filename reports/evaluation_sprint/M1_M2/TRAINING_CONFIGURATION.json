@@ -1,0 +1,74 @@
+{
+  "generated_utc": "2026-11-28T18:58:08Z",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU (6 GB VRAM)",
+    "cpu": "Intel Core 5 210H",
+    "ram_gb": 16
+  },
+  "precision": "AMP float16/float32 (torch.amp.autocast('cuda'))",
+  "augmentation_policy": "Chirality-preserving 2D rotation only; zero horizontal/vertical flips",
+  "model_a_finalists": {
+    "A1_resnet18_ir1": {
+      "lr": 0.0002398170380295995,
+      "weight_decay": 0.0071144760093434225,
+      "optimizer": "adamw",
+      "batch_size": 32,
+      "loss_type": "mae",
+      "severity_alpha": 1.0,
+      "aug_rot_deg": 0.0
+    },
+    "A3_resnet18_ir1_wv": {
+      "lr": 0.0002398170380295995,
+      "weight_decay": 0.0071144760093434225,
+      "optimizer": "adamw",
+      "batch_size": 32,
+      "loss_type": "mae",
+      "severity_alpha": 1.0,
+      "aug_rot_deg": 0.0
+    }
+  },
+  "model_b_finalists": {
+    "LightGBM": {
+      "n_estimators": 343,
+      "learning_rate": 0.015869086642715014,
+      "num_leaves": 18,
+      "min_child_samples": 58,
+      "reg_alpha": 3.447275228705856,
+      "reg_lambda": 0.6289771819487029
+    },
+    "CompactGRU": {
+      "history_len": 6,
+      "hidden_size": 96,
+      "num_layers": 1,
+      "dropout": 0.20563718652300983,
+      "lr": 0.002168223716920772,
+      "weight_decay": 0.00012327891605450807,
+      "loss_type": "mae",
+      "residual_bound": 60.0
+    },
+    "CompactTCN": {
+      "history_len": 6,
+      "channels": 32,
+      "kernel_size": 3,
+      "dropout": 0.23033450352296264,
+      "lr": 0.0021992715112745254,
+      "weight_decay": 1.1527987128232396e-05,
+      "loss_type": "mae",
+      "residual_bound": 45.0
+    }
+  },
+  "datasets": {
+    "DATASET_A_TCIR": {
+      "storms": 75,
+      "sha256": "4f45f654f577891178ab6017a5ba969706094a6c5c07a85860ec89ea9604b9a4"
+    },
+    "DATASET_A_INSAT": {
+      "storms": 17,
+      "sha256": "d8c1965d1aae49783fd7c814949f8bf2b18beaed25b5b3377799d866ab6a3dcc"
+    },
+    "DATASET_B_IMD": {
+      "storms": 393,
+      "sha256": "6e0dd2dde1f22c4bf03995beb21944bf5976536c747b23ba85c6d300aeab69ff"
+    }
+  }
+}

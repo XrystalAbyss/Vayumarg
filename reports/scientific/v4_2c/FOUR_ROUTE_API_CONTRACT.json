@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "title": "Authoritative Four-Route API Contract Specification",
+    "phase": "V4.2C",
+    "gate": "GATE_4",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23",
+    "authoritative_entry_point": "vayumarg.api.server:app",
+    "re_export_entry_point": "vayumarg.api.app:app",
+    "synchronization_status": "SYNCHRONIZED_AND_VERIFIED"
+  },
+  "endpoints": {
+    "route_1_replay_step": {
+      "path": "/api/replay/step",
+      "method": "POST",
+      "purpose": "Retrieves the complete synchronized state for a historical cyclone at a discrete issue time T0 with strictly causal satellite and track conditioning.",
+      "request_schema": {
+        "storm_name": "string (required, e.g. 'REMAL', 'BIPARJOY')",
+        "issue_time_utc": "ISO 8601 UTC string (required, e.g. '2024-05-26T18:02:00Z')",
+        "model_id": "string (optional, default 'constant_velocity_geodesic')",
+        "include_verification": "boolean (optional, default true)",
+        "agency": "string (optional, default 'IMD')"
+      },
+      "response_keys": [
+        "storm_id",
+        "canonical_sid",
+        "storm_name",
+        "season_year",
+        "ocean_basin",
+        "issue_time_utc",
+        "origin_fix",
+        "historical_track",
+        "active_satellite_frame",
+        "module_a",
+        "module_b",
+        "verification"
+      ],
+      "causal_guarantees": [
+        "All historical track points have observation_time_utc <= issue_time_utc",
+        "Active satellite frame has acquisition_time_utc <= issue_time_utc",
+        "Any frame acquired after issue_time_utc is rejected into rejected_future_crops",
+        "Verification data is strictly isolated in the retrospective verification block"
+      ]
+    },
+    "route_2_replay_timeline": {
+      "path": "/api/replay/timeline",
+      "method": "GET",
+      "purpose": "Returns the complete sequence of discrete observation steps and available satellite overpasses for a given historical cyclone scenario.",
+      "query_parameters": {
+        "storm_name": "string (required, e.g. 'REMAL', 'BIPARJOY', 'AMPHAN')"
+      },
+      "response_keys": [
+        "storm_name",
+        "display_name",
+        "canonical_sid",
+        "season_year",
+        "ocean_basin",
+        "total_steps",
+        "available_crops_count",
+        "scenario_metadata",
+        "timeline"
+      ]
+    },
+    "route_3_v1_forecast": {
+      "path": "/v1/forecast",
+      "method": "POST",
+      "purpose": "Generates multi-horizon trajectory and wind forecasts (+6h, +12h, +24h) for an arbitrary cyclone sequence with retrospective verification.",
+      "request_schema": {
+        "storm_identifier": "string (required)",
+        "issue_time_utc": "ISO 8601 UTC string (required)",
+        "agency": "string (optional, default 'IMD')",
+        "requested_horizons_hours": "list[int] (optional, default [6, 12, 24])",
+        "model_id": "string (optional, default 'constant_velocity_geodesic')"
+      },
+      "response_keys": [
+        "status",
+        "storm_identifier",
+        "issue_time_utc",
+        "forecast_points",
+        "retrospective_verification",
+        "model_metadata"
+      ]
+    },
+    "route_4_v1_analysis": {
+      "path": "/v1/analysis",
+      "method": "POST",
+      "purpose": "Executes present-state satellite intensity estimation on a specified satellite overpass without causal forward forecasting.",
+      "request_schema": {
+        "storm_identifier": "string (required)",
+        "observation_time_utc": "ISO 8601 UTC string (required)",
+        "channel": "string (optional, default 'TIR-1')",
+        "satellite_asset_ref": "string (optional, HDF5 crop filename)"
+      },
+      "response_keys": [
+        "status",
+        "epistemic_status",
+        "storm_identifier",
+        "observation_time_utc",
+        "channel",
+        "intensity",
+        "ground_truth_reference",
+        "quality_flags"
+      ]
+    }
+  },
+  "verification_status": {
+    "mounted_on_vayumarg_api_server": true,
+    "mounted_on_vayumarg_api_app": true,
+    "test_suite_passed": true,
+    "fastapi_spec_valid": true
+  }
+}

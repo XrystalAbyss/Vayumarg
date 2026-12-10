@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-11-28T20:00:00Z",
+  "e2_1_acceptance_suite": {
+    "command": ".venv\\Scripts\\pytest.exe tests/unit/test_e2_1_acceptance.py -v",
+    "tests": [
+      "test_biparjoy_2358_rejected_at_0000z_and_2058_selected",
+      "test_remal_scan_end_causality_preserved",
+      "test_offline_cache_only_flag_fails_fast",
+      "test_v1_health_ready_and_scientific_invariants"
+    ]
+  },
+  "prior_suites_preserved": {
+    "e2_integration": "4 passed",
+    "api_contracts_and_modules": "32 passed",
+    "m1_m2_acceptance": "3 passed",
+    "d0_acceptance": "31 passed"
+  },
+  "production_checkpoints_preserved": true
+}

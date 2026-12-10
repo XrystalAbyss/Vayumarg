@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "milestone": "P1.5A",
+  "manifest": "reports/v3/p14d_diagnostics/p14e_stratified_5fold_manifest.json",
+  "experiments": {
+    "B1": {
+      "seed": 42,
+      "epochs": 5,
+      "batch_size": 64,
+      "optimizer": "AdamW",
+      "learning_rate": 0.0001,
+      "weight_decay": 0.01,
+      "pretrained_backbone": true,
+      "target_size": 128,
+      "standardize_mean": 0.45,
+      "standardize_std": 0.22,
+      "inner_validation": {
+        "enabled": false,
+        "note": "Historical P1.5A runs used a fixed schedule with no inner validation. Enable for future candidates; never for the frozen B1/B2 checkpoints."
+      },
+      "experiment_id": "B1_intensity_weighted",
+      "loss": "weighted_smooth_l1",
+      "tier_weights": {
+        "lt65": 1.0,
+        "ge65_89": 3.0,
+        "ge90_114": 5.0,
+        "ge115": 6.0
+      },
+      "weight_selection": {
+        "mode": "historical_fixed",
+        "selected_on": "none (hard-coded before the run)",
+        "nested_validation": false,
+        "provenance_note": "These exact weights produced the frozen B1 checkpoints. They were NOT selected on an inner validation partition."
+      }
+    },
+    "B2": {
+      "seed": 42,
+      "epochs": 5,
+      "batch_size": 64,
+      "optimizer": "AdamW",
+      "learning_rate": 0.0001,
+      "weight_decay": 0.01,
+      "pretrained_backbone": true,
+      "target_size": 128,
+      "standardize_mean": 0.45,
+      "standardize_std": 0.22,
+      "inner_validation": {
+        "enabled": false,
+        "note": "Historical P1.5A runs used a fixed schedule with no inner validation. Enable for future candidates; never for the frozen B1/B2 checkpoints."
+      },
+      "experiment_id": "B2_storm_sampled",
+      "loss": "smooth_l1",
+      "sampler": "weighted_random",
+      "sampling_weights": "tier_weight / sqrt(storm_frame_count)",
+      "tier_weights": {
+        "lt65": 1.0,
+        "ge65_89": 3.0,
+        "ge90_114": 5.0,
+        "ge115": 6.0
+      },
+      "weight_selection": {
+        "mode": "historical_fixed",
+        "selected_on": "none (hard-coded before the run)",
+        "nested_validation": false,
+        "provenance_note": "These exact sampling weights produced the frozen B2 checkpoints. They were NOT selected on an inner validation partition."
+      }
+    }
+  },
+  "architectures": {
+    "T0": {
+      "ablation_id": "A0",
+      "channels": [
+        "IR1"
+      ]
+    },
+    "T1": {
+      "ablation_id": "A1",
+      "channels": [
+        "IR1",
+        "WV"
+      ]
+    }
+  }
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "role": "INPUT_T1_MINUS_6H",
+    "filename": "AMPHAN_20200519_1758_MULTICHANNEL.h5",
+    "path": "data\\processed\\satellite\\crops\\AMPHAN_20200519_1758_MULTICHANNEL.h5",
+    "size_bytes": 542081,
+    "sha256": "2c4ea64785b7d5c8351deb32d8188ce1507993483b1d3a348367db728372eea3",
+    "center_lat": 18.4,
+    "center_lon": 87.2,
+    "extent_km": 800.0,
+    "target_resolution_km": 4.0,
+    "shape": [
+      201,
+      201
+    ],
+    "is_fully_on_disk": true,
+    "channel_stats": {
+      "TIR-1": {
+        "min_k": 179.85948181152344,
+        "max_k": 277.11102294921875,
+        "mean_k": 199.61180114746094,
+        "center_pixel_tb_k": 179.85948181152344,
+        "resampling_method": "native/none"
+      },
+      "TIR-2": {
+        "min_k": 179.92617797851562,
+        "max_k": 272.1403503417969,
+        "mean_k": 198.9531707763672,
+        "center_pixel_tb_k": 179.92617797851562,
+        "resampling_method": "native/none"
+      },
+      "WV": {
+        "min_k": 179.68826293945312,
+        "max_k": 238.13897705078125,
+        "mean_k": 205.36239624023438,
+        "center_pixel_tb_k": 184.05906677246094,
+        "resampling_method": "bilinear"
+      },
+      "MIR": {
+        "min_k": 179.69302368164062,
+        "max_k": 290.9638977050781,
+        "mean_k": 226.93690490722656,
+        "center_pixel_tb_k": 231.03944396972656,
+        "resampling_method": "native/none"
+      }
+    }
+  },
+  {
+    "role": "INPUT_T2_MINUS_3H",
+    "filename": "AMPHAN_20200519_2058_MULTICHANNEL.h5",
+    "path": "data\\processed\\satellite\\crops\\AMPHAN_20200519_2058_MULTICHANNEL.h5",
+    "size_bytes": 593218,
+    "sha256": "9c477c2c7e74950c978e0d2d852ba5018baa7536e3e1a661ba9e967ea30ac49b",
+    "center_lat": 18.7,
+    "center_lon": 87.2,
+    "extent_km": 800.0,
+    "target_resolution_km": 4.0,
+    "shape": [
+      201,
+      201
+    ],
+    "is_fully_on_disk": true,
+    "channel_stats": {
+      "TIR-1": {
+        "min_k": 179.85948181152344,
+        "max_k": 283.4589538574219,
+        "mean_k": 208.080810546875,
+        "center_pixel_tb_k": 179.85948181152344,
+        "resampling_method": "native/none"
+      },
+      "TIR-2": {
+        "min_k": 179.92617797851562,
+        "max_k": 277.6851501464844,
+        "mean_k": 204.91769409179688,
+        "center_pixel_tb_k": 179.92617797851562,
+        "resampling_method": "native/none"
+      },
+      "WV": {
+        "min_k": 180.84242248535156,
+        "max_k": 241.4334716796875,
+        "mean_k": 211.07920837402344,
+        "center_pixel_tb_k": 192.588623046875,
+        "resampling_method": "bilinear"
+      },
+      "MIR": {
+        "min_k": 179.69302368164062,
+        "max_k": 295.74688720703125,
+        "mean_k": 234.2921142578125,
+        "center_pixel_tb_k": 219.8209686279297,
+        "resampling_method": "native/none"
+      }
+    }
+  },
+  {
+    "role": "INPUT_T3_T0",
+    "filename": "AMPHAN_20200519_2358_MULTICHANNEL.h5",
+    "path": "data\\processed\\satellite\\crops\\AMPHAN_20200519_2358_MULTICHANNEL.h5",
+    "size_bytes": 604505,
+    "sha256": "9c0404ad5dc228116f7cb3ea53e9f795954c153181a18c2d209446cb50f7d5a7",
+    "center_lat": 19.1,
+    "center_lon": 87.5,
+    "extent_km": 800.0,
+    "target_resolution_km": 4.0,
+    "shape": [
+      201,
+      201
+    ],
+    "is_fully_on_disk": true,
+    "channel_stats": {
+      "TIR-1": {
+        "min_k": 179.85948181152344,
+        "max_k": 288.3339538574219,
+        "mean_k": 207.51773071289062,
+        "center_pixel_tb_k": 179.85948181152344,
+        "resampling_method": "native/none"
+      },
+      "TIR-2": {
+        "min_k": 179.92617797851562,
+        "max_k": 283.9032287597656,
+        "mean_k": 205.34231567382812,
+        "center_pixel_tb_k": 179.92617797851562,
+        "resampling_method": "native/none"
+      },
+      "WV": {
+        "min_k": 181.63638305664062,
+        "max_k": 242.937255859375,
+        "mean_k": 211.47593688964844,
+        "center_pixel_tb_k": 186.86988830566406,
+        "resampling_method": "bilinear"
+      },
+      "MIR": {
+        "min_k": 179.69302368164062,
+        "max_k": 297.7982482910156,
+        "mean_k": 247.77430725097656,
+        "center_pixel_tb_k": 235.30087280273438,
+        "resampling_method": "native/none"
+      }
+    }
+  },
+  {
+    "role": "TARGET_T4_PLUS_3H",
+    "filename": "AMPHAN_20200520_0258_MULTICHANNEL.h5",
+    "path": "data\\processed\\satellite\\crops\\AMPHAN_20200520_0258_MULTICHANNEL.h5",
+    "size_bytes": 667821,
+    "sha256": "521e5e992863970a837bf8b7013db5981b3ed15e1b9e08d359f585bc1cf183c1",
+    "center_lat": 19.8,
+    "center_lon": 87.7,
+    "extent_km": 800.0,
+    "target_resolution_km": 4.0,
+    "shape": [
+      201,
+      201
+    ],
+    "is_fully_on_disk": true,
+    "channel_stats": {
+      "TIR-1": {
+        "min_k": 179.85948181152344,
+        "max_k": 287.29986572265625,
+        "mean_k": 211.42776489257812,
+        "center_pixel_tb_k": 179.85948181152344,
+        "resampling_method": "native/none"
+      },
+      "TIR-2": {
+        "min_k": 179.92617797851562,
+        "max_k": 282.8702087402344,
+        "mean_k": 209.35293579101562,
+        "center_pixel_tb_k": 179.92617797851562,
+        "resampling_method": "native/none"
+      },
+      "WV": {
+        "min_k": 187.946044921875,
+        "max_k": 245.90890502929688,
+        "mean_k": 215.26144409179688,
+        "center_pixel_tb_k": 195.1042938232422,
+        "resampling_method": "bilinear"
+      },
+      "MIR": {
+        "min_k": 179.69302368164062,
+        "max_k": 300.1394348144531,
+        "mean_k": 258.3568420410156,
+        "center_pixel_tb_k": 248.29364013671875,
+        "resampling_method": "native/none"
+      }
+    }
+  },
+  {
+    "role": "TARGET_T4_EARTH_FIXED",
+    "filename": "AMPHAN_20200520_0258_EARTH_FIXED_MULTICHANNEL.h5",
+    "path": "data\\processed\\satellite\\crops\\AMPHAN_20200520_0258_EARTH_FIXED_MULTICHANNEL.h5",
+    "size_bytes": 665385,
+    "sha256": "92a715e72adf23a5cea6ca60b03988f7545b7b1135e232ae940de705f4bd53e3",
+    "center_lat": 19.1,
+    "center_lon": 87.5,
+    "extent_km": 800.0,
+    "target_resolution_km": 4.0,
+    "shape": [
+      201,
+      201
+    ],
+    "is_fully_on_disk": true,
+    "channel_stats": {
+      "TIR-1": {
+        "min_k": 179.85948181152344,
+        "max_k": 289.3701477050781,
+        "mean_k": 211.2224884033203,
+        "center_pixel_tb_k": 179.85948181152344,
+        "resampling_method": "native/none"
+      },
+      "TIR-2": {
+        "min_k": 179.92617797851562,
+        "max_k": 286.5940856933594,
+        "mean_k": 208.7030792236328,
+        "center_pixel_tb_k": 179.92617797851562,
+        "resampling_method": "native/none"
+      },
+      "WV": {
+        "min_k": 187.946044921875,
+        "max_k": 245.65248107910156,
+        "mean_k": 214.80908203125,
+        "center_pixel_tb_k": 196.57936096191406,
+        "resampling_method": "bilinear"
+      },
+      "MIR": {
+        "min_k": 179.69302368164062,
+        "max_k": 301.77294921875,
+        "mean_k": 259.31988525390625,
+        "center_pixel_tb_k": 216.8826904296875,
+        "resampling_method": "native/none"
+      }
+    }
+  }
+]

@@ -1,0 +1,161 @@
+{
+  "dataset_name": "TCIR_NORTH_INDIAN_OCEAN_SUBSET",
+  "audit_timestamp_utc": "2026-11-22T20:31:56.300976+00:00",
+  "source_archive": "data\\raw\\satellite\\tcir\\TCIR-CPAC_IO_SH.h5",
+  "source_sha256": "3d5cfbe5318cf03fa9e102f9e42cb66196232d3e1d6d2e3f538a7c2936e7aeb9",
+  "archive_summary": {
+    "total_frames_in_file": 23118,
+    "datasets_in_file": {
+      "SH": 18434,
+      "IO": 3205,
+      "CPAC": 1479
+    },
+    "north_indian_ocean_frames": 3205,
+    "north_indian_ocean_unique_storms": 75,
+    "years_covered": [
+      2003,
+      2016
+    ]
+  },
+  "spatial_grid": {
+    "dimensions": [
+      201,
+      201
+    ],
+    "angular_resolution_deg": 0.07,
+    "approx_spatial_resolution_km": 7.8,
+    "center": "Vortex center centered at pixel [100, 100]"
+  },
+  "channels_audit": {
+    "IR1": {
+      "index": 0,
+      "wavelength_um": 10.8,
+      "description": "Clean Infrared atmospheric window",
+      "sample_pixel_min_k": 170.16000366210938,
+      "sample_pixel_max_k": 335.4700012207031,
+      "sample_pixel_mean_k": 265.04878252249125,
+      "sample_pixel_std_k": 28.97942626041632,
+      "missing_frames_pct": 0.0
+    },
+    "WV": {
+      "index": 1,
+      "wavelength_um": 6.7,
+      "description": "Upper-tropospheric water vapor absorption",
+      "sample_pixel_min_k": 134.41000366210938,
+      "sample_pixel_max_k": 267.6300048828125,
+      "sample_pixel_mean_k": 235.2161936834075,
+      "sample_pixel_std_k": 12.26138150277248,
+      "missing_frames_pct": 0.0
+    },
+    "VIS": {
+      "index": 2,
+      "wavelength_um": 0.65,
+      "description": "Visible albedo (daytime only)",
+      "missing_frames_pct": 11.7
+    },
+    "PMW": {
+      "index": 3,
+      "wavelength_um": "85-91 GHz",
+      "description": "Passive Microwave ice/rain scattering",
+      "missing_frames_pct": 0.2
+    }
+  },
+  "intensity_distribution": {
+    "metrics": {
+      "min_kt": 15.0,
+      "p25_kt": 25.0,
+      "median_kt": 35.0,
+      "p75_kt": 45.0,
+      "max_kt": 145.0,
+      "mean_kt": 40.90140405616225,
+      "std_kt": 22.897432130106967
+    },
+    "intensity_class_counts": {
+      "Depression (<34 kt)": 1537,
+      "Tropical Storm (34-63 kt)": 1287,
+      "Cat 1 Cyclone (64-82 kt)": 182,
+      "Cat 2 Cyclone (83-95 kt)": 43,
+      "Cat 3+ Major Cyclone (>=96 kt)": 156
+    }
+  },
+  "pilot_dataset_status": {
+    "exists": true,
+    "matrix_shape": [
+      12,
+      201,
+      201,
+      4
+    ],
+    "total_pilot_frames": 12
+  },
+  "scientific_root_cause_analysis": {
+    "finding": "Baseline EXP-A1 IR-only achieved 7.14 kt MAE, whereas two-channel IR+WV degraded to 8.06 kt MAE (+0.92 kt error increase).",
+    "primary_causes": [
+      {
+        "cause": "Upper-Tropospheric Environmental Noise vs Core Convective Signal",
+        "details": "IR-1 brightness temperature correlates strongly with cyclone core intensity (r = -0.468), reflecting cold towering eyewall clouds (down to 180 K). WV (6.7 \u00b5m) measures upper-tropospheric water vapor (r = -0.445), which is heavily modulated by large-scale dry air intrusions, upper-level jet dynamics, and diurnal subsidence that decouple from surface 10-meter maximum sustained wind."
+      },
+      {
+        "cause": "Cirrus Canopy Shear Displacement",
+        "details": "In high-shear North Indian Ocean environments (particularly post-monsoon Bay of Bengal and Arabian Sea), upper-level moisture and cirrus plumes blow tens to hundreds of kilometers downstream of the low-level circulation center. The WV channel presents strong sheared cloud features offset from the vortex center, causing the CNN's spatial spatial kernels to mislocalize the core pressure gradient."
+      },
+      {
+        "cause": "Sample-Inefficient Capacity Expansion (Curse of Dimensionality on 75 Storms)",
+        "details": "Adding WV doubles the input channel dimension from 1 to 2, doubling the weights in Conv1 filters. With only 75 unique storms and 3,205 frames in the NIO basin, the network overfits to idiosyncratic moisture fringes of individual training storms, increasing validation generalization error by +0.92 kt."
+      },
+      {
+        "cause": "Disparate Dynamic Range & Gradient Disbalance",
+        "details": "IR-1 dynamic range is ~140 K (170 K - 310 K), whereas WV is concentrated in a narrow band of ~70 K (190 K - 260 K). Without channel-specific independent normalization, raw concatenation causes gradients from high-variance WV peripheral features to destabilize early feature extraction."
+      }
+    ],
+    "controlled_ablation_plan": {
+      "hypothesis": "Controlled independent per-channel normalization and spatial attention gating will suppress peripheral WV noise and restore multi-spectral synergy.",
+      "configurations": [
+        {
+          "ablation_id": "ABL-01",
+          "description": "IR1-only Single-Channel Deep CNN (Baseline Champion, 7.14 kt target)",
+          "channels": [
+            "IR1"
+          ],
+          "normalization": "MinMax [170, 310] K -> [-1, 1]"
+        },
+        {
+          "ablation_id": "ABL-02",
+          "description": "IR1 + WV Naive Concatenation (Replication of 8.06 kt baseline)",
+          "channels": [
+            "IR1",
+            "WV"
+          ],
+          "normalization": "Global joint normalization"
+        },
+        {
+          "ablation_id": "ABL-03",
+          "description": "IR1 + WV Decoupled Thermodynamic Normalization",
+          "channels": [
+            "IR1",
+            "WV"
+          ],
+          "normalization": "Channel-specific physical bounds: IR1 [170, 310] K, WV [190, 260] K"
+        },
+        {
+          "ablation_id": "ABL-04",
+          "description": "IR1 + Core-Gated WV (Vortex Center Masking)",
+          "channels": [
+            "IR1",
+            "WV_gated"
+          ],
+          "normalization": "Radial Gaussian weighting centered on vortex (suppressing shear fringe beyond 300 km)"
+        },
+        {
+          "ablation_id": "ABL-05",
+          "description": "IR1 + Split-Stem Dual-Encoder (Separate CNN stems for IR1 and WV before fusion)",
+          "channels": [
+            "IR1",
+            "WV"
+          ],
+          "normalization": "Independent feature extractors with cross-attention bottleneck"
+        }
+      ]
+    }
+  }
+}

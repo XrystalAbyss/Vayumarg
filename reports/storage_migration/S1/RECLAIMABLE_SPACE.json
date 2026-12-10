@@ -1,0 +1,146 @@
+{
+  "generated_utc": "2026-12-06T08:45:34.485792+00:00",
+  "total_repo_bytes_excl_git": 56724651758,
+  "total_repo_gb_excl_git": 56.725,
+  "inventoried_files_count": 4263,
+  "classification_breakdown": {
+    "COLD_ARCHIVE": {
+      "count": 2552,
+      "logical_bytes": 1038018712,
+      "logical_gb": 1.038,
+      "allocated_bytes": 1038018712
+    },
+    "CORE_LOCAL": {
+      "count": 471,
+      "logical_bytes": 2665735910,
+      "logical_gb": 2.666,
+      "allocated_bytes": 2665735910
+    },
+    "DEMO_LOCAL": {
+      "count": 123,
+      "logical_bytes": 14362003,
+      "logical_gb": 0.014,
+      "allocated_bytes": 14362003
+    },
+    "REGENERABLE": {
+      "count": 753,
+      "logical_bytes": 156830712,
+      "logical_gb": 0.157,
+      "allocated_bytes": 156830712
+    },
+    "RESEARCH_ON_DEMAND": {
+      "count": 14,
+      "logical_bytes": 20373411153,
+      "logical_gb": 20.373,
+      "allocated_bytes": 20373411153
+    },
+    "RESTRICTED_DO_NOT_UPLOAD": {
+      "count": 350,
+      "logical_bytes": 26909034061,
+      "logical_gb": 26.909,
+      "allocated_bytes": 26909034061
+    }
+  },
+  "hf_private_archive_eligible_bytes": 21411429865,
+  "hf_private_archive_eligible_gb": 21.411,
+  "restricted_do_not_upload_bytes": 26909034061,
+  "restricted_do_not_upload_gb": 26.909,
+  "regenerable_local_cleanup_bytes": 156830712,
+  "regenerable_local_cleanup_gb": 0.157,
+  "total_reclaimable_bytes_if_offloaded_and_backed_up": 48477294638,
+  "total_reclaimable_gb_if_offloaded_and_backed_up": 48.477,
+  "sha256_duplicate_groups_count": 36,
+  "sha256_duplicate_wasted_bytes": 47478049,
+  "top_10_duplicates": [
+    {
+      "sha256": "274d6b1f658996ecac7a23e31d843be0eccf8640d024d4ac1e113d6c50768825",
+      "size_bytes": 36942053,
+      "count": 2,
+      "paths": [
+        "data/raw/satellite/insat/m5a_qualified/3RIMG_08OCT2018_0015_L1C_SGP_V01R00.h5",
+        "data/raw/satellite/insat/p15b/3RIMG_08OCT2018_0015_L1C_SGP_V01R00.h5"
+      ]
+    },
+    {
+      "sha256": "4b6f5d0f794d0df39aac262e99950d8e91b006f8e64af3306efbb11b757008a8",
+      "size_bytes": 8450048,
+      "count": 2,
+      "paths": [
+        "data/catalog/file_catalog.db",
+        "data/indexes/vayumarg_files.sqlite"
+      ]
+    },
+    {
+      "sha256": "575515198e3024d57082850f286d33f20456c825cf8d626ed747f1fb939f1ebe",
+      "size_bytes": 1306405,
+      "count": 2,
+      "paths": [
+        "data/manifests/wind_forecast_manifest_v4_2b.csv",
+        "data/processed/wind/wind_forecast_manifest_v4_2b.csv"
+      ]
+    },
+    {
+      "sha256": "11c4c74998910b7cb18e2de17cd0261b9b91740f3d145e686ba2d50edb426f95",
+      "size_bytes": 68476,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/142da9e9-417e-428b-acba-b68e3aab0199_MIR.png",
+        "data/demo_cache/previews/AMPHAN_MIR.png"
+      ]
+    },
+    {
+      "sha256": "ca458a3c9b216ae1cfded5d01c637c01f1224d5860a8f7c3d124674ad8bfaa73",
+      "size_bytes": 63989,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/BIPARJOY_MIR.png",
+        "data/demo_cache/previews/fc074478-42dd-4d02-b86f-8eb109cc9872_MIR.png"
+      ]
+    },
+    {
+      "sha256": "f17b070f3b5689783ef783db0ce376c256b257735e1a822c25b1922f12b89c6e",
+      "size_bytes": 61428,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/BIPARJOY_TIR-2.png",
+        "data/demo_cache/previews/fc074478-42dd-4d02-b86f-8eb109cc9872_TIR-2.png"
+      ]
+    },
+    {
+      "sha256": "6a8370e9ae4e75af506a0448b028cb3f3c36947cef0d246f3289576b88631983",
+      "size_bytes": 59387,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/BIPARJOY_TIR-1.png",
+        "data/demo_cache/previews/fc074478-42dd-4d02-b86f-8eb109cc9872_TIR-1.png"
+      ]
+    },
+    {
+      "sha256": "c2c83f2a6fe1d8b7a80524c5b151486b850fdab7ed1ec1db2fb11acac7978402",
+      "size_bytes": 55269,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/e93002d6-a5e2-4ae2-8adf-fa7a50d0da36_TIR-2.png",
+        "data/demo_cache/previews/REMAL_TIR-2.png"
+      ]
+    },
+    {
+      "sha256": "4cc775acb5eeb41ca721ed90b81aaadd034654ec27850ec9f3ec7d291960efc7",
+      "size_bytes": 52630,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/e93002d6-a5e2-4ae2-8adf-fa7a50d0da36_MIR.png",
+        "data/demo_cache/previews/REMAL_MIR.png"
+      ]
+    },
+    {
+      "sha256": "7fbf6f78f772454e09dd753dc66392ca86c980f24dbaa93527d33bfd92e9b51a",
+      "size_bytes": 52278,
+      "count": 2,
+      "paths": [
+        "data/demo_cache/previews/e93002d6-a5e2-4ae2-8adf-fa7a50d0da36_TIR-1.png",
+        "data/demo_cache/previews/REMAL_TIR-1.png"
+      ]
+    }
+  ]
+}

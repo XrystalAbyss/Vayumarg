@@ -1,0 +1,310 @@
+{
+  "generated_utc": "2026-11-29",
+  "elapsed_seconds": 806.18,
+  "ranked_experiments_by_storm_equal_mae": [
+    {
+      "id": "ExpB_ResNet18_IR_WV_PartialFT_Bal",
+      "storm_equal_mae_kt": 10.611,
+      "sample_mae_kt": 11.417
+    },
+    {
+      "id": "ExpC_ResNet18_IR_WV_BoundedFullFT",
+      "storm_equal_mae_kt": 10.954,
+      "sample_mae_kt": 12.126
+    },
+    {
+      "id": "ExpB_ResNet18_IR_WV_PartialFT_L1",
+      "storm_equal_mae_kt": 11.107,
+      "sample_mae_kt": 11.821
+    },
+    {
+      "id": "ExpB_EffNetB0_IR1_PartialFT_Bal",
+      "storm_equal_mae_kt": 11.248,
+      "sample_mae_kt": 12.178
+    },
+    {
+      "id": "ExpB_EffNetB0_IR1_PartialFT_L1",
+      "storm_equal_mae_kt": 11.294,
+      "sample_mae_kt": 12.325
+    },
+    {
+      "id": "ExpB_ResNet18_IR1_PartialFT_L1",
+      "storm_equal_mae_kt": 11.438,
+      "sample_mae_kt": 12.274
+    },
+    {
+      "id": "ExpC_EffNetB0_IR1_BoundedFullFT",
+      "storm_equal_mae_kt": 11.685,
+      "sample_mae_kt": 12.435
+    },
+    {
+      "id": "ExpA_ResNet18_IR_WV_FrozenHead",
+      "storm_equal_mae_kt": 12.22,
+      "sample_mae_kt": 13.979
+    },
+    {
+      "id": "ExpA_EffNetB0_IR1_FrozenHead",
+      "storm_equal_mae_kt": 12.735,
+      "sample_mae_kt": 12.754
+    }
+  ],
+  "comparisons": {
+    "Gate2_ZS_M3_EffNetB0_IR1": {
+      "type": "zero_shot_m3",
+      "base_ckpt": "m3_a2_efficientnet_b0_ir1_seed42.pt",
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 13.447,
+        "storm_equal_mae_kt": 13.163,
+        "storm_mae_std_kt": 6.874,
+        "rmse_kt": 18.289,
+        "bias_kt": -5.941,
+        "high_intensity_ge_64kt_mae_kt": 28.317,
+        "low_intensity_lt_34kt_mae_kt": 7.975
+      }
+    },
+    "Gate2_ZS_M3_ResNet18_IR1": {
+      "type": "zero_shot_m3",
+      "base_ckpt": "m3_a1_resnet18_ir1_seed42.pt",
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 15.464,
+        "storm_equal_mae_kt": 13.359,
+        "storm_mae_std_kt": 8.763,
+        "rmse_kt": 21.572,
+        "bias_kt": -12.833,
+        "high_intensity_ge_64kt_mae_kt": 34.678,
+        "low_intensity_lt_34kt_mae_kt": 5.154
+      }
+    },
+    "Gate2_ZS_M3_ResNet18_IR1_WV": {
+      "type": "zero_shot_m3",
+      "base_ckpt": "m3_a3_resnet18_ir1_wv_seed42.pt",
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 17.353,
+        "storm_equal_mae_kt": 14.551,
+        "storm_mae_std_kt": 10.582,
+        "rmse_kt": 24.434,
+        "bias_kt": -14.039,
+        "high_intensity_ge_64kt_mae_kt": 40.442,
+        "low_intensity_lt_34kt_mae_kt": 5.812
+      }
+    },
+    "Gate2_Ridge_Summary_IR_WV": {
+      "type": "tabular_baseline",
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 20.527,
+        "storm_equal_mae_kt": 21.639,
+        "storm_mae_std_kt": 8.356,
+        "rmse_kt": 25.477,
+        "bias_kt": -1.693,
+        "high_intensity_ge_64kt_mae_kt": 37.322,
+        "low_intensity_lt_34kt_mae_kt": 21.095
+      }
+    },
+    "ExpA_EffNetB0_IR1_FrozenHead": {
+      "type": "frozen_head",
+      "arch": "efficientnet_b0",
+      "channels": 1,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        13.733,
+        10.494,
+        13.812
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.754,
+        "storm_equal_mae_kt": 12.735,
+        "storm_mae_std_kt": 7.655,
+        "rmse_kt": 17.628,
+        "bias_kt": -4.811,
+        "high_intensity_ge_64kt_mae_kt": 24.938,
+        "low_intensity_lt_34kt_mae_kt": 8.055
+      }
+    },
+    "ExpA_ResNet18_IR_WV_FrozenHead": {
+      "type": "frozen_head",
+      "arch": "resnet18",
+      "channels": 2,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        13.69,
+        8.701,
+        14.025
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 13.979,
+        "storm_equal_mae_kt": 12.22,
+        "storm_mae_std_kt": 6.535,
+        "rmse_kt": 19.24,
+        "bias_kt": -4.748,
+        "high_intensity_ge_64kt_mae_kt": 27.809,
+        "low_intensity_lt_34kt_mae_kt": 8.754
+      }
+    },
+    "ExpB_EffNetB0_IR1_PartialFT_L1": {
+      "type": "partial_last",
+      "arch": "efficientnet_b0",
+      "channels": 1,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        11.651,
+        9.16,
+        13.013
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.325,
+        "storm_equal_mae_kt": 11.294,
+        "storm_mae_std_kt": 6.454,
+        "rmse_kt": 17.22,
+        "bias_kt": -6.768,
+        "high_intensity_ge_64kt_mae_kt": 24.695,
+        "low_intensity_lt_34kt_mae_kt": 6.133
+      }
+    },
+    "ExpB_EffNetB0_IR1_PartialFT_Bal": {
+      "type": "partial_last",
+      "arch": "efficientnet_b0",
+      "channels": 1,
+      "loss_type": "storm_balanced_huber",
+      "fold_storm_equal_maes": [
+        11.687,
+        9.258,
+        12.727
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.178,
+        "storm_equal_mae_kt": 11.248,
+        "storm_mae_std_kt": 6.275,
+        "rmse_kt": 16.759,
+        "bias_kt": -6.239,
+        "high_intensity_ge_64kt_mae_kt": 23.222,
+        "low_intensity_lt_34kt_mae_kt": 6.501
+      }
+    },
+    "ExpB_ResNet18_IR1_PartialFT_L1": {
+      "type": "partial_last",
+      "arch": "resnet18",
+      "channels": 1,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        12.106,
+        10.31,
+        11.788
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.274,
+        "storm_equal_mae_kt": 11.438,
+        "storm_mae_std_kt": 5.108,
+        "rmse_kt": 16.313,
+        "bias_kt": -5.239,
+        "high_intensity_ge_64kt_mae_kt": 21.534,
+        "low_intensity_lt_34kt_mae_kt": 6.87
+      }
+    },
+    "ExpB_ResNet18_IR_WV_PartialFT_L1": {
+      "type": "partial_last",
+      "arch": "resnet18",
+      "channels": 2,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        13.92,
+        9.274,
+        9.659
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 11.821,
+        "storm_equal_mae_kt": 11.107,
+        "storm_mae_std_kt": 5.84,
+        "rmse_kt": 16.164,
+        "bias_kt": -4.867,
+        "high_intensity_ge_64kt_mae_kt": 21.53,
+        "low_intensity_lt_34kt_mae_kt": 6.735
+      }
+    },
+    "ExpB_ResNet18_IR_WV_PartialFT_Bal": {
+      "type": "partial_last",
+      "arch": "resnet18",
+      "channels": 2,
+      "loss_type": "storm_balanced_huber",
+      "fold_storm_equal_maes": [
+        12.628,
+        9.471,
+        9.398
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 11.417,
+        "storm_equal_mae_kt": 10.611,
+        "storm_mae_std_kt": 5.834,
+        "rmse_kt": 15.487,
+        "bias_kt": -5.275,
+        "high_intensity_ge_64kt_mae_kt": 20.27,
+        "low_intensity_lt_34kt_mae_kt": 6.235
+      }
+    },
+    "ExpC_EffNetB0_IR1_BoundedFullFT": {
+      "type": "full_bounded",
+      "arch": "efficientnet_b0",
+      "channels": 1,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        13.034,
+        10.436,
+        11.362
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.435,
+        "storm_equal_mae_kt": 11.685,
+        "storm_mae_std_kt": 6.063,
+        "rmse_kt": 16.863,
+        "bias_kt": -8.362,
+        "high_intensity_ge_64kt_mae_kt": 24.604,
+        "low_intensity_lt_34kt_mae_kt": 5.661
+      }
+    },
+    "ExpC_ResNet18_IR_WV_BoundedFullFT": {
+      "type": "full_bounded",
+      "arch": "resnet18",
+      "channels": 2,
+      "loss_type": "smooth_l1",
+      "fold_storm_equal_maes": [
+        12.997,
+        10.035,
+        9.491
+      ],
+      "oof_metrics": {
+        "n_samples": 180,
+        "n_storms": 19,
+        "sample_mae_kt": 12.126,
+        "storm_equal_mae_kt": 10.954,
+        "storm_mae_std_kt": 6.45,
+        "rmse_kt": 16.592,
+        "bias_kt": -7.935,
+        "high_intensity_ge_64kt_mae_kt": 24.619,
+        "low_intensity_lt_34kt_mae_kt": 5.455
+      }
+    }
+  }
+}

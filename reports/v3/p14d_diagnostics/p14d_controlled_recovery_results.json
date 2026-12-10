@@ -1,0 +1,536 @@
+{
+  "summary_t0": {
+    "exp_name": "T0_CORRECTED",
+    "channels": [
+      "IR1"
+    ],
+    "checkpoint_path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t0_corrected.pt",
+    "checkpoint_sha256": "710062d9030880bf972e4f8f977024844c104168b2934f3957c754a352397df3",
+    "best_epoch": 9,
+    "best_val_mae": 13.4,
+    "total_train_time_sec": 412.3,
+    "target_normalization": {
+      "mean": 41.40916880891174,
+      "std": 23.521965921243144
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.8825,
+        "train_mae_kt": 13.56,
+        "val_mae_kt": 14.64,
+        "val_rmse_kt": 23.2,
+        "pred_mean_kt": 39.97
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6624,
+        "train_mae_kt": 9.99,
+        "val_mae_kt": 19.78,
+        "val_rmse_kt": 28.14,
+        "pred_mean_kt": 52.81
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.5689,
+        "train_mae_kt": 8.86,
+        "val_mae_kt": 14.1,
+        "val_rmse_kt": 23.49,
+        "pred_mean_kt": 38.5
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.459,
+        "train_mae_kt": 7.31,
+        "val_mae_kt": 14.31,
+        "val_rmse_kt": 23.07,
+        "pred_mean_kt": 39.44
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3809,
+        "train_mae_kt": 6.47,
+        "val_mae_kt": 14.29,
+        "val_rmse_kt": 22.09,
+        "pred_mean_kt": 42.66
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3372,
+        "train_mae_kt": 5.98,
+        "val_mae_kt": 13.92,
+        "val_rmse_kt": 22.22,
+        "pred_mean_kt": 40.88
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.2975,
+        "train_mae_kt": 5.69,
+        "val_mae_kt": 14.28,
+        "val_rmse_kt": 22.42,
+        "pred_mean_kt": 43.03
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.2455,
+        "train_mae_kt": 4.93,
+        "val_mae_kt": 13.51,
+        "val_rmse_kt": 21.85,
+        "pred_mean_kt": 41.0
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.2346,
+        "train_mae_kt": 4.91,
+        "val_mae_kt": 13.4,
+        "val_rmse_kt": 21.76,
+        "pred_mean_kt": 40.69
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.2131,
+        "train_mae_kt": 4.49,
+        "val_mae_kt": 13.88,
+        "val_rmse_kt": 22.47,
+        "pred_mean_kt": 40.09
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.2058,
+        "train_mae_kt": 4.42,
+        "val_mae_kt": 13.55,
+        "val_rmse_kt": 21.46,
+        "pred_mean_kt": 42.41
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.1894,
+        "train_mae_kt": 4.1,
+        "val_mae_kt": 13.55,
+        "val_rmse_kt": 21.42,
+        "pred_mean_kt": 42.41
+      }
+    ]
+  },
+  "summary_t1": {
+    "exp_name": "T1_CORRECTED",
+    "channels": [
+      "IR1",
+      "WV"
+    ],
+    "checkpoint_path": "C:\\Users\\astra\\Desktop\\Project\\Vayumarg_p13e\\models\\vayumarg\\vision\\candidates\\satellite_cnn_candidate_t1_corrected.pt",
+    "checkpoint_sha256": "e4f129cdacca1a204de7d4b81576e22ae6492978a8bb12a31a88f6a113b2d6b7",
+    "best_epoch": 10,
+    "best_val_mae": 13.7,
+    "total_train_time_sec": 471.8,
+    "target_normalization": {
+      "mean": 41.40916880891174,
+      "std": 23.521965921243144
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.8785,
+        "train_mae_kt": 13.57,
+        "val_mae_kt": 15.89,
+        "val_rmse_kt": 23.78,
+        "pred_mean_kt": 40.25
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6106,
+        "train_mae_kt": 9.16,
+        "val_mae_kt": 14.92,
+        "val_rmse_kt": 22.26,
+        "pred_mean_kt": 44.28
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.5118,
+        "train_mae_kt": 7.84,
+        "val_mae_kt": 14.12,
+        "val_rmse_kt": 22.65,
+        "pred_mean_kt": 40.94
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4304,
+        "train_mae_kt": 6.95,
+        "val_mae_kt": 14.05,
+        "val_rmse_kt": 21.68,
+        "pred_mean_kt": 40.28
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3658,
+        "train_mae_kt": 6.25,
+        "val_mae_kt": 14.16,
+        "val_rmse_kt": 22.85,
+        "pred_mean_kt": 38.53
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3065,
+        "train_mae_kt": 5.64,
+        "val_mae_kt": 13.83,
+        "val_rmse_kt": 21.98,
+        "pred_mean_kt": 41.72
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.279,
+        "train_mae_kt": 5.43,
+        "val_mae_kt": 13.9,
+        "val_rmse_kt": 22.12,
+        "pred_mean_kt": 40.66
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.2522,
+        "train_mae_kt": 5.1,
+        "val_mae_kt": 13.99,
+        "val_rmse_kt": 22.13,
+        "pred_mean_kt": 39.06
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.2179,
+        "train_mae_kt": 4.53,
+        "val_mae_kt": 14.19,
+        "val_rmse_kt": 22.59,
+        "pred_mean_kt": 38.84
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.1907,
+        "train_mae_kt": 4.04,
+        "val_mae_kt": 13.7,
+        "val_rmse_kt": 22.05,
+        "pred_mean_kt": 39.72
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.2129,
+        "train_mae_kt": 4.59,
+        "val_mae_kt": 13.82,
+        "val_rmse_kt": 21.71,
+        "pred_mean_kt": 41.56
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.1845,
+        "train_mae_kt": 4.0,
+        "val_mae_kt": 13.78,
+        "val_rmse_kt": 21.69,
+        "pred_mean_kt": 41.75
+      }
+    ]
+  },
+  "test_metrics_t0": {
+    "n_samples": 444,
+    "n_storms": 12,
+    "mae": 7.14,
+    "rmse": 9.03,
+    "mean_bias": 1.02,
+    "median_ae": 5.98,
+    "storm_macro_mae": 6.84,
+    "pred_min": 20.17,
+    "pred_max": 79.88,
+    "pred_mean": 34.91,
+    "pred_std": 8.39,
+    "per_storm": {
+      "200501I": {
+        "n_frames": 25,
+        "mae": 5.88,
+        "bias": 5.86
+      },
+      "200505I": {
+        "n_frames": 59,
+        "mae": 5.85,
+        "bias": -1.58
+      },
+      "200506I": {
+        "n_frames": 67,
+        "mae": 9.38,
+        "bias": -5.08
+      },
+      "200507I": {
+        "n_frames": 73,
+        "mae": 6.39,
+        "bias": 1.36
+      },
+      "200605I": {
+        "n_frames": 15,
+        "mae": 4.93,
+        "bias": 1.61
+      },
+      "200902I": {
+        "n_frames": 27,
+        "mae": 7.8,
+        "bias": 7.06
+      },
+      "200903I": {
+        "n_frames": 25,
+        "mae": 8.28,
+        "bias": 7.94
+      },
+      "201104I": {
+        "n_frames": 31,
+        "mae": 5.06,
+        "bias": 4.24
+      },
+      "201204I": {
+        "n_frames": 21,
+        "mae": 4.64,
+        "bias": 0.42
+      },
+      "201405I": {
+        "n_frames": 33,
+        "mae": 10.8,
+        "bias": 10.8
+      },
+      "201501I": {
+        "n_frames": 47,
+        "mae": 7.87,
+        "bias": -6.29
+      },
+      "201502I": {
+        "n_frames": 21,
+        "mae": 5.25,
+        "bias": 1.16
+      }
+    }
+  },
+  "test_metrics_t1": {
+    "n_samples": 444,
+    "n_storms": 12,
+    "mae": 8.06,
+    "rmse": 10.16,
+    "mean_bias": 1.1,
+    "median_ae": 6.81,
+    "storm_macro_mae": 8.1,
+    "pred_min": 16.7,
+    "pred_max": 84.38,
+    "pred_mean": 35.0,
+    "pred_std": 9.36,
+    "per_storm": {
+      "200501I": {
+        "n_frames": 25,
+        "mae": 7.1,
+        "bias": 7.1
+      },
+      "200505I": {
+        "n_frames": 59,
+        "mae": 5.72,
+        "bias": -3.11
+      },
+      "200506I": {
+        "n_frames": 67,
+        "mae": 10.28,
+        "bias": -6.91
+      },
+      "200507I": {
+        "n_frames": 73,
+        "mae": 6.56,
+        "bias": 1.61
+      },
+      "200605I": {
+        "n_frames": 15,
+        "mae": 4.88,
+        "bias": 3.02
+      },
+      "200902I": {
+        "n_frames": 27,
+        "mae": 10.51,
+        "bias": 7.98
+      },
+      "200903I": {
+        "n_frames": 25,
+        "mae": 11.83,
+        "bias": 10.21
+      },
+      "201104I": {
+        "n_frames": 31,
+        "mae": 4.2,
+        "bias": 3.34
+      },
+      "201204I": {
+        "n_frames": 21,
+        "mae": 5.86,
+        "bias": 2.05
+      },
+      "201405I": {
+        "n_frames": 33,
+        "mae": 10.39,
+        "bias": 10.39
+      },
+      "201501I": {
+        "n_frames": 47,
+        "mae": 8.92,
+        "bias": -8.15
+      },
+      "201502I": {
+        "n_frames": 21,
+        "mae": 10.92,
+        "bias": 10.43
+      }
+    }
+  },
+  "delta_mae_kt": -0.92,
+  "insat_eval": {
+    "T0_CORRECTED": {
+      "checkpoint_sha256": "710062d9030880bf972e4f8f977024844c104168b2934f3957c754a352397df3",
+      "insat_mae_kt": 46.19,
+      "mean_bias_kt": -46.19,
+      "cases": [
+        {
+          "sample_id": "BIPARJOY_20230612_1758",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 47.28,
+          "error_kt": -37.72
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2058",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 43.52,
+          "error_kt": -41.48
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2358",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 48.32,
+          "error_kt": -36.68
+        },
+        {
+          "sample_id": "BIPARJOY_20230613_0258",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 44.98,
+          "error_kt": -40.02
+        },
+        {
+          "sample_id": "AMPHAN_20200519_1758",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 39.2,
+          "error_kt": -65.8
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2058",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 100.0,
+          "pred_wind_kt": 43.04,
+          "error_kt": -56.96
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2358",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 98.0,
+          "pred_wind_kt": 44.05,
+          "error_kt": -53.95
+        },
+        {
+          "sample_id": "AMPHAN_20200520_0258",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 90.0,
+          "pred_wind_kt": 48.13,
+          "error_kt": -41.87
+        },
+        {
+          "sample_id": "REMAL_20240526_1802",
+          "cyclone": "REMAL",
+          "truth_wind_kt": 60.0,
+          "pred_wind_kt": 43.37,
+          "error_kt": -16.63
+        },
+        {
+          "sample_id": "FANI_20190502_2358",
+          "cyclone": "FANI",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 34.25,
+          "error_kt": -70.75
+        }
+      ]
+    },
+    "T1_CORRECTED": {
+      "checkpoint_sha256": "e4f129cdacca1a204de7d4b81576e22ae6492978a8bb12a31a88f6a113b2d6b7",
+      "insat_mae_kt": 57.6,
+      "mean_bias_kt": -57.6,
+      "cases": [
+        {
+          "sample_id": "BIPARJOY_20230612_1758",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 40.3,
+          "error_kt": -44.7
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2058",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 29.44,
+          "error_kt": -55.56
+        },
+        {
+          "sample_id": "BIPARJOY_20230612_2358",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 30.99,
+          "error_kt": -54.01
+        },
+        {
+          "sample_id": "BIPARJOY_20230613_0258",
+          "cyclone": "BIPARJOY",
+          "truth_wind_kt": 85.0,
+          "pred_wind_kt": 24.95,
+          "error_kt": -60.05
+        },
+        {
+          "sample_id": "AMPHAN_20200519_1758",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 28.93,
+          "error_kt": -76.07
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2058",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 100.0,
+          "pred_wind_kt": 34.98,
+          "error_kt": -65.02
+        },
+        {
+          "sample_id": "AMPHAN_20200519_2358",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 98.0,
+          "pred_wind_kt": 30.36,
+          "error_kt": -67.64
+        },
+        {
+          "sample_id": "AMPHAN_20200520_0258",
+          "cyclone": "AMPHAN",
+          "truth_wind_kt": 90.0,
+          "pred_wind_kt": 34.7,
+          "error_kt": -55.3
+        },
+        {
+          "sample_id": "REMAL_20240526_1802",
+          "cyclone": "REMAL",
+          "truth_wind_kt": 60.0,
+          "pred_wind_kt": 35.23,
+          "error_kt": -24.77
+        },
+        {
+          "sample_id": "FANI_20190502_2358",
+          "cyclone": "FANI",
+          "truth_wind_kt": 105.0,
+          "pred_wind_kt": 32.08,
+          "error_kt": -72.92
+        }
+      ]
+    }
+  }
+}

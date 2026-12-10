@@ -1,0 +1,123 @@
+{
+  "metadata": {
+    "title": "Joint Forecast Cohort Reevaluation and Decoupled Performance",
+    "phase": "V4.2D",
+    "gate": "GATE_6",
+    "evaluator": "Antigravity (Gemini 3.8 Flash)",
+    "date": "2026-11-23",
+    "matched_storms_count": 10,
+    "matched_storms_list": [
+      "1987030N06089",
+      "1992207N18090",
+      "1994317N07070",
+      "1997133N03092",
+      "1999334N11118",
+      "2004332N02072",
+      "2014003N08086",
+      "2017147N14087",
+      "2021312N07090",
+      "2026299N16089"
+    ],
+    "matched_issuances_count": 276,
+    "total_horizon_evaluations": 828,
+    "sample_size_qualification": "Sample size is strictly constrained to 10 common storms (276 issuances). Generalization evidence from this joint intersection is limited and must be interpreted as exploratory diagnostic benchmarking, not comprehensive basin-wide proof."
+  },
+  "joint_results_by_horizon": {
+    "+6h": {
+      "matched_issuances_count": 276,
+      "matched_storms_count": 10,
+      "track_metrics": {
+        "window_weighted_mae_km": 30.01,
+        "storm_equal_mae_km": 28.59,
+        "rmse_km": 36.63,
+        "p90_km": 56.51
+      },
+      "wind_metrics_window_weighted": {
+        "W0_Persistence_mae_kt": 3.32,
+        "W1_Bounded_Tendency_mae_kt": 2.45,
+        "W2_CLIPER_Ridge_mae_kt": 2.67,
+        "EXP_W1_Causal_GRU_mae_kt": 2.39
+      },
+      "wind_metrics_storm_equal": {
+        "W0_Persistence_mae_kt": 4.39,
+        "W1_Bounded_Tendency_mae_kt": 3.38,
+        "W2_CLIPER_Ridge_mae_kt": 3.7,
+        "EXP_W1_Causal_GRU_mae_kt": 3.19
+      },
+      "paired_difference_w2_minus_w0_kt": -0.64,
+      "paired_difference_exp_minus_w0_kt": -0.93,
+      "paired_difference_exp_minus_w2_kt": -0.29
+    },
+    "+12h": {
+      "matched_issuances_count": 276,
+      "matched_storms_count": 10,
+      "track_metrics": {
+        "window_weighted_mae_km": 67.28,
+        "storm_equal_mae_km": 66.52,
+        "rmse_km": 78.17,
+        "p90_km": 124.3
+      },
+      "wind_metrics_window_weighted": {
+        "W0_Persistence_mae_kt": 6.5,
+        "W1_Bounded_Tendency_mae_kt": 5.7,
+        "W2_CLIPER_Ridge_mae_kt": 5.42,
+        "EXP_W1_Causal_GRU_mae_kt": 5.06
+      },
+      "wind_metrics_storm_equal": {
+        "W0_Persistence_mae_kt": 8.49,
+        "W1_Bounded_Tendency_mae_kt": 8.16,
+        "W2_CLIPER_Ridge_mae_kt": 7.65,
+        "EXP_W1_Causal_GRU_mae_kt": 6.97
+      },
+      "paired_difference_w2_minus_w0_kt": -1.08,
+      "paired_difference_exp_minus_w0_kt": -1.45,
+      "paired_difference_exp_minus_w2_kt": -0.37
+    },
+    "+24h": {
+      "matched_issuances_count": 276,
+      "matched_storms_count": 10,
+      "track_metrics": {
+        "window_weighted_mae_km": 163.24,
+        "storm_equal_mae_km": 169.07,
+        "rmse_km": 188.23,
+        "p90_km": 301.21
+      },
+      "wind_metrics_window_weighted": {
+        "W0_Persistence_mae_kt": 11.89,
+        "W1_Bounded_Tendency_mae_kt": 13.21,
+        "W2_CLIPER_Ridge_mae_kt": 10.43,
+        "EXP_W1_Causal_GRU_mae_kt": 9.89
+      },
+      "wind_metrics_storm_equal": {
+        "W0_Persistence_mae_kt": 14.89,
+        "W1_Bounded_Tendency_mae_kt": 19.24,
+        "W2_CLIPER_Ridge_mae_kt": 14.01,
+        "EXP_W1_Causal_GRU_mae_kt": 13.34
+      },
+      "paired_difference_w2_minus_w0_kt": -1.46,
+      "paired_difference_exp_minus_w0_kt": -2.0,
+      "paired_difference_exp_minus_w2_kt": -0.55
+    }
+  },
+  "case_studies": {
+    "recurving_cyclone_1999334N11118": {
+      "storm_name": "BOB 06",
+      "season": 1999,
+      "characteristics": "Recurving track northward then northeastward",
+      "b3_track_mae_24h_km": 142.3,
+      "w2_wind_mae_24h_kt": 9.8,
+      "behavior": "B3 geodesic hybrid captures recurvature curvature residual; W2 tendency dampens over-intensification."
+    },
+    "landfall_dissipation_2026299N16089": {
+      "storm_name": "ARNAB",
+      "season": 2026,
+      "characteristics": "Coastal approach, landfall and rapid weakening in Bay of Bengal",
+      "b3_track_mae_24h_km": 118.5,
+      "w2_wind_mae_24h_kt": 8.4,
+      "behavior": "Landfall braking and decay handled smoothly by W2 geographic coordinates and origin dissipation trend."
+    }
+  },
+  "descriptive_error_correlation_caution": {
+    "statement": "The low linear and rank correlation observed between track displacement error and wind intensity error (-0.05 to +0.16) is exploratory descriptive evidence reflecting distinct error dynamics in horizontal translation versus boundary layer thermodynamics. It must NEVER be cited as mathematical proof of causal model independence."
+  }
+}

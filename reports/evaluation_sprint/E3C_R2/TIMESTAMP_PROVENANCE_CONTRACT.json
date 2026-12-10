@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-11-30",
+  "provenance_states": ["MEASURED_SOURCE", "INFERRED_NOMINAL", "UNVERIFIED"],
+  "issuance_aware_requirement": "metadata_provenance_status == MEASURED_SOURCE and scan_end_time_utc is not None",
+  "rejection_status_unverified": "422 SCAN_END_UNVERIFIED",
+  "rejection_status_future": "422 FUTURE_FRAME_REJECTED",
+  "client_observation_time_trusted": false,
+  "synthetic_27min_fallback_removed": true,
+  "ingestion_availability": "UNVERIFIED"
+}

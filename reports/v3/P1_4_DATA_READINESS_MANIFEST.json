@@ -1,0 +1,205 @@
+{
+  "metadata": {
+    "title": "VAYUMARG P1.4 Satellite & TCIR Data Readiness Manifest",
+    "milestone": "P1.4 / P1.4A",
+    "audit_timestamp": "2026-11-15T19:10:00+05:30",
+    "governing_policy": "Authentic Multispectral Satellite Learning & Scientific Reproducibility"
+  },
+  "authentic_tcir_audit": {
+    "official_url": "https://www.csie.ntu.edu.tw/~htlin/program/TCIR/",
+    "paper_citation": "Chen et al., Tropical Cyclone Information Representation (TCIR), IEEE TGRS 2020",
+    "official_channels": [
+      "IR1 (10.8 \u00b5m)",
+      "WV (6.7 \u00b5m)",
+      "VIS (0.65 \u00b5m)",
+      "PMW (85-91 GHz)"
+    ],
+    "transferable_modalities_to_insat": [
+      "TCIR IR1 <-> INSAT TIR-1",
+      "TCIR WV <-> INSAT WV"
+    ],
+    "disallowed_sensor_mappings": [
+      {
+        "pair": [
+          "TCIR_VIS",
+          "INSAT_TIR2"
+        ],
+        "reason": "TCIR VIS is 0.65 \u00b5m solar reflectance; INSAT TIR-2 is 12.0 \u00b5m thermal infrared emission."
+      },
+      {
+        "pair": [
+          "TCIR_PMW",
+          "INSAT_MIR"
+        ],
+        "reason": "TCIR PMW is 85-91 GHz passive microwave ice scattering; INSAT MIR is 3.8 \u00b5m shortwave/mid-wave infrared."
+      }
+    ],
+    "local_storage_status": "NOT_ACQUIRED_LOCALLY",
+    "synthetic_fixtures_present": [
+      {
+        "path": "data/interim/tcir_nio_pilot.h5",
+        "sha256": "450905a89a0c943faa71eecb510301767f2849900fd7d5524691381a9d82eb5d",
+        "classification": "SYNTHETIC_MOCK_ONLY",
+        "sample_count": 4,
+        "usable_for_scientific_training": false
+      }
+    ],
+    "download_requirements": {
+      "target_basin": "North Indian Ocean (NIO)",
+      "estimated_archive_size_gb": 18.5,
+      "estimated_storm_count": 164,
+      "required_authorization": "Owner authorization required before acquiring large external datasets."
+    }
+  },
+  "nasa_single_channel_baseline": {
+    "source": "DrivenData / NASA Tropical Cyclone Wind Estimation Competition",
+    "instrument": "GOES-16 ABI Clean IR Band 13 (10.3 \u00b5m) / Himawari-8 AHI Band 13 (10.4 \u00b5m)",
+    "samples_count": 2500,
+    "independent_storms_count": 25,
+    "input_modality": "Single-channel Grayscale IR (128x128 px)",
+    "checkpoint": "models/vayumarg/vision/satellite_cnn_best.pt",
+    "sha256": "2613a63cac762151555531c2b9e5d0f3832976cac2c452d296f42d5e94644865",
+    "training_status": "VERIFIED_TRAINED_ON_NASA_GOES_SINGLE_CHANNEL"
+  },
+  "authentic_insat_inventory": {
+    "satellite_platforms": [
+      "INSAT-3DR",
+      "INSAT-3DS"
+    ],
+    "radiometer_channels": [
+      {
+        "name": "TIR-1",
+        "wavelength_um": 10.8,
+        "native_res_km": 4.0,
+        "calibrated_units": "Kelvin (Tb)"
+      },
+      {
+        "name": "TIR-2",
+        "wavelength_um": 12.0,
+        "native_res_km": 4.0,
+        "calibrated_units": "Kelvin (Tb)"
+      },
+      {
+        "name": "WV",
+        "wavelength_um": 6.8,
+        "native_res_km": 8.0,
+        "calibrated_units": "Kelvin (Tb)",
+        "resampling": "Bilinear to 4 km"
+      },
+      {
+        "name": "MIR",
+        "wavelength_um": 3.8,
+        "native_res_km": 4.0,
+        "calibrated_units": "Kelvin (Tb)"
+      }
+    ],
+    "total_processed_crops": 17,
+    "total_multichannel_crops": 13,
+    "total_storm_centered_multichannel_crops": 11,
+    "distinct_independent_cyclones_count": 5,
+    "eligible_maritime_labeled_instances_count": 10,
+    "cyclones": [
+      {
+        "storm_name": "BIPARJOY",
+        "sid": "2023160N12067",
+        "basin": "Arabian Sea",
+        "season": 2023,
+        "sensor": "INSAT-3DR",
+        "frame_count": 4,
+        "timestamps": [
+          "2023-06-12T17:58:00Z",
+          "2023-06-12T20:58:00Z",
+          "2023-06-12T23:58:00Z",
+          "2023-06-13T02:58:00Z"
+        ],
+        "ground_truth_winds_kt": [
+          85.0,
+          85.0,
+          85.0,
+          85.0
+        ],
+        "all_4_channels_present": true,
+        "partition": "TRAIN"
+      },
+      {
+        "storm_name": "AMPHAN",
+        "sid": "2020137N10087",
+        "basin": "Bay of Bengal",
+        "season": 2020,
+        "sensor": "INSAT-3DR",
+        "frame_count": 4,
+        "timestamps": [
+          "2020-05-19T17:58:00Z",
+          "2020-05-19T20:58:00Z",
+          "2020-05-19T23:58:00Z",
+          "2020-05-20T02:58:00Z"
+        ],
+        "ground_truth_winds_kt": [
+          105.0,
+          100.0,
+          98.0,
+          90.0
+        ],
+        "all_4_channels_present": true,
+        "partition": "TRAIN"
+      },
+      {
+        "storm_name": "FANI",
+        "sid": "2019116N02090",
+        "basin": "Bay of Bengal",
+        "season": 2019,
+        "sensor": "INSAT-3DR",
+        "frame_count": 1,
+        "timestamps": [
+          "2019-05-02T23:58:00Z"
+        ],
+        "ground_truth_winds_kt": [
+          105.0
+        ],
+        "all_4_channels_present": true,
+        "partition": "TEST"
+      },
+      {
+        "storm_name": "REMAL",
+        "sid": "2024146N18088",
+        "basin": "Bay of Bengal",
+        "season": 2024,
+        "sensor": "INSAT-3DR",
+        "frame_count": 1,
+        "timestamps": [
+          "2024-05-26T18:02:00Z"
+        ],
+        "ground_truth_winds_kt": [
+          60.0
+        ],
+        "all_4_channels_present": true,
+        "partition": "VAL"
+      },
+      {
+        "storm_name": "DANA",
+        "sid": "2024296N15091",
+        "basin": "Bay of Bengal",
+        "season": 2024,
+        "sensor": "INSAT-3DS",
+        "frame_count": 1,
+        "timestamps": [
+          "2024-10-25T23:30:00Z"
+        ],
+        "ground_truth_winds_kt": [
+          20.0
+        ],
+        "all_4_channels_present": true,
+        "partition": "INELIGIBLE_OVERLAND_CONTROL"
+      }
+    ]
+  },
+  "scientific_adequacy_assessment": {
+    "total_eligible_observations": 10,
+    "independent_storms": 4,
+    "sample_to_parameter_ratio": "10 / 11,200,000 = 8.9e-7",
+    "vc_dimension_bound_satisfied": false,
+    "scientific_verdict": "DATA_INSUFFICIENT_FOR_VALIDATED_FINETUNING",
+    "operational_readiness": "NO_GO_FOR_OPERATIONAL_REPLACEMENT",
+    "action_taken": "Executable multi-channel architectures (A0-A3) implemented and verified in code; candidate models saved in candidates/; production model satellite_cnn_best.pt preserved untouched."
+  }
+}

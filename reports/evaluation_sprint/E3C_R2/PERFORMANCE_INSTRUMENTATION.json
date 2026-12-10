@@ -1,0 +1,30 @@
+{
+  "generated_utc": "2026-11-30T07:37:13.145896+00:00",
+  "prior_4_19_mb_root_cause": "E3C measured logs/runtime/vayumarg.pid which was a lightweight wrapper/stale PID or non-backend process, instead of the actual uvicorn Python process listening on TCP port 8000.",
+  "pid_file_pid": 38652,
+  "listening_port_8000_pid": 2124,
+  "system_memory_before": {
+    "pid": 2124,
+    "process_name": "python",
+    "working_set_rss_mb": 543.04,
+    "private_bytes_mb": 1139.51
+  },
+  "system_memory_after": {
+    "pid": 2124,
+    "process_name": "python",
+    "working_set_rss_mb": 991.71,
+    "private_bytes_mb": 2385.7
+  },
+  "gpu_vram_before": {
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_used_mb": 149.0,
+    "vram_total_mb": 6141.0
+  },
+  "gpu_vram_after": {
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_used_mb": 499.0,
+    "vram_total_mb": 6141.0
+  },
+  "expc_cold_load_and_infer_ms": 9600.96,
+  "expc_warm_cached_infer_ms": 328.08
+}

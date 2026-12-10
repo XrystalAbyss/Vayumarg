@@ -1,0 +1,19 @@
+{
+  "granules": 112,
+  "status_counts": {
+    "VALID_FOUR_CHANNEL_LABELED": 108,
+    "PARTIAL_CHANNEL": 4
+  },
+  "four_channel_valid": 108,
+  "valid_crops": 108,
+  "a3_yield": 108,
+  "direct_labels": 112,
+  "independent_cyclones": 8,
+  "daytime": 56,
+  "nighttime": 56,
+  "label_offset_bins": {
+    "0-30min": 36,
+    "30-90min": 54,
+    "90-180min": 22
+  }
+}

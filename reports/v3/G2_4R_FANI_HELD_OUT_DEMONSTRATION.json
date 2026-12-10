@@ -1,0 +1,119 @@
+{
+  "storm_name": "FANI",
+  "sid": "2019116N02090",
+  "split_partition": "TEST (Strictly Held-Out)",
+  "forecast_issue_utc": "2019-05-01 03:00:00 UTC",
+  "origin_fix": {
+    "lat": 14.1,
+    "lon": 84.0,
+    "time_utc": "2019-05-01 03:00:00 UTC"
+  },
+  "history_window": {
+    "start_time_utc": "2019-04-30 06:00:00 UTC",
+    "end_time_utc": "2019-05-01 03:00:00 UTC",
+    "fixes_count": 8,
+    "cadence_hours": 3.0,
+    "strictly_pre_t0_verified": true
+  },
+  "horizons": {
+    "+6h": {
+      "verifying_time_utc": "2019-05-01 09:00:00 UTC",
+      "ground_truth": {
+        "lat": 14.5,
+        "lon": 84.1
+      },
+      "b0_stationary": {
+        "lat": 14.1,
+        "lon": 84.0,
+        "error_km": 45.76
+      },
+      "b1_geodesic": {
+        "lat": 14.5,
+        "lon": 83.8,
+        "error_km": 32.31
+      },
+      "b2_pure_gru": {
+        "lat": 14.757,
+        "lon": 83.743,
+        "error_km": 47.9
+      },
+      "b3_hybrid": {
+        "lat": 14.582,
+        "lon": 83.851,
+        "error_km": 28.32
+      },
+      "learned_residual_km": {
+        "dx_east": 5.5,
+        "dy_north": 9.11
+      },
+      "skill_vs_geodesic_pct": 12.36,
+      "skill_vs_stationary_pct": 38.12
+    },
+    "+12h": {
+      "verifying_time_utc": "2019-05-01 15:00:00 UTC",
+      "ground_truth": {
+        "lat": 15.0,
+        "lon": 84.2
+      },
+      "b0_stationary": {
+        "lat": 14.1,
+        "lon": 84.0,
+        "error_km": 102.36
+      },
+      "b1_geodesic": {
+        "lat": 14.9,
+        "lon": 83.6,
+        "error_km": 65.45
+      },
+      "b2_pure_gru": {
+        "lat": 15.278,
+        "lon": 83.537,
+        "error_km": 77.56
+      },
+      "b3_hybrid": {
+        "lat": 15.053,
+        "lon": 83.709,
+        "error_km": 53.08
+      },
+      "learned_residual_km": {
+        "dx_east": 11.76,
+        "dy_north": 17.0
+      },
+      "skill_vs_geodesic_pct": 18.89,
+      "skill_vs_stationary_pct": 48.14
+    },
+    "+24h": {
+      "verifying_time_utc": "2019-05-02 03:00:00 UTC",
+      "ground_truth": {
+        "lat": 16.2,
+        "lon": 84.7
+      },
+      "b0_stationary": {
+        "lat": 14.1,
+        "lon": 84.0,
+        "error_km": 245.3
+      },
+      "b1_geodesic": {
+        "lat": 15.7,
+        "lon": 83.199,
+        "error_km": 169.8
+      },
+      "b2_pure_gru": {
+        "lat": 15.727,
+        "lon": 83.313,
+        "error_km": 157.34
+      },
+      "b3_hybrid": {
+        "lat": 16.007,
+        "lon": 83.452,
+        "error_km": 135.08
+      },
+      "learned_residual_km": {
+        "dx_east": 27.19,
+        "dy_north": 34.15
+      },
+      "skill_vs_geodesic_pct": 20.45,
+      "skill_vs_stationary_pct": 44.93
+    }
+  }
+}

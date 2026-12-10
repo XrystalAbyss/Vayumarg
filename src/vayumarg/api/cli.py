@@ -753,5 +753,116 @@ def satellite_serve(
     uvicorn.run("vayumarg.api.app:app", host=host, port=port, reload=reload)
 
 
+
+
+# ------------------------------------------------------------------------------
+# File catalog: indexed metadata + FTS5 search over the local archive
+# ------------------------------------------------------------------------------
+
+files_app = typer.Typer(help="Indexed local file catalog: fast scientific file retrieval")
+
+
+def _catalog_db_path() -> Path:
+    return Path(__file__).resolve().parents[2] / "data" / "indexes" / "vayumarg_files.sqlite"
+
+
+@files_app.command(name="rebuild")
+def files_rebuild(
+    force: bool = typer.Option(False, "--force", help="Re-hash every file"),
+    no_hash: bool = typer.Option(False, "--no-hash", help="Skip SHA-256 entirely"),
+) -> None:
+    """(Re)build the local file catalog. Read-only with respect to the data."""
+    from vayumarg.catalog import connect, index_sources
+    from scripts.build_file_catalog import default_source_roots
+
+    db = _catalog_db_path()
+    conn = connect(db)
+    stats = index_sources(
+        conn, default_source_roots(), force=force, hash_files=not no_hash
+    )
+    rprint(Panel(f"catalog: {db}\n{stats.as_dict()}"))
+
+
+@files_app.command(name="find")
+def files_find(
+    storm: str | None = typer.Option(None, "--storm", help="Storm name or canonical SID"),
+    dataset: str | None = typer.Option(None, "--dataset", help="Source dataset label"),
+    quality: str | None = typer.Option(None, "--quality", help="Quality status"),
+    model: str | None = typer.Option(None, "--model", help="Model id or path fragment"),
+    file_type: str | None = typer.Option(None, "--type", help="File type (manifest, report, raw_satellite, model, ...)"),
+    product: str | None = typer.Option(None, "--product", help="Satellite product level"),
+    min_wind: float | None = typer.Option(None, "--min-wind-kt", help="Minimum IMD wind label"),
+    text: str | None = typer.Option(None, "--text", help="Free-text fragment"),
+    limit: int = typer.Option(25, "--limit"),
+) -> None:
+    """Find files by indexed metadata (B-tree indexed, global)."""
+    from vayumarg.catalog import connect, find
+
+    db = _catalog_db_path()
+    if not db.is_file():
+        rprint("[bold red]Catalog not built. Run: vayumarg files rebuild[/bold red]")
+        raise typer.Exit(1)
+    conn = connect(db)
+    rows = find(
+        conn, storm=storm, dataset=dataset, quality=quality, model=model,
+        file_type=file_type, product=product, min_wind_kt=min_wind, text=text, limit=limit,
+    )
+    table = Table(title=f"{len(rows)} file(s)")
+    for col in ("dataset", "storm_name", "quality", "size_bytes", "rel_path"):
+        table.add_column(col, overflow="fold")
+    for r in rows:
+        table.add_row(
+            str(r.get("dataset") or "-"),
+            str(r.get("storm_name") or "-"),
+            str(r.get("quality") or "-"),
+            f"{(r.get('size_bytes') or 0) / 1024:.0f} KB",
+            str(r.get("rel_path")),
+        )
+    rprint(table)
+
+
+@files_app.command(name="search")
+def files_search(
+    query: str = typer.Argument(..., help="FTS5 query (e.g. DANA, kyarr, p15d)"),
+    limit: int = typer.Option(25, "--limit"),
+) -> None:
+    """Full-text search over names, aliases, products and provenance."""
+    from vayumarg.catalog import connect, search
+
+    db = _catalog_db_path()
+    if not db.is_file():
+        rprint("[bold red]Catalog not built. Run: vayumarg files rebuild[/bold red]")
+        raise typer.Exit(1)
+    conn = connect(db)
+    rows = search(conn, query, limit=limit)
+    table = Table(title=f"{len(rows)} match(es) for {query!r}")
+    for col in ("dataset", "file_type", "rel_path"):
+        table.add_column(col, overflow="fold")
+    for r in rows:
+        table.add_row(str(r.get("dataset") or "-"), str(r.get("file_type") or "-"), str(r.get("rel_path")))
+    rprint(table)
+
+
+@files_app.command(name="stats")
+def files_stats() -> None:
+    """Catalog coverage summary."""
+    from vayumarg.catalog import connect
+
+    db = _catalog_db_path()
+    if not db.is_file():
+        rprint("[bold red]Catalog not built. Run: vayumarg files rebuild[/bold red]")
+        raise typer.Exit(1)
+    conn = connect(db)
+    total = conn.execute("SELECT COUNT(*) FROM files").fetchone()[0]
+    hashed = conn.execute("SELECT COUNT(*) FROM files WHERE sha256 IS NOT NULL").fetchone()[0]
+    size = conn.execute("SELECT COALESCE(SUM(size_bytes),0) FROM files").fetchone()[0]
+    rprint(Panel(f"rows: {total}\nhashed: {hashed}\nlogical size: {size / 2**30:.2f} GiB\ndb: {db}"))
+    for row in conn.execute("SELECT dataset, COUNT(*) n FROM files GROUP BY dataset ORDER BY n DESC"):
+        rprint(f"  {row[0]:12s} {row[1]}")
+
+
+app.add_typer(files_app, name="files")
+
+
 if __name__ == "__main__":
     app()

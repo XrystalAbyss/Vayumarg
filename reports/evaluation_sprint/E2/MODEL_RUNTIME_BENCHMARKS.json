@@ -1,0 +1,260 @@
+{
+  "generated_utc": "2026-11-28T19:17:54Z",
+  "checkpoints": [
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed123.pt",
+      "sha256": "d3993f80b14e18b00668d7113400e3a1759c2dfdb7b2dd2764d336e214999e6b",
+      "size_mb": 42.687,
+      "input_shape": [
+        1,
+        1,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 4285.58
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed42.pt",
+      "sha256": "70df9af2350b813b5eb55a2bfcc6be20926092ff556854a0d2d5f3182aa81070",
+      "size_mb": 42.687,
+      "input_shape": [
+        1,
+        1,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 3166.13
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A1_resnet18_ir1_seed777.pt",
+      "sha256": "e588f016e70ded541be6e48d1fc7fa462e6e16510475966c8aa0a7acc5e461ea",
+      "size_mb": 42.687,
+      "input_shape": [
+        1,
+        1,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 1624.8
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed123.pt",
+      "sha256": "ccb3a0604d42a55a8d3a77c6fdfa10e8d40750b0b331dd3fcc25fc6126d82d47",
+      "size_mb": 42.699,
+      "input_shape": [
+        1,
+        2,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 2030.89
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed42.pt",
+      "sha256": "054d14e29e7ee53155ab909da8b70f3dc89ac2c85eddbb78561973bb39635098",
+      "size_mb": 42.699,
+      "input_shape": [
+        1,
+        2,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 2681.67
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A3_resnet18_ir1_wv_seed777.pt",
+      "sha256": "fe830498dfbdb0ce640c321f29e2081d461709df095ba9d7058c2b1b07483afa",
+      "size_mb": 42.699,
+      "input_shape": [
+        1,
+        2,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 1578.27
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A4_temporal_t3_seed42.pt",
+      "sha256": "18e6414f5628ef68cf75771b30d5f1d14471759f5ef1d8456d8f26771f2b59f7",
+      "size_mb": 43.632,
+      "input_shape": [
+        1,
+        3,
+        1,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 0.06
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_a_A5_insat_finetuned.pt",
+      "sha256": "d8e85c039586d25ec54348fccd26fdd579d5d05a35e6991b18704d242ce546d4",
+      "size_mb": 42.703,
+      "input_shape": [
+        1,
+        2,
+        224,
+        224
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 1830.77
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed123.pt",
+      "sha256": "4a80a86ac98ed158aaeb800e96a67a6c239c194c21cca493fdf1d894ef769e95",
+      "size_mb": 0.13,
+      "input_shape": [
+        1,
+        6,
+        6
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 320.33
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed42.pt",
+      "sha256": "34f1b504c6441ead018fed3eaceed4a9d8d60fc58fee97632b4a123ffeb62a96",
+      "size_mb": 0.13,
+      "input_shape": [
+        1,
+        6,
+        6
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 29.41
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compactgru_seed777.pt",
+      "sha256": "8749fce5ba882651b8e81f8c97418f2174a7f52e3390fc2f0dc5ccc3e2f2e5f7",
+      "size_mb": 0.13,
+      "input_shape": [
+        1,
+        6,
+        6
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 48.38
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed123.pt",
+      "sha256": "820898e8ad3f519c57f8ca23ba701a9e6e71b2081ce025acad5f43ff48ed1c11",
+      "size_mb": 0.017,
+      "input_shape": [
+        1,
+        6,
+        6
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 93.54
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed42.pt",
+      "sha256": "8ff09ea7d38889ab00fff378b062503ece132e009bd487b9cc77823eb5c0a602",
+      "size_mb": 0.017,
+      "input_shape": [
+        1,
+        6,
+        6
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 38.64
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_compacttcn_seed777.pt",
+      "sha256": "eb6ee8442f30a89e72bdc3817d41d6fe36988e828403b424e96d1671cc732dab",
+      "size_mb": 0.017,
+      "input_shape": [
+        1,
+        6,
+        6
+      ],
+      "device_support": [
+        "cpu",
+        "cuda"
+      ],
+      "load_and_smoke_ms": 29.23
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed123.pkl",
+      "sha256": "e051d775f0451faffd45751ba2dc093682214dc5364213254b1a5678cf9cb371",
+      "size_mb": 1.679,
+      "input_shape": [
+        14
+      ],
+      "device_support": [
+        "cpu"
+      ],
+      "load_and_smoke_ms": 84.04
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed42.pkl",
+      "sha256": "5832b40dc6011dae0d3015fa9e52b8eff6899b814c3fb32d172e0e338dc7635e",
+      "size_mb": 1.679,
+      "input_shape": [
+        14
+      ],
+      "device_support": [
+        "cpu"
+      ],
+      "load_and_smoke_ms": 61.72
+    },
+    {
+      "checkpoint": "models/vayumarg/candidates/evaluation/model_b_wind_lgbm_seed777.pkl",
+      "sha256": "b0db910ae2647fa5a6adc16ac57e38000f58515e333d17dbed542af81697cda3",
+      "size_mb": 1.679,
+      "input_shape": [
+        14
+      ],
+      "device_support": [
+        "cpu"
+      ],
+      "load_and_smoke_ms": 48.04
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-11-28T19:50:11Z",
+  "biparjoy_20230613_0000Z": {
+    "issue_time_utc": "2023-06-13T00:00:00Z",
+    "rejected_granule": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+    "source_raw_granule": "data/raw/satellite/insat_real/3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5",
+    "scan_start_utc": "2023-06-12T23:58:30+00:00",
+    "scan_end_utc": "2023-06-13T00:02:47+00:00",
+    "reason_rejected": "scan_end_utc (00:02:47Z) > issue_time_utc (00:00:00Z)",
+    "selected_fallback_crop": "BIPARJOY_20230612_2058_MULTICHANNEL.h5",
+    "selected_crop_scan_end_utc": "2023-06-12T21:25:00+00:00",
+    "module_a_causal_status": "AVAILABLE_HISTORICAL_FRAME",
+    "rejected_future_crops": [
+      {
+        "crop_filename": "BIPARJOY_20230612_2358_MULTICHANNEL.h5",
+        "acquisition_time_utc": "2023-06-12T23:58:00+00:00",
+        "scan_end_time_utc": "2023-06-13T00:02:47+00:00",
+        "seconds_ahead_of_t0": 167.0,
+        "rejection_reason": "FUTURE_OR_INCOMPLETE_SCAN_AT_T0"
+      },
+      {
+        "crop_filename": "BIPARJOY_20230613_0258_MULTICHANNEL.h5",
+        "acquisition_time_utc": "2023-06-13T02:58:00+00:00",
+        "scan_end_time_utc": "2023-06-13T03:25:00+00:00",
+        "seconds_ahead_of_t0": 12300.0,
+        "rejection_reason": "FUTURE_OR_INCOMPLETE_SCAN_AT_T0"
+      }
+    ]
+  },
+  "remal_scan_end_checks": {
+    "at_1802Z_scan_end_utc": "2024-05-26T18:07:16+00:00",
+    "at_1802Z_causal_status": "FUTURE_FRAME_REJECTED",
+    "at_1810Z_causal_status": "AVAILABLE_HISTORICAL_FRAME",
+    "at_1810Z_crop": "REMAL_20240526_1802_MULTICHANNEL.h5"
+  }
+}

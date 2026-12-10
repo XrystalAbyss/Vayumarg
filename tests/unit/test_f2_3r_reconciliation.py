@@ -7,9 +7,11 @@ import h5py
 import pytest
 
 from vayumarg.core.config import Settings
+from vayumarg.data.resolver import DataResolver
 
+_RESOLVER = DataResolver()
 RECONCILIATION_JSON_PATH = Path("reports/F2_3R_GRANULE_RECONCILIATION.json")
-RAW_DIR = Path("data/raw/satellite/insat_real")
+RAW_DIR = _RESOLVER.resolve("data/raw/satellite/insat_real/3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5", verify_hash=False, allow_remote=False).parent
 AUTHENTIC_REMAL_HDF5 = RAW_DIR / "3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5"
 EXPECTED_REMAL_SHA = "5cfa552f68cebd1ab6c387b457803634b3bc9b211f84ed8d313cf8c0d4a80807"
 

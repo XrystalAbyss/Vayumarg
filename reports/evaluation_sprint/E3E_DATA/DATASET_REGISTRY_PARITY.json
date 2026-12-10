@@ -1,0 +1,92 @@
+{
+  "generated_utc": "2026-12-06T15:36:57.205626+00:00",
+  "cohorts": {
+    "d0_insat_pilot": {
+      "raw_on_disk": 204,
+      "qualified_four_channel": 196,
+      "independent_cyclones": 18,
+      "note": "D0 INSAT-3DR L1C pilot cohort (2017-2024); raw MOSDAC granules archived on D:\\VAYUMARG_ARCHIVE\\mosdac_raw."
+    },
+    "m4a_adaptation_cohort": {
+      "new_unique_storms": 8,
+      "new_verified_granules": 55,
+      "new_labelled_crops": 55,
+      "splits": {
+        "train": 27,
+        "val": 7,
+        "test": 21
+      },
+      "note": "M4A INSAT-3DR/3DS L1C_SGP adaptation corpus (train: 27, val: 7, test: 21; 3 protected holdout storms)."
+    },
+    "m5a_m5b_frozen_test_cohort": {
+      "m5a_verified_granules": 70,
+      "m5a_usable_labelled_crops": 69,
+      "m5a_unique_storms": 7,
+      "m5b_frozen_test_storms": 5,
+      "m5b_frozen_test_crops": 50,
+      "m5b_ge_64kt_crops": 21,
+      "note": "M5B independent 5-storm (ASANI, BIPARJOY, MANDOUS, MOCHA, TEJ / ARNAB provisional) 50-crop JTWC 1-min test cohort."
+    },
+    "storage_footprint_c": {
+      "total_deleted_files": 2913,
+      "total_deleted_bytes": 48278392092,
+      "c_project_logical_gb": 8.485
+    }
+  },
+  "datasets": [
+    {
+      "dataset_id": "nasa_tropical_cyclone",
+      "raw_file_count": 2500,
+      "valid_sample_count": 2500,
+      "independent_storm_count": 25,
+      "sample_unit": "single-channel IR storm crop (256x256)",
+      "archive_bucket": "hf_research",
+      "hf_hosted": true
+    },
+    {
+      "dataset_id": "tcir",
+      "raw_file_count": 23118,
+      "valid_sample_count": 3205,
+      "independent_storm_count": 75,
+      "sample_unit": "4-channel Geo/PMW typhoon frame (201x201)",
+      "archive_bucket": "hf_research",
+      "hf_hosted": true
+    },
+    {
+      "dataset_id": "ibtracs",
+      "raw_file_count": 62886,
+      "valid_sample_count": "Not verified",
+      "independent_storm_count": 1860,
+      "sample_unit": "6-hourly cyclone best-track fix",
+      "archive_bucket": "local_core",
+      "hf_hosted": false
+    },
+    {
+      "dataset_id": "insat3dr_l1c",
+      "raw_file_count": 284,
+      "valid_sample_count": 196,
+      "independent_storm_count": 18,
+      "sample_unit": "4-channel INSAT-3DR/3DS L1C_SGP crop (201x201)",
+      "archive_bucket": "mosdac_raw",
+      "hf_hosted": false
+    },
+    {
+      "dataset_id": "imd_rsmc",
+      "raw_file_count": 112,
+      "valid_sample_count": 204,
+      "independent_storm_count": 18,
+      "sample_unit": "IMD 3-min sustained best-track fix",
+      "archive_bucket": "local_core",
+      "hf_hosted": false
+    },
+    {
+      "dataset_id": "module_b_windows",
+      "raw_file_count": 62886,
+      "valid_sample_count": "Not verified",
+      "independent_storm_count": 51,
+      "sample_unit": "12h/24h causal synoptic track + wind sequence",
+      "archive_bucket": "hf_research",
+      "hf_hosted": true
+    }
+  ]
+}

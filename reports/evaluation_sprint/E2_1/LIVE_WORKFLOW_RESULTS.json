@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-11-28T20:00:00Z",
+  "windows_launcher_restarts": 2,
+  "interactive_playwright_checks": {
+    "url": "http://127.0.0.1:8000/#replay",
+    "storms_switched": ["REMAL", "TAUKTAE", "BIPARJOY"],
+    "causal_shield_displayed": true,
+    "b3_hybrid_displayed": true,
+    "averaging_convention_displayed": true,
+    "screenshot": "reports/evaluation_sprint/E2_1/screenshots/biparjoy_interactive_replay.png"
+  },
+  "api_workflows_verified": [
+    "REMAL scan-end causality (18:02Z rejected, 18:10Z accepted)",
+    "BIPARJOY 00:00Z scan-end causality (2358 rejected, 2058 fallback selected)",
+    "TAUKTAE missing-satellite graceful handling (NO_CAUSAL_SATELLITE_FRAME + Module B SUCCESS)",
+    "Invalid timestamp -> 400 Bad Request",
+    "Incompatible agency (JTWC for IMD LightGBM) -> INCOMPATIBLE_AGENCY_CONVENTION"
+  ]
+}

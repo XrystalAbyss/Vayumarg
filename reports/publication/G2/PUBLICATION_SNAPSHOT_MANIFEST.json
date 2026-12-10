@@ -1,0 +1,25 @@
+{
+  "generated_utc": "2026-12-10T21:20:00Z",
+  "status": "G2_EVALUATION_SNAPSHOT_READY",
+  "public_repository": "https://github.com/XrystalAbyss/Vayumarg",
+  "remote_default_branch": "main",
+  "remote_main_head_sha": "51a0a8888aa30df02e070f3511ed27c0e6878919",
+  "snapshot_branch": "publish/v4-github-evaluation",
+  "pre_report_snapshot_commit_sha": "80a0cdb",
+  "source_packaging_branch": "release/v4-github-evaluation",
+  "source_packaging_commit_sha": "e2fd179",
+  "frozen_research_tag": "v4.0.0-research-demo-rc1",
+  "frozen_research_commit_sha": "b843ed0c934433ab7e1f7d92715dec6d06d5c967",
+  "tracked_files_in_snapshot_80a0cdb": 1937,
+  "tracked_logical_bytes_in_snapshot_80a0cdb": 68502475,
+  "newly_reachable_objects_origin_main_to_80a0cdb": 1689,
+  "excluded_from_public_git": {
+    "model_weights_pt_pkl_tracked": 0,
+    "hdf5_netcdf_tracked": 0,
+    "sql_dumps_and_env_tracked": 0,
+    "restricted_insat_imagery_untracked_from_rc1": 34,
+    "raw_mosdac_external_only_files": 350,
+    "hf_private_research_files": 2563
+  },
+  "remote_push_executed": false
+}

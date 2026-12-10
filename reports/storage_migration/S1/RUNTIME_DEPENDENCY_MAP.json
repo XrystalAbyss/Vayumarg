@@ -1,0 +1,1110 @@
+{
+  "generated_utc": "2026-12-06T08:45:34.485792+00:00",
+  "total_referenced_paths": 210,
+  "references": {
+    "data/TCIR-CPAC_IO_SH.h5": [
+      "scripts/scientific/v4_1_task_e_sensor_audit.py"
+    ],
+    "data/backups": [
+      "scripts/backup/security_scan_diff.py"
+    ],
+    "data/backups/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/backups/vayumarg_pre_f1_1_backup.sql": [
+      "scripts/backup/inspect_sql.py"
+    ],
+    "data/catalog/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/demo_cache": [
+      "scripts/backup/verify_scientific_numerical_parity.py",
+      "scripts/build_offline_demo_cache.py"
+    ],
+    "data/demo_cache/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/demo_cache/forecasts": [
+      "scripts/sync_demo_cache_canonical.py"
+    ],
+    "data/demo_cache/storms/2023156N10067_track.json": [
+      "scripts/sync_biparjoy_track.py"
+    ],
+    "data/demo_cache/storms/BIPARJOY_track.json": [
+      "scripts/sync_biparjoy_track.py"
+    ],
+    "data/derived": [
+      "scripts/ml/evaluate_p13c_amphan_forecast.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/verification/audit_numerical_and_causality.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_phase0_integrity.py",
+      "tests/unit/test_p13c_two_cyclone_benchmark.py",
+      "tests/unit/test_p13d_scientific_correction.py"
+    ],
+    "data/derived/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/derived/amphan_convlstm_predicted_t4.npy": [
+      "scripts/ml/run_amphan_frozen_inference.py",
+      "scripts/verification/phase0_baseline_audit.py"
+    ],
+    "data/derived/amphan_convlstm_t3_input.npy": [
+      "scripts/ml/run_amphan_frozen_inference.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/derived/amphan_observed_target_t3_earth_fixed_gt.npy": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/derived/amphan_observed_target_t3_gt.npy": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/ibtracs_ni_v04r01.csv": [
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/v4_1_task_f_causal_feature_audit.py",
+      "scripts/scientific/v4_1_task_g_module_b_evaluation.py",
+      "scripts/scientific/v4_1_task_gate3_train_exp_b1.py",
+      "scripts/scientific/v4_1_task_h_wind_forecast_audit.py",
+      "scripts/scientific/v4_2b_gate_b_track_significance.py",
+      "scripts/scientific/v4_2b_gate_c_wind_lineage.py",
+      "scripts/scientific/v4_2b_gate_d_wind_baselines.py",
+      "scripts/scientific/v4_2b_gate_e_wind_candidate.py",
+      "scripts/scientific/v4_2c_gate_6_joint_cohort.py",
+      "tests/unit/test_v4_1_scientific_validity.py"
+    ],
+    "data/indexes/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/interim/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/interim/demo_backup.sql": [
+      "scripts/backup_restore_demo.py"
+    ],
+    "data/interim/synth.h5": [
+      "tests/integration/test_satellite_provenance.py"
+    ],
+    "data/interim/synth.h5#crop=0": [
+      "tests/integration/test_satellite_provenance.py"
+    ],
+    "data/interim/tcir_nio_pilot.h5": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/d0/tcir_validate_and_extract.py",
+      "scripts/generate_tcir_pilot.py",
+      "scripts/run_satellite_alignment_pilot.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "tests/unit/test_tcir_adapter.py"
+    ],
+    "data/interim/test_cycle_backup.sql": [
+      "tests/integration/test_database_safety.py"
+    ],
+    "data/manifests": [
+      "scripts/maintenance/inventory_builder.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/verification/audit_numerical_and_causality.py",
+      "scripts/verification/inspect_bins.py",
+      "scripts/verification/phase0_forensics.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_phase0_integrity.py",
+      "tests/unit/test_p13c_two_cyclone_benchmark.py",
+      "tests/unit/test_p13d_scientific_correction.py"
+    ],
+    "data/manifests/": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/maintenance/docs_index.py",
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/manifests/p12d_scientific_artifact_ledger.json": [
+      "tests/unit/test_p12d_forecast_verification.py"
+    ],
+    "data/manifests/p12e_independent_verification_ledger.json": [
+      "scripts/ml/verify_p12d_independent.py",
+      "tests/unit/test_p12e_independent_verification.py",
+      "tests/unit/test_p12e_r_reconciliation.py"
+    ],
+    "data/manifests/p13a_candidate_acquisition_manifest.json": [
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/manifests/p13a_canonical_artifact_manifest.json": [
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/manifests/p13a_g1_verified_acquisition_candidates.json": [
+      "scripts/verification/verify_p13a_g1.py",
+      "tests/unit/test_p13a_g1_manifest.py"
+    ],
+    "data/manifests/p13b_amphan_acquisition_ledger.json": [
+      "scripts/acquire_amphan_p13b.py"
+    ],
+    "data/manifests/p13c_amphan_inference_audit.json": [
+      "scripts/ml/evaluate_p13c_amphan_forecast.py",
+      "scripts/ml/run_amphan_frozen_inference.py"
+    ],
+    "data/manifests/p13d_baseline_integrity_audit.json": [
+      "scripts/verification/phase0_baseline_audit.py"
+    ],
+    "data/manifests/p13d_numerical_audit.json": [
+      "scripts/verification/audit_numerical_and_causality.py"
+    ],
+    "data/manifests/p13e_module_a_benchmark_manifest.json": [
+      "scripts/verification/recompute_dual_head_agreement.py",
+      "tests/unit/test_g2_4r_reconciliation.py"
+    ],
+    "data/manifests/p13f_forecast_evaluation_manifest.json": [
+      "scripts/m1_m2/generate_m1_m2_reports.py"
+    ],
+    "data/manifests/p15b_download_manifest.json": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/mosdac/generate_p15b_budget_report.py",
+      "scripts/mosdac/p15b_build_manifest.py",
+      "scripts/p15b_complete_batch.py",
+      "scripts/p15b_smoke_driver.py",
+      "scripts/p15c_qualify.py",
+      "tests/unit/test_p15b_batch_recovery.py",
+      "tests/unit/test_p15b_pilot_manifest.py",
+      "tests/unit/test_p15c_insat_l1c_qual.py"
+    ],
+    "data/manifests/p15b_insat_acquisition_manifest.json": [
+      "tests/unit/test_p15b_discovery.py"
+    ],
+    "data/manifests/vayumarg_f1_1_freeze_manifest.json": [
+      "src/vayumarg/quality/snapshot.py",
+      "tests/unit/test_f2_3_verification.py",
+      "tests/unit/test_multichannel_export_contract.py"
+    ],
+    "data/manifests/{index_path.name}::{obs.get(": [
+      "src/vayumarg/catalog/__init__.py"
+    ],
+    "data/nasa_cyclone_benchmark": [
+      "scripts/scientific/reproduce_and_evaluate_baselines.py"
+    ],
+    "data/processed": [
+      "scripts/backup/security_scan_diff.py"
+    ],
+    "data/processed/": [
+      "src/vayumarg/catalog/__init__.py"
+    ],
+    "data/processed/cyclone_database.duckdb": [
+      "tests/unit/test_p12e_r_reconciliation.py"
+    ],
+    "data/processed/datasets_": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/processed/datasets_d0": [
+      "scripts/d0/build_training_datasets.py"
+    ],
+    "data/processed/datasets_d0/dataset_a_insat_splits.csv": [
+      "scripts/e2_2/rebuild_m2_paired_evidence.py",
+      "scripts/m1_m2/train_model_a_campaign.py",
+      "scripts/m3/build_corpus_v2_reports.py",
+      "scripts/m3/train_m3_model_a.py",
+      "scripts/m4a/run_m4a_pilot.py",
+      "scripts/m4a/select_new_storms_and_granules.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m5a/gate2_gate3_audit_labels.py",
+      "scripts/m5a/gate6_7_8_build_corpus_and_verify.py"
+    ],
+    "data/processed/datasets_d0/dataset_a_tcir_splits.csv": [
+      "scripts/e2_2/rebuild_m2_paired_evidence.py",
+      "scripts/m1_m2/train_model_a_campaign.py",
+      "scripts/m3/build_corpus_v2_reports.py",
+      "scripts/m3/train_m3_model_a.py",
+      "tests/unit/test_d0_acceptance.py"
+    ],
+    "data/processed/datasets_d0/dataset_b_imd_sequences.csv": [
+      "scripts/e2_2/rebuild_m2_paired_evidence.py",
+      "scripts/m1_m2/train_model_b_wind_campaign.py",
+      "scripts/m3/train_m3_model_b.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m5a/gate2_gate3_audit_labels.py"
+    ],
+    "data/processed/datasets_m4a/dataset_a_insat_m4a_splits.csv": [
+      "scripts/e3c_r/export_dev_l1c_crop.py",
+      "scripts/m4a/build_new_insat_crops.py",
+      "scripts/m4a/run_m4a_pilot.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m4b/run_m4b_smoke_and_ancestry.py",
+      "scripts/m4c/execute_holdout_once.py",
+      "scripts/m5a/gate2_gate3_audit_labels.py",
+      "scripts/m5a/gate6_7_8_build_corpus_and_verify.py"
+    ],
+    "data/processed/datasets_m4a/m4b_dev_3fold_assignments.csv": [
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m4b/train_m4b_transfer_campaign.py"
+    ],
+    "data/processed/datasets_m5a/dataset_a_insat_m5a_splits.csv": [
+      "scripts/m5a/gate6_7_8_build_corpus_and_verify.py",
+      "scripts/m5b/gate0_to_3_preflight.py",
+      "scripts/m5b/gate4_execute_one_time_test.py"
+    ],
+    "data/processed/satellite/crops": [
+      "scripts/backup/verify_authentic_insat_crops.py",
+      "scripts/backup/verify_scientific_numerical_parity.py",
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/e3c_r/run_e3c_r_live_acceptance.py",
+      "scripts/ml/evaluate_p13c_amphan_forecast.py",
+      "scripts/ml/evaluate_p15a_insat_transfer.py",
+      "scripts/ml/inspect_crops_metadata.py",
+      "scripts/ml/repair_p14f_integrity_gates.py",
+      "scripts/process_acquired_granules.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/register_and_align_real_granule.py",
+      "scripts/register_gate_c_batch_1.py",
+      "scripts/register_gate_d1_batch.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/verification/audit_numerical_and_causality.py",
+      "scripts/verification/build_authentic_sample_ledger.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_phase0_integrity.py",
+      "tests/unit/test_p15a_acceptance.py"
+    ],
+    "data/processed/satellite/crops/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/processed/satellite/crops/AMPHAN_20200519_1758_MULTICHANNEL.h5": [
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/processed/satellite/crops/AMPHAN_20200519_2058_MULTICHANNEL.h5": [
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/processed/satellite/crops/AMPHAN_20200519_2358_MULTICHANNEL.h5": [
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/processed/satellite/crops/AMPHAN_20200519_3FRAME_CONVLSTM_STANDARDIZED.h5": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/processed/satellite/crops/AMPHAN_20200520_0258_EARTH_FIXED_MULTICHANNEL.h5": [
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/processed/satellite/crops/AMPHAN_20200520_0258_MULTICHANNEL.h5": [
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/processed/satellite/crops/ASANI_20220508_0602_L1C_SGP_MULTICHANNEL.h5": [
+      "scripts/e3c_r/export_dev_l1c_crop.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230612_1758_MULTICHANNEL.h5": [
+      "scripts/ml/evaluate_p12d_forecast.py",
+      "scripts/ml/inspect_shapes_geometry.py",
+      "scripts/ml/verify_p12d_independent.py",
+      "scripts/staging/stage_biparjoy_temporal_sequence.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230612_2058_MULTICHANNEL.h5": [
+      "scripts/e2_1/run_e2_1_verification.py",
+      "scripts/ml/evaluate_p12d_forecast.py",
+      "scripts/ml/verify_p12d_independent.py",
+      "scripts/staging/stage_biparjoy_temporal_sequence.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230612_2358_MULTICHANNEL.h5": [
+      "scripts/e2_1/run_e2_1_verification.py",
+      "scripts/inspect_crop_h5.py",
+      "scripts/ml/evaluate_p12d_forecast.py",
+      "scripts/ml/verify_p12d_independent.py",
+      "tests/unit/test_e2_integration.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230612_3FRAME_CONVLSTM_INPUT.h5": [
+      "scripts/staging/stage_biparjoy_temporal_sequence.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py",
+      "tests/unit/test_p12c_convlstm_domain.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230612_3FRAME_CONVLSTM_STANDARDIZED.h5": [
+      "scripts/ml/evaluate_p12d_forecast.py",
+      "scripts/ml/verify_p12d_independent.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "tests/unit/test_p12c_convlstm_domain.py",
+      "tests/unit/test_p12d_forecast_verification.py",
+      "tests/unit/test_p12e_independent_verification.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230613_0258_EARTH_FIXED_MULTICHANNEL.h5": [
+      "scripts/ml/evaluate_p12d_forecast.py",
+      "scripts/ml/verify_p12d_independent.py",
+      "tests/unit/test_p12d_forecast_verification.py",
+      "tests/unit/test_p12e_independent_verification.py"
+    ],
+    "data/processed/satellite/crops/BIPARJOY_20230613_0258_MULTICHANNEL.h5": [
+      "scripts/ml/evaluate_p12d_forecast.py",
+      "scripts/ml/verify_p12d_independent.py",
+      "tests/unit/test_p12d_forecast_verification.py",
+      "tests/unit/test_p12e_independent_verification.py"
+    ],
+    "data/processed/satellite/crops/DANA_20241025_2330_MULTICHANNEL.h5": [
+      "scripts/audit_dana_radiometry.py",
+      "scripts/register_dana_recovery.py"
+    ],
+    "data/processed/satellite/crops/DOES_NOT_EXIST_CYCLONE.h5": [
+      "tests/unit/test_module_a_inference.py"
+    ],
+    "data/processed/satellite/crops/FANI_20190502_2358_MULTICHANNEL.h5": [
+      "scripts/staging/stage_fani_pilot_acceptance.py",
+      "tests/unit/test_p12a_insat_pilot.py",
+      "tests/unit/test_p12c_convlstm_domain.py"
+    ],
+    "data/processed/satellite/crops/REMAL_20240526_1802_MULTICHANNEL.h5": [
+      "scripts/e2_1/run_e2_1_verification.py",
+      "scripts/test_multichannel_crop.py"
+    ],
+    "data/processed/satellite/crops/{crop_file.name}": [
+      "scripts/staging/stage_fani_pilot_acceptance.py"
+    ],
+    "data/processed/satellite/crops/{crop}": [
+      "scripts/test_preview_metrics.py"
+    ],
+    "data/processed/satellite/insat_l1c_crops_": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/processed/satellite/insat_l1c_crops_d0.h5": [
+      "scripts/d0/build_training_datasets.py",
+      "scripts/d0/insat_preprocess_crops.py",
+      "scripts/e2_2/rebuild_m2_paired_evidence.py",
+      "scripts/m1_m2/train_model_a_campaign.py",
+      "scripts/m3/build_corpus_v2_reports.py",
+      "scripts/m3/train_m3_model_a.py",
+      "scripts/m4a/run_m4a_pilot.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m4b/train_m4b_transfer_campaign.py",
+      "tests/unit/test_d0_acceptance.py"
+    ],
+    "data/processed/satellite/insat_l1c_crops_d0_metadata.csv": [
+      "scripts/d0/build_training_datasets.py",
+      "scripts/d0/insat_preprocess_crops.py",
+      "tests/unit/test_d0_acceptance.py"
+    ],
+    "data/processed/satellite/insat_l1c_crops_m4a_v2.h5": [
+      "scripts/e3c_r/export_dev_l1c_crop.py",
+      "scripts/e3c_r/run_e3c_r_live_acceptance.py",
+      "scripts/m4a/build_new_insat_crops.py",
+      "scripts/m4a/run_m4a_pilot.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m4b/run_m4b_smoke_and_ancestry.py",
+      "scripts/m4b/train_m4b_transfer_campaign.py",
+      "scripts/m4c/execute_holdout_once.py"
+    ],
+    "data/processed/satellite/insat_l1c_crops_m5a.h5": [
+      "scripts/m5a/gate6_7_8_build_corpus_and_verify.py",
+      "scripts/m5b/gate0_to_3_preflight.py",
+      "scripts/m5b/gate4_execute_one_time_test.py"
+    ],
+    "data/processed/satellite/nasa_cyclone": [
+      "scripts/d0/audit_d0_1_and_d0_2.py"
+    ],
+    "data/processed/satellite/nasa_cyclone/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/processed/satellite/nasa_cyclone/dataset_manifest.csv": [
+      "scripts/scientific/v4_1_task_a_nasa_audit.py",
+      "scripts/scientific/verify_splits_and_leakage.py",
+      "tests/unit/test_v4_1_scientific_validity.py"
+    ],
+    "data/processed/satellite/nasa_cyclone/dataset_manifest.json": [
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/train_candidate_v4_satellite_cnn.py",
+      "scripts/scientific/v4_1_task_a_nasa_audit.py",
+      "scripts/scientific/v4_1_task_c_model_a_evaluation.py",
+      "scripts/scientific/v4_1_task_d_replicate_exp_a1.py"
+    ],
+    "data/processed/satellite/previews/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/processed/satellite/tcir_io_clean.h5": [
+      "scripts/d0/build_training_datasets.py",
+      "scripts/d0/tcir_validate_and_extract.py",
+      "scripts/e2_2/rebuild_m2_paired_evidence.py",
+      "scripts/m1_m2/train_model_a_campaign.py",
+      "scripts/m3/build_corpus_v2_reports.py",
+      "scripts/m3/train_m3_model_a.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "tests/unit/test_d0_acceptance.py"
+    ],
+    "data/processed/satellite/tcir_io_metadata.csv": [
+      "scripts/d0/build_training_datasets.py",
+      "scripts/d0/tcir_validate_and_extract.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "tests/unit/test_d0_acceptance.py"
+    ],
+    "data/processed/satellite/tcir_splits/split_manifest.json": [
+      "scripts/ml/audit_checkpoints_p14dr.py"
+    ],
+    "data/processed/satellite/test_crop.h5": [
+      "tests/unit/test_multichannel_export_contract.py"
+    ],
+    "data/processed/wind": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/scientific/v4_2b_gate_c_wind_lineage.py"
+    ],
+    "data/processed/wind/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/processed/wind/wind_forecast_manifest_v4_2b.csv": [
+      "scripts/scientific/v4_2b_gate_c_wind_lineage.py",
+      "scripts/scientific/v4_2b_gate_d_wind_baselines.py",
+      "scripts/scientific/v4_2b_gate_e_wind_candidate.py",
+      "scripts/scientific/v4_2c_gate_6_joint_cohort.py",
+      "scripts/scientific/v4_2d_evidence_engine.py",
+      "tests/unit/test_v4_2b_scientific_corrections.py"
+    ],
+    "data/raw": [
+      "scripts/backup/security_scan_diff.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/raw/": [
+      "src/vayumarg/catalog/__init__.py"
+    ],
+    "data/raw/ibtracs_ni_v04r01.csv": [
+      "scripts/build_dataset_index.py",
+      "scripts/d0/build_training_datasets.py",
+      "scripts/d0/insat_preprocess_crops.py",
+      "scripts/d0/plan_mosdac_prioritized_queue.py",
+      "scripts/m1_m2/train_model_b_wind_campaign.py",
+      "scripts/m3/train_m3_model_b.py",
+      "scripts/m4a/build_new_insat_crops.py",
+      "scripts/m4a/select_new_storms_and_granules.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/m5a/gate2_gate3_audit_labels.py",
+      "scripts/m5a/gate4_label_first_matching.py",
+      "scripts/m5a/gate6_7_8_build_corpus_and_verify.py",
+      "scripts/m5b/gate0_to_3_preflight.py",
+      "scripts/ml/train_hybrid_track_gru.py",
+      "scripts/ml/train_track_gru.py",
+      "scripts/mosdac/p15b_build_manifest.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/v4_1_task_f_causal_feature_audit.py",
+      "scripts/scientific/v4_1_task_g_module_b_evaluation.py",
+      "scripts/scientific/v4_1_task_gate3_train_exp_b1.py",
+      "scripts/scientific/v4_1_task_h_wind_forecast_audit.py",
+      "scripts/scientific/v4_2b_gate_b_track_significance.py",
+      "scripts/scientific/v4_2b_gate_c_wind_lineage.py",
+      "scripts/scientific/v4_2b_gate_d_wind_baselines.py",
+      "scripts/scientific/v4_2b_gate_e_wind_candidate.py",
+      "scripts/scientific/v4_2c_gate_6_joint_cohort.py",
+      "scripts/scientific/v4_2d_evidence_engine.py",
+      "scripts/scientific/v4_3b_task_a_imd_wind.py",
+      "scripts/scientific/verify_splits_and_leakage.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "scripts/verification/demonstrate_fani_held_out.py",
+      "scripts/verification/inspect_fani_timestamps.py",
+      "scripts/verification/rigorous_statistical_testing.py",
+      "scripts/verify_raw_reconciliation.py",
+      "tests/integration/test_ibtracs_ingestion.py",
+      "tests/unit/test_f2_4_gate_c1r_metadata_closure.py",
+      "tests/unit/test_v4_1_scientific_validity.py"
+    ],
+    "data/raw/ibtracs_ni_v04r01.csv.part": [
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/raw/real.h5": [
+      "tests/integration/test_satellite_provenance.py"
+    ],
+    "data/raw/real.h5#crop=0": [
+      "tests/integration/test_satellite_provenance.py"
+    ],
+    "data/raw/satellite": [
+      "scripts/acquire_p12d_target_granule.py",
+      "scripts/process_amphan_p13b.py",
+      "src/vayumarg/ml/experimental_e2.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py"
+    ],
+    "data/raw/satellite/3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5": [
+      "scripts/storage_migration/inventory_storage.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "tests/unit/test_p12d_forecast_verification.py",
+      "tests/unit/test_p12e_independent_verification.py",
+      "tests/unit/test_p12e_r_reconciliation.py"
+    ],
+    "data/raw/satellite/insat": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/d0/insat_preprocess_crops.py",
+      "scripts/m3/build_corpus_v2_reports.py",
+      "scripts/m4b/gate0_gate1_integrity_and_splits.py",
+      "scripts/scientific/v4_1_task_e_sensor_audit.py",
+      "src/vayumarg/ml/experimental_e2.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/raw/satellite/insat/": [
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/raw/satellite/insat/m4a_new_storms": [
+      "scripts/m4a/build_new_insat_crops.py",
+      "scripts/m4a/mosdac_resumable_downloader.py",
+      "src/vayumarg/ml/experimental_e2.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/raw/satellite/insat/m5a_qualified": [
+      "scripts/m5a/gate5_acquire_qualified.py",
+      "scripts/m5a/gate6_7_8_build_corpus_and_verify.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/raw/satellite/insat/p15b": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/d0/mosdac_batch_acquire.py",
+      "scripts/p15b_complete_batch.py",
+      "scripts/p15b_smoke_driver.py",
+      "scripts/p15c_derived.py",
+      "scripts/p15c_qualify.py",
+      "scripts/p15d_a_r_audit.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/scientific/v4_1_task_e_sensor_audit.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py",
+      "tests/unit/test_p15d_a_r_integrity.py"
+    ],
+    "data/raw/satellite/insat/p15d_a": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/p15d_a_acquire.py",
+      "scripts/p15d_a_qualify.py",
+      "scripts/p15d_a_r_audit.py",
+      "scripts/p15d_a_report.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py",
+      "tests/unit/test_p15d_a_r_integrity.py"
+    ],
+    "data/raw/satellite/insat/p15e_1": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/d0/mosdac_batch_acquire.py",
+      "scripts/m4a/gate1_probe_mosdac.py",
+      "scripts/p15e_1_acquire.py",
+      "scripts/p15e_1_qualify.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/raw/satellite/insat_real": [
+      "scripts/acquire_f2_3_batch.py",
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/execute_gate_b_recovery.py",
+      "scripts/execute_gate_c_batch_1.py",
+      "scripts/execute_gate_d1_batch.py",
+      "scripts/ml/execute_stage4_spatial_fov_experiment.py",
+      "scripts/mosdac_acquire.py",
+      "scripts/process_acquired_granules.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/register_gate_c_batch_1.py",
+      "scripts/register_gate_d1_batch.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "src/vayumarg/ml/experimental_e2.py",
+      "tests/unit/test_f2_3r_reconciliation.py",
+      "tests/unit/test_p12a_insat_pilot.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py"
+    ],
+    "data/raw/satellite/insat_real/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/raw/satellite/insat_real/3RIMG_02MAY2019_2358_L1B_STD_V01R00.h5": [
+      "scripts/generate_corrected_manifest.py",
+      "scripts/staging/stage_fani_pilot_acceptance.py",
+      "tests/unit/test_p12a_insat_pilot.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py"
+    ],
+    "data/raw/satellite/insat_real/3RIMG_12JUN2023_2358_L1B_STD_V01R00.h5": [
+      "scripts/e2_1/run_e2_1_verification.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "tests/integration/test_real_hdf5_multichannel.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py",
+      "tests/unit/test_p12e_r_reconciliation.py"
+    ],
+    "data/raw/satellite/insat_real/3RIMG_16MAY2021_2358_L1B_STD_V01R00.h5": [
+      "scripts/generate_corrected_manifest.py",
+      "tests/unit/test_p12a_insat_pilot.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py"
+    ],
+    "data/raw/satellite/insat_real/3RIMG_19MAY2020_2358_L1B_STD_V01R00.h5": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py",
+      "tests/integration/test_real_hdf5_multichannel.py",
+      "tests/unit/test_p13c_phase0_integrity.py"
+    ],
+    "data/raw/satellite/insat_real/3RIMG_26MAY2024_1802_L1B_STD_V01R00.h5": [
+      "scripts/audit_3ds_wv_resolution.py",
+      "scripts/find_remal_eye.py",
+      "scripts/inspect_real_hdf5.py",
+      "scripts/inspect_wv_channel.py",
+      "scripts/register_and_align_real_granule.py",
+      "scripts/test_multichannel_crop.py",
+      "scripts/verify_gate_c_baseline.py",
+      "tests/integration/test_real_hdf5_multichannel.py"
+    ],
+    "data/raw/satellite/insat_real/3SIMG_25OCT2024_2330_L1B_STD_V01R00.h5": [
+      "scripts/audit_3ds_wv_resolution.py",
+      "scripts/register_dana_recovery.py",
+      "scripts/verify_gate_c_baseline.py",
+      "tests/integration/test_real_hdf5_multichannel.py",
+      "tests/unit/test_f2_4_gate_c_readiness.py"
+    ],
+    "data/raw/satellite/insat_real/3SIMG_29NOV2024_2330_L1B_STD_V01R00.h5": [
+      "scripts/generate_corrected_manifest.py"
+    ],
+    "data/raw/satellite/nasa_cyclone": [
+      "scripts/d0/audit_d0_1_and_d0_2.py"
+    ],
+    "data/raw/satellite/nasa_cyclone/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/raw/satellite/nasa_cyclone/images": [
+      "scripts/scientific/audit_datasets_v4.py"
+    ],
+    "data/raw/satellite/nasa_cyclone/images/{filename}": [
+      "scripts/ml/acquire_nasa_cyclone_data.py"
+    ],
+    "data/raw/satellite/tcir": [
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/raw/satellite/tcir/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/d0/tcir_validate_and_extract.py",
+      "scripts/ml/ablate_p14d_r_learning_attribution.py",
+      "scripts/ml/evaluate_p15a_candidates.py",
+      "scripts/ml/evaluate_p15a_external_basins.py",
+      "scripts/ml/execute_stage3_high_intensity_eval.py",
+      "scripts/ml/execute_stage4_spatial_fov_experiment.py",
+      "scripts/ml/execute_stage5_and_stage6.py",
+      "scripts/ml/inspect_shapes_geometry.py",
+      "scripts/ml/inspect_tcir_external_basins.py",
+      "scripts/ml/inspect_tcir_grid_metadata.py",
+      "scripts/ml/reproduce_tcir_test_metrics.py",
+      "scripts/ml/run_p15a_balanced_regression.py",
+      "scripts/ml/train_p14f_5fold_cross_validation.py",
+      "scripts/ml/train_tcir_ir_wv_experiment.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "scripts/scientific/v4_1_task_e_sensor_audit.py"
+    ],
+    "data/raw/satellite/tcir/TCIR-CPAC_IO_SH.h5.tar.gz": [
+      "scripts/d0/audit_d0_1_and_d0_2.py",
+      "scripts/d0/tcir_validate_and_extract.py",
+      "scripts/ml/train_tcir_ir_wv_experiment.py"
+    ],
+    "data/raw/satellite/test.h5": [
+      "tests/unit/test_multichannel_export_contract.py"
+    ],
+    "data/staging": [
+      "tests/unit/test_p12b_biparjoy_temporal.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/staging/satellite/mosdac_": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/staging/satellite/mosdac_p12b": [
+      "scripts/acquire_biparjoy_temporal_pair.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py"
+    ],
+    "data/staging/satellite/mosdac_p12b/3RIMG_12JUN2023_1758_L1B_STD_V01R00.h5": [
+      "scripts/staging/stage_biparjoy_temporal_sequence.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py",
+      "tests/unit/test_p12e_r_reconciliation.py"
+    ],
+    "data/staging/satellite/mosdac_p12b/3RIMG_12JUN2023_2058_L1B_STD_V01R00.h5": [
+      "scripts/staging/stage_biparjoy_temporal_sequence.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "tests/unit/test_p12b_biparjoy_temporal.py",
+      "tests/unit/test_p12e_r_reconciliation.py"
+    ],
+    "data/staging/satellite/mosdac_p12b/3RIMG_13JUN2023_0258_L1B_STD_V01R00.h5": [
+      "tests/unit/test_p12c_convlstm_domain.py",
+      "tests/unit/test_p12d_forecast_verification.py"
+    ],
+    "data/staging/satellite/mosdac_p12d": [
+      "scripts/acquire_p12d_target_granule.py"
+    ],
+    "data/staging/satellite/mosdac_p13b": [
+      "scripts/acquire_amphan_p13b.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/scientific/audit_datasets_v4.py",
+      "tests/unit/test_p13a_manifest_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_phase0_integrity.py"
+    ],
+    "data/staging/satellite/mosdac_p13b/3RIMG_19MAY2020_1758_L1B_STD_V01R00.h5": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/staging/satellite/mosdac_p13b/3RIMG_19MAY2020_2058_L1B_STD_V01R00.h5": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/staging/satellite/mosdac_p13b/3RIMG_20MAY2020_0258_L1B_STD_V01R00.h5": [
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/phase0_forensics.py"
+    ],
+    "data/tools/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "data/tools/mosdac_client/extracted/mdapi.py": [
+      "src/vayumarg/ingestion/mosdac_client.py",
+      "tests/unit/test_p15d_a_resume.py"
+    ],
+    "models/checkpoints/best_model.pt": [
+      "tests/unit/test_p13a_g1_manifest.py"
+    ],
+    "models/checkpoints/best_model_": [
+      "scripts/verification/verify_p13a_g1.py"
+    ],
+    "models/v3/best_": [
+      "scripts/verification/verify_p13a_g1.py"
+    ],
+    "models/vayumarg": [
+      "scripts/backup/security_scan_diff.py",
+      "scripts/backup/verify_all_four_models_inference.py",
+      "scripts/backup/verify_scientific_numerical_parity.py",
+      "scripts/ml/train_track_gru.py",
+      "src/vayumarg/module_b/forecast_adapter.py",
+      "tests/unit/test_v4_1_scientific_validity.py"
+    ],
+    "models/vayumarg/candidates/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "models/vayumarg/candidates/evaluation": [
+      "scripts/e2_2/rebuild_m2_paired_evidence.py",
+      "scripts/m1_m2/generate_m1_m2_reports.py",
+      "scripts/m1_m2/train_model_a_campaign.py",
+      "scripts/m1_m2/train_model_b_wind_campaign.py",
+      "scripts/m3/train_m3_model_b.py"
+    ],
+    "models/vayumarg/candidates/m3": [
+      "scripts/m3/train_m3_model_a.py",
+      "scripts/m3/train_m3_model_b.py",
+      "scripts/m4a/run_m4a_pilot.py",
+      "scripts/m4b/run_m4b_smoke_and_ancestry.py",
+      "scripts/m4b/train_m4b_transfer_campaign.py"
+    ],
+    "models/vayumarg/candidates/m3/m3_a1_resnet18_ir1_seed42.pt": [
+      "reports/evaluation_sprint/M4B/MODEL_ANCESTRY.json"
+    ],
+    "models/vayumarg/candidates/m3/m3_a2_efficientnet_b0_ir1_seed42.pt": [
+      "reports/evaluation_sprint/M4B/MODEL_ANCESTRY.json"
+    ],
+    "models/vayumarg/candidates/m3/m3_a3_resnet18_ir1_wv_seed42.pt": [
+      "reports/evaluation_sprint/M4B/MODEL_ANCESTRY.json",
+      "scripts/e3d/run_e3d_perf_and_journeys.py",
+      "scripts/m4c/gate0_gate1_preflight.py",
+      "scripts/m5b/gate0_to_3_preflight.py",
+      "tests/unit/test_e3b_expc_integration.py"
+    ],
+    "models/vayumarg/candidates/m3/{k}.pt": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "models/vayumarg/candidates/m4b": [
+      "scripts/e3c_r/run_e3c_r_live_acceptance.py",
+      "scripts/m4b/train_m4b_transfer_campaign.py"
+    ],
+    "models/vayumarg/candidates/m4b/m4b_expb_resnet18_ir_wv_partialft_bal_seed123.pt": [
+      "reports/evaluation_sprint/M4B/SELECTED_CANDIDATES.json"
+    ],
+    "models/vayumarg/candidates/m4b/m4b_expb_resnet18_ir_wv_partialft_bal_seed42.pt": [
+      "reports/evaluation_sprint/M4B/SELECTED_CANDIDATES.json"
+    ],
+    "models/vayumarg/candidates/m4b/m4b_expb_resnet18_ir_wv_partialft_bal_seed777.pt": [
+      "reports/evaluation_sprint/M4B/SELECTED_CANDIDATES.json"
+    ],
+    "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed123.pt": [
+      "reports/evaluation_sprint/M4B/SELECTED_CANDIDATES.json"
+    ],
+    "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed42.pt": [
+      "reports/evaluation_sprint/M4B/SELECTED_CANDIDATES.json"
+    ],
+    "models/vayumarg/candidates/m4b/m4b_expc_resnet18_ir_wv_boundedfullft_seed777.pt": [
+      "reports/evaluation_sprint/M4B/SELECTED_CANDIDATES.json"
+    ],
+    "models/vayumarg/candidates/v4": [
+      "scripts/scientific/v4_2b_gate_e_wind_candidate.py",
+      "scripts/scientific/v4_2c_gate_6_joint_cohort.py",
+      "scripts/scientific/v4_2d_evidence_engine.py"
+    ],
+    "models/vayumarg/candidates/v4/exp_b1_seed42.pt": [
+      "scripts/scientific/v4_2b_gate_b_track_significance.py"
+    ],
+    "models/vayumarg/candidates/v4/exp_w1_seed{champ_seed}.pt": [
+      "tests/unit/test_v4_2b_scientific_corrections.py"
+    ],
+    "models/vayumarg/candidates/v4/v4_candidate_satellite_cnn.pt": [
+      "scripts/scientific/v4_1_task_c_model_a_evaluation.py"
+    ],
+    "models/vayumarg/non_existent_fake.pt": [
+      "scripts/verification/run_g2_4_audit.py"
+    ],
+    "models/vayumarg/satellite_cnn_best.pt": [
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/train_candidate_v4_satellite_cnn.py",
+      "scripts/scientific/v4_1_task_c_model_a_evaluation.py",
+      "scripts/scientific/v4_1_task_d_replicate_exp_a1.py",
+      "tests/unit/test_v4_2b_scientific_corrections.py"
+    ],
+    "models/vayumarg/track/track_gru_best.pt": [
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/v4_1_task_g_module_b_evaluation.py",
+      "scripts/scientific/v4_1_task_h_wind_forecast_audit.py"
+    ],
+    "models/vayumarg/track/track_hybrid_residual_best.pt": [
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/v4_1_task_g_module_b_evaluation.py",
+      "scripts/scientific/v4_1_task_gate3_train_exp_b1.py"
+    ],
+    "models/vayumarg/track_gru_best.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/backup/checkpoint_cloud_backup.py",
+      "scripts/backup/publish_cloud_registry_v2.py",
+      "scripts/backup/verify_model_compatibility.py",
+      "scripts/m4b/run_m4b_smoke_and_ancestry.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/v4_1_task_g_module_b_evaluation.py",
+      "scripts/scientific/v4_1_task_h_wind_forecast_audit.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "scripts/verification/demonstrate_fani_held_out.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/reconcile_module_b_metrics.py",
+      "scripts/verification/rigorous_statistical_testing.py",
+      "scripts/verification/run_p13f_forecast_evaluation.py",
+      "scripts/verification/verify_p13a_g1.py",
+      "src/vayumarg/ml/track/inference.py",
+      "tests/unit/test_p12e_r_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_two_cyclone_benchmark.py",
+      "tests/unit/test_p13d_scientific_correction.py",
+      "tests/unit/test_v4_2b_scientific_corrections.py"
+    ],
+    "models/vayumarg/track_hybrid_residual_best.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/backup/checkpoint_cloud_backup.py",
+      "scripts/backup/publish_cloud_registry_v2.py",
+      "scripts/backup/verify_model_compatibility.py",
+      "scripts/m1_m2/generate_m1_m2_reports.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/v4_1_task_g_module_b_evaluation.py",
+      "scripts/scientific/v4_1_task_gate3_train_exp_b1.py",
+      "scripts/scientific/v4_2b_gate_b_track_significance.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "scripts/verification/demonstrate_fani_held_out.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/reconcile_module_b_metrics.py",
+      "scripts/verification/rigorous_statistical_testing.py",
+      "scripts/verification/run_p13f_forecast_evaluation.py",
+      "scripts/verification/verify_p13a_g1.py",
+      "src/vayumarg/ml/registry.py",
+      "tests/unit/test_p12e_r_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_two_cyclone_benchmark.py",
+      "tests/unit/test_p13d_scientific_correction.py",
+      "tests/unit/test_v4_2b_scientific_corrections.py"
+    ],
+    "models/vayumarg/vision": [
+      "scripts/ml/generate_p15a_provenance.py",
+      "tests/unit/test_p14f_integrity_and_cv.py"
+    ],
+    "models/vayumarg/vision/candidates": [
+      "scripts/ml/evaluate_p15a_candidates.py",
+      "scripts/ml/evaluate_p15a_external_basins.py",
+      "scripts/ml/evaluate_p15a_insat_transfer.py",
+      "scripts/ml/generate_p15a_provenance.py",
+      "scripts/ml/run_p15a_balanced_regression.py",
+      "scripts/ml/train_p14f_5fold_cross_validation.py",
+      "tests/unit/test_p14f_integrity_and_cv.py",
+      "tests/unit/test_p15a_acceptance.py",
+      "tests/unit/test_p15a_provenance_and_balanced_cv.py"
+    ],
+    "models/vayumarg/vision/candidates/": [
+      "scripts/storage_migration/inventory_storage.py"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t0_fold0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t0_fold1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t0_fold2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t0_fold3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t0_fold4.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t1_fold0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t1_fold1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t1_fold2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t1_fold3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p14f_t1_fold4.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t0_fold0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t0_fold1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t0_fold2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t0_fold3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t0_fold4.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t1_fold0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t1_fold1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t1_fold2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t1_fold3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b1_t1_fold4.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t0_fold0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t0_fold1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t0_fold2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t0_fold3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t0_fold4.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t1_fold0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t1_fold1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t1_fold2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t1_fold3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/p15a_b2_t1_fold4.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_a0.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_a1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_a2.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_a3.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_t0_corrected.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/ml/audit_checkpoints_p14dr.py",
+      "scripts/ml/diagnose_p14d_r_stage1.py",
+      "scripts/ml/execute_stage1_integrity_gate.py",
+      "scripts/ml/execute_stage3_high_intensity_eval.py",
+      "scripts/ml/execute_stage4_spatial_fov_experiment.py",
+      "scripts/ml/execute_stage5_and_stage6.py",
+      "scripts/ml/generate_p14d_r_canonical_ledger.py",
+      "scripts/ml/repair_p14f_integrity_gates.py",
+      "scripts/ml/reproduce_tcir_test_metrics.py",
+      "scripts/ml/verify_p14e_checkpoint_hashes.py"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_t0_ir1.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/ml/execute_stage1_integrity_gate.py",
+      "scripts/ml/generate_p14d_r_canonical_ledger.py",
+      "scripts/ml/repair_p14f_integrity_gates.py"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_t1_corrected.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/ml/audit_checkpoints_p14dr.py",
+      "scripts/ml/diagnose_p14d_r_stage1.py",
+      "scripts/ml/execute_stage1_integrity_gate.py",
+      "scripts/ml/execute_stage3_high_intensity_eval.py",
+      "scripts/ml/execute_stage4_spatial_fov_experiment.py",
+      "scripts/ml/execute_stage5_and_stage6.py",
+      "scripts/ml/generate_p14d_r_canonical_ledger.py",
+      "scripts/ml/repair_p14f_integrity_gates.py",
+      "scripts/ml/reproduce_tcir_test_metrics.py",
+      "scripts/ml/verify_p14e_checkpoint_hashes.py"
+    ],
+    "models/vayumarg/vision/candidates/satellite_cnn_candidate_t1_ir_wv.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/ml/generate_p14d_r_canonical_ledger.py",
+      "scripts/ml/repair_p14f_integrity_gates.py"
+    ],
+    "models/vayumarg/vision/convlstm_best.pt": [
+      "scripts/m4b/run_m4b_smoke_and_ancestry.py"
+    ],
+    "models/vayumarg/vision/satellite_cnn_best.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/backup/checkpoint_cloud_backup.py",
+      "scripts/backup/publish_cloud_registry_v2.py",
+      "scripts/backup/verify_model_compatibility.py",
+      "scripts/build_dataset_index.py",
+      "scripts/m4b/run_m4b_smoke_and_ancestry.py",
+      "scripts/ml/execute_stage1_integrity_gate.py",
+      "scripts/ml/generate_p14d_r_canonical_ledger.py",
+      "scripts/ml/repair_p14f_integrity_gates.py",
+      "scripts/ml/verify_p14e_checkpoint_hashes.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/scientific/reproduce_and_evaluate_baselines.py",
+      "scripts/scientific/train_candidate_v4_satellite_cnn.py",
+      "scripts/scientific/v4_1_task_a_nasa_audit.py",
+      "scripts/scientific/v4_1_task_c_model_a_evaluation.py",
+      "scripts/scientific/v4_1_task_d_replicate_exp_a1.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/verify_p13a_g1.py",
+      "tests/unit/test_p12e_r_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_two_cyclone_benchmark.py",
+      "tests/unit/test_p13d_scientific_correction.py",
+      "tests/unit/test_p14e_scientific_integrity.py",
+      "tests/unit/test_v4_2b_scientific_corrections.py"
+    ],
+    "models/vayumarg/vision/satellite_convlstm_best.pt": [
+      "reports/consolidation/U2/MODEL_REGISTRY.json",
+      "scripts/backup/checkpoint_cloud_backup.py",
+      "scripts/backup/publish_cloud_registry_v2.py",
+      "scripts/backup/verify_model_compatibility.py",
+      "scripts/ml/execute_stage1_integrity_gate.py",
+      "scripts/ml/repair_p14f_integrity_gates.py",
+      "scripts/ml/run_amphan_frozen_inference.py",
+      "scripts/ml/verify_p14e_checkpoint_hashes.py",
+      "scripts/process_amphan_p13b.py",
+      "scripts/storage_migration/inventory_storage.py",
+      "scripts/verification/phase0_baseline_audit.py",
+      "scripts/verification/verify_p13a_g1.py",
+      "tests/unit/test_p12c_convlstm_domain.py",
+      "tests/unit/test_p12d_forecast_verification.py",
+      "tests/unit/test_p12e_independent_verification.py",
+      "tests/unit/test_p12e_r_reconciliation.py",
+      "tests/unit/test_p13b_amphan_acquisition.py",
+      "tests/unit/test_p13c_two_cyclone_benchmark.py",
+      "tests/unit/test_p13d_scientific_correction.py"
+    ]
+  }
+}

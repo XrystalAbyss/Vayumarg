@@ -1,0 +1,57 @@
+{
+  "milestone": "P1.3C",
+  "phase": "PHASE_3_FROZEN_INFERENCE",
+  "storm": "AMPHAN",
+  "checkpoint": {
+    "path": "models\\vayumarg\\vision\\satellite_convlstm_best.pt",
+    "sha256": "007aa5233373dbcc108c4b6518201d9092a0150e6751eb6ca0144090a64b680d",
+    "architecture": "CycloneConvLSTM-32-64"
+  },
+  "input": {
+    "path": "data\\derived\\amphan_convlstm_t3_input.npy",
+    "sha256": "d035a15b7f1c6bfc66be20d0aa2c1d4d3d62d391c05f059d9378bc5594b3274d",
+    "shape": [
+      1,
+      3,
+      1,
+      64,
+      64
+    ],
+    "dtype": "float32"
+  },
+  "output": {
+    "path": "data\\derived\\amphan_convlstm_predicted_t4.npy",
+    "sha256": "1df6486fd860df372a8bb230c038d791106009c780ecddce701beab3c444d661",
+    "shape": [
+      1,
+      1,
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "predicted_wind_knots": 74.55326080322266,
+    "predicted_wind_kmh": 138.07263900756837,
+    "frame_min": 0.1548525094985962,
+    "frame_max": 0.8895918130874634,
+    "frame_mean": 0.7013663649559021
+  },
+  "benchmarking": {
+    "device": "cpu",
+    "runs": 10,
+    "mean_latency_ms": 246.64373000014166,
+    "median_latency_ms": 231.3668000006146,
+    "std_latency_ms": 49.2074761442015,
+    "all_latencies_ms": [
+      224.71450000011828,
+      204.54180000160704,
+      174.89089999799035,
+      210.28449999721488,
+      271.30490000126883,
+      226.77789999943343,
+      262.91889999993145,
+      350.1584000005096,
+      304.889800001547,
+      235.95570000179578
+    ]
+  }
+}
