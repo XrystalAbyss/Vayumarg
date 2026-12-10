@@ -19,23 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-================================================================================
-THIRD-PARTY DATASETS, SATELLITE IMAGERY, AND MODEL WEIGHTS NOTICE
-================================================================================
-
-This MIT License applies strictly to the original VAYUMARG software source code,
-scripts, configuration templates, and authored project documentation.
-
-It does NOT grant any license, redistribution right, or commercial permission for
-third-party datasets, satellite products, labels, or derived model weights
-referenced or resolved by this software, including:
-
-  1. ISRO / MOSDAC INSAT-3DR / INSAT-3DS Level-1B and Level-1C products and
-     derived INSAT crops (subject to ISRO/MOSDAC data policies).
-  2. TCIR (Tropical Cyclone for Image-to-intensity Regression; NTU) imagery
-     and metadata.
-  3. NASA Tropical Cyclone Wind Estimation Competition datasets.
-  4. NOAA / NCEI IBTrACS v04r01, JTWC, and IMD RSMC New Delhi best-track data.
-  5. Pre-trained or fine-tuned neural/tabular model checkpoints trained on those
-     datasets.

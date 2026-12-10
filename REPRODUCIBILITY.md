@@ -4,8 +4,9 @@
 
 ## 1. Baseline & Candidate Lineage
 
-- **Scientific Baseline Source Tag / Commit:** `v4.0.0-research-demo-rc1` at `b843ed0c934433ab7e1f7d92715dec6d06d5c967` (`research/v4-scientific-baselines`).
-- **Evaluation Release Candidate Branch:** `release/v4-github-evaluation` (documentation, CI, dependency hygiene, secret sanitization, and restricted-imagery untracking without altering model weights or frozen scientific metrics).
+- **Scientific Baseline Source Tag / Commit (Local Research Freeze):** `v4.0.0-research-demo-rc1` at `b843ed0c934433ab7e1f7d92715dec6d06d5c967` (`research/v4-scientific-baselines`, unpublished locally).
+- **Public GitHub Evaluation Release / Tag:** `v4.0.0-eval.1` on sanitized `main` (documentation, dependency hygiene, CI portability, secret/imagery sanitization, and canonical MIT licensing separation without altering frozen model weights or metrics).
+- **Python Package Distribution Version (`pyproject.toml`):** `0.1.0` (setuptools/hatchling package version retained intentionally so editable installs and existing verification scripts remain backward-compatible; does not imply a different scientific release).
 - **Local Full-Suite Acceptance (`E3E-R`, with `vayumarg-postgis` `127.0.0.1:5433` + `D:\VAYUMARG_ARCHIVE\`):** `752` collected, `731` passed, `0` failed, `21` skipped in `293.38s` ([FINAL_FULL_REGRESSION.json](reports/evaluation_sprint/E3E_FINAL/FINAL_FULL_REGRESSION.json)).
 
 ---
@@ -57,4 +58,4 @@ Frozen M5B metrics (`Zero-shot: 20.7280 kt`, `ExpB: 18.1254 kt`, `ExpC: 16.1828 
 python reports/evaluation_sprint/M5B/REPRODUCE_M5B_METRICS.py
 ```
 
-See [final_submission/F1/FINAL_TEST_AND_REPRODUCIBILITY.md](final_submission/F1/FINAL_TEST_AND_REPRODUCIBILITY.md) and [final_submission/F1/VERIFIED_RESULTS_TABLE.md](final_submission/F1/VERIFIED_RESULTS_TABLE.md) for complete frozen tables and checkpoint SHA-256 hashes.
+See [EVALUATOR_GUIDE.md](EVALUATOR_GUIDE.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [final_submission/F1/FINAL_TEST_AND_REPRODUCIBILITY.md](final_submission/F1/FINAL_TEST_AND_REPRODUCIBILITY.md), and [final_submission/F1/VERIFIED_RESULTS_TABLE.md](final_submission/F1/VERIFIED_RESULTS_TABLE.md) for complete frozen tables and checkpoint SHA-256 hashes.

@@ -16,7 +16,7 @@
 
 1. **Level A — Public Source-Code & Documentation Inspection:** Works directly from `git clone` with no external data or credentials.
 2. **Level B — Publicly Reproducible Tests & Frontend Build:** Runs isolated unit suites (using synthetic/legal fixtures such as `tests/fixtures/biparjoy_track_fixture.json`), scientific contract/invariant checks, `frontend` lint/build, and isolated synthetic PostGIS schema tests. **All 731 local tests will NOT run on a fresh public clone** because full-suite data integration tests require Level C assets.
-3. **Level C — Full Private Research Reproduction:** Requires local/authorized access to the 49 verified checkpoints (`models/vayumarg/`), the 18 local demo INSAT crops, `D:\VAYUMARG_ARCHIVE\` (`2,563` HF research + `350` restricted raw MOSDAC files), private Hugging Face (`XrystalAbyss/Vayumarg-Research-Archive` at revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`), and the populated local PostgreSQL/PostGIS database (`127.0.0.1:5433`).
+3. **Level C — Full Research Environment Reproduction:** Requires local/authorized access to the 49 verified checkpoints (`models/vayumarg/`), the 18 local demo INSAT crops, `D:\VAYUMARG_ARCHIVE\` (`2,563` HF research + `350` restricted raw MOSDAC files), the Hugging Face repositories (`XrystalAbyss/Vayumarg-Evaluation-Dataset` public; `XrystalAbyss/Vayumarg-Research-Archive` at revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`, temporarily public for academic review under [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)), and the populated local PostgreSQL/PostGIS database (`127.0.0.1:5433`).
 
 ---
 

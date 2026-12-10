@@ -19,7 +19,7 @@ Ensure the following tools are installed on your Windows machine:
 
 ### Step 2.1: Clone and Open PowerShell in Project Root
 ```powershell
-cd C:\Users\astra\Desktop\Project\Vayumarg
+cd C:\path\to\Vayumarg
 ```
 
 ### Step 2.2: Create Python 3.12 Virtual Environment with uv

@@ -6,7 +6,7 @@ VAYUMARG 4.0 (`v4.0.0-research-demo-rc1`) is a local research and retrospective 
 
 - The FastAPI server binds to loopback (`127.0.0.1:8000`) by default.
 - The Docker PostgreSQL/PostGIS database (`vayumarg-postgis`) binds strictly to loopback (`127.0.0.1:5433`).
-- Restricted ISRO/MOSDAC granules and private research datasets are excluded from public GitHub; private Hugging Face restoration requires local owner authentication (`hf auth login` or `HF_TOKEN`) and never stores credentials in the repository.
+- Restricted ISRO/MOSDAC raw granules (`350` files on external `D:` only) and binary checkpoints are excluded from public GitHub; on-demand `DataResolver` restoration from Hugging Face (`XrystalAbyss/Vayumarg-Research-Archive`) enforces restricted-prefix blocks for raw MOSDAC and never stores credentials in the repository.
 
 ---
 

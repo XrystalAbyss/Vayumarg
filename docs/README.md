@@ -5,7 +5,7 @@ Navigate directly by evaluator role without digging through historical sprint ar
 ---
 
 ## A. For Academic Evaluators (Significance, Evidence & Results)
-- **[Project Technical Facts](../final_submission/F1/PROJECT_TECHNICAL_FACTS.md):** Scope, implemented vs. deferred capabilities, and scientific invariants.
+- **[Evaluator Guide](../EVALUATOR_GUIDE.md) & [Project Technical Facts](../final_submission/F1/PROJECT_TECHNICAL_FACTS.md):** Quick evaluator walkthrough, scope, implemented vs. deferred capabilities, and scientific invariants.
 - **[Verified Frozen Results Table](../final_submission/F1/VERIFIED_RESULTS_TABLE.md):** Cohort-separated metrics for M5B (`ExpC`, `ExpB`, zero-shot `M3_A3`), NASA/TCIR, Module B track (`B0–B3`), IMD 3-min wind (`M3_LightGBM_v2`, `M3_CompactGRU_v2`), and `V4.2B` 1-min wind.
 - **[Scientific Limitations](../SCIENTIFIC_LIMITATIONS.md):** Full technical constraints and non-operational disclaimer.
 - **[M5B Final Evaluation Report](../reports/evaluation_sprint/M5B/M5B_FINAL_REPORT.md):** Frozen five-storm unseen INSAT-3DR L1C evaluation and why operational promotion was rejected.
@@ -22,7 +22,8 @@ Navigate directly by evaluator role without digging through historical sprint ar
 ---
 
 ## C. For Researchers (Datasets, Models, Provenance & Citations)
-- **[Data Availability & Private HF Archive](../DATA_AVAILABILITY.md):** `C:` -> `D:\VAYUMARG_ARCHIVE\` -> `XrystalAbyss/Vayumarg-Research-Archive` (private HF, revision `d53be691...`) and restricted MOSDAC boundaries.
+- **[Data Availability & Hugging Face Repositories](../DATA_AVAILABILITY.md):** `C:` -> `D:\VAYUMARG_ARCHIVE\` -> Hugging Face (`Vayumarg-Evaluation-Dataset` public & `Vayumarg-Research-Archive` temporarily public at revision `d53be691...`) and restricted MOSDAC boundaries.
+- **[Third-Party Data Notices](../THIRD_PARTY_NOTICES.md):** Upstream licenses and redistribution restrictions for MOSDAC, TCIR, NASA IMPACT, IBTrACS, IMD, and checkpoints.
 - **[Dataset & Splits Evidence Table](../final_submission/F1/DATASET_AND_SPLITS_TABLE.md):** Exact non-summed inventories across NASA, TCIR, INSAT D0, M4A, M4B, M5A/M5B, `DATASET_B_IMD`, Track, and `V4.2B` cohorts.
 - **[Model Architecture Summary](../final_submission/F1/MODEL_ARCHITECTURE_SUMMARY.md) & [Production Registry](models/MODEL_REGISTRY.md):** Architectures, recorded hyperparameters, loss functions, and SHA-256 digests across all `49` checkpoints.
 - **[Scientific Contracts](SCIENTIFIC_CONTRACTS.md):** `1-min` vs `3-min` wind convention lock, `0.88` prohibition, Suite B vs Suite A causality, and `+6h/+12h/+24h` horizon cap.
