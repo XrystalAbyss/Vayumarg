@@ -7,7 +7,7 @@ Contributions to documentation, test coverage, and tooling improvements are welc
 ## 1. Local Development Setup
 
 ```bash
-# Python environment (locked CUDA 12.4 via uv, or CPU pip fallback — see SETUP.md)
+# Python environment (locked CUDA 12.4 via uv, or CPU pip fallback — see docs/SETUP.md)
 uv sync --locked --extra dev --extra wind
 # OR CPU evaluation install:
 # python -m venv .venv && source .venv/bin/activate
@@ -26,7 +26,7 @@ cd ..
 ## 2. Verification Commands Before Opening a Pull Request
 
 1. **Public isolated unit & scientific-contract tests:**
-   See the exact reproducible suite in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+   See the exact reproducible suite in [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
 2. **Backend lint / diff hygiene:**
    ```bash
    ruff check src tests

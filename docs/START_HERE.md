@@ -25,7 +25,7 @@ VAYUMARG 4.0 is a retrospective tropical cyclone research and decision-support w
 ## 3. What Runs on a Fresh Public Clone vs. External Assets
 
 - **Runs Immediately (`Level A / B`):**
-  - Full codebase, scientific contracts ([docs/SCIENTIFIC_CONTRACTS.md](docs/SCIENTIFIC_CONTRACTS.md)), and technical evidence reports ([final_submission/F1/](final_submission/F1/PROJECT_TECHNICAL_FACTS.md)).
+  - Full codebase, scientific contracts ([docs/SCIENTIFIC_CONTRACTS.md](SCIENTIFIC_CONTRACTS.md)), and technical evidence reports ([final_submission/F1/](../final_submission/F1/PROJECT_TECHNICAL_FACTS.md)).
   - **Public Isolated Tests & Hygiene Checks** (`153` unit/scientific-contract/docs checks using lightweight fixtures such as `tests/fixtures/biparjoy_track_fixture.json`).
   - **Synthetic PostGIS Integration (`23` tests)** using `docker compose up -d vayumarg-db` (`postgis/postgis:16-3.4` on `127.0.0.1:5433`).
   - **Frontend Lint & Production Build** (`cd frontend && npm ci && npx oxlint src && npm run build`).
@@ -37,25 +37,25 @@ VAYUMARG 4.0 is a retrospective tropical cyclone research and decision-support w
 ## 4. Datasets & Public Hugging Face Resources
 
 - **Public Evaluation Dataset:** **[`XrystalAbyss/Vayumarg-Evaluation-Dataset`](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Evaluation-Dataset)** — public evaluation manifests, IBTrACS v04r01 NIO tracks, storm-disjoint splits, frozen aggregate metrics, and `biparjoy_track_fixture.json`.
-- **Full Research Archive:** **[`XrystalAbyss/Vayumarg-Research-Archive`](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)** — `2,563` archived research files (`21.37 GB`, pinned revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`), temporarily opened for academic review while remaining bound by [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Full Research Archive:** **[`XrystalAbyss/Vayumarg-Research-Archive`](https://huggingface.co/datasets/XrystalAbyss/Vayumarg-Research-Archive)** — `2,563` archived research files (`21.37 GB`, pinned revision `d53be691a4fffbaaf4a75f4d336162b1dbfa2a24`), temporarily opened for academic review while remaining bound by [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
 - **External Only:** `350` raw ISRO/MOSDAC granules (`26.909 GB`) reside solely on external physical storage (`D:\VAYUMARG_ARCHIVE\mosdac_raw\`) and are not uploaded anywhere.
 
 ---
 
 ## 5. How to Reproduce Public CI Checks Locally
 
-Follow [SETUP.md](SETUP.md) for Python/Frontend/Docker setup, then run the commands in [REPRODUCIBILITY.md](REPRODUCIBILITY.md) (or inspect [.github/workflows/ci.yml](.github/workflows/ci.yml) for all five verified CI jobs).
+Follow [SETUP.md](SETUP.md) for Python/Frontend/Docker setup, then run the commands in [REPRODUCIBILITY.md](REPRODUCIBILITY.md) (or inspect [.github/workflows/ci.yml](../.github/workflows/ci.yml) for all five verified CI jobs).
 
 ---
 
 ## 6. Where to Find Frozen Scientific Results
 
-- **Primary Summary Table:** [final_submission/F1/VERIFIED_RESULTS_TABLE.md](final_submission/F1/VERIFIED_RESULTS_TABLE.md)
-- **Frozen M5B INSAT-3DR Transfer Evaluation:** [reports/evaluation_sprint/M5B/M5B_FINAL_REPORT.md](reports/evaluation_sprint/M5B/M5B_FINAL_REPORT.md) (`ExpC` 5-storm MAE `16.1828 kt`, `>=64 kt` MAE `23.2822 kt`; `ExpB` `18.1254 kt`; zero-shot `M3_A3` `20.7280 kt` — `ExpC` strictly experimental).
-- **Frozen Module B Track & Wind Results:** [reports/scientific/v4/MODULE_B_BASELINE_RESULTS.json](reports/scientific/v4/MODULE_B_BASELINE_RESULTS.json) (`B3` `+24h` `158.06 km`), [reports/evaluation_sprint/M3/MODEL_B_RESULTS.json](reports/evaluation_sprint/M3/MODEL_B_RESULTS.json) (`M3_LightGBM_v2` `+24h` `9.260 kt` IMD `3-min`), and [reports/scientific/v4_2b/WIND_BASELINE_COMPARISON.json](reports/scientific/v4_2b/WIND_BASELINE_COMPARISON.json).
+- **Primary Summary Table:** [final_submission/F1/VERIFIED_RESULTS_TABLE.md](../final_submission/F1/VERIFIED_RESULTS_TABLE.md)
+- **Frozen M5B INSAT-3DR Transfer Evaluation:** [reports/evaluation_sprint/M5B/M5B_FINAL_REPORT.md](../reports/evaluation_sprint/M5B/M5B_FINAL_REPORT.md) (`ExpC` 5-storm MAE `16.1828 kt`, `>=64 kt` MAE `23.2822 kt`; `ExpB` `18.1254 kt`; zero-shot `M3_A3` `20.7280 kt` — `ExpC` strictly experimental).
+- **Frozen Module B Track & Wind Results:** [reports/scientific/v4/MODULE_B_BASELINE_RESULTS.json](../reports/scientific/v4/MODULE_B_BASELINE_RESULTS.json) (`B3` `+24h` `158.06 km`), [reports/evaluation_sprint/M3/MODEL_B_RESULTS.json](../reports/evaluation_sprint/M3/MODEL_B_RESULTS.json) (`M3_LightGBM_v2` `+24h` `9.260 kt` IMD `3-min`), and [reports/scientific/v4_2b/WIND_BASELINE_COMPARISON.json](../reports/scientific/v4_2b/WIND_BASELINE_COMPARISON.json).
 
 ---
 
 ## 7. How to Cite
 
-Use [CITATION.cff](CITATION.cff) or the BibTeX entry in [README.md](README.md#references--citation), alongside the mandatory provider attributions in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Use [CITATION.cff](../CITATION.cff) or the BibTeX entry in [README.md](../README.md#references--citation), alongside the mandatory provider attributions in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
