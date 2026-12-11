@@ -192,3 +192,35 @@ erDiagram
 | **Test Suite** | pytest | 9.2.0 | Automated testing with isolated unit and integration markers. |
 | **Linting & Code Quality** | Ruff | 0.17.3 | Ultra-fast linter and code formatter. |
 
+---
+
+## 5. VAYUMARG 4.0 Runtime & Three-Tier Storage Topology
+
+```mermaid
+flowchart TB
+    UI["React 19 + Vite 8 + CesiumJS SPA<br/>Overview · Replay · Sat Lab · Model Obs · Data Module"]
+    API["FastAPI Backend (10 Routers)<br/>/v1/* · /api/ml/* · /api/datamodule/* · /api/replay/*"]
+
+    subgraph MA["Module A (Decoupled)"]
+        CNN["satellite_cnn / M3_A3 / ExpC<br/>(JTWC 1-min Intensity)"]
+        CLSTM["ConvLSTM<br/>(+3h Suite B Field)"]
+    end
+
+    subgraph MB["Module B (Strictly Decoupled from Module A)"]
+        TRK["Track: B0 / B1 / B2 GRU / B3 Hybrid<br/>(+6h, +12h, +24h Only)"]
+        WND["Wind: W0 / W2 CLIPER / EXP-W1 / IMD LGBM & GRU<br/>(1-min & 3-min Kept Separate)"]
+    end
+
+    DM["Data Module & Registry<br/>6 Non-Summed Profiles · 49 Checkpoints"]
+
+    subgraph STORAGE["Three-Tier DataResolver + PostGIS"]
+        C["1. C: Local Core<br/>(Manifests · Demo Crops · Local Checkpoints)"]
+        D["2. External Archive (D:)<br/>(HF Research Mirror + 350 Raw MOSDAC)"]
+        HF["3. Hugging Face Datasets<br/>(Permitted Assets Only @ d53be691)"]
+        DB[("Docker PostGIS 3.4<br/>127.0.0.1:5433 (Loopback)")]
+    end
+
+    UI --> API --> MA & MB & DM & DB
+    MA & MB & DM --> C --> D --> HF
+```
+

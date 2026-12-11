@@ -4,7 +4,7 @@ Describe the documentation, test, tooling, or code change concisely.
 
 ## Verification & Governance Checklist
 
-- [ ] Isolated public unit/contract tests pass (`REPRODUCIBILITY.md`)
+- [ ] Isolated public unit/contract tests pass ([docs/REPRODUCIBILITY.md](../docs/REPRODUCIBILITY.md))
 - [ ] Frontend `npx oxlint src` and `npm run build` succeed (`0` errors)
 - [ ] `python scripts/maintenance/docs_index.py verify` passes (`0` broken active links)
 - [ ] `git diff --check` is clean
